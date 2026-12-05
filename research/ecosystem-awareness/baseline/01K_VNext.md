@@ -550,3 +550,12 @@ The RuntimeHumanCapacity vector is a route-viability record with separate condit
 ````
 
 **Acceptance and Iván's decision:** Promote only on Iván's GO naming this pair or its explicitly selected wave. Reconfirm literal old-text uniqueness and the owning source version, preserve the exact predecessor, apply this replacement only, and verify the full inverse/diff, related reader/consumer routes and public readback. The original source, frozen cases, all other bytes, enums, schemas, outputs and history remain unchanged. This audit does not supply that incorporation GO.
+
+
+## Theme #16 source reception — four complete research comments, 5 December 2026
+
+Iván authorized incorporation of the four research comments themselves so that the corpus is self-contained. Their complete English text is now received in the [existing Human Intelligence Gap and Debt delivery](../../../submissions/itu-fg-tida/2026-theme-contributions/human-intelligence-gap-and-debt/README.md#full-text-record-of-the-four-research-comments--5-december-2026): applied contribution and review traces; demand/capacity/application and Gap/Debt; fragility, systemic risk, attribution and value; and discovery–verification asymmetry. The source record identifies the author, original discussion, publication time and last-edit time for each reproduced comment. Existing delivery text, discussion links and diagrams are retained.
+
+This is source reception, not a change to the 01K/A01 metric family or a promotion of the draft [01K-A03 bridge in PR #108](https://github.com/dakleyer/structural-awareness-contributions/pull/108). The existing scope/correspondence clarification remains linked from the delivery. Further synthesis must distinguish applied contribution from capacity, necessary oversight, judgment quality, recorded decision, executed intervention and observed effect; reconcile the time-share and cumulative-Gap measurement views; and retain the distinction between ordinary independent confirmation and marginal contribution beyond a declared baseline.
+
+**Application receipt:** the four source bodies are copied without translation, abbreviation or edits. Both modified documents retain their complete predecessor text as an exact prefix. This reception is applied; it does not remain in the proposal queue. Scientific synthesis and article development remain separate work.
