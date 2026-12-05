@@ -42,3 +42,8 @@ Original research text and diagrams are available under CC BY-SA 4.0. Third-part
 - Urda photograph: © EFE / Ismael Herrero, via RTVE.
 
 This public research deck is independent. It is not an IEEE publication, position or adopted standards text. Presentation of an earlier working version to IEEE P7999 SG2 does not imply endorsement or incorporation.
+
+
+## Proposed research bridge: contribution, discovery and the B–C frontier
+
+[01K-A03 v0.1 — Human contribution, statistical search and the B–C frontier](../../../../research/ecosystem-awareness/baseline/01K_A03_HUMAN_CONTRIBUTION_BC_STATISTICAL_FRONTIER_RESEARCH_NOTE_v0.1.md) develops the assessment-versus-discovery argument behind the [applied-contribution discussion](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7435737964). It links the [visual-model discussion](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7435846915), 01K and 00M without changing this deck, its Gap/Debt definitions, the A01 contract or the canonical ABCD semantics. The note contains exact bounded propositions and a measurement proposal; its statistical profile is not a validated human-intelligence metric.
