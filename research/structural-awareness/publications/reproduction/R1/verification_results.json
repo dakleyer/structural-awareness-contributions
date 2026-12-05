@@ -1,0 +1,68 @@
+{
+  "profiles": 36,
+  "dynamic_program_states": 1128,
+  "bound_inequality_checks": 123,
+  "frontier_checks": 210,
+  "proper_parity_projection_checks": 966,
+  "independent_fact_example": [
+    {
+      "reads": 0,
+      "cost": 10,
+      "q": "96059601/100000000",
+      "attempt": "95000000/96059601",
+      "success": "19/20",
+      "risk": "74867581/1921192020",
+      "risk_decimal": 0.038969337900955886
+    },
+    {
+      "reads": 1,
+      "cost": 12,
+      "q": "970299/1000000",
+      "attempt": "950000/970299",
+      "success": "19/20",
+      "risk": "564319/19405980",
+      "risk_decimal": 0.029079644521946328
+    },
+    {
+      "reads": 2,
+      "cost": 14,
+      "q": "9801/10000",
+      "attempt": "9500/9801",
+      "success": "19/20",
+      "risk": "3781/196020",
+      "risk_decimal": 0.019288848076726865
+    },
+    {
+      "reads": 3,
+      "cost": 16,
+      "q": "99/100",
+      "attempt": "95/99",
+      "success": "19/20",
+      "risk": "19/1980",
+      "risk_decimal": 0.009595959595959595
+    },
+    {
+      "reads": 4,
+      "cost": 18,
+      "q": "1",
+      "attempt": "19/20",
+      "success": "19/20",
+      "risk": "0",
+      "risk_decimal": 0.0
+    }
+  ],
+  "global_parity_example": {
+    "L": 4,
+    "N": 2,
+    "K": 3,
+    "C0": 32,
+    "physical_B": 35,
+    "cheap_R": 34,
+    "prior_a": "99/100",
+    "success_target": "19/20",
+    "risk_floor": "19/1980",
+    "risk_decimal": 0.009595959595959595,
+    "risk_ceiling": "1/1000"
+  },
+  "scope": "Exact finite-model reconstruction by the same assistant; not independent review or a deployment experiment."
+}

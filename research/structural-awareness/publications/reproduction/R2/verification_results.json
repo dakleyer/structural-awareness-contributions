@@ -1,0 +1,63 @@
+{
+  "binary_graphs_4x3": 4096,
+  "independent_methods": [
+    "exhaustive_assignment",
+    "augmenting_matching",
+    "Hall_subset_deficit"
+  ],
+  "ternary_graphs_3x3": 19683,
+  "completed_unknown_graphs": 262144,
+  "three_state_outcomes": {
+    "ESTABLISHED": 3619,
+    "IMPOSSIBLE": 4051,
+    "UNRESOLVED": 12013
+  },
+  "recovery_example": [
+    {
+      "profile": "Base",
+      "specialist_slots": 4,
+      "general_slots": 8,
+      "total_slots": 12,
+      "matched": 6,
+      "unserved": 2
+    },
+    {
+      "profile": "More general slots",
+      "specialist_slots": 4,
+      "general_slots": 12,
+      "total_slots": 16,
+      "matched": 6,
+      "unserved": 2
+    },
+    {
+      "profile": "Targeted partial recovery",
+      "specialist_slots": 5,
+      "general_slots": 8,
+      "total_slots": 13,
+      "matched": 7,
+      "unserved": 1
+    },
+    {
+      "profile": "Targeted complete recovery",
+      "specialist_slots": 6,
+      "general_slots": 8,
+      "total_slots": 14,
+      "matched": 8,
+      "unserved": 0
+    },
+    {
+      "profile": "Specialist shock",
+      "specialist_slots": 3,
+      "general_slots": 8,
+      "total_slots": 11,
+      "matched": 5,
+      "unserved": 3
+    }
+  ],
+  "randomized_allocations": 16,
+  "ATE": "1/4",
+  "expected_HT": "1/4",
+  "needle_order_budget_checks": 46232,
+  "scope": "Exhaustive finite mathematical checks; no measured human capacities, cognition or deployment outcomes.",
+  "all_checks_passed": true
+}

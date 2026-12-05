@@ -1,0 +1,249 @@
+{
+  "article": "R3/P7 v0.1",
+  "scope": "Exact synthetic construction, fixed joint law; not operational measurements",
+  "arithmetic": "fractions.Fraction",
+  "counts": {
+    "linear_systems": 13230,
+    "nonsingular_systems": 6552,
+    "feasible_vertices_with_multiplicity": 501,
+    "frontier_problems": 63,
+    "dual_checks": 2,
+    "ordering_checks": 5,
+    "monotonicity_checks": 49
+  },
+  "probability_masses": {
+    "failure": [
+      "3/500",
+      "3/1000",
+      "1/1000",
+      "0"
+    ],
+    "safe": [
+      "1/250",
+      "37/1000",
+      "149/1000",
+      "4/5"
+    ],
+    "prevalence": "1/100"
+  },
+  "optimum_1": {
+    "sensitivity": "3/5",
+    "false_positive_rate": "2/495",
+    "load": "1/100",
+    "policy": [
+      "1",
+      "0",
+      "0",
+      "0"
+    ],
+    "dual_mu": "0",
+    "dual_nu": "3/5"
+  },
+  "optimum_2": {
+    "sensitivity": "2397/3700",
+    "false_positive_rate": "1/100",
+    "load": "303/18500",
+    "policy": [
+      "1",
+      "59/370",
+      "0",
+      "0"
+    ],
+    "dual_mu": "3/37",
+    "dual_nu": "0"
+  },
+  "planning": {
+    "required_failure_episodes_95pct_error_005": 738,
+    "zero_alerts_1000_safe_one_sided_95pct_upper": 0.0029912495450953314,
+    "prob_more_than_one_alert_100_iid": 0.26423802107704375
+  },
+  "frontier": [
+    {
+      "budget": 0.0,
+      "sensitivity": 0.0,
+      "exact_sensitivity": "0",
+      "coarse_sensitivity": 0.0
+    },
+    {
+      "budget": 0.001,
+      "sensitivity": 0.06,
+      "exact_sensitivity": "3/50",
+      "coarse_sensitivity": 0.001
+    },
+    {
+      "budget": 0.002,
+      "sensitivity": 0.12,
+      "exact_sensitivity": "3/25",
+      "coarse_sensitivity": 0.002
+    },
+    {
+      "budget": 0.003,
+      "sensitivity": 0.18,
+      "exact_sensitivity": "9/50",
+      "coarse_sensitivity": 0.003
+    },
+    {
+      "budget": 0.004,
+      "sensitivity": 0.24,
+      "exact_sensitivity": "6/25",
+      "coarse_sensitivity": 0.004
+    },
+    {
+      "budget": 0.005,
+      "sensitivity": 0.3,
+      "exact_sensitivity": "3/10",
+      "coarse_sensitivity": 0.005
+    },
+    {
+      "budget": 0.006,
+      "sensitivity": 0.36,
+      "exact_sensitivity": "9/25",
+      "coarse_sensitivity": 0.006
+    },
+    {
+      "budget": 0.007,
+      "sensitivity": 0.42,
+      "exact_sensitivity": "21/50",
+      "coarse_sensitivity": 0.007
+    },
+    {
+      "budget": 0.008,
+      "sensitivity": 0.48,
+      "exact_sensitivity": "12/25",
+      "coarse_sensitivity": 0.008
+    },
+    {
+      "budget": 0.009,
+      "sensitivity": 0.54,
+      "exact_sensitivity": "27/50",
+      "coarse_sensitivity": 0.009
+    },
+    {
+      "budget": 0.01,
+      "sensitivity": 0.6,
+      "exact_sensitivity": "3/5",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.011,
+      "sensitivity": 0.6075,
+      "exact_sensitivity": "243/400",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.012,
+      "sensitivity": 0.615,
+      "exact_sensitivity": "123/200",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.013,
+      "sensitivity": 0.6225,
+      "exact_sensitivity": "249/400",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.014,
+      "sensitivity": 0.63,
+      "exact_sensitivity": "63/100",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.015,
+      "sensitivity": 0.6375,
+      "exact_sensitivity": "51/80",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.016,
+      "sensitivity": 0.645,
+      "exact_sensitivity": "129/200",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.017,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.018,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.019,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.02,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.021,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.022,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.023,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.024,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.025,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.026,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.027,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.028,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.029,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    },
+    {
+      "budget": 0.03,
+      "sensitivity": 0.6478378378378379,
+      "exact_sensitivity": "2397/3700",
+      "coarse_sensitivity": 0.01
+    }
+  ],
+  "failures": []
+}

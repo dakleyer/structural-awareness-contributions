@@ -1,0 +1,16 @@
+{
+  "contract": "Mandatory completed pre-effect signal phase; conditional no-alert histories have no further affordable distinguishing information",
+  "profiles": 12,
+  "target_comparisons": 48,
+  "base_risk": "19/1980",
+  "extended_risk": "941/990000",
+  "strict_recovery_delta": "1/1000",
+  "cost_fixture": {
+    "C0": 11,
+    "c_alert": 2,
+    "K": 10,
+    "R": 15,
+    "B": 23
+  },
+  "failures": []
+}

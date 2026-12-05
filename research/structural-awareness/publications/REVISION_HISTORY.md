@@ -256,3 +256,11 @@ The shared-dependency family has a different exact per-world frontier. For C₀�
 ## Preserved scope
 
 P1, P2, P3, P4, A4-S1 and R2 are published as complete exports of their identified current editions. This operation does not alter their mathematical text or the existing corpus evidence and campaigns. R3 is a newly developed article, with a separate construction and reproduction record.
+
+## R3 / P7 — new article published
+
+Published v0.1 is a new, self-contained 14-page research preprint with twelve sections, two appendices, two figures, one table and six native source notes. It proves pure-cell and observation-refinement bounds, gives the exact two-budget finite frontier with a dual certificate, and separates prediction from preventability. Its constructed joint law and both stated optima pass exact rational checks. The code checks 63 frontier problems, two dual certificates, five likelihood-ratio ordering cases and 49 monotonicity comparisons. These are mathematical construction checks, not an operational campaign.
+
+## Publication scope and preservation
+
+Seven main articles and the P4 supplement are public in this repository. Fourteen previously exported files were read back from their public commit and matched their SHA-256 values. The first publication commit adds files and appends five lines to the root README; it deletes no existing text. R3 and the reproduction package are additive. Source editions, archived audit and previous publication index remain preserved under their original Drive identities. The active R1 audit records all ten changes as applied. The remaining review of the public preprints is scientific review, not an unapplied editorial queue.

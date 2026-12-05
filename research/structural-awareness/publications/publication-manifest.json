@@ -67,6 +67,15 @@
       "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
       "scope": "Human contribution: qualified capacity, intervention evidence and recovery, with exact finite checks.",
       "language": "en"
+    },
+    {
+      "id": "P7-R3",
+      "drive": "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
+      "version": "v0.1",
+      "slug": "Prospective_Warning_Frontiers",
+      "title": "Prospective Warning of Systemic Failures from Partial Evidence",
+      "scope": "Prospective detection: exact observation frontiers, false-alert budgets, calibration and qualified response.",
+      "language": "en"
     }
   ],
   "files": [
@@ -139,6 +148,41 @@
       "file": "P6-R2_Effective_Human_Contribution_v0.1.pdf",
       "bytes": 432122,
       "sha256": "b7fa5a0671000f701131d6c7f0187513dee3cecd52568da423c9743a9c7b58a0"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.1.pdf",
+      "bytes": 357126,
+      "sha256": "42a7df0bdcb2c48456d4f21a0f647f635de65bede3c5fb1eee843a66d92210e4"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.1.docx",
+      "bytes": 1218213,
+      "sha256": "76ba4c62df585f3220e2535ab5904f72e2cd8b49108938b4c23d72cd011fa7b1"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.1.md",
+      "bytes": 38006,
+      "sha256": "881130b376522d46372e915f2ceef3c2ff1e773597bcf2a0a0d9e2d38fd08e04"
+    },
+    {
+      "file": "reproduction/R3/verify_r3.py",
+      "bytes": 4690,
+      "sha256": "a48ce86fcd3a765ad848eba3efbe28f0d5b8742c86dea2f536535783ed2151ab"
+    },
+    {
+      "file": "reproduction/R3/r3_exact_report.json",
+      "bytes": 5898,
+      "sha256": "e697b957682f40be6295a8fe56b0dc58c8f1989cf44061c283f5ca8aae2bd7d8"
+    },
+    {
+      "file": "reproduction/R3/warning_frontier.svg",
+      "bytes": 1868,
+      "sha256": "3b6c3b1d367c75dabcf361f9635027e1dd223f1eaa30f004a368ed8b0f70d3cc"
+    },
+    {
+      "file": "reproduction/R3/warning_response_timeline.svg",
+      "bytes": 1670,
+      "sha256": "c745d54ccebf57a342e846e053cd564433f08005f3949d8900644622c8e92bb8"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -152,5 +196,18 @@
     "deposited": false,
     "doi": null,
     "reason": "No authenticated Zenodo connection in this session"
+  },
+  "r3_checks": {
+    "frontier_problems": 63,
+    "linear_systems": 13230,
+    "dual_certificates": 2,
+    "ordering_checks": 5,
+    "monotonicity_checks": 49,
+    "failures": []
+  },
+  "r1_signal_checks": {
+    "profiles": 12,
+    "target_comparisons": 48,
+    "failures": []
   }
 }
