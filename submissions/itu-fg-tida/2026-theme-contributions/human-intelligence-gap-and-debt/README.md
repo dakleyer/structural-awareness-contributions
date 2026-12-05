@@ -31,6 +31,20 @@ The Gap is recalculated in each decision window. Debt is cumulative: it is the a
 
 Demand, effective capacity and applied human intelligence must be reassessed across architecture, lifecycle transitions and context changes. A changed context can increase the momentary Gap without automatically becoming Debt; only verified, avoidable and architecture-attributable compensatory burden is carried forward.
 
+## Relationship to FG-TIDA Theme #16
+
+**Scope boundary:** the proposed measurement of applied human intelligence is independent experimental research developed outside FG-TIDA and outside the current FG-TIDA Terms of Reference. It is not proposed for inclusion in the Phase 2 charter, a future deliverable or an FG-TIDA requirement.
+
+The narrower connection is conceptual and exploratory: human-intelligence demand, effective capacity, applied human intelligence, the momentary Gap and cumulative Human Intelligence Debt may help analyse the existing Theme #16 escalation structure. Any measurement remains approximate, plural and open to iteration; FG-TIDA does not need to resolve or standardize the measurement of human intelligence.
+
+The discussion sequence is linked here for bidirectional traceability:
+
+1. [Preliminary orientation for measuring applied human intelligence](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7435737964)
+2. [Demand, capacity, delivery, Gap, Debt, lifecycle and context](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7435846915)
+3. [Fragility, systemic risk, attribution and value](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7436894462)
+4. [Verification-asymmetry hypothesis](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7436907725)
+5. [Correspondence with the Theme #16 Human Escalation structure and scope boundary](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7437021009)
+
 ## Connected research
 
 - [Structural Awareness — full corpus map](https://tegrity.ai/structural-awareness-program/)
