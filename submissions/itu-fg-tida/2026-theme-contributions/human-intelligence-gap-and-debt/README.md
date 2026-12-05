@@ -11,6 +11,27 @@ The deck preserves the opening research sequence used for discussion on 4 Decemb
 
 Quality of judgment and observed effects are kept separate. Residual indeterminacy is an evidence state, not Debt by itself. A context change triggers reassessment of demand, effective capacity and applied human intelligence.
 
+## Visual summaries for the FG-TIDA discussion
+
+### Demand, capacity and delivery
+
+![Human Intelligence demand, capacity and delivery](./Human_Intelligence_Gap_Demand_Capacity_Delivery_1280x720.png)
+
+This view separates what requires human decision (`D`), what human capacity is available (`C`) and what human intelligence is actually applied (`A`). The momentary Gap is `G = max(0, D − A)`.
+
+### Momentary Gap and cumulative Debt
+
+![Momentary Human Intelligence Gap and cumulative Human Intelligence Debt](./Human_Intelligence_Gap_and_Cumulative_Debt_1280x720.png)
+
+The Gap is recalculated in each decision window. Debt is cumulative: it is the avoidable, architecture-attributable burden that repeatedly creates or carries the Gap.
+
+## Connected research
+
+- [Structural Awareness — full corpus map](https://tegrity.ai/structural-awareness-program/)
+- [Measuring Human Intelligence Debt — measurement proposal and experimental programme](https://tegrity.ai/meassuring-human-intelligence-debt/)
+- [The Limits of AI Oversight — bridge between AI Operational Integrity Architecture and the Human Intelligence Gap](https://tegrity.ai/the-limits-of-ai-oversight/)
+- [FG-TIDA Theme 16 — Human Intelligence Gap discussion](https://github.com/FG-TIDA/themes/issues/16)
+
 ## Rights and status
 
 © 2026 Iván Abril Palma.
