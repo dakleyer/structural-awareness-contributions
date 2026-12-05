@@ -19144,3 +19144,123 @@ Describe the evidence basis (documentary, analytical, mathematical, virtual/symb
 ````
 
 **Acceptance and Iván's decision:** Promote only on Iván's GO naming this pair or its explicitly selected wave. Reconfirm literal old-text uniqueness and the owning source version, preserve the exact predecessor, apply this replacement only, and verify the full inverse/diff, related reader/consumer routes and public readback. The original source, frozen cases, all other bytes, enums, schemas, outputs and history remain unchanged. This audit does not supply that incorporation GO.
+
+
+## 5 December 2026 — Authorized wave 1–2: receiving question and executable support
+
+**Decision:** Iván authorized the worked 00M/04 connection and its DDS executable check in this chat ("Adelante, adelante con uno y dos, por favor"). Article D3 revision is outside this wave. **State:** exact pairs prepared for incorporation.
+
+**Review by OpenAI Codex (same assistant, not an independent reviewer).** Logic: the receiving question is fixed before projection; an aggregate answer, diagnostic vector and source-owned re-entry target have different information needs. Evidence/relations: reuse the unchanged A22 model, the current 00M factorization and 04 conditional EHD profile; [00M source review](./baseline/00M_VNext.md) and [04 interface review](./baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md). Editing: additive units preserve every prior source byte and heading. Human reading: one worked progression replaces a universal field-minimum claim with three concrete questions; six P-signature bits remain distinct from the six EHD kernel elements.
+
+**Impact:** High — joins the explanation, existing interface contract and inspectable counterexamples. **Risk:** Low–Medium — no schema or frozen fixture changes; a reader could overgeneralize finite support or mistake it for independent ICR acceptance, so the receiving source names the model class and A.4 gate. **Effort:** Medium — source mapping, executable adverse controls, regression checks and review maintenance. **Priority:** First; one coupled wave.
+
+**Evidence:** 18 new unittest cases and the existing 68 A22 tests pass locally. The support enumerates 64 existing A22 states and four authored stable/change/requalified/different-source cases. Same local positives can conceal a changed basis; a qualified projection preserves the declared answer and exact re-entry target. The original 379 count, frozen artifacts and source program stay unchanged. These checks do not close D3 C1/C2 or a full independent ICR.
+
+**Predecessor:** the complete review and each old source unit remain at [the exact base](https://github.com/dakleyer/structural-awareness-contributions/tree/3dca288580c20480581c67a21f3a8998a17f5cb0). Preserve every prior review entry; the new wave alone is retired to an anchored receipt after incorporation.
+
+### D1 — register the bounded support instrument
+
+**Location:** `research/ecosystem-awareness/DDS_CANONICAL_METHOD_INDEX_v0.1.md`; addition immediately after the complete existing unit below.
+
+**Texto antes — complete literal current unit**
+
+````text
+| Current artefact / family | Current DDS role / Stage | Coverage / reading | Cost | Risk | Effectiveness / I-vs-M | Acceptance | BV projection | Evidence state |
+|---|---|---|---:|---:|---:|---|---|---|
+````
+
+**Texto después — complete proposed unit**
+
+````text
+| Current artefact / family | Current DDS role / Stage | Coverage / reading | Cost | Risk | Effectiveness / I-vs-M | Acceptance | BV projection | Evidence state |
+|---|---|---|---:|---:|---:|---|---|---|
+| [Task-specific interface sufficiency](./baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#411-worked-example-answer-diagnosis-and-requalification) | **Cross-stage DDS support / finite model check** | Answer, six-principle diagnosis and changed-basis re-entry; [04 Appendix A](./baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md#a54-fix-the-receiving-question-before-testing-a-projection) owns interface-conformance use | unmeasured | fixed adverse controls, no deployment estimate | no comparative effectiveness claim | finite equal-payload/equal-answer check with collision witnesses | none | 64 existing A22 states + four material-change cases; 18 new tests, separate from the 379 campaign and 68 A22 tests; same-author checks, not independent ICR acceptance |
+````
+
+### D2 — route the executable question without changing stage identity
+
+**Location:** `research/ecosystem-awareness/DDS_CANONICAL_METHOD_INDEX_v0.1.md`; addition immediately after the complete existing unit below.
+
+**Texto antes — complete literal current unit**
+
+````text
+| How is the HF authority/evidence fixture evaluated? | [HF oracle C3](./baseline/fixtures/00G-HF-ORACLE-v0.4/README.md) | Its own frozen family predicates and controls; select its profile rather than substituting C02 labels. |
+````
+
+**Texto después — complete proposed unit**
+
+````text
+| How is the HF authority/evidence fixture evaluated? | [HF oracle C3](./baseline/fixtures/00G-HF-ORACLE-v0.4/README.md) | Its own frozen family predicates and controls; select its profile rather than substituting C02 labels. |
+| Does a payload preserve the declared receiving answer, diagnosis or re-entry target? | [Task-sufficiency checker](./gate-diagnostic/interface_task_sufficiency.py) and [regressions](./gate-diagnostic/test_interface_task_sufficiency.py) | [00M §4.1.1](./baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#411-worked-example-answer-diagnosis-and-requalification) fixes the questions; [04 A.5.4](./baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md#a54-fix-the-receiving-question-before-testing-a-projection) receives the result. Deterministic model support, not an admitted Stage A diagnostic successor or a Stage B/C result. |
+````
+
+### W1 — trigger the existing workflow for the two support files
+
+**Location:** `.github/workflows/00k-symbolic-ablations.yml`; addition immediately after the complete existing unit below.
+
+**Texto antes — complete literal current unit**
+
+````text
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "research/ecosystem-awareness/baseline/00K_*.md"
+      - "research/ecosystem-awareness/baseline/fixtures/00K-*/**"
+      - ".github/workflows/00k-symbolic-ablations.yml"
+  pull_request:
+    paths:
+      - "research/ecosystem-awareness/baseline/00K_*.md"
+      - "research/ecosystem-awareness/baseline/fixtures/00K-*/**"
+      - ".github/workflows/00k-symbolic-ablations.yml"
+
+````
+
+**Texto después — complete proposed unit**
+
+````text
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "research/ecosystem-awareness/baseline/00K_*.md"
+      - "research/ecosystem-awareness/baseline/fixtures/00K-*/**"
+      - "research/ecosystem-awareness/gate-diagnostic/interface_task_sufficiency.py"
+      - "research/ecosystem-awareness/gate-diagnostic/test_interface_task_sufficiency.py"
+      - ".github/workflows/00k-symbolic-ablations.yml"
+  pull_request:
+    paths:
+      - "research/ecosystem-awareness/baseline/00K_*.md"
+      - "research/ecosystem-awareness/baseline/fixtures/00K-*/**"
+      - "research/ecosystem-awareness/gate-diagnostic/interface_task_sufficiency.py"
+      - "research/ecosystem-awareness/gate-diagnostic/test_interface_task_sufficiency.py"
+      - ".github/workflows/00k-symbolic-ablations.yml"
+
+````
+
+### W2 — run the support tests separately from the fixed campaign
+
+**Location:** `.github/workflows/00k-symbolic-ablations.yml`; addition immediately after the complete existing unit below.
+
+**Texto antes — complete literal current unit**
+
+````text
+      - name: Validate full-cube Boolean diagnostic minimality
+        working-directory: research/ecosystem-awareness/baseline/fixtures/00K-FORMAL/full-cube
+        run: python -m unittest -v
+````
+
+**Texto después — complete proposed unit**
+
+````text
+      - name: Validate full-cube Boolean diagnostic minimality
+        working-directory: research/ecosystem-awareness/baseline/fixtures/00K-FORMAL/full-cube
+        run: python -m unittest -v
+
+      - name: Check task-specific interface sufficiency (separate support tests)
+        run: python -m unittest discover -s research/ecosystem-awareness/gate-diagnostic -p test_interface_task_sufficiency.py -v
+````
+
+**New source units:** `gate-diagnostic/interface_task_sufficiency.py` and `gate-diagnostic/test_interface_task_sufficiency.py` have no predecessor. Their complete proposed source is included in this wave commit; they reuse A22 rather than replacing it. The existing workflow receives only W1/W2 above.
+
+**Verification/order:** publish these exact pairs first; then incorporate the authorized units together, verify inverse preservation and unchanged unrelated blob IDs, run the two test sets, and read back the public result. ICR independent review remains a separate requirement.
