@@ -183,6 +183,191 @@
       "file": "reproduction/R3/warning_response_timeline.svg",
       "bytes": 1670,
       "sha256": "c745d54ccebf57a342e846e053cd564433f08005f3949d8900644622c8e92bb8"
+    },
+    {
+      "file": "R1_Review_and_Applied_Changes_v0.2.pdf",
+      "bytes": 320113,
+      "sha256": "4fb6626ebfe01f0e279e2b6905ecbbcc35298065e579cb1311137a392d708c3e"
+    },
+    {
+      "file": "reproduction/P1-P4/A3_01.svg",
+      "bytes": 5346,
+      "sha256": "0099653b5c3022b4ba5f5db51287f7e12c88feaf1822f2237c170c3049399e97"
+    },
+    {
+      "file": "reproduction/P1-P4/A3_02.svg",
+      "bytes": 3540,
+      "sha256": "90ef85df9e7462da9c9281259173672b9c0472e2536d8d633e6a4d9f3c0575fc"
+    },
+    {
+      "file": "reproduction/P1-P4/A3_03.svg",
+      "bytes": 4192,
+      "sha256": "54f2f80ce5b80fd8519bedbf571613f08d757cd5a143061240a201f37979e954"
+    },
+    {
+      "file": "reproduction/P1-P4/A3_04.svg",
+      "bytes": 2682,
+      "sha256": "962cb4fe71e59006afee67365ebf71a02d2d1643af28014685f38d0f39ca23f7"
+    },
+    {
+      "file": "reproduction/P1-P4/A3_05.svg",
+      "bytes": 4822,
+      "sha256": "223349930356322cd9692a69440fd0aecbab1b8b2c5a3e641b6cbf072d23cac0"
+    },
+    {
+      "file": "reproduction/P1-P4/A3_RUTAS.svg",
+      "bytes": 4121,
+      "sha256": "7a3d6a5f91bc418d61884355876e9b337d143f924bec691cf40e776ee2c470e0"
+    },
+    {
+      "file": "reproduction/P1-P4/A4_01.svg",
+      "bytes": 3109,
+      "sha256": "399d1589de71ac6423690d534cec46e706564e9687d893b561da74f1ff05e1c8"
+    },
+    {
+      "file": "reproduction/P1-P4/A4_02.svg",
+      "bytes": 3338,
+      "sha256": "7157ea6d82037a60003989983818b387aaf0d4c3f5a139518e34598d0b4ef69e"
+    },
+    {
+      "file": "reproduction/P1-P4/A4_03.svg",
+      "bytes": 2748,
+      "sha256": "661578036d93cbed9e619ae183b6f66cd01cd0bf3f97ac4d477e60fdc813eb0b"
+    },
+    {
+      "file": "reproduction/P1-P4/A4_04.svg",
+      "bytes": 3950,
+      "sha256": "ae2371369dcdd6f548ac0261e80458bb64b2412a0a5ffdb2b22789b488d23ddd"
+    },
+    {
+      "file": "reproduction/P1-P4/A4_05.svg",
+      "bytes": 4327,
+      "sha256": "7b53a9b2adfa13e2b52652f27da801247256be648652f9f671376d84afb82180"
+    },
+    {
+      "file": "reproduction/P1-P4/A4_COTA.svg",
+      "bytes": 5382,
+      "sha256": "71cd1786fdfb3b17b9d244f2eff24964f027a9224efa73f771c4b63e4179d377"
+    },
+    {
+      "file": "reproduction/P1-P4/A4_MODULOS.svg",
+      "bytes": 2481,
+      "sha256": "0695f8e280b20cf5d502becaef18e5bba17aa6e9a06b3593718232af0f807172"
+    },
+    {
+      "file": "reproduction/P1-P4/D3_01.svg",
+      "bytes": 3435,
+      "sha256": "20501c63410d0ab675d93a081bcc4d4fbec84b89fbc4279a3fd2d2a6c4d77a6b"
+    },
+    {
+      "file": "reproduction/P1-P4/D3_02.svg",
+      "bytes": 4118,
+      "sha256": "e49d266a708ac6c085e3b82420f0a24d343749d7bd8f67a844a0d5a96b9f3017"
+    },
+    {
+      "file": "reproduction/P1-P4/D3_03.svg",
+      "bytes": 4456,
+      "sha256": "6e3bd0656b4dac4ac1447de12673ff4b8c227de00f5f91459dd04f3428cd2a40"
+    },
+    {
+      "file": "reproduction/P1-P4/D3_04.svg",
+      "bytes": 4664,
+      "sha256": "f913a1f9ed1f9beaa2b876da289bf6c0472d6bfbd54b5bc417e888463fa8c5ff"
+    },
+    {
+      "file": "reproduction/P1-P4/D3_05.svg",
+      "bytes": 3272,
+      "sha256": "778daddb3a8463f2215e1acf32354d6d89c2af43745408ab7458e59dd7d2f55f"
+    },
+    {
+      "file": "reproduction/P1-P4/D3_QAVA.svg",
+      "bytes": 3124,
+      "sha256": "f7311f3efc35a69da3bb6b2124e2d95f64ae28620c024e1883c61a84dcbd851e"
+    },
+    {
+      "file": "reproduction/P1-P4/D4_01.svg",
+      "bytes": 3325,
+      "sha256": "6230154fde0380159593beced52983388af00b23f2a701a9be48601dea4a9bc9"
+    },
+    {
+      "file": "reproduction/P1-P4/D4_02.svg",
+      "bytes": 5328,
+      "sha256": "10426d2ed3007babd55f72108593783b067493485161e129020ec15e52973856"
+    },
+    {
+      "file": "reproduction/P1-P4/D4_03.svg",
+      "bytes": 4175,
+      "sha256": "e6f4898061380a729dfdd9632022c73a5c6f9549ffc031e6d8053abc83bb79c2"
+    },
+    {
+      "file": "reproduction/P1-P4/D4_04.svg",
+      "bytes": 3385,
+      "sha256": "e1e23d83803d19c8957bf2f3765b0fe418f4e47f743484248ec3de38509fb728"
+    },
+    {
+      "file": "reproduction/P1-P4/D4_05.svg",
+      "bytes": 2788,
+      "sha256": "b97c20c18b249d7214b38b37980f8af3fe3c1df6e65b151ee6c48690d7192937"
+    },
+    {
+      "file": "reproduction/P1-P4/D4_06.svg",
+      "bytes": 2480,
+      "sha256": "d7054f33b1304011857ba11a67ccd6000ef26005e1aa31b2d0b917c5395dfecd"
+    },
+    {
+      "file": "reproduction/P1-P4/D4_PQC.svg",
+      "bytes": 2821,
+      "sha256": "025757f359163a7bddbb89dacd3325c923c8f04b9bc20406536c64d754c6f367"
+    },
+    {
+      "file": "reproduction/P1-P4/math_verification.json",
+      "bytes": 1666,
+      "sha256": "e2bcd61016d2ac9aba7a80a103f08bb2d0c32161fc6e6e6e3defed3f0ab8b703"
+    },
+    {
+      "file": "reproduction/P1-P4/UC_01.svg",
+      "bytes": 2708,
+      "sha256": "6fc136316269d5188f82d3c89d39cfed458225a79f1d8e84fa95d7ee69b58525"
+    },
+    {
+      "file": "reproduction/P1-P4/UC_02.svg",
+      "bytes": 3185,
+      "sha256": "9658dbe42aeacb5fa568edd9a65fb37f7a8d6d935722c996d2580c1247bf86b0"
+    },
+    {
+      "file": "reproduction/P1-P4/UC_03.svg",
+      "bytes": 5082,
+      "sha256": "396cff07f6611dd53a9ee777137f49030f209e4e692a02502b03a151fbe438cc"
+    },
+    {
+      "file": "reproduction/P1-P4/UC_04.svg",
+      "bytes": 3116,
+      "sha256": "5d098a805bc85e4e6e7c5599d22899aa873a63a27fbae168e4b5afee08c16f98"
+    },
+    {
+      "file": "reproduction/P1-P4/UC_05.svg",
+      "bytes": 1982,
+      "sha256": "c67a24305e5c58795de1ce5c68c2634fd9ebcd5cb098f450b8afb1ef0d8ede04"
+    },
+    {
+      "file": "reproduction/P1-P4/UC_06.svg",
+      "bytes": 3119,
+      "sha256": "70af402e5bedb4b7def972feb213b52c29b7740e544de1dc84b03153a20d30ae"
+    },
+    {
+      "file": "reproduction/P1-P4/verify_math.cjs",
+      "bytes": 1545,
+      "sha256": "157f1a303426ec60a37d660ce917838712c94cc09aedcfa929a8ed278d965e19"
+    },
+    {
+      "file": "reproduction/P1-P4/original_build_figures.cjs",
+      "bytes": 21269,
+      "sha256": "1608079d82c863bd287580d055bff257d9399a3f3ce0206a968ad87548a75c05"
+    },
+    {
+      "file": "reproduction/P1-P4/build_new_figures.cjs",
+      "bytes": 11075,
+      "sha256": "c2f578e3b4bdc698f3ee875ad36ee23707b9eafb4598227540c461abebbf3122"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -209,5 +394,19 @@
     "profiles": 12,
     "target_comparisons": 48,
     "failures": []
+  },
+  "completed_public_sources": {
+    "source_package_sha256": "b3f52e2a97d43fe7efcc61e2623c6ceb37f6279f465a0d9dd2f42f28c2957440",
+    "figures": 32,
+    "generators": 2,
+    "finite_verifier": "reproduction/P1-P4/verify_math.cjs",
+    "r1_full_audit": {
+      "file": "R1_Review_and_Applied_Changes_v0.2.pdf",
+      "version": "v0.2",
+      "pages": 18,
+      "changes_applied": 10,
+      "passages": 12
+    },
+    "r1_editorial_pending": 0
   }
 }

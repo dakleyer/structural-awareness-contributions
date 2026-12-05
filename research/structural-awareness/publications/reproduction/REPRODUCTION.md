@@ -12,3 +12,7 @@ These are the manuscript authors' mathematical reconstruction programs and outpu
 R1's original report checks the original finite families; the separate signal report checks the added mandatory-phase signal construction. R3 evaluates a declared synthetic law with exact rational arithmetic; it does not estimate an operational failure rate. The proofs, policy classes, observation contracts and scope are in the complete papers. Existing corpus studies and source evidence remain at their original paths.
 
 P1–P4 and A4-S1 retain their mathematical source references, numerical examples and source links inside their complete reading editions. This package does not rename, move or rerun those corpus campaigns.
+
+## P1–P4 and A4-S1 source release
+
+[Editable figures and verification code](P1-P4/FIGURES.md) are public: 32 SVG sources, the two original figure generators, the finite verifier and its delivered output. The original source package remains preserved; no raw private working records are copied into this release.

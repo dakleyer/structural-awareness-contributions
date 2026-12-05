@@ -30,3 +30,9 @@ Original research material is distributed under [the repository licence](../../.
 ## Citation
 
 [Citation metadata](articles.bib) identifies each article separately by title, edition, author and public URL. A4-S1 is a supplement to P4 with a separate planned DOI deposit; it is not an eighth main article.
+
+## Complete review and sources
+
+The [complete R1 five-perspective author review and application receipt](R1_Review_and_Applied_Changes_v0.2.pdf) is now public (Spanish, 18 pages). Its ten improvements are already incorporated in R1 v0.2; the earlier before/after cards are the preserved review history.
+
+The [32 editable figures and finite reconstruction programs for P1–P4 and A4-S1](reproduction/P1-P4/FIGURES.md) complete the reproduction package alongside R1, R2 and R3. Ready article revisions are incorporated and published in the same work cycle rather than left as proposals for an unspecified later edition.
