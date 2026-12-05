@@ -25,6 +25,12 @@ This view separates what requires human decision (`D`), what human capacity is a
 
 The Gap is recalculated in each decision window. Debt is cumulative: it is the avoidable, architecture-attributable burden that repeatedly creates or carries the Gap.
 
+### Architecture, lifecycle and context
+
+![What changes the Human Intelligence Gap and accumulates Human Intelligence Debt](./Human_Intelligence_Gap_Architecture_Lifecycle_Context_1280x720.png)
+
+Demand, effective capacity and applied human intelligence must be reassessed across architecture, lifecycle transitions and context changes. A changed context can increase the momentary Gap without automatically becoming Debt; only verified, avoidable and architecture-attributable compensatory burden is carried forward.
+
 ## Connected research
 
 - [Structural Awareness — full corpus map](https://tegrity.ai/structural-awareness-program/)
