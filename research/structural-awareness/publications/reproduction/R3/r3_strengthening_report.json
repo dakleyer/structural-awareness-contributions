@@ -1,0 +1,42 @@
+{
+  "article": "R3 v0.2",
+  "scope": "Fixed-law finite mathematical reconstructions; no operational trial",
+  "arithmetic": "fractions.Fraction",
+  "counts": {
+    "base_lp_cases": 75,
+    "acquisition_lp_cases": 82,
+    "dual_block_checks": 27,
+    "frontier_piecewise_checks": 34,
+    "precursor_budget_cases": 25
+  },
+  "mixed_query_certificate": {
+    "true_mass": "17/360",
+    "primal": [
+      "1/6",
+      "1/18",
+      "1/6",
+      "0"
+    ],
+    "dual": [
+      "1/3",
+      "0",
+      "11/120"
+    ],
+    "load": "7/72",
+    "acquisition_cost": "1/3"
+  },
+  "batch": {
+    "episodes": 100,
+    "overflow_one_slot": 0.26423802107704375,
+    "overflow_three_slots": 0.018374036444649657,
+    "expected_one_slot_completed": 0.6339676587267705,
+    "pooled_actionable_sensitivity_one_slot": 0.3803805952360623
+  },
+  "observation_value": {
+    "coarse_true_warnings_per10000": "1",
+    "coarse_safe_alerts_per10000": "99",
+    "refined_true_warnings_per10000": "60",
+    "refined_safe_alerts_per10000": "40"
+  },
+  "failures": []
+}

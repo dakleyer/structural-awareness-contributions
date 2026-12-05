@@ -1,6 +1,6 @@
 # Reproducing the finite constructions
 
-These are the manuscript authors' mathematical reconstruction programs and outputs. The programs use the Python standard library. Run each verifier in a separate scratch directory so that its newly generated report does not overwrite the published reference report. Compare the generated JSON to the identified reference below. Plotting is optional and may require the dependencies named in each plot program.
+These are the manuscript authors' mathematical reconstruction programs and outputs. The programs use the Python standard library. Copy the chosen verifier into a separate scratch directory, then run that copy so its generated report does not overwrite the published reference. Compare the generated JSON to the identified reference below. Plotting is optional and may require the dependencies named in each plot program.
 
 | Paper | Verifier | Published reference | Figures |
 |---|---|---|---|
@@ -16,3 +16,14 @@ P1–P4 and A4-S1 retain their mathematical source references, numerical example
 ## P1–P4 and A4-S1 source release
 
 [Editable figures and verification code](P1-P4/FIGURES.md) are public: 32 SVG sources, the two original figure generators, the finite verifier and its delivered output. The original source package remains preserved; no raw private working records are copied into this release.
+
+## R2 and R3 v0.2 strengthening
+
+| Paper | Added verifier | Exact reference report | Coverage |
+|---|---|---|---|
+| R2 | [verify_r2_strengthening.py](R2/verify_r2_strengthening.py) | [r2_strengthening_report.json](R2/r2_strengthening_report.json) | Weighted slot repair versus exhaustive assignment, Hall-cut activation, uncertainty cost monotonicity, causal completions, both oracle endpoints and arbitrary slot-loss reserve |
+| R3 | [verify_r3_strengthening.py](R3/verify_r3_strengthening.py) | [r3_strengthening_report.json](R3/r3_strengthening_report.json) | Common-posterior prefix and single-budget minimum, selective-query primal/dual vertices, two-context decomposition, mixed certificate, complete investment curve, rare-precursor frontier and receiving batches |
+
+Both added programs use only Python's standard library. Copy each chosen .py file into a separate scratch directory and run that copy with Python 3. Each program writes its JSON report beside its own script. Compare it to the named reference report. Keep the original programs and reports alongside these additions: the older counts describe the older constructions and endpoints. The new files establish finite reconstruction of the stated models; proofs in the papers give the general results.
+
+The applied [R2](../R2_VNext.md) and [R3](../R3_VNext.md) reviews link each stronger statement to its exact edit, source and verification.

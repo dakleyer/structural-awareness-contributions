@@ -1,0 +1,35 @@
+{
+  "article": "R2 v0.2",
+  "scope": "Finite mathematical reconstructions, not human or operational measurements",
+  "counts": {
+    "weighted_graphs": 1536,
+    "activation_cut_cases": 2048,
+    "monotone_cost_cases": 27648,
+    "causal_completions": 5460,
+    "oracle_prior_budget_cases": 70,
+    "slot_robustness_graphs": 221,
+    "slot_loss_subsets": 3536
+  },
+  "two_group_recovery_costs": [
+    0,
+    0,
+    0,
+    1,
+    4
+  ],
+  "cheap_only_full_coverage": false,
+  "timeliness_example": {
+    "marginals": "19/20",
+    "joint": "9/10"
+  },
+  "evidence_time_example": {
+    "early": 8,
+    "late": 7,
+    "irrelevant": 6
+  },
+  "net_recovery_example": {
+    "release10_overhead5": 7,
+    "release15_overhead5": 8
+  },
+  "failures": []
+}

@@ -61,21 +61,23 @@
     },
     {
       "id": "P6-R2",
-      "drive": "1uVwn7LmmdAT24X64_CKM3f6DbqJo9KXeItfdunPFdtA",
-      "version": "v0.1",
+      "drive": "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A",
+      "version": "v0.2",
       "slug": "Effective_Human_Contribution",
       "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
-      "scope": "Human contribution: qualified capacity, intervention evidence and recovery, with exact finite checks.",
-      "language": "en"
+      "scope": "Least-cost qualified recovery, exact reserve and sharp contribution-evidence bounds.",
+      "language": "en",
+      "predecessor_drive_id": "1uVwn7LmmdAT24X64_CKM3f6DbqJo9KXeItfdunPFdtA"
     },
     {
       "id": "P7-R3",
-      "drive": "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
-      "version": "v0.1",
+      "drive": "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
+      "version": "v0.2",
       "slug": "Prospective_Warning_Frontiers",
       "title": "Prospective Warning of Systemic Failures from Partial Evidence",
-      "scope": "Prospective detection: exact observation frontiers, false-alert budgets, calibration and qualified response.",
-      "language": "en"
+      "scope": "Common-prefix detection, selective pre-cutoff acquisition, complementary signals and qualified response.",
+      "language": "en",
+      "predecessor_drive_id": "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE"
     }
   ],
   "files": [
@@ -368,6 +370,86 @@
       "file": "reproduction/P1-P4/build_new_figures.cjs",
       "bytes": 11075,
       "sha256": "c2f578e3b4bdc698f3ee875ad36ee23707b9eafb4598227540c461abebbf3122"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.2.pdf",
+      "bytes": 534481,
+      "sha256": "cf77a4ebcc27c5a42aeff70159126604847ce44ea4c27494f5714def024cf142"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.2.docx",
+      "bytes": 139755,
+      "sha256": "98a02220a93dcf1d7801546574be784d2e14c6a0ba86f371dabd9f68b49c087c"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.2.pdf",
+      "bytes": 418776,
+      "sha256": "7dd277aceb35f2c75ea35426dedca78b40da9612156c7cb2b1cd73d19f3325c7"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.2.docx",
+      "bytes": 2002600,
+      "sha256": "ccafa893c8800f871322ffdd8102271ee76488a990c4af7776bb20daf76019f4"
+    },
+    {
+      "file": "PUBLICATIONS.md",
+      "bytes": 6302,
+      "sha256": "0dedd015cf74fadb7d334e0dcf1f28d78dbf4ff4ea2864ab0f711ac8fe1e48be"
+    },
+    {
+      "file": "REVISION_HISTORY.md",
+      "bytes": 31083,
+      "sha256": "2959b489b28d8f0e606af8804046fbcf5d68b696f21bc155fab198c4cd9a66f4"
+    },
+    {
+      "file": "reproduction/REPRODUCTION.md",
+      "bytes": 3784,
+      "sha256": "927155a4701a96c46b0abfb01af0ffac6bf5c6b6c0f6778633dd6a0e3982f1be"
+    },
+    {
+      "file": "articles.bib",
+      "bytes": 3693,
+      "sha256": "6ac5ee7ee3beb32e1970d2bb7f0f85336feb76fa34d73fd288a3dbb28eceb468"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.2.md",
+      "bytes": 64349,
+      "sha256": "e73b86cef0b16b05c8784f672155376d1dd031d3d3a54e4ab68d42b5d8cd1614"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.2.md",
+      "bytes": 53521,
+      "sha256": "8e576c604b9c9dc1c89bc8025b62bb8c0e83048de0d24b3bfb51b911fbd2653a"
+    },
+    {
+      "file": "R2_VNext.md",
+      "bytes": 62067,
+      "sha256": "4815f1c42e1348335f8248123913fa3db8afbc62fec0f644cf2f4a9e9413d8ff"
+    },
+    {
+      "file": "R3_VNext.md",
+      "bytes": 67807,
+      "sha256": "62d4e82fc81dfc69f9e5c6a16e30a233fca405dd0210a78194a05d4cf4a3bbe1"
+    },
+    {
+      "file": "reproduction/R2/verify_r2_strengthening.py",
+      "bytes": 5741,
+      "sha256": "10db93255d17e032a76a1f0361e9f022f2288e8cc6ec454cf9c642547382857d"
+    },
+    {
+      "file": "reproduction/R3/verify_r3_strengthening.py",
+      "bytes": 7000,
+      "sha256": "14f256a34bb91c71c04e5ed1c2b66bae7244b21e1ab30c07edc650fb3d958c25"
+    },
+    {
+      "file": "reproduction/R2/r2_strengthening_report.json",
+      "bytes": 746,
+      "sha256": "888a4527fc8db3264e5c149f40ad9592d471ed9e7cd350fbe53c2516ae289a87"
+    },
+    {
+      "file": "reproduction/R3/r3_strengthening_report.json",
+      "bytes": 1039,
+      "sha256": "d6cc572380ca12a5e6990936cbd6edd639748479842b453d891ba4db60c46208"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -408,5 +490,118 @@
       "passages": 12
     },
     "r1_editorial_pending": 0
+  },
+  "latest_revision_date": "2026-12-06",
+  "r2_r3_strengthening": {
+    "date": "2026-12-06",
+    "review_perspectives": 5,
+    "body_substitutions": {
+      "R2": 19,
+      "R3": 23
+    },
+    "bibliographic_note_corrections": {
+      "R2": 1
+    },
+    "added_native_footnotes": {
+      "R2": 2,
+      "R3": 4
+    },
+    "ready_editorial_changes_pending": 0,
+    "predecessors_preserved": true,
+    "exact_body_readback": true,
+    "original_table_cells_preserved": true,
+    "original_figure_bytes_preserved": true,
+    "rendered_pages": {
+      "R2": 21,
+      "R3": 18
+    },
+    "native_footnotes": {
+      "R2": 12,
+      "R3": 10
+    },
+    "review_records": {
+      "R2": "R2_VNext.md",
+      "R3": "R3_VNext.md"
+    },
+    "checks": {
+      "r2": {
+        "article": "R2 v0.2",
+        "scope": "Finite mathematical reconstructions, not human or operational measurements",
+        "counts": {
+          "weighted_graphs": 1536,
+          "activation_cut_cases": 2048,
+          "monotone_cost_cases": 27648,
+          "causal_completions": 5460,
+          "oracle_prior_budget_cases": 70,
+          "slot_robustness_graphs": 221,
+          "slot_loss_subsets": 3536
+        },
+        "two_group_recovery_costs": [
+          0,
+          0,
+          0,
+          1,
+          4
+        ],
+        "cheap_only_full_coverage": false,
+        "timeliness_example": {
+          "marginals": "19/20",
+          "joint": "9/10"
+        },
+        "evidence_time_example": {
+          "early": 8,
+          "late": 7,
+          "irrelevant": 6
+        },
+        "net_recovery_example": {
+          "release10_overhead5": 7,
+          "release15_overhead5": 8
+        },
+        "failures": []
+      },
+      "r3": {
+        "article": "R3 v0.2",
+        "scope": "Fixed-law finite mathematical reconstructions; no operational trial",
+        "arithmetic": "fractions.Fraction",
+        "counts": {
+          "base_lp_cases": 75,
+          "acquisition_lp_cases": 82,
+          "dual_block_checks": 27,
+          "frontier_piecewise_checks": 34,
+          "precursor_budget_cases": 25
+        },
+        "mixed_query_certificate": {
+          "true_mass": "17/360",
+          "primal": [
+            "1/6",
+            "1/18",
+            "1/6",
+            "0"
+          ],
+          "dual": [
+            "1/3",
+            "0",
+            "11/120"
+          ],
+          "load": "7/72",
+          "acquisition_cost": "1/3"
+        },
+        "batch": {
+          "episodes": 100,
+          "overflow_one_slot": 0.26423802107704375,
+          "overflow_three_slots": 0.018374036444649657,
+          "expected_one_slot_completed": 0.6339676587267705,
+          "pooled_actionable_sensitivity_one_slot": 0.3803805952360623
+        },
+        "observation_value": {
+          "coarse_true_warnings_per10000": "1",
+          "coarse_safe_alerts_per10000": "99",
+          "refined_true_warnings_per10000": "60",
+          "refined_safe_alerts_per10000": "40"
+        },
+        "failures": []
+      }
+    },
+    "publication_baseline_commit": "008387e1fb0735a13a6f413fbec683c6b3f8550a"
   }
 }

@@ -1,6 +1,6 @@
 # Research articles
 
-**Iván Abril Palma — IMSV / Tegrity.AI. Public preprints, 5 December 2026.**
+**Iván Abril Palma — IMSV / Tegrity.AI. Public preprints; R2 and R3 strengthened 6 December 2026.**
 
 This collection brings the publication programme into the existing Contributions repository. Each PDF is the complete reading edition, including its figures, tables and references; the adjacent DOCX is its editable export. The papers address different questions, from interface sufficiency to optimization, assessment, information acquisition and human contribution.
 
@@ -12,16 +12,16 @@ This collection brings the publication programme into the existing Contributions
 | P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.4; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.4.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.4.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
 | A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.3; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.3.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.3.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
 | P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.2; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.2.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.2.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
-| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.1; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.1.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.1.docx) | Human contribution: qualified capacity, intervention evidence and recovery, with exact finite checks. |
-| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.1; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.1.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.1.docx) | Prospective detection: exact observation frontiers, false-alert budgets, calibration and qualified response. |
+| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.2; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.2.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.2.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
+| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.2; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.2.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.2.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
 
-**All seven main articles and the P4 supplement are now public.** R3 is also available as [a complete text with figures](P7-R3_Prospective_Warning_Frontiers_v0.1.md).
+**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.2.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.2.md).
 
 ## Revisions and reproducibility
 
 R1 v0.2 incorporates the ten reconciled improvements across twelve source passages. [The application record](REVISION_HISTORY.md) contains the literal previous and revised text, with every change marked applied. Previous Drive editions retain their original identities and content.
 
-[Reproduction instructions](reproduction/REPRODUCTION.md) link the R1, R2 and R3 verification programs, exact outputs and figures. R3 has 14 pages; its verifier checks 63 finite frontier problems and both explicit dual certificates. R1's new signal result is checked on 12 parameter profiles and 48 target comparisons.
+[Reproduction instructions](reproduction/REPRODUCTION.md) link the R1, R2 and R3 verification programs, exact outputs and figures. R3 v0.2 has 18 pages; R2 v0.2 has 21. Their new companion programs check the added cost, evidence, acquisition and response results; the original verification reports remain preserved. R1's new signal result is checked on 12 parameter profiles and 48 target comparisons.
 
 [The file manifest](publication-manifest.json) records article editions, source identities and file hashes. The papers are preprints for scientific review; their proofs and finite constructions carry the scope stated in each manuscript. No DOI or journal acceptance is asserted by this repository publication.
 
@@ -36,3 +36,9 @@ Original research material is distributed under [the repository licence](../../.
 The [complete R1 five-perspective author review and application receipt](R1_Review_and_Applied_Changes_v0.2.pdf) is now public (Spanish, 18 pages). Its ten improvements are already incorporated in R1 v0.2; the earlier before/after cards are the preserved review history.
 
 The [32 editable figures and finite reconstruction programs for P1–P4 and A4-S1](reproduction/P1-P4/FIGURES.md) complete the reproduction package alongside R1, R2 and R3. Ready article revisions are incorporated and published in the same work cycle rather than left as proposals for an unspecified later edition.
+
+## R2 and R3 strengthening applied
+
+The five-perspective author review is incorporated in both v0.2 editions. R2 adds least-cost complete qualified recovery with a cost dual, exact slot-loss reserve and sharp causal/oracle evidence results. R3 sharpens the fixed-interface detector to a common posterior prefix and adds a priced selective-acquisition theorem, rare-event signal complementarity and an exact receiving-capacity example.
+
+The cumulative [R2 review and applied before/after record](R2_VNext.md) and [R3 review and applied before/after record](R3_VNext.md) show each full old passage and applied replacement, benefit, risk, effort, sources and reconciliation. All ready changes in this strengthening batch are applied. The previous v0.1 article files remain available under their original names and hashes.
