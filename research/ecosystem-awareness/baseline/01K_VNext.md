@@ -550,3 +550,16 @@ The RuntimeHumanCapacity vector is a route-viability record with separate condit
 ````
 
 **Acceptance and Iván's decision:** Promote only on Iván's GO naming this pair or its explicitly selected wave. Reconfirm literal old-text uniqueness and the owning source version, preserve the exact predecessor, apply this replacement only, and verify the full inverse/diff, related reader/consumer routes and public readback. The original source, frozen cases, all other bytes, enums, schemas, outputs and history remain unchanged. This audit does not supply that incorporation GO.
+
+
+## 5 December 2026 — Human contribution, discovery cost and the B–C frontier
+
+**Additive research bridge for review.** [01K-A03 v0.1](./01K_A03_HUMAN_CONTRIBUTION_BC_STATISTICAL_FRONTIER_RESEARCH_NOTE_v0.1.md) connects the published Theme16 applied-contribution proposal and [public Gap/Debt deck](../../../submissions/itu-fg-tida/2026-theme-contributions/human-intelligence-gap-and-debt/README.md) with 00M's process-relative B/C/D definitions. It is separate from A01's runtime contract and A02's economic acceleration note.
+
+The bridge proves the geometric discovery/assessment cost identities for a declared independent sampling model and the inability of a record-only decision rule to distinguish equal records requiring different decisions. It then proposes a statistical profile of some B–C situations. Low probability, productive inaccessibility, inability to evaluate, coherence, necessity and human provenance remain separate predicates. The existing public product of distinctiveness and coherence is retained as a proposal, with separate measurements until calibration.
+
+**Source to consumer:** 01K supplies the distinction between architectural debt and runtime capacity; A03 uses it to identify when missing indispensable contribution may be architecture-attributable. A03 does not convert every Gap into Debt or change HICT−HICR, GIC/NEO/ACW, A01 states or units. [00M's matching cross-review](./00M_VNext.md#5-december-2026--statistical-search-and-the-bc-frontier) preserves the receiving semantic boundary.
+
+**Before — unchanged:** the 01K v0.2 source and all prior review entries remain as published at commit `be0eb7889bc7dfce1aec69600ac0f95b681cad4f`.
+
+**After — proposed addition:** read A03 as a bounded mathematical and measurement neighbour. No source replacement, frozen change or institutional adoption is proposed by this navigation entry. Author direction: Iván Abril Palma; analysis and four-pass self-review: OpenAI Codex. Empirical validation and independent review remain open.

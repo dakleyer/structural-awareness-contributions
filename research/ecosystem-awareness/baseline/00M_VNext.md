@@ -521,3 +521,16 @@ Si la prima no se creó ni se mantuvo originalmente, reconstruir una frontera si
 **NO demostrado:** que toda máquina ya tenga un \(m_i\) útil; que todas las primas sean no vacías; que estén totalmente determinadas sin trabajo; que describan de modo completo una frontera epistemológica; que reúnan conocimiento suficiente sobre \(U'\); que el traslado sea gratis; o que la triangulación posterior aumente información o beneficio neto.
 
 **Punto de continuidad:** primero fijar matemáticamente **tipos, dominios, admisibilidad, significado de cada prima y custodia**; todavía no efectuar composición de las primas, probabilidad de triangulación, optimización de recursos ni una «ley de ganancia neta». El siguiente incremento del autor tratará esos procesos. **00M, 00N y las fuentes publicadas quedan intactos; esta nota vive en la VNext propuesta del PR borrador.**
+
+
+## 5 December 2026 — Statistical search and the B–C frontier
+
+**Additive cross-review:** [01K-A03 v0.1](./01K_A03_HUMAN_CONTRIBUTION_BC_STATISTICAL_FRONTIER_RESEARCH_NOTE_v0.1.md) links human contribution and discovery/assessment cost with 00M §1. It also returns to [01K's review](./01K_VNext.md#5-december-2026--human-contribution-discovery-cost-and-the-bc-frontier) and the public Gap/Debt presentation.
+
+**Before — unchanged:** B is characterized grounds/limits/reserve; C is a grounded uncharacterized exploration route; D requires an effective evaluation barrier. These definitions and the 00M v0.8 source remain intact.
+
+**After — proposed statistical profile:** in an appropriate declared search model, a relevant candidate may be unlikely to be discovered while inexpensive to assess once supplied. Its sampling cost is not the definition of C. A rare assessable candidate can remain B, an uncharacterized route can be C without a likelihood, and low generation probability alone does not establish D. Human production and machine evaluation can have different effective boundaries.
+
+The note's equal-record/different-required-decision proposition identifies an exact missing-information limit and a bounded context-change failure construction. It supplies no probability for the missing influence or its future context. Its geometric search identity uses a separate success probability and does not enumerate C.
+
+**Cross-source consequence:** interpreting the public distinctiveness×coherence proposal as a partition of ABCD would break 00M's semantics. Keeping the statistical profile and effective evaluation predicates separate preserves the link. Direction: Iván Abril Palma; formalization and source/editorial/readability self-review: OpenAI Codex,5 December2026. This is a proposed neighbour, not an amendment to 00M or evidence that humans uniquely realize the profile.
