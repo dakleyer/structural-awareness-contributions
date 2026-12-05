@@ -1,0 +1,156 @@
+{
+  "publication_date": "2026-12-05",
+  "author": "Iván Abril Palma",
+  "affiliation": "IMSV / Tegrity.AI",
+  "status": "public preprints",
+  "licence": "CC-BY-SA-4.0 subject to specific attribution and third-party rights",
+  "articles": [
+    {
+      "id": "P1",
+      "drive": "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
+      "version": "v1.0",
+      "slug": "Obstruction_and_Interface_Sufficiency",
+      "title": "El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto",
+      "scope": "Foundations: local validity, receiving operation and interface sufficiency.",
+      "language": "es"
+    },
+    {
+      "id": "P2",
+      "drive": "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc",
+      "version": "v0.4",
+      "slug": "From_Component_Validity_to_Decision_Validity",
+      "title": "De la validez de los componentes a la validez de la decisión",
+      "scope": "Positioning: how component evidence supports a concrete decision.",
+      "language": "es"
+    },
+    {
+      "id": "P3",
+      "drive": "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
+      "version": "v0.5",
+      "slug": "Minimal_Requalification_QUBO_Ising",
+      "title": "De la obstrucción a la recalificación mínima — QUBO/Ising",
+      "scope": "Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding.",
+      "language": "es"
+    },
+    {
+      "id": "P4",
+      "drive": "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
+      "version": "v0.4",
+      "slug": "Adaptive_Quantum_Assessment_Requalification",
+      "title": "Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto",
+      "scope": "Certification: preserving or reconstructing assessment evidence after context change.",
+      "language": "es"
+    },
+    {
+      "id": "A4-S1",
+      "drive": "1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo",
+      "version": "v0.3",
+      "slug": "Local_Compatibility_Global_Admissibility_UC21",
+      "title": "Compatibilidad local, admisibilidad global y recalificación — suplemento UC21",
+      "scope": "Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate.",
+      "language": "es"
+    },
+    {
+      "id": "P5-R1",
+      "drive": "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY",
+      "version": "v0.2",
+      "slug": "Information_Acquisition_Frontiers",
+      "title": "Information Acquisition Frontiers for Safe and Effective Agentic Decisions",
+      "scope": "Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery.",
+      "language": "en"
+    },
+    {
+      "id": "P6-R2",
+      "drive": "1uVwn7LmmdAT24X64_CKM3f6DbqJo9KXeItfdunPFdtA",
+      "version": "v0.1",
+      "slug": "Effective_Human_Contribution",
+      "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
+      "scope": "Human contribution: qualified capacity, intervention evidence and recovery, with exact finite checks.",
+      "language": "en"
+    }
+  ],
+  "files": [
+    {
+      "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.3.docx",
+      "bytes": 2419807,
+      "sha256": "2d03d8dba690aafa8630c74705e72a0132e10e2b310c3236bae8c7ef0213165d"
+    },
+    {
+      "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.3.pdf",
+      "bytes": 2006115,
+      "sha256": "3cfb66c285665da88fa5581dedcd8eb033cd51efe7066d24082405c4aa62c792"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.0.docx",
+      "bytes": 1817373,
+      "sha256": "1917eb6c86cddc4ac6ae75afc58e3ae44e835580a5afa47a3bd97076ba2d8379"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.0.pdf",
+      "bytes": 1911889,
+      "sha256": "226e9854834cfe7c1535eecf797cb3d8e641d5b69ef82cfb7b02263d4af938e0"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.4.docx",
+      "bytes": 2365571,
+      "sha256": "04ac2d4e248dab9a9ae65f15acd85e6d350fef7b6bcdbfa10c63a374506b5871"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.4.pdf",
+      "bytes": 2590355,
+      "sha256": "41921d615ba7969d9f7d37ddb236e6a96d5528ca304f6a343a7b4d3332223dd0"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.5.docx",
+      "bytes": 1776683,
+      "sha256": "70653d3e83d4b0de810d099b41fc90d1a28b7cda424e1bb9d342d17e896b389f"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.5.pdf",
+      "bytes": 1890843,
+      "sha256": "5b14362bb7013969310cb6d4feb9e9a67ab95c558d66b7370b10c78faa1f8170"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.4.docx",
+      "bytes": 4094316,
+      "sha256": "e848835d49d9e9b3a04f0d24402075fec317ea59e178b95137332da1f7ae921d"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.4.pdf",
+      "bytes": 2128567,
+      "sha256": "c5bf71091084f60574d953a421ac10af552572e3c393a8c625b7e1d278ddea33"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.2.docx",
+      "bytes": 143027,
+      "sha256": "7caeb41a0b5648c470e06ac18803b31687a11a56deb9d220232cb65e18ca2209"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.2.pdf",
+      "bytes": 477328,
+      "sha256": "c61b642cffd7b7648110ab50ebd0a6146a137539da65d8a5a0b22ed3e4ed4b88"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.1.docx",
+      "bytes": 134014,
+      "sha256": "e3f7ee068f4183a1193c85a40751a50023e34eac4f5dc34ec44a47882df8c379"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.1.pdf",
+      "bytes": 432122,
+      "sha256": "b7fa5a0671000f701131d6c7f0187513dee3cecd52568da423c9743a9c7b58a0"
+    }
+  ],
+  "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
+  "r1_changes": {
+    "applied": 10,
+    "source_passages": 12,
+    "exact_text_readback": true,
+    "predecessor_drive_id": "1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg"
+  },
+  "zenodo": {
+    "deposited": false,
+    "doi": null,
+    "reason": "No authenticated Zenodo connection in this session"
+  }
+}
