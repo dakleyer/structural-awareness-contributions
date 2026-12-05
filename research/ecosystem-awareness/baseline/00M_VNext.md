@@ -525,47 +525,12 @@ Si la prima no se creó ni se mantuvo originalmente, reconstruir una frontera si
 
 ## 5 December 2026 — Authorized wave 1–2: receiving question and executable support
 
-**Decision:** Iván authorized the worked 00M/04 connection and its DDS executable check in this chat ("Adelante, adelante con uno y dos, por favor"). Article D3 revision is outside this wave. **State:** exact pairs prepared for incorporation.
+**State: incorporated by the authorized wave.** Iván accepted changes 1 and 2 in this chat. The complete literal before/after cards and proposed source remain at [the published pre-incorporation review](https://github.com/dakleyer/structural-awareness-contributions/blob/50ae8585112e21f280d3d61f9bdaee38088ee1f2/research/ecosystem-awareness/baseline/00M_VNext.md#5-december-2026--authorized-wave-12-receiving-question-and-executable-support). This receipt retires only this wave's applied pending cards; every earlier review entry is preserved.
 
-**Review by OpenAI Codex (same assistant, not an independent reviewer).** Logic: the receiving question is fixed before projection; an aggregate answer, diagnostic vector and source-owned re-entry target have different information needs. Evidence/relations: reuse the unchanged A22 model, the current 00M factorization and 04 conditional EHD profile; [04 receiving review](./04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md) and [DDS receiving review](../DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1_VNext.md). Editing: additive units preserve every prior source byte and heading. Human reading: one worked progression replaces a universal field-minimum claim with three concrete questions; six P-signature bits remain distinct from the six EHD kernel elements.
+**Substantive review by OpenAI Codex (same assistant).** A current conjunction answer, a complete P1–P6 diagnosis and a source-owned re-entry target are separate receiving tasks. 00M now works through the distinction; 04 Appendix A receives it as a bounded acceptance method; the DDS registry and instrument route identify the executable support. Existing EHD fields/kernel, authority responsibilities and frozen A22 source semantics are retained. The change is additive and has High expected explanatory impact, Low–Medium risk and Medium effort.
 
-**Impact:** High — joins the explanation, existing interface contract and inspectable counterexamples. **Risk:** Low–Medium — no schema or frozen fixture changes; a reader could overgeneralize finite support or mistake it for independent ICR acceptance, so the receiving source names the model class and A.4 gate. **Effort:** Medium — source mapping, executable adverse controls, regression checks and review maintenance. **Priority:** First; one coupled wave.
+**Executed evidence:** 18 new regression tests pass, including insufficient-projection witnesses, completed requalification, UNKNOWN and separate authority; the original 68 A22 tests also pass. The example enumerates the 64 A22 states plus four authored material-change cases. It is finite model evidence; independent ICR/adapter acceptance and the wider D3 proof/implementation commitments remain separate work.
 
-**Evidence:** 18 new unittest cases and the existing 68 A22 tests pass locally. The support enumerates 64 existing A22 states and four authored stable/change/requalified/different-source cases. Same local positives can conceal a changed basis; a qualified projection preserves the declared answer and exact re-entry target. The original 379 count, frozen artifacts and source program stay unchanged. These checks do not close D3 C1/C2 or a full independent ICR.
+**Verification:** each source insertion has a complete historical literal pair at the link above; removing only these insertions recovers the prior source blobs exactly. No file removal, hierarchy change or modification of the original model, 379-test campaign, schemas, frozen outcomes or earlier proposals is included.
 
-**Predecessor:** the complete review and each old source unit remain at [the exact base](https://github.com/dakleyer/structural-awareness-contributions/tree/3dca288580c20480581c67a21f3a8998a17f5cb0). Preserve every prior review entry; the new wave alone is retired to an anchored receipt after incorporation.
-
-### M1 — worked connection from exact sufficiency to 04 and DDS
-
-**Location:** `research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md`; addition immediately after the complete existing unit below.
-
-**Texto antes — complete literal current unit**
-
-````text
-For a simple illustration over an infinite domain, the question “is this real number positive?” factors through its sign: numbers with the same sign give the same answer. That statement is proved symbolically without enumerating the real numbers. It illustrates the distinction between proof and exhaustive checking, not a sufficient summary for EA in general.
-````
-
-**Texto después — complete proposed unit**
-
-````text
-For a simple illustration over an infinite domain, the question “is this real number positive?” factors through its sign: numbers with the same sign give the same answer. That statement is proved symbolically without enumerating the real numbers. It illustrates the distinction between proof and exhaustive checking, not a sufficient summary for EA in general.
-
-### 4.1.1 Worked example: answer, diagnosis and requalification
-
-Three receiving questions can require different information even when they concern the same decision. [A22's existing finite model](./fixtures/00K-FORMAL/full-cube/README.md) realizes all 64 Boolean P1–P6 signatures. It supplies a concrete example for the sufficiency condition above:
-
-| Receiving question fixed before projection | Information sufficient in this example | What a coarser projection loses |
-| --- | --- | --- |
-| Do all six modeled checks hold? | The single conjunction bit. | Omitting P6 while sending only P1–P5 can merge an all-satisfied state with a P6 failure. |
-| Which checks hold and which fail? | The full six-coordinate signature. | The conjunction merges 63 different failing signatures. Lossless recovery of all 64 signatures requires at least six Boolean coordinates. |
-| Which changed source basis must be revisited? | The relevant source-owned record references, versions and completed-requalification state in the declared material-change cases. | A basis-failure bit does not identify whether the condition record or the policy record changed. |
-
-The first two rows are different questions, not competing claims about one universal minimum. The six diagnostic coordinates are also different from the six semantic elements of [04's EHD interoperability kernel](./04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md#2-common-epistemic-handoff-descriptor). The projections here compare decision information; an actual exchange still uses its declared semantic profile and kernel.
-
-For the third row, keep the same selected evidence, authority and corroboration checks, then change a material condition without completing requalification. Those local results remain positive while the existing A22 P5 predicate changes from satisfied to unsatisfied. Completing requalification restores that predicate. Changing a different policy record can produce the same unsatisfied P5 answer but requires a different re-entry target. A qualified projection can preserve these distinctions using existing 04 references and conditional qualifiers. A satisfied basis check does not itself grant authority to act.
-
-The [executable companion](../gate-diagnostic/interface_task_sufficiency.py) enumerates the 64 existing A22 states and four declared material-change cases. It groups states by payload and returns an explicit pair whenever identical payloads require different answers. [Its regression tests](../gate-diagnostic/test_interface_task_sufficiency.py) preserve both successful and insufficient projections, material UNKNOWN and the separate authority check. This is finite model evidence for the stated questions; [04 Appendix A](./04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md#a54-fix-the-receiving-question-before-testing-a-projection) governs an actual interface-conformance evaluation.
-
-````
-
-**Verification/order:** publish these exact pairs first; then incorporate the authorized units together, verify inverse preservation and unchanged unrelated blob IDs, run the two test sets, and read back the public result. ICR independent review remains a separate requirement.
+**Receivers:** [04 review](./04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md) and [DDS review](../DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1_VNext.md).

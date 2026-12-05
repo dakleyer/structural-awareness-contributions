@@ -837,47 +837,12 @@ Appraises evidence, records or claims against the declared appraisal policy and 
 
 ## 5 December 2026 — Authorized wave 1–2: receiving question and executable support
 
-**Decision:** Iván authorized the worked 00M/04 connection and its DDS executable check in this chat ("Adelante, adelante con uno y dos, por favor"). Article D3 revision is outside this wave. **State:** exact pairs prepared for incorporation.
+**State: incorporated by the authorized wave.** Iván accepted changes 1 and 2 in this chat. The complete literal before/after cards and proposed source remain at [the published pre-incorporation review](https://github.com/dakleyer/structural-awareness-contributions/blob/50ae8585112e21f280d3d61f9bdaee38088ee1f2/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md#5-december-2026--authorized-wave-12-receiving-question-and-executable-support). This receipt retires only this wave's applied pending cards; every earlier review entry is preserved.
 
-**Review by OpenAI Codex (same assistant, not an independent reviewer).** Logic: the receiving question is fixed before projection; an aggregate answer, diagnostic vector and source-owned re-entry target have different information needs. Evidence/relations: reuse the unchanged A22 model, the current 00M factorization and 04 conditional EHD profile; [00M source review](./00M_VNext.md) and [DDS receiving review](../DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1_VNext.md). Editing: additive units preserve every prior source byte and heading. Human reading: one worked progression replaces a universal field-minimum claim with three concrete questions; six P-signature bits remain distinct from the six EHD kernel elements.
+**Substantive review by OpenAI Codex (same assistant).** A current conjunction answer, a complete P1–P6 diagnosis and a source-owned re-entry target are separate receiving tasks. 00M now works through the distinction; 04 Appendix A receives it as a bounded acceptance method; the DDS registry and instrument route identify the executable support. Existing EHD fields/kernel, authority responsibilities and frozen A22 source semantics are retained. The change is additive and has High expected explanatory impact, Low–Medium risk and Medium effort.
 
-**Impact:** High — joins the explanation, existing interface contract and inspectable counterexamples. **Risk:** Low–Medium — no schema or frozen fixture changes; a reader could overgeneralize finite support or mistake it for independent ICR acceptance, so the receiving source names the model class and A.4 gate. **Effort:** Medium — source mapping, executable adverse controls, regression checks and review maintenance. **Priority:** First; one coupled wave.
+**Executed evidence:** 18 new regression tests pass, including insufficient-projection witnesses, completed requalification, UNKNOWN and separate authority; the original 68 A22 tests also pass. The example enumerates the 64 A22 states plus four authored material-change cases. It is finite model evidence; independent ICR/adapter acceptance and the wider D3 proof/implementation commitments remain separate work.
 
-**Evidence:** 18 new unittest cases and the existing 68 A22 tests pass locally. The support enumerates 64 existing A22 states and four authored stable/change/requalified/different-source cases. Same local positives can conceal a changed basis; a qualified projection preserves the declared answer and exact re-entry target. The original 379 count, frozen artifacts and source program stay unchanged. These checks do not close D3 C1/C2 or a full independent ICR.
+**Verification:** each source insertion has a complete historical literal pair at the link above; removing only these insertions recovers the prior source blobs exactly. No file removal, hierarchy change or modification of the original model, 379-test campaign, schemas, frozen outcomes or earlier proposals is included.
 
-**Predecessor:** the complete review and each old source unit remain at [the exact base](https://github.com/dakleyer/structural-awareness-contributions/tree/3dca288580c20480581c67a21f3a8998a17f5cb0). Preserve every prior review entry; the new wave alone is retired to an anchored receipt after incorporation.
-
-### I1 — task-specific acceptance method in existing Appendix A
-
-**Location:** `research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md`; addition immediately after the complete existing unit below.
-
-**Texto antes — complete literal current unit**
-
-````text
-
-- **Disclosure and burden.** Did the route remain within the declared disclosure boundary and was its material operational burden observed?
-````
-
-**Texto después — complete proposed unit**
-
-````text
-
-- **Disclosure and burden.** Did the route remain within the declared disclosure boundary and was its material operational burden observed?
-
-### A.5.4 Fix the receiving question before testing a projection
-
-State the receiving question in the ICR before selecting material qualifiers. Recovering a current result, preserving its diagnosis and identifying the basis to revisit after change are different tasks. [00M §4.1.1](./00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#411-worked-example-answer-diagnosis-and-requalification) works through this distinction using the existing A22 model and a bounded material-change example.
-
-| Declared receiving task | Preservation check |
-| --- | --- |
-| Recover the current answer. | States producing the same payload give the same answer to the independently fixed question. A conjunction answer need not reveal its whole diagnostic vector. |
-| Recover the diagnostic state. | The receiver can distinguish the relevant satisfied and unsatisfied requirements; a single aggregate answer cannot substitute for that declared diagnosis. |
-| Identify re-entry after material change. | The receiver can identify the affected source-owned basis and versions, and distinguish a pending review from completed requalification. An unchanged local verdict is not a substitute for that information. |
-
-Test a proposed projection by holding the declared model and receiving question fixed, grouping cases by delivered payload and seeking a pair with different required responses. Preserve a discovered pair as evidence of the missing distinction. The [local checker](../gate-diagnostic/interface_task_sufficiency.py) and [18 regression tests](../gate-diagnostic/test_interface_task_sufficiency.py) implement this bounded check, including redacted material qualification and separate authority. Their tuple projection illustrates existing conditional qualifiers; it introduces no new EHD wire fields or universal qualifier minimum.
-
-These are model-level supporting checks in the [DDS instrument route](../DDS_CANONICAL_METHOD_INDEX_v0.1.md#14-select-the-method-profile-and-its-instruments). An ICR conclusion additionally requires the entry conditions, named distinct reviewer and declared route of A.3–A.5.3. The executable example supplies neither independent adapter review nor permission to execute a receiving action.
-
-````
-
-**Verification/order:** publish these exact pairs first; then incorporate the authorized units together, verify inverse preservation and unchanged unrelated blob IDs, run the two test sets, and read back the public result. ICR independent review remains a separate requirement.
+**Source and receiver:** [00M review](./00M_VNext.md) and [DDS review](../DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1_VNext.md).

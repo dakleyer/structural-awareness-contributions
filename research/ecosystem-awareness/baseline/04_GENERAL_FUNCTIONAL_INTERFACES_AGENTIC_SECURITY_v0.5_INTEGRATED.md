@@ -1766,6 +1766,21 @@ An unresolved objection by that reviewer is recorded in the ICR and prevents the
 - **Re-entry and feedback.** If the vector changes a material condition, does the return identify the exact re-entry target and can the later outcome be associated with the same decision/operation where required?
 - **Disclosure and burden.** Did the route remain within the declared disclosure boundary and was its material operational burden observed?
 
+### A.5.4 Fix the receiving question before testing a projection
+
+State the receiving question in the ICR before selecting material qualifiers. Recovering a current result, preserving its diagnosis and identifying the basis to revisit after change are different tasks. [00M §4.1.1](./00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#411-worked-example-answer-diagnosis-and-requalification) works through this distinction using the existing A22 model and a bounded material-change example.
+
+| Declared receiving task | Preservation check |
+| --- | --- |
+| Recover the current answer. | States producing the same payload give the same answer to the independently fixed question. A conjunction answer need not reveal its whole diagnostic vector. |
+| Recover the diagnostic state. | The receiver can distinguish the relevant satisfied and unsatisfied requirements; a single aggregate answer cannot substitute for that declared diagnosis. |
+| Identify re-entry after material change. | The receiver can identify the affected source-owned basis and versions, and distinguish a pending review from completed requalification. An unchanged local verdict is not a substitute for that information. |
+
+Test a proposed projection by holding the declared model and receiving question fixed, grouping cases by delivered payload and seeking a pair with different required responses. Preserve a discovered pair as evidence of the missing distinction. The [local checker](../gate-diagnostic/interface_task_sufficiency.py) and [18 regression tests](../gate-diagnostic/test_interface_task_sufficiency.py) implement this bounded check, including redacted material qualification and separate authority. Their tuple projection illustrates existing conditional qualifiers; it introduces no new EHD wire fields or universal qualifier minimum.
+
+These are model-level supporting checks in the [DDS instrument route](../DDS_CANONICAL_METHOD_INDEX_v0.1.md#14-select-the-method-profile-and-its-instruments). An ICR conclusion additionally requires the entry conditions, named distinct reviewer and declared route of A.3–A.5.3. The executable example supplies neither independent adapter review nor permission to execute a receiving action.
+
+
 ## A.6 Evidence and test measures
 
 These are post-run measures for the ICR. They are not EHD fields, runtime KPIs or automatic release criteria.

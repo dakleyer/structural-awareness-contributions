@@ -6,11 +6,15 @@ on:
     paths:
       - "research/ecosystem-awareness/baseline/00K_*.md"
       - "research/ecosystem-awareness/baseline/fixtures/00K-*/**"
+      - "research/ecosystem-awareness/gate-diagnostic/interface_task_sufficiency.py"
+      - "research/ecosystem-awareness/gate-diagnostic/test_interface_task_sufficiency.py"
       - ".github/workflows/00k-symbolic-ablations.yml"
   pull_request:
     paths:
       - "research/ecosystem-awareness/baseline/00K_*.md"
       - "research/ecosystem-awareness/baseline/fixtures/00K-*/**"
+      - "research/ecosystem-awareness/gate-diagnostic/interface_task_sufficiency.py"
+      - "research/ecosystem-awareness/gate-diagnostic/test_interface_task_sufficiency.py"
       - ".github/workflows/00k-symbolic-ablations.yml"
 
 permissions:
@@ -181,6 +185,9 @@ jobs:
       - name: Validate full-cube Boolean diagnostic minimality
         working-directory: research/ecosystem-awareness/baseline/fixtures/00K-FORMAL/full-cube
         run: python -m unittest -v
+
+      - name: Check task-specific interface sufficiency (separate support tests)
+        run: python -m unittest discover -s research/ecosystem-awareness/gate-diagnostic -p test_interface_task_sufficiency.py -v
 
       - name: Validate requirement-conformance sufficiency
         working-directory: research/ecosystem-awareness/baseline/fixtures/00K-FORMAL/requirement-sufficiency
