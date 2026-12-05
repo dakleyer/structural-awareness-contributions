@@ -1,5 +1,7 @@
 # Ecosystem Awareness Integration with the Proposed Trust Control Plane
 
+> **Filing update — 26 November 2026:** P3 was filed as [FG-TIDA-INCUBATION-021 revision 0.6](https://tida-datatracker.org/doc/fg-tida-contribution-100/revision/0.6/), workflow state **Submitted**. The 24 November preparation notes below remain historical; their “no filing” language describes that earlier cut. The [D2 record](../ECOSYSTEM_AWARENESS_D2_WORK_COMMUNITY_ATTRIBUTION_v0.2.md) carries the consolidated history and claim limits. Submission is not acceptance or adoption.
+
 This package supports the proposed P3 contribution on receiving-party qualification of composed results and material changes across source-owned trust records, the proposed Trust Control Plane and WG2 operation decisions.
 
 ## Current repaired review copy r1 - 24 November 2026
