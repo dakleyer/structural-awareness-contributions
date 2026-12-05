@@ -833,3 +833,16 @@ Appraises evidence, records or claims against the declared appraisal policy and 
 ````
 
 **Acceptance and Iván's decision:** Promote only on Iván's GO naming this pair or its explicitly selected wave. Reconfirm literal old-text uniqueness and the owning source version, preserve the exact predecessor, apply this replacement only, and verify the full inverse/diff, related reader/consumer routes and public readback. The original source, frozen cases, all other bytes, enums, schemas, outputs and history remain unchanged. This audit does not supply that incorporation GO.
+
+
+## 5 December 2026 — Authorized wave 1–2: receiving question and executable support
+
+**State: incorporated by the authorized wave.** Iván accepted changes 1 and 2 in this chat. The complete literal before/after cards and proposed source remain at [the published pre-incorporation review](https://github.com/dakleyer/structural-awareness-contributions/blob/50ae8585112e21f280d3d61f9bdaee38088ee1f2/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md#5-december-2026--authorized-wave-12-receiving-question-and-executable-support). This receipt retires only this wave's applied pending cards; every earlier review entry is preserved.
+
+**Substantive review by OpenAI Codex (same assistant).** A current conjunction answer, a complete P1–P6 diagnosis and a source-owned re-entry target are separate receiving tasks. 00M now works through the distinction; 04 Appendix A receives it as a bounded acceptance method; the DDS registry and instrument route identify the executable support. Existing EHD fields/kernel, authority responsibilities and frozen A22 source semantics are retained. The change is additive and has High expected explanatory impact, Low–Medium risk and Medium effort.
+
+**Executed evidence:** 18 new regression tests pass, including insufficient-projection witnesses, completed requalification, UNKNOWN and separate authority; the original 68 A22 tests also pass. The example enumerates the 64 A22 states plus four authored material-change cases. It is finite model evidence; independent ICR/adapter acceptance and the wider D3 proof/implementation commitments remain separate work.
+
+**Verification:** each source insertion has a complete historical literal pair at the link above; removing only these insertions recovers the prior source blobs exactly. No file removal, hierarchy change or modification of the original model, 379-test campaign, schemas, frozen outcomes or earlier proposals is included.
+
+**Source and receiver:** [00M review](./00M_VNext.md) and [DDS review](../DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1_VNext.md).

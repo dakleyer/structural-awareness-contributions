@@ -521,3 +521,16 @@ Si la prima no se creó ni se mantuvo originalmente, reconstruir una frontera si
 **NO demostrado:** que toda máquina ya tenga un \(m_i\) útil; que todas las primas sean no vacías; que estén totalmente determinadas sin trabajo; que describan de modo completo una frontera epistemológica; que reúnan conocimiento suficiente sobre \(U'\); que el traslado sea gratis; o que la triangulación posterior aumente información o beneficio neto.
 
 **Punto de continuidad:** primero fijar matemáticamente **tipos, dominios, admisibilidad, significado de cada prima y custodia**; todavía no efectuar composición de las primas, probabilidad de triangulación, optimización de recursos ni una «ley de ganancia neta». El siguiente incremento del autor tratará esos procesos. **00M, 00N y las fuentes publicadas quedan intactos; esta nota vive en la VNext propuesta del PR borrador.**
+
+
+## 5 December 2026 — Authorized wave 1–2: receiving question and executable support
+
+**State: incorporated by the authorized wave.** Iván accepted changes 1 and 2 in this chat. The complete literal before/after cards and proposed source remain at [the published pre-incorporation review](https://github.com/dakleyer/structural-awareness-contributions/blob/50ae8585112e21f280d3d61f9bdaee38088ee1f2/research/ecosystem-awareness/baseline/00M_VNext.md#5-december-2026--authorized-wave-12-receiving-question-and-executable-support). This receipt retires only this wave's applied pending cards; every earlier review entry is preserved.
+
+**Substantive review by OpenAI Codex (same assistant).** A current conjunction answer, a complete P1–P6 diagnosis and a source-owned re-entry target are separate receiving tasks. 00M now works through the distinction; 04 Appendix A receives it as a bounded acceptance method; the DDS registry and instrument route identify the executable support. Existing EHD fields/kernel, authority responsibilities and frozen A22 source semantics are retained. The change is additive and has High expected explanatory impact, Low–Medium risk and Medium effort.
+
+**Executed evidence:** 18 new regression tests pass, including insufficient-projection witnesses, completed requalification, UNKNOWN and separate authority; the original 68 A22 tests also pass. The example enumerates the 64 A22 states plus four authored material-change cases. It is finite model evidence; independent ICR/adapter acceptance and the wider D3 proof/implementation commitments remain separate work.
+
+**Verification:** each source insertion has a complete historical literal pair at the link above; removing only these insertions recovers the prior source blobs exactly. No file removal, hierarchy change or modification of the original model, 379-test campaign, schemas, frozen outcomes or earlier proposals is included.
+
+**Receivers:** [04 review](./04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md) and [DDS review](../DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1_VNext.md).

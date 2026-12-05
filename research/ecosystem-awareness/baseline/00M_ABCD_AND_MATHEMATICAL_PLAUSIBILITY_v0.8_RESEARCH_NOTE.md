@@ -188,6 +188,23 @@ Mere enumerability of an infinite class does not give a terminating universal ch
 
 For a simple illustration over an infinite domain, the question “is this real number positive?” factors through its sign: numbers with the same sign give the same answer. That statement is proved symbolically without enumerating the real numbers. It illustrates the distinction between proof and exhaustive checking, not a sufficient summary for EA in general.
 
+### 4.1.1 Worked example: answer, diagnosis and requalification
+
+Three receiving questions can require different information even when they concern the same decision. [A22's existing finite model](./fixtures/00K-FORMAL/full-cube/README.md) realizes all 64 Boolean P1–P6 signatures. It supplies a concrete example for the sufficiency condition above:
+
+| Receiving question fixed before projection | Information sufficient in this example | What a coarser projection loses |
+| --- | --- | --- |
+| Do all six modeled checks hold? | The single conjunction bit. | Omitting P6 while sending only P1–P5 can merge an all-satisfied state with a P6 failure. |
+| Which checks hold and which fail? | The full six-coordinate signature. | The conjunction merges 63 different failing signatures. Lossless recovery of all 64 signatures requires at least six Boolean coordinates. |
+| Which changed source basis must be revisited? | The relevant source-owned record references, versions and completed-requalification state in the declared material-change cases. | A basis-failure bit does not identify whether the condition record or the policy record changed. |
+
+The first two rows are different questions, not competing claims about one universal minimum. The six diagnostic coordinates are also different from the six semantic elements of [04's EHD interoperability kernel](./04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md#2-common-epistemic-handoff-descriptor). The projections here compare decision information; an actual exchange still uses its declared semantic profile and kernel.
+
+For the third row, keep the same selected evidence, authority and corroboration checks, then change a material condition without completing requalification. Those local results remain positive while the existing A22 P5 predicate changes from satisfied to unsatisfied. Completing requalification restores that predicate. Changing a different policy record can produce the same unsatisfied P5 answer but requires a different re-entry target. A qualified projection can preserve these distinctions using existing 04 references and conditional qualifiers. A satisfied basis check does not itself grant authority to act.
+
+The [executable companion](../gate-diagnostic/interface_task_sufficiency.py) enumerates the 64 existing A22 states and four declared material-change cases. It groups states by payload and returns an explicit pair whenever identical payloads require different answers. [Its regression tests](../gate-diagnostic/test_interface_task_sufficiency.py) preserve both successful and insufficient projections, material UNKNOWN and the separate authority check. This is finite model evidence for the stated questions; [04 Appendix A](./04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md#a54-fix-the-receiving-question-before-testing-a-projection) governs an actual interface-conformance evaluation.
+
+
 ### 4.2 When a summary leaves several answers open
 
 Exact sufficiency is a demanding special case. For an incomplete summary, consider the possible answers compatible with it:
