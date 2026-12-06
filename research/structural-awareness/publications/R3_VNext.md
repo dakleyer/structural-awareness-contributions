@@ -1609,3 +1609,58 @@ Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.6, 6 December 2026P7 / R
 
 
 **Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.
+
+
+## Auditoría de argumentos y fuentes — QEA-T078
+
+**Aplicado en v0.7.** [Contraste conjunto y fuentes](REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078).
+
+#### R3 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Límite de celdas puras y refinamiento | Un detector más potente recupera cualquier distinción ausente. | No si sólo recibe el mismo experimento; el refinamiento aporta la observación autorizada que cambia la región alcanzable. | Prop1/2 |
+| LP fijo y orden posterior | Dos presupuestos obligan a ordenar celdas de formas opuestas. | Ambos rankings son monótonos en el posterior; el prefijo común y la mezcla en frontera certifican el óptimo mínimo de los dos controles. | Theorem1 |
+| Consulta selectiva | La política conoce Z al decidir si consulta. | q sólo usa X y el sorteo es condicionalmente independiente; u,vson probabilidades conjuntas con límites de rama, no alertas condicionales. | Theorem2 |
+| Leyes posibles | El robusto puede elegir una política distinta por ley oculta. | La política se comparte y cada ley conserva prevalencia y presupuestos; la normalización dual es explícita. | Theorem3 |
+| Adquisición robusta | El dual inventa observaciones gratis en ramas sin alerta. | Cada consulta paga su coste esperado, incluso sin alerta; el máximo por bloque sale de una función afín enq. | Theorem4 |
+| Recepción ponderada | Asignar por posterior prueba que se evitó el fallo. | Optimiza el valor objetivo de respuesta admisible; la prevención causal requiere la comparación separada de §7. | Theorem5; §7 |
+| Cambio de contexto y fuente imperfecta | 50%a100%se interpreta como rendimiento desplegado. | Es una instancia construida con canal,disponibilidadyrecursos declarados; el resultado imperfecto tiene su frontera propia y un protocolo prospectivo. | §6.6–6.8 |
+| Calibración desde consultas | Los datos seleccionados se tratan como muestra aleatoria simple. | Propensión conocida positiva y registro previo permiten la reconstrucción ponderada; falta de positividad conserva una laguna de identificabilidad. | Prop4; EC9 |
+| Muestra diagnóstica finita | Detectar una discrepancia valida una alerta futura. | El muestreo certifica la oportunidad diagnóstica sobre su marco; la relación con evento futuro y efecto preventivo permanece separada. | §8.5 |
+| Relación con conformal prediction | Cobertura marginal implica sensibilidad y capacidad de intervención. | Son garantías distintas con una interfaz constructiva: observación calibrada,leyes admitidas,frontera con recursos y respuesta cualificada. | EC9; §§4–8 |
+
+**Fortalecimiento incorporado — v0.7.** Define una interfaz de uso entre calibración estadística y la frontera de alerta, con una distinción exacta de sus garantías. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI/edit . Sucesor: https://docs.google.com/document/d/1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. External neighbours and optional computational acceleration
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+A constructive interface to distribution-shift calibration. Tibshirani, Barber, Candès and Ramdas develop weighted conformal prediction when training and test covariate laws differ while the conditional response law is retained, using the corresponding density ratio. This supplies a precise methodological neighbour for qualifying evidence across populations. R3's logged-query reconstruction in §8.4 addresses a different selection mechanism: a known, positive query propensity determines which refined observations enter the calibration sample. In both cases the sampling relationship is an explicit part of the inference. [EC9]
+The two guarantees have different operational jobs. A calibrated prediction set can be an observation available before the cutoff; marginal coverage alone does not determine the sensitivity, false-positive burden or receiving capacity of the alert policy. For a binary event, the constant set {0,1} has coverage one while revealing no distinction between episodes; a resource-constrained warning still needs the separating observation. R3 uses the admitted joint laws to certify those quantities together and to price an additional observation when the target is otherwise unreachable. This gives external forecasting or calibration methods a concrete integration route: qualify the pre-cutoff observation and population, compute the resource-feasible warning frontier, and allocate a response that can still act in time. A stronger predictor therefore becomes a usable part of a certified warning-and-response architecture.
+[EC9] Ryan J. Tibshirani, Rina Foygel Barber, Emmanuel J. Candès and Aaditya Ramdas. Conformal Prediction Under Covariate Shift. NeurIPS2019,arXiv1904.06019. https://proceedings.neurips.cc/paper/2019/hash/8fb21ee7a2207526da55a679f0332de2-Abstract.html .
+
+11. External neighbours and optional computational acceleration
+```
+
+**Identificación de edición — antes**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.6, 6 December 2026P7 / R3
+```
+
+**Identificación de edición — después**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.7, 6 December 2026P7 / R3
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+

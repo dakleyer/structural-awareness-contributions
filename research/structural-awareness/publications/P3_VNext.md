@@ -361,3 +361,54 @@ Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficie
 
 
 **Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.
+
+
+## Auditoría de argumentos y fuentes — QEA-T078
+
+**Aplicado en v0.9.** [Contraste conjunto y fuentes](REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078).
+
+#### P3 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Suficiencia/cobertura V1 | Es minimum test cover o set cover conocido. | Se reutiliza esa base explícitamente. U(r/o) conserva sólo los pares relevantes a la respuesta; la instancia nueva demuestra coste1frente2 para identificación completa. | V1; EC3; nueva enumeración4menús |
+| QUBO V2 | Un mínimo de energía puede dejar pares sin cubrir. | Con costes no negativos y lambda mayor que su suma, una violación entera cuesta más que una cobertura completa; las holguras necesarias se representan. | §4,V2 |
+| Separación perezosa V3 | Un separador incompleto puede dar falso éxito. | La garantía usa maestro exacto y separador completo; cada testigo nuevo elimina un caso distinto y la cota inferior del maestro certifica optimalidad al terminar. | V3 |
+| Reserva por grupos V4 | Dos proveedores no son dos fallos independientes. | La condición cuenta raíces establecidas, no marcas; con dependencias solapadas se comprueban pérdidas de grupos mediante las restricciones explícitas. | §6.2,V4 |
+| Retorno y permisos de las consultas | Seleccionar una consulta no equivale a recibir su distinción. | La cobertura se verifica sobre el resultado autorizado y oportuno; fuente desconocida o resultado ausente no se rellena con independencia asumida. | FG7/FG11 |
+| Ruta variacional y comparación | La formulación QUBO se confunde con ventaja cuántica. | El resultado es una instancia y verificador; la evaluación compara coste completo y suficiencia con solvers clásicos competentes, incluidos test-cover. | §§6,8–10; EC3 |
+
+**Fortalecimiento incorporado — v0.9.** Apoya la reducción en ingeniería de sensores y demuestra con una instancia el ahorro de separar sólo lo que la decisión exige. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0/edit . Sucesor: https://docs.google.com/document/d/1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Trabajo conjunto y productos normalizables
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+La selección de sensores ofrece un vecino directamente reutilizable. Sela Perelman y colaboradores formulan la identificación de fallos en redes de agua como minimum test cover y la relacionan con set cover. Ese resultado respalda la traducción de distinciones a cobertura y aporta comparadores clásicos para la selección. El objetivo receptor de este artículo usa los pares U(r|o): separa lo que cambia la respuesta, conservando el resto de la información disponible. [EC3]
+El ahorro puede ser estricto. Tómense tres estados a,b,c con el mismo resumen, respuesta r(a)=r(b)=0 y r(c)=1, y dos consultas de coste uno: Q₁=(0,0,1), Q₂=(0,1,0), en ese orden de estados. Q₁ sola permite responder y cuesta uno; identificar los tres estados exige ambas consultas y cuesta dos. La cobertura para la pregunta es un subconjunto de la cobertura para identificación completa, por lo que su óptimo no puede costar más, y esta instancia prueba la desigualdad estricta. A ese objetivo se añaden la elegibilidad de las fuentes, la reserva ante raíces comunes y el verificador de suficiencia: el solver optimiza una necesidad material de la decisión, con un certificado de lo que ha recuperado.
+[EC3] Lina Sela Perelman, Waseem Abbas, Xenofon Koutsoukos and Saurabh Amin. Sensor placement for fault location identification in water networks: A minimum test cover approach. Automatica72(2016):166–176;doi10.1016/j.automatica.2016.06.005. https://doi.org/10.1016/j.automatica.2016.06.005 .
+
+11. Trabajo conjunto y productos normalizables
+```
+
+**Identificación de edición — antes**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.8
+```
+
+**Identificación de edición — después**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.9
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+

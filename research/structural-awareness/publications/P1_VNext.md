@@ -355,3 +355,57 @@ Consistencia local, conservación de distinciones y recalificación de la decisi
 
 
 **Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.
+
+
+## Auditoría de argumentos y fuentes — QEA-T078
+
+**Aplicado en v1.4.** [Contraste conjunto y fuentes](REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078).
+
+#### P1 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Factorización D3-S1 y límite de indistinguibilidad | Es sólo una identidad de factorización o data processing. | La equivalencia es exacta; el objeto entregable añade la pregunta receptora y un testigo de la distinción que debe recuperar el perfil. | D3-S1/corolario; EC1; testigo de valor cero |
+| Cociente operativo D3-D1 | Conservar una respuesta hoy no conserva las transiciones. | La prueba exige estabilidad por cada operación; muestra la condición necesaria y suficiente para calcular la transición en el cociente. | D3-D1 |
+| Refinamiento mínimo D3-D2 | La memoria mínima podría depender de todas las palabras futuras. | El punto fijo refina la interfaz inicial y cierra las operaciones del modelo finito; la inducción cubre las palabras finitas. | D3-D2; refinamiento clásico ya atribuido |
+| Radio numérico D3-N1 | Una buena media puede ocultar un extremo del intervalo. | La cota se obtiene por la mitad del rango de la respuesta en cada fibra; el punto medio alcanza el peor caso. | §3.2 y reconstrucción publicada T076 |
+| Obstrucción D3-O1 | La disyunción preservado/recalificado es una tautología. | Su fuerza es el contrato de premisas y el testigo de escape, con semántica y dos instancias; no se atribuye a esa identidad la invención de toda lógica de composición. | §4, UC21 y delegación |
+| Cambio de pregunta D3-C1 | Una representación suficiente debería seguir bastando. | Suficiencia es relativa a r; un nuevo r puede separar un par que el anterior no necesitaba distinguir. | D3-C1 |
+| Distinción conservada D3-C2 | Guardar más no garantiza saber interpretarlo. | La respuesta exige factorización efectiva por la representación conservada; traza recibida y capacidad de lectura se mantienen como premisas. | D3-C2 |
+| Recuperación D3-R1 | La consulta puede no existir o llegar tarde. | El menú es efectivo y autorizado; cubrir cada par relevante certifica suficiencia. La elegibilidad precede a la optimización. | D3-R1; receptor P3 |
+| Ejemplo CTGT y fuerza externa | Tasas parecidas prueban que un juez está equivocado. | Las cifras prueban desacuerdo de conjuntos y pérdida de localización al agregar; no identifican la verdad de cada respuesta. El nuevo testigo valor cero explica el objeto distinto del RL. | FG1 recomputado; EC1 |
+
+**Fortalecimiento incorporado — v1.4.** Defiende el objeto propio frente a abstracciones que preservan valor y añade un testigo exacto del dato que falta. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY/edit . Sucesor: https://docs.google.com/document/d/1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Conclusión
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+Diferencial frente a la abstracción que preserva valor. Abel y colaboradores caracterizan cuándo una abstracción de estados y opciones conserva políticas de alto valor y cómo se compone jerárquicamente. Ese trabajo aporta una referencia constructiva para diseñar interfaces pequeñas con una garantía declarada. Aquí la garantía se refiere a la respuesta receptora concreta, que puede incluir una obligación que la función de recompensa no representa. [EC1]
+Un testigo mínimo hace visible la diferencia: dos estados con una sola acción, transición a sí mismos y recompensa cero tienen valor óptimo cero. El resumen de un único valor conserva ese valor exactamente. Si la autorización de la operación es distinta en ambos estados, la respuesta permitida difiere y ese resumen no basta. D3-S1 identifica la distinción que debe incorporarse; D3-D1/D2 comprueban que siga disponible tras las operaciones. El producto es un contrato de compresión comprobable por pregunta y evolución: conserva lo necesario, demuestra cuándo falta y guía la recuperación de esa información.
+[EC1] David Abel, Nathan Umbanhowar, Khimya Khetarpal, Dilip Arumugam, Doina Precup and Michael L. Littman. Value Preserving State-Action Abstractions. AISTATS 2020, PMLR108:1639–1650. https://proceedings.mlr.press/v108/abel20a.html .
+
+11. Conclusión
+```
+
+**Identificación de edición — antes**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.3
+```
+
+**Identificación de edición — después**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.4
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+

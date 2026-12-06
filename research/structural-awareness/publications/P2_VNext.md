@@ -185,3 +185,54 @@ Artículo de investigación y propuesta de estandarización. Versión 0.6. 5 de 
 
 
 **Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.
+
+
+## Auditoría de argumentos y fuentes — QEA-T078
+
+**Aplicado en v0.7.** [Contraste conjunto y fuentes](REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078).
+
+#### P2 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Responsabilidad receptora | Los controles existentes también componen, verifican y usan contexto. | Margrave lo confirma. El artículo debe comparar con esa capacidad y entregar la cualificación de entradas, uso y continuidad; conserva el motor competente como componente. | EC2; §§4–5 |
+| Testigo conjunto y núcleo mínimo | Mínimo puede entenderse como menor cardinalidad. | Es mínimo por inclusión. La retirada monotónica en una pasada conserva para cada control restante un testigo al retirarlo; no promete núcleo de cardinalidad mínima. | §3.3 |
+| m+1 consultas de factibilidad | La factibilidad puede ser computacionalmente cara. | Es un recuento de llamadas a un oráculo/perfil y no una cota polinómica del coste interno del solver. | §3.3 |
+| Conservación QAVA y distinción cuántica | Un certificado trasladado podría certificar otro problema. | La restricción conserva espacio,F,T y familia cubierta; los subproblemas QAVA/QAE/QND siguen distintos y no se infiere speedup medido. | §6; propietario P4 |
+| URF y referencias institucionales | Una ruta OCDE no acredita eficacia científica. | El contenido citado son preguntas, tests y dependencias del documento público atribuido; los resultados de P2 proporcionan el objeto verificable para ese recorrido. | EC10; FRAMEWORK§§5,7,8 |
+
+**Fortalecimiento incorporado — v0.7.** Usa un comparador formal competente y conecta la responsabilidad receptora con un entregable metodológico propio y atribuido. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84/edit . Sucesor: https://docs.google.com/document/d/1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+Un comparador formal que también entiende el contexto. Margrave verifica políticas XACML, conserva restricciones del entorno y calcula diferencias semánticas entre versiones. Sus casos detectan interacciones que una corrección local puede dejar expuestas. Aporta un comparador competente para los testigos y contraejemplos de un perfil receptor; la comparación debe conservar esa capacidad. La responsabilidad descrita aquí es mantener cualificados los objetos que se le entregan: pregunta vigente, evidencia aplicable, obligaciones conjuntas, consumidores afectados y condiciones de continuidad. La verificación del modelo y la justificación de usar ese modelo se conectan mediante un contrato explícito. [EC2]
+Hay un recorrido práctico en G0.12 de Rationalization.AI/URF, el documento coescrito por Iván Abril Palma y Carmen Vargas Carrera para la ruta OECD.AI. Sus preguntas mantienen juntas las alternativas y la capacidad del origen y del receptor; los seis tests de Andrea Slingsby conectan problema, valor, ejecución, responsabilidad y continuación; la aportación bancaria de Mark Ritcey examina dependencias que deben absorber cambios de formato, tiempo y significado. P2 aporta a ese recorrido un objeto verificable: la misma trayectoria que satisface las condiciones materiales de la decisión, con sus fuentes y revisión bajo cambio. [EC10]
+[EC2] Kathi Fisler, Shriram Krishnamurthi, Leo A. Meyerovich and Michael Carl Tschantz. Verification and Change-Impact Analysis of Access-Control Policies. ICSE2005, doi10.1145/1062455.1062502. https://doi.org/10.1145/1062455.1062502 .
+[EC10] Iván Abril Palma and Carmen Vargas Carrera; independent contributions Andrea Slingsby and Mark Ritcey. Unified Rationalization Framework / Rationalization.AI — G0.12. 23Nov2026;publiccommit e412481dede3ffc01c2a0c37a632a7ce303cae02. https://github.com/dakleyer/unified-rationalization-framework/tree/e412481dede3ffc01c2a0c37a632a7ce303cae02 .
+
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Identificación de edición — antes**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.6. 5 de diciembre de 2026.
+```
+
+**Identificación de edición — después**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.7. 5 de diciembre de 2026.
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+

@@ -209,3 +209,69 @@ The preserved v0.2 edition incorporated the ten reconciled review improvements (
 
 
 **Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.
+
+
+## Auditoría de argumentos y fuentes — QEA-T078
+
+**Aplicado en v0.5.** [Contraste conjunto y fuentes](REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078).
+
+#### R1 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Corte causal Theorem1 | Pausas, mensajes o reinicios crean información suficiente. | Si sólo dependen del historial admitido y azar independiente no rompen el corte. Un canal nuevo o transición autorizada es una extensión explícita. | I1–I3; §9.6 |
+| Trilema condicionado | Podría ser una tarea imposible desde el principio. | Se conservan los tres testigos por pares y los controles que alcanzan las fronteras. La no existencia conjunta no se confunde con falta de entrega básica. | §3.3 |
+| Dependencia compartida Theorem2 | L capas deberían multiplicar el riesgo L veces. | Una incertidumbre compartida persiste; repetir el mismo bit no genera independencia. La política que alcanza la cota mantiene la misma selección. | §4 |
+| Hechos independientes Theorem3 | Adaptar la consulta invalida el límite de lo no observado. | La condición de independencia conserva la distribución de los bits no vistos tras el historial; los controles alcanzan la cota correspondiente. | §5 |
+| Garantías por mundo | Un promedio alto protege cada estado. | Se distinguen frontera media y por mundo; el control aleatorio y el promedio auxiliar prueban la cota1/2 para dependencia compartida. | §5.5 |
+| Señal previa al efecto | Una señal imperfecta tardía se está tratando como oráculo. | El contrato de fase obliga retorno previo, coste completo y fiabilidad declarada. Fuera de él no se hereda el resultado. | Extensión de señal y H1 |
+| Clarificación con creación de estado Theorem4 | Preguntar por un dueño no crea un dueño competente. | El Bellman distingue observación de transición autorizada; usa coste máximo entre ramas y horizonte finito. | §9.6; EC10 |
+| Diferencial frente a active testing | Es el mismo objetivo con vocabulario nuevo. | El vecino optimiza E[tau]+LPe; el ejemplo100/10separa techo por ejecución de esperanza. R1 une ese techo, violación irreversible y entrega legítima. | EC5; nuevo ejemplo exacto |
+
+**Fortalecimiento incorporado — v0.5.** Distingue mediante una construcción exacta el coste esperado y el techo por ejecución, y conecta la creación de información con el URF publicado. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA/edit . Sucesor: https://docs.google.com/document/d/1clOCvy9UvTyWXTC8KSE3WxS7XNKyx88OvFpejTqoU5Q/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Related work and scientific positioning
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+A sharp comparison with active hypothesis testing. Naghshvar and Javidi optimize adaptive sensing and stopping under expected sampling cost plus a penalty for a wrong declaration. Their dynamic-programming and lower-bound methods are reusable neighbours. R1 instead identifies an attainable region with a hard cost ceiling on every execution, a permanently counted violation and a legitimate-delivery target. The difference is operational: a policy that buys a 100-unit observation with probability 0.1 and spends zero otherwise has expected cost 10, but requires 100 on its expensive branch. It is not admissible under a hard ceiling of 10. The exact R1 frontier answers the resource promise made to each execution, alongside risk and delivery. [EC5]
+The published Rationalization.AI/URF scientific annex makes another useful distinction concrete: an accountable owner or receiving authority may never have been established, so producing that information is itself an intervention. The G0.12 proposal by Abril Palma and Vargas Carrera supplies a methodological application of §9.6. A passive query reads the existing state; a competent appointment or agreement changes it and incurs its own time and cost. The Bellman contract can price that constructive action while retaining the irreversible-effect and cumulative-resource record. [EC10]
+[EC5] Mohammad Naghshvar and Tara Javidi. Active sequential hypothesis testing. Annals of Statistics41(6)(2013):2703–2738;doi10.1214/13-AOS1144;arXiv1203.4626. https://doi.org/10.1214/13-AOS1144 .
+[EC10] Iván Abril Palma and Carmen Vargas Carrera. Unified Rationalization Framework / Rationalization.AI, G0.12, scientific annex §1–2, 23 November 2026. https://github.com/dakleyer/unified-rationalization-framework/blob/e412481dede3ffc01c2a0c37a632a7ce303cae02/docs/SCIENTIFIC_ANNEX.md .
+
+11. Related work and scientific positioning
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.4 | 5 December 2026 | R01 / P5
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.5 | 5 December 2026 | R01 / P5
+```
+
+**Continuidad editorial — antes**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. This v0.4 edition adds the FG-TIDA independent-measurement contract in Section 10.
+```
+
+**Continuidad editorial — después**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. This v0.5 edition adds the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10.
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+

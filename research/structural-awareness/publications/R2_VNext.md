@@ -906,3 +906,60 @@ Public preprint v0.5 | 6 December 2026 | R2, second additional article / program
 
 
 **Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.
+
+
+## Auditoría de argumentos y fuentes — QEA-T078
+
+**Aplicado en v0.6.** [Contraste conjunto y fuentes](REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078).
+
+#### R2 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Intervención cualificada y Hall | La suficiencia de headcount ya resolvería la capacidad. | El grafo impone competencia, autoridad, información y plazo del efecto. Un subconjunto deficiente ofrece el diagnóstico exacto. | §§3–4 |
+| Dos grafos de incertidumbre | Una elegibilidad no comprobada se cuenta como capacidad real. | El grafo confirmado da la garantía inferior y el posible la superior; el intervalo retiene lo no establecido. | Theorem2 |
+| Recursos conjuntos y certificado1J | La relajación lineal se está tomando por una asignación entera. | La solución binaria proporciona la asignación y cualquier dual factible la cota; sólo igualarlas certifica optimalidad. | §3.3,1J |
+| Registros y contribución causal | Una aprobación o cambio de salida prueba efecto del humano. | Se distingue contribución trazada, aplicación, resultado y efecto causal; los modelos observacionalmente iguales demuestran no identificación. | Prop3 y3A |
+| Estimador aleatorio | La aleatorización establece el efecto de cada persona. | Identifica el estimando definido bajo el diseño y unidad declarados; no asigna automáticamente crédito causal individual. | Prop4 |
+| Descubrimiento/verificación | Verificar barato implica una superioridad humana general. | El resultado es del oráculo finito; el mismo protocolo admite fuentes humanas o de máquina y compara coste de descubrir una contribución equivalente. | Prop5 |
+| Recuperación por todos los cortes | Arreglar un cuello inicial arregla toda la red. | El mínimo coste y la suficiencia se vuelven a verificar en el grafo recuperado; deben desaparecer todas las deficiencias relevantes. | Prop6/6A |
+| Reserva de slots | La pérdida de un reviewer no cambia la autoridad de otros. | La reserva sólo admite pérdidas de slots definidos; no inventa competencia ni autoridad, y comprueba la cobertura que subsiste. | §9.2.2 |
+| Trabajo generado y umbral espectral | El resolvente es matemática económica conocida. | Se atribuye el antecedente input-output; el resultado aplicado liga demanda,feedback,coste y capacidad a la recuperación cualificada, con prueba no negativa explícita. | Prop7; EC8 |
+| Apoyo externo a supervisión humana | Turan aporta un ensayo humano que valida el modelo. | No: usa fatiga simulada y personas proxy; se emplea como comparador de arquitectura. Green apoya el problema institucional. R2 aporta el corte,reparación y registro de contribución. | EC6–EC8 |
+
+**Fortalecimiento incorporado — v0.6.** Fortalece el argumento institucional y contrasta directamente con un trabajo reciente de guardas con fatiga, atribuyendo el antecedente matemático del trabajo generado. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/14WlEdfyjabpfQn55HppwxPhhjrPCuz_3OZgd-t1QEgg/edit . Sucesor: https://docs.google.com/document/d/1pz1XSPjOiC8NKEZkgTKH2Nf7D0GY796gILyCvbk98ok/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+12. Related work and scientific position
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+Why the institutional and allocation contracts belong together. Green's review of 41 oversight policies challenges the assumption that naming a human reviewer makes oversight effective and argues for institutional oversight. Turan's agent-guard preprint operationalizes a load-dependent reviewer model and shows how a chosen fatigue model can change the preferred escalation rate. These works strengthen the reason to design the receiving conditions, rather than count approvals. R2 supplies explicit artifacts for that design: an eligibility graph tied to competence, authority, evidence and useful time; a deficient-set witness; a least-cost recovery assignment; and a separate record of applied judgment and observed effect. [EC6–EC7]
+The generated-work calculation in §9.5 also has a mathematical lineage. Positive input-output systems, including the classical work of Hawkins and Simon, connect direct demand to the activity required to sustain it. R2 uses the same structural insight to expose feedback-generated coordination work: the workload solution must fit actual capacities, and recovery must preserve the required service while reducing the burden that prevents qualified delivery. It is then joined to the task-specific cuts and contribution experiment. This connects institutional design, an exact resource calculation and evidence about what the human actually added. [EC8]
+[EC6] Ben Green. The flaws of policies requiring human oversight of government algorithms. Computer Law & Security Review45(2022):105681. https://doi.org/10.1016/j.clsr.2022.105681 .
+[EC7] Emre Turan. Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human. arXiv2606.08919v1,8June2026. https://arxiv.org/abs/2606.08919v1 .
+[EC8] David Hawkins and Herbert A. Simon. Note: Some Conditions of Macroeconomic Stability. Econometrica17(3/4)(1949):245–248. https://iiif.library.cmu.edu/file/Simon_box00029_fld02213_bdl0001_doc0001/Simon_box00029_fld02213_bdl0001_doc0001.pdf .
+
+12. Related work and scientific position
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.5 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.6 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+

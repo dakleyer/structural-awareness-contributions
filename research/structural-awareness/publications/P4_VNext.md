@@ -357,3 +357,54 @@ Contrato operativo, conservación de certificados y protocolo prospectivo — v0
 
 
 **Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.
+
+
+## Auditoría de argumentos y fuentes — QEA-T078
+
+**Aplicado en v0.8.** [Contraste conjunto y fuentes](REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078).
+
+#### P4 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Reutilización A4-R1 | Restringir C no basta si cambia la dinámica. | También debe estar cubierta toda evolución nueva, con espacio,F,T conservados. | A4-R1 |
+| Transporte A4-R2 | Una unitaria podría cambiar la operación física en vez de reexpresarla. | Se transportan juntos C,F,canales,W; la identidad de trazas prueba la misma cota para ese mismo problema reexpresado. | A4-R2 |
+| Defectos A4-R3 | Una norma pequeña no equivale a riesgo pequeño sin acumulación. | La prueba acumula las holguras de cada paso y el defecto terminal sobre los estados iniciales admitidos. | A4-R3 |
+| Plazo A4-R4 | Frescura al inicio no cubre toda la ejecución ni la cola de renovación. | El perfil de edad cubre el horizonte entero y la renovación usa la latencia máxima; el ejemplo distingue inicio9deinicio10. | A4-R4; reconstrucción T076 |
+| Cadena absorbente analítica | La fórmula podría ser sólo una cota arbitraria. | La igualdad se alcanza en la cadena declarada de dos estados; no se traslada a toda dinámica por analogía. | §4; referencia QAVA |
+| Interfaz con runtime assurance | Un safety filter clásico ya resuelve la continuidad. | Aporta el patrón monitor/controlador. P4 especifica qué certificado se mantiene y prueba cuándo puede reutilizarse o debe renovarse bajo el perfil receptor. | EC4; A4-R1–R4 |
+
+**Fortalecimiento incorporado — v0.8.** Conecta la recalificación con una arquitectura de control operativo reconocida y aclara el artefacto específico que se conserva. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE/edit . Sucesor: https://docs.google.com/document/d/1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+9. Integración del dossier y siguiente trabajo
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+Una arquitectura operativa para usar el certificado. El trabajo de Hobbs y colaboradores sobre runtime assurance separa el controlador que busca rendimiento del mecanismo que monitoriza y modifica una entrada insegura. Esa separación aporta un patrón de integración: un cálculo avanzado puede proponer, mientras un verificador comprueba la garantía que permite usar su resultado. [EC4]
+Este artículo hace explícita la continuidad de esa garantía. El receptor conserva el perfil (C,F,Φ,T), los efectos W, sus holguras y el plazo completo del uso. Ante un cambio, A4-R1 permite conservar por restricción; A4-R2 transporta por equivalencia unitaria; A4-R3 cuantifica el defecto nuevo; A4-R4 calcula cuándo debe comenzar la renovación. Así, una modificación no obliga a descartar toda la evaluación ni permite heredarla por una firma intacta. El producto entregable es la evidencia exacta de qué certificado sigue sosteniendo la operación, con qué margen y durante cuánto tiempo.
+[EC4] Kerianne L. Hobbs, Mark L. Mote, Matthew C. L. Abate, Samuel Coogan and Eric Feron. Runtime Assurance for Safety-Critical Systems: An Introduction to Safety Filtering Approaches for Complex Control Systems. IEEE Control Systems43(2)(2023):28–65;doi10.1109/MCS.2023.3234380;arXiv2110.03506v2. https://doi.org/10.1109/MCS.2023.3234380 .
+
+9. Integración del dossier y siguiente trabajo
+```
+
+**Identificación de edición — antes**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.7
+```
+
+**Identificación de edición — después**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.8
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+

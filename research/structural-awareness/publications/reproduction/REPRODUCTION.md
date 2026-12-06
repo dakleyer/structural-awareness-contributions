@@ -77,3 +77,15 @@ The seven source-based additions are documented in [the common revision history]
 For CTGT matched-v2, use the pinned 39,041,600-byte source whose SHA256 is 654c5fb688bb0d0335f8751cedbd992c4be85bc7b979ccba24612411d001eea9. Retain VALID responses, keep item/judge associations and recompute the graded-label set intersection and union; 1,638 valid responses, 818 sensitive items, counts 161/162, intersection 125, union 198 and 73 exclusive items. Source methods: https://github.com/Himalogic/FG-TIDA-analysis/tree/dfd13f1716cc4a995e95e59963d36e1d46ef1586/judge-agreement . Do not treat kappa or overlap as a correctness estimate.
 
 For the six published planted-judge runs, verify verdicts/sealed/flags against each report's three SHA256 digests, then count each judge's deviations from a majority of at least three of the other five judges. Flag strictly above 108470919/51200000 times the round count. All 18 digests and 36 judge/run counts matched. The scripts were read; no external code or model was executed in this review. The original source reports retain the AC-7 wording defect under specification 1.0; correction 1.1 does not rewrite those results. MIT code and analysis remain at their original source, and CTGT data/third-party rights remain as declared by its release.
+
+
+## Claims and external-neighbour constructions — QEA-T078
+
+The new additions check four bounded mathematical examples without executing external code or activating a campaign:
+
+1. Two zero-reward self-loop states have the same optimal value but authority answers 0 and 1: a value-preserving summary need not preserve the receiving predicate.
+2. Three states have receiving answers [0,0,1]. Unit-cost queries [0,0,1] and [0,1,0] require one query to resolve that predicate and both to identify every state. All four menus were enumerated.
+3. An execution costing 100 with probability 0.1 has expected cost 10 and maximum cost 100; it is not feasible under a hard per-execution ceiling of 10.
+4. The constant binary prediction set {0,1} has coverage one while conveying no distinction between episodes. Marginal coverage alone does not determine detector sensitivity, alert load or qualified response.
+
+[The source and argument audit](../REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078) gives the full claim–objection–resolution ledger, source-read scope and applied passages. These constructions supplement the preserved verification programmes and their results; they do not represent a new operational replication.

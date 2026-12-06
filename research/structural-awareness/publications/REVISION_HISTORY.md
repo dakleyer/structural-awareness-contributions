@@ -924,3 +924,384 @@ Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.6, 6 December 2026P7 / R
 Quince pares de texto: siete adiciones completas, siete identificadores de edición y una frase de continuidad de R1. Se leyeron los cuerpos nativos contra el resultado esperado literal; las 35 notas anteriores permanecen iguales. Los DOCX conservan los mismos bytes de las 34 figuras y el mismo contenido de las 14 tablas. Se revisó la composición de las 143 páginas exportadas y las páginas de las adiciones. Se conserva cada edición anterior y la revisión acumulativa anterior. Estado editorial: siete fortalecimientos incorporados; ninguno de estos siete queda como candidato pendiente. Los índices pasan a señalar los sucesores, sin borrar los localizadores históricos.
 
 Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; humano responsable: Iván Abril Palma; QEA-T077; SYNC-20261206-QEA-FGTIDA.
+
+
+## Auditoría y contraste adversarial de claims — QEA-T078
+
+Se realizaron dos lecturas seriales del mismo agente: reconstrucción del argumento y contraste adversarial con contraejemplos, trabajos vecinos y consecuencias de implementación. No se presenta la segunda lectura como revisión independiente. El objetivo fue defender el resultado más fuerte que sostiene cada manuscrito y explicar qué resuelve frente a un comparador competente, manteniendo sus pruebas y objetos.
+
+La revisión reconcilia 54 grupos de afirmaciones: P1 nueve; P2 cinco; P3 seis; P4 seis; R1 ocho; R2 diez; R3 diez. No apareció en esta lectura un contraejemplo que invalide sus resultados centrales. La evidencia es la lectura estática y reconstrucción del argumento, las verificaciones finitas ya publicadas con sus fechas y cuatro construcciones simples revisadas aquí; no se llama nueva réplica independiente a los programas anteriores.
+
+### Resultado estratégico
+
+Cada artículo recibe una adición concreta: P1 diferencia valor preservado y respuesta autorizada; P2 usa Margrave como comparador competente y conecta el recorrido metodológico URF; P3 demuestra ahorro estricto frente a identificación completa; P4 entrega el contrato de continuidad del certificado dentro de un patrón de runtime assurance; R1 distingue techo por ejecución de esperanza y precio de creación de estado; R2 une diseño institucional, corte cualificado, recuperación y trabajo generado; R3 articula calibración bajo selección/cambio de población con alerta y respuesta bajo recursos.
+
+Las referencias no se usan como decoración o respaldo institucional. Cada una aporta una herramienta, un contraargumento real o un contexto de implementación. Los modelos y resultados anteriores permanecen; las nuevas explicaciones permiten defender mejor por qué se necesitan los siete artículos y qué obtiene el lector de cada uno.
+
+### Investigación externa y evidencias IMSV
+
+- **E1: David Abel, Nathan Umbanhowar, Khimya Khetarpal, Dilip Arumugam, Doina Precup and Michael L. Littman. Value Preserving State-Action Abstractions. AISTATS 2020, PMLR108:1639–1650.** [Fuente](https://proceedings.mlr.press/v108/abel20a.html). Estado: published. Lectura: Abstract; definitions of relative options/value loss; Theorem1 and hierarchy Theorem3 passages in the primary PDF. Exact operative comparison, not replication of their RL experiments. Reutilización: Citation/paraphrase only; no code, text or data imported.
+- **E2: Kathi Fisler, Shriram Krishnamurthi, Leo A. Meyerovich and Michael Carl Tschantz. Verification and Change-Impact Analysis of Access-Control Policies. ICSE2005, doi10.1145/1062455.1062502.** [Fuente](https://web.cs.wpi.edu/~kfisler/Pubs/icse05.pdf). Estado: published. Lectura: Primary author PDF §§1–4, including environment constraints and the policy-change example; engine already handles context assumptions and semantic differences. Reutilización: ACM copyright; citation/paraphrase only.
+- **E3: Lina Sela Perelman, Waseem Abbas, Xenofon Koutsoukos and Saurabh Amin. Sensor placement for fault location identification in water networks: A minimum test cover approach. Automatica72(2016):166–176;doi10.1016/j.automatica.2016.06.005.** [Fuente](https://doi.org/10.1016/j.automatica.2016.06.005). Estado: published. Lectura: Publisher/MIT records and indexed primary-paper passages pp166–171: detection vs identification, minimum test cover and set-cover reduction. Direct full-PDF routes unavailable; no claim to a full experimental/data re-audit. Reutilización: MIT manuscript CC BY-NC-ND4; publisher rights retained; no figures/data/code/text copied.
+- **E4: Kerianne L. Hobbs, Mark L. Mote, Matthew C. L. Abate, Samuel Coogan and Eric Feron. Runtime Assurance for Safety-Critical Systems: An Introduction to Safety Filtering Approaches for Complex Control Systems. IEEE Control Systems43(2)(2023):28–65;doi10.1109/MCS.2023.3234380;arXiv2110.03506v2.** [Fuente](https://doi.org/10.1109/MCS.2023.3234380). Estado: published. Lectura: Primary author publication page and arXiv abstract/version record: monitor/backup-controller architecture and separation of performance from enforcement. Full PDF download failed; no detailed theorem/formula claim attributed to unread sections. Reutilización: Citation/paraphrase of architectural description only; no IEEE text/figure reproduced.
+- **E5: Mohammad Naghshvar and Tara Javidi. Active sequential hypothesis testing. Annals of Statistics41(6)(2013):2703–2738;doi10.1214/13-AOS1144;arXiv1203.4626.** [Fuente](https://doi.org/10.1214/13-AOS1144). Estado: published. Lectura: Primary reprint §2.1 objective E[tau]+L Pe, §§2–3 dynamic-programming formulation and nonasymptotic/asymptotic result framing; no claim to reproduce all proofs/experiments. Reutilización: IMS rights retained; citation/paraphrase only.
+- **E6: Ben Green. The flaws of policies requiring human oversight of government algorithms. Computer Law & Security Review45(2022):105681.** [Fuente](https://doi.org/10.1016/j.clsr.2022.105681). Estado: published. Lectura: Publisher abstract and primary publication record: review of41 policies and institutional-oversight argument. Not a new empirical validation of R2's workflow. Reutilización: Citation/paraphrase only; no policy dataset imported.
+- **E7: Emre Turan. Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human. arXiv2606.08919v1,8June2026.** [Fuente](https://arxiv.org/abs/2606.08919v1). Estado: preprint. Lectura: Full HTML §§2–7, especially modeled reliability r(load), selected costs,125 curated actions, limitations/persona annotation and simulated inverted-U. Not evidence of measured human fatigue. Reutilización: No code/dataset imported or executed; citation/paraphrase only.
+- **E8: David Hawkins and Herbert A. Simon. Note: Some Conditions of Macroeconomic Stability. Econometrica17(3/4)(1949):245–248.** [Fuente](https://iiif.library.cmu.edu/file/Simon_box00029_fld02213_bdl0001_doc0001/Simon_box00029_fld02213_bdl0001_doc0001.pdf). Estado: published. Lectura: Four-page original, equations and positivity/minor argument. Establishes historical input-output structure; R2's nonnegative-matrix proof remains explicit and handles its own assumptions. Reutilización: Citation/paraphrase only; no scanned pages reproduced.
+- **E9: Ryan J. Tibshirani, Rina Foygel Barber, Emmanuel J. Candès and Aaditya Ramdas. Conformal Prediction Under Covariate Shift. NeurIPS2019,arXiv1904.06019.** [Fuente](https://proceedings.neurips.cc/paper/2019/hash/8fb21ee7a2207526da55a679f0332de2-Abstract.html). Estado: published. Lectura: Primary paper §§1–3, exchangeability, covariate-shift model, likelihood ratio, Corollary1 and weighted exchangeability. Its marginal coverage is not imported as a sensitivity/response guarantee. Reutilización: Citation/paraphrase only; no code/data copied.
+- **E10: Iván Abril Palma and Carmen Vargas Carrera; independent contributions Andrea Slingsby and Mark Ritcey. Unified Rationalization Framework / Rationalization.AI — G0.12. 23Nov2026;publiccommit e412481dede3ffc01c2a0c37a632a7ce303cae02.** [Fuente](https://github.com/dakleyer/unified-rationalization-framework/tree/e412481dede3ffc01c2a0c37a632a7ce303cae02). Estado: public discussion proposal; submission receipt is a separate private evidence class. Lectura: FRAMEWORK,SCIENTIFIC_ANNEX,EVALUATION_PROTOCOL,RESEARCH_LINEAGE,REFERENCES,annex register,submission report; native G0.12 read. Current local receipt establishes Nov23 submission; public report still describes a draft. Cite published technical content without claiming OECD validation or rewriting the other repository. Reutilización: Public methodological source; attribution retained; no private correspondence or original annex images/text redistributed.
+
+La contribución pública G0.12 se examinó por contenido: siete vistas de una capacidad, preguntas, alternativas, origen/receptor y continuación, con coautoría de Carmen Vargas Carrera y aportaciones atribuidas a Andrea Slingsby y Mark Ritcey. La constancia local acredita envío a la Secretaría OECD.AI el23noviembre; el registro público del repositorio aún conserva una descripción de borrador. Las nuevas citas se apoyan en el documento metodológico público y no en un estado institucional inflado. No se modificó ese repositorio ni se publicó correspondencia privada. IEEE/FG-AI4SSC/FG-TIDA conservan las atribuciones y estados de los materiales ya citados: no se agregaron logos, membresías ni una validación inferida de participación.
+
+Hallazgo de fuente útil para la contraauditoría: la curva de fatiga de Turan es simulada y su acuerdo de anotación usa personas proxy; no es un estudio humano de fatiga. Se usa como comparador operativo, no como confirmación empírica de R2. Margrave sí incorpora restricciones del entorno y análisis de cambios: no se construye un comparador convencional artificialmente ciego al contexto. Los textos completos de algunos PDF no fueron accesibles; el alcance concreto de los pasajes o resúmenes utilizados se declara arriba.
+
+### Auditoría por artículo y resolución de objeciones
+
+#### P1 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Factorización D3-S1 y límite de indistinguibilidad | Es sólo una identidad de factorización o data processing. | La equivalencia es exacta; el objeto entregable añade la pregunta receptora y un testigo de la distinción que debe recuperar el perfil. | D3-S1/corolario; EC1; testigo de valor cero |
+| Cociente operativo D3-D1 | Conservar una respuesta hoy no conserva las transiciones. | La prueba exige estabilidad por cada operación; muestra la condición necesaria y suficiente para calcular la transición en el cociente. | D3-D1 |
+| Refinamiento mínimo D3-D2 | La memoria mínima podría depender de todas las palabras futuras. | El punto fijo refina la interfaz inicial y cierra las operaciones del modelo finito; la inducción cubre las palabras finitas. | D3-D2; refinamiento clásico ya atribuido |
+| Radio numérico D3-N1 | Una buena media puede ocultar un extremo del intervalo. | La cota se obtiene por la mitad del rango de la respuesta en cada fibra; el punto medio alcanza el peor caso. | §3.2 y reconstrucción publicada T076 |
+| Obstrucción D3-O1 | La disyunción preservado/recalificado es una tautología. | Su fuerza es el contrato de premisas y el testigo de escape, con semántica y dos instancias; no se atribuye a esa identidad la invención de toda lógica de composición. | §4, UC21 y delegación |
+| Cambio de pregunta D3-C1 | Una representación suficiente debería seguir bastando. | Suficiencia es relativa a r; un nuevo r puede separar un par que el anterior no necesitaba distinguir. | D3-C1 |
+| Distinción conservada D3-C2 | Guardar más no garantiza saber interpretarlo. | La respuesta exige factorización efectiva por la representación conservada; traza recibida y capacidad de lectura se mantienen como premisas. | D3-C2 |
+| Recuperación D3-R1 | La consulta puede no existir o llegar tarde. | El menú es efectivo y autorizado; cubrir cada par relevante certifica suficiencia. La elegibilidad precede a la optimización. | D3-R1; receptor P3 |
+| Ejemplo CTGT y fuerza externa | Tasas parecidas prueban que un juez está equivocado. | Las cifras prueban desacuerdo de conjuntos y pérdida de localización al agregar; no identifican la verdad de cada respuesta. El nuevo testigo valor cero explica el objeto distinto del RL. | FG1 recomputado; EC1 |
+
+**Fortalecimiento incorporado — v1.4.** Defiende el objeto propio frente a abstracciones que preservan valor y añade un testigo exacto del dato que falta. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY/edit . Sucesor: https://docs.google.com/document/d/1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Conclusión
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+Diferencial frente a la abstracción que preserva valor. Abel y colaboradores caracterizan cuándo una abstracción de estados y opciones conserva políticas de alto valor y cómo se compone jerárquicamente. Ese trabajo aporta una referencia constructiva para diseñar interfaces pequeñas con una garantía declarada. Aquí la garantía se refiere a la respuesta receptora concreta, que puede incluir una obligación que la función de recompensa no representa. [EC1]
+Un testigo mínimo hace visible la diferencia: dos estados con una sola acción, transición a sí mismos y recompensa cero tienen valor óptimo cero. El resumen de un único valor conserva ese valor exactamente. Si la autorización de la operación es distinta en ambos estados, la respuesta permitida difiere y ese resumen no basta. D3-S1 identifica la distinción que debe incorporarse; D3-D1/D2 comprueban que siga disponible tras las operaciones. El producto es un contrato de compresión comprobable por pregunta y evolución: conserva lo necesario, demuestra cuándo falta y guía la recuperación de esa información.
+[EC1] David Abel, Nathan Umbanhowar, Khimya Khetarpal, Dilip Arumugam, Doina Precup and Michael L. Littman. Value Preserving State-Action Abstractions. AISTATS 2020, PMLR108:1639–1650. https://proceedings.mlr.press/v108/abel20a.html .
+
+11. Conclusión
+```
+
+**Identificación de edición — antes**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.3
+```
+
+**Identificación de edición — después**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.4
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+
+#### P2 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Responsabilidad receptora | Los controles existentes también componen, verifican y usan contexto. | Margrave lo confirma. El artículo debe comparar con esa capacidad y entregar la cualificación de entradas, uso y continuidad; conserva el motor competente como componente. | EC2; §§4–5 |
+| Testigo conjunto y núcleo mínimo | Mínimo puede entenderse como menor cardinalidad. | Es mínimo por inclusión. La retirada monotónica en una pasada conserva para cada control restante un testigo al retirarlo; no promete núcleo de cardinalidad mínima. | §3.3 |
+| m+1 consultas de factibilidad | La factibilidad puede ser computacionalmente cara. | Es un recuento de llamadas a un oráculo/perfil y no una cota polinómica del coste interno del solver. | §3.3 |
+| Conservación QAVA y distinción cuántica | Un certificado trasladado podría certificar otro problema. | La restricción conserva espacio,F,T y familia cubierta; los subproblemas QAVA/QAE/QND siguen distintos y no se infiere speedup medido. | §6; propietario P4 |
+| URF y referencias institucionales | Una ruta OCDE no acredita eficacia científica. | El contenido citado son preguntas, tests y dependencias del documento público atribuido; los resultados de P2 proporcionan el objeto verificable para ese recorrido. | EC10; FRAMEWORK§§5,7,8 |
+
+**Fortalecimiento incorporado — v0.7.** Usa un comparador formal competente y conecta la responsabilidad receptora con un entregable metodológico propio y atribuido. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84/edit . Sucesor: https://docs.google.com/document/d/1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+Un comparador formal que también entiende el contexto. Margrave verifica políticas XACML, conserva restricciones del entorno y calcula diferencias semánticas entre versiones. Sus casos detectan interacciones que una corrección local puede dejar expuestas. Aporta un comparador competente para los testigos y contraejemplos de un perfil receptor; la comparación debe conservar esa capacidad. La responsabilidad descrita aquí es mantener cualificados los objetos que se le entregan: pregunta vigente, evidencia aplicable, obligaciones conjuntas, consumidores afectados y condiciones de continuidad. La verificación del modelo y la justificación de usar ese modelo se conectan mediante un contrato explícito. [EC2]
+Hay un recorrido práctico en G0.12 de Rationalization.AI/URF, el documento coescrito por Iván Abril Palma y Carmen Vargas Carrera para la ruta OECD.AI. Sus preguntas mantienen juntas las alternativas y la capacidad del origen y del receptor; los seis tests de Andrea Slingsby conectan problema, valor, ejecución, responsabilidad y continuación; la aportación bancaria de Mark Ritcey examina dependencias que deben absorber cambios de formato, tiempo y significado. P2 aporta a ese recorrido un objeto verificable: la misma trayectoria que satisface las condiciones materiales de la decisión, con sus fuentes y revisión bajo cambio. [EC10]
+[EC2] Kathi Fisler, Shriram Krishnamurthi, Leo A. Meyerovich and Michael Carl Tschantz. Verification and Change-Impact Analysis of Access-Control Policies. ICSE2005, doi10.1145/1062455.1062502. https://doi.org/10.1145/1062455.1062502 .
+[EC10] Iván Abril Palma and Carmen Vargas Carrera; independent contributions Andrea Slingsby and Mark Ritcey. Unified Rationalization Framework / Rationalization.AI — G0.12. 23Nov2026;publiccommit e412481dede3ffc01c2a0c37a632a7ce303cae02. https://github.com/dakleyer/unified-rationalization-framework/tree/e412481dede3ffc01c2a0c37a632a7ce303cae02 .
+
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Identificación de edición — antes**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.6. 5 de diciembre de 2026.
+```
+
+**Identificación de edición — después**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.7. 5 de diciembre de 2026.
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+
+#### P3 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Suficiencia/cobertura V1 | Es minimum test cover o set cover conocido. | Se reutiliza esa base explícitamente. U(r/o) conserva sólo los pares relevantes a la respuesta; la instancia nueva demuestra coste1frente2 para identificación completa. | V1; EC3; nueva enumeración4menús |
+| QUBO V2 | Un mínimo de energía puede dejar pares sin cubrir. | Con costes no negativos y lambda mayor que su suma, una violación entera cuesta más que una cobertura completa; las holguras necesarias se representan. | §4,V2 |
+| Separación perezosa V3 | Un separador incompleto puede dar falso éxito. | La garantía usa maestro exacto y separador completo; cada testigo nuevo elimina un caso distinto y la cota inferior del maestro certifica optimalidad al terminar. | V3 |
+| Reserva por grupos V4 | Dos proveedores no son dos fallos independientes. | La condición cuenta raíces establecidas, no marcas; con dependencias solapadas se comprueban pérdidas de grupos mediante las restricciones explícitas. | §6.2,V4 |
+| Retorno y permisos de las consultas | Seleccionar una consulta no equivale a recibir su distinción. | La cobertura se verifica sobre el resultado autorizado y oportuno; fuente desconocida o resultado ausente no se rellena con independencia asumida. | FG7/FG11 |
+| Ruta variacional y comparación | La formulación QUBO se confunde con ventaja cuántica. | El resultado es una instancia y verificador; la evaluación compara coste completo y suficiencia con solvers clásicos competentes, incluidos test-cover. | §§6,8–10; EC3 |
+
+**Fortalecimiento incorporado — v0.9.** Apoya la reducción en ingeniería de sensores y demuestra con una instancia el ahorro de separar sólo lo que la decisión exige. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0/edit . Sucesor: https://docs.google.com/document/d/1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Trabajo conjunto y productos normalizables
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+La selección de sensores ofrece un vecino directamente reutilizable. Sela Perelman y colaboradores formulan la identificación de fallos en redes de agua como minimum test cover y la relacionan con set cover. Ese resultado respalda la traducción de distinciones a cobertura y aporta comparadores clásicos para la selección. El objetivo receptor de este artículo usa los pares U(r|o): separa lo que cambia la respuesta, conservando el resto de la información disponible. [EC3]
+El ahorro puede ser estricto. Tómense tres estados a,b,c con el mismo resumen, respuesta r(a)=r(b)=0 y r(c)=1, y dos consultas de coste uno: Q₁=(0,0,1), Q₂=(0,1,0), en ese orden de estados. Q₁ sola permite responder y cuesta uno; identificar los tres estados exige ambas consultas y cuesta dos. La cobertura para la pregunta es un subconjunto de la cobertura para identificación completa, por lo que su óptimo no puede costar más, y esta instancia prueba la desigualdad estricta. A ese objetivo se añaden la elegibilidad de las fuentes, la reserva ante raíces comunes y el verificador de suficiencia: el solver optimiza una necesidad material de la decisión, con un certificado de lo que ha recuperado.
+[EC3] Lina Sela Perelman, Waseem Abbas, Xenofon Koutsoukos and Saurabh Amin. Sensor placement for fault location identification in water networks: A minimum test cover approach. Automatica72(2016):166–176;doi10.1016/j.automatica.2016.06.005. https://doi.org/10.1016/j.automatica.2016.06.005 .
+
+11. Trabajo conjunto y productos normalizables
+```
+
+**Identificación de edición — antes**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.8
+```
+
+**Identificación de edición — después**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.9
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+
+#### P4 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Reutilización A4-R1 | Restringir C no basta si cambia la dinámica. | También debe estar cubierta toda evolución nueva, con espacio,F,T conservados. | A4-R1 |
+| Transporte A4-R2 | Una unitaria podría cambiar la operación física en vez de reexpresarla. | Se transportan juntos C,F,canales,W; la identidad de trazas prueba la misma cota para ese mismo problema reexpresado. | A4-R2 |
+| Defectos A4-R3 | Una norma pequeña no equivale a riesgo pequeño sin acumulación. | La prueba acumula las holguras de cada paso y el defecto terminal sobre los estados iniciales admitidos. | A4-R3 |
+| Plazo A4-R4 | Frescura al inicio no cubre toda la ejecución ni la cola de renovación. | El perfil de edad cubre el horizonte entero y la renovación usa la latencia máxima; el ejemplo distingue inicio9deinicio10. | A4-R4; reconstrucción T076 |
+| Cadena absorbente analítica | La fórmula podría ser sólo una cota arbitraria. | La igualdad se alcanza en la cadena declarada de dos estados; no se traslada a toda dinámica por analogía. | §4; referencia QAVA |
+| Interfaz con runtime assurance | Un safety filter clásico ya resuelve la continuidad. | Aporta el patrón monitor/controlador. P4 especifica qué certificado se mantiene y prueba cuándo puede reutilizarse o debe renovarse bajo el perfil receptor. | EC4; A4-R1–R4 |
+
+**Fortalecimiento incorporado — v0.8.** Conecta la recalificación con una arquitectura de control operativo reconocida y aclara el artefacto específico que se conserva. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE/edit . Sucesor: https://docs.google.com/document/d/1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+9. Integración del dossier y siguiente trabajo
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+Una arquitectura operativa para usar el certificado. El trabajo de Hobbs y colaboradores sobre runtime assurance separa el controlador que busca rendimiento del mecanismo que monitoriza y modifica una entrada insegura. Esa separación aporta un patrón de integración: un cálculo avanzado puede proponer, mientras un verificador comprueba la garantía que permite usar su resultado. [EC4]
+Este artículo hace explícita la continuidad de esa garantía. El receptor conserva el perfil (C,F,Φ,T), los efectos W, sus holguras y el plazo completo del uso. Ante un cambio, A4-R1 permite conservar por restricción; A4-R2 transporta por equivalencia unitaria; A4-R3 cuantifica el defecto nuevo; A4-R4 calcula cuándo debe comenzar la renovación. Así, una modificación no obliga a descartar toda la evaluación ni permite heredarla por una firma intacta. El producto entregable es la evidencia exacta de qué certificado sigue sosteniendo la operación, con qué margen y durante cuánto tiempo.
+[EC4] Kerianne L. Hobbs, Mark L. Mote, Matthew C. L. Abate, Samuel Coogan and Eric Feron. Runtime Assurance for Safety-Critical Systems: An Introduction to Safety Filtering Approaches for Complex Control Systems. IEEE Control Systems43(2)(2023):28–65;doi10.1109/MCS.2023.3234380;arXiv2110.03506v2. https://doi.org/10.1109/MCS.2023.3234380 .
+
+9. Integración del dossier y siguiente trabajo
+```
+
+**Identificación de edición — antes**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.7
+```
+
+**Identificación de edición — después**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.8
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+
+#### R1 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Corte causal Theorem1 | Pausas, mensajes o reinicios crean información suficiente. | Si sólo dependen del historial admitido y azar independiente no rompen el corte. Un canal nuevo o transición autorizada es una extensión explícita. | I1–I3; §9.6 |
+| Trilema condicionado | Podría ser una tarea imposible desde el principio. | Se conservan los tres testigos por pares y los controles que alcanzan las fronteras. La no existencia conjunta no se confunde con falta de entrega básica. | §3.3 |
+| Dependencia compartida Theorem2 | L capas deberían multiplicar el riesgo L veces. | Una incertidumbre compartida persiste; repetir el mismo bit no genera independencia. La política que alcanza la cota mantiene la misma selección. | §4 |
+| Hechos independientes Theorem3 | Adaptar la consulta invalida el límite de lo no observado. | La condición de independencia conserva la distribución de los bits no vistos tras el historial; los controles alcanzan la cota correspondiente. | §5 |
+| Garantías por mundo | Un promedio alto protege cada estado. | Se distinguen frontera media y por mundo; el control aleatorio y el promedio auxiliar prueban la cota1/2 para dependencia compartida. | §5.5 |
+| Señal previa al efecto | Una señal imperfecta tardía se está tratando como oráculo. | El contrato de fase obliga retorno previo, coste completo y fiabilidad declarada. Fuera de él no se hereda el resultado. | Extensión de señal y H1 |
+| Clarificación con creación de estado Theorem4 | Preguntar por un dueño no crea un dueño competente. | El Bellman distingue observación de transición autorizada; usa coste máximo entre ramas y horizonte finito. | §9.6; EC10 |
+| Diferencial frente a active testing | Es el mismo objetivo con vocabulario nuevo. | El vecino optimiza E[tau]+LPe; el ejemplo100/10separa techo por ejecución de esperanza. R1 une ese techo, violación irreversible y entrega legítima. | EC5; nuevo ejemplo exacto |
+
+**Fortalecimiento incorporado — v0.5.** Distingue mediante una construcción exacta el coste esperado y el techo por ejecución, y conecta la creación de información con el URF publicado. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA/edit . Sucesor: https://docs.google.com/document/d/1clOCvy9UvTyWXTC8KSE3WxS7XNKyx88OvFpejTqoU5Q/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Related work and scientific positioning
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+A sharp comparison with active hypothesis testing. Naghshvar and Javidi optimize adaptive sensing and stopping under expected sampling cost plus a penalty for a wrong declaration. Their dynamic-programming and lower-bound methods are reusable neighbours. R1 instead identifies an attainable region with a hard cost ceiling on every execution, a permanently counted violation and a legitimate-delivery target. The difference is operational: a policy that buys a 100-unit observation with probability 0.1 and spends zero otherwise has expected cost 10, but requires 100 on its expensive branch. It is not admissible under a hard ceiling of 10. The exact R1 frontier answers the resource promise made to each execution, alongside risk and delivery. [EC5]
+The published Rationalization.AI/URF scientific annex makes another useful distinction concrete: an accountable owner or receiving authority may never have been established, so producing that information is itself an intervention. The G0.12 proposal by Abril Palma and Vargas Carrera supplies a methodological application of §9.6. A passive query reads the existing state; a competent appointment or agreement changes it and incurs its own time and cost. The Bellman contract can price that constructive action while retaining the irreversible-effect and cumulative-resource record. [EC10]
+[EC5] Mohammad Naghshvar and Tara Javidi. Active sequential hypothesis testing. Annals of Statistics41(6)(2013):2703–2738;doi10.1214/13-AOS1144;arXiv1203.4626. https://doi.org/10.1214/13-AOS1144 .
+[EC10] Iván Abril Palma and Carmen Vargas Carrera. Unified Rationalization Framework / Rationalization.AI, G0.12, scientific annex §1–2, 23 November 2026. https://github.com/dakleyer/unified-rationalization-framework/blob/e412481dede3ffc01c2a0c37a632a7ce303cae02/docs/SCIENTIFIC_ANNEX.md .
+
+11. Related work and scientific positioning
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.4 | 5 December 2026 | R01 / P5
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.5 | 5 December 2026 | R01 / P5
+```
+
+**Continuidad editorial — antes**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. This v0.4 edition adds the FG-TIDA independent-measurement contract in Section 10.
+```
+
+**Continuidad editorial — después**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. This v0.5 edition adds the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10.
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+
+#### R2 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Intervención cualificada y Hall | La suficiencia de headcount ya resolvería la capacidad. | El grafo impone competencia, autoridad, información y plazo del efecto. Un subconjunto deficiente ofrece el diagnóstico exacto. | §§3–4 |
+| Dos grafos de incertidumbre | Una elegibilidad no comprobada se cuenta como capacidad real. | El grafo confirmado da la garantía inferior y el posible la superior; el intervalo retiene lo no establecido. | Theorem2 |
+| Recursos conjuntos y certificado1J | La relajación lineal se está tomando por una asignación entera. | La solución binaria proporciona la asignación y cualquier dual factible la cota; sólo igualarlas certifica optimalidad. | §3.3,1J |
+| Registros y contribución causal | Una aprobación o cambio de salida prueba efecto del humano. | Se distingue contribución trazada, aplicación, resultado y efecto causal; los modelos observacionalmente iguales demuestran no identificación. | Prop3 y3A |
+| Estimador aleatorio | La aleatorización establece el efecto de cada persona. | Identifica el estimando definido bajo el diseño y unidad declarados; no asigna automáticamente crédito causal individual. | Prop4 |
+| Descubrimiento/verificación | Verificar barato implica una superioridad humana general. | El resultado es del oráculo finito; el mismo protocolo admite fuentes humanas o de máquina y compara coste de descubrir una contribución equivalente. | Prop5 |
+| Recuperación por todos los cortes | Arreglar un cuello inicial arregla toda la red. | El mínimo coste y la suficiencia se vuelven a verificar en el grafo recuperado; deben desaparecer todas las deficiencias relevantes. | Prop6/6A |
+| Reserva de slots | La pérdida de un reviewer no cambia la autoridad de otros. | La reserva sólo admite pérdidas de slots definidos; no inventa competencia ni autoridad, y comprueba la cobertura que subsiste. | §9.2.2 |
+| Trabajo generado y umbral espectral | El resolvente es matemática económica conocida. | Se atribuye el antecedente input-output; el resultado aplicado liga demanda,feedback,coste y capacidad a la recuperación cualificada, con prueba no negativa explícita. | Prop7; EC8 |
+| Apoyo externo a supervisión humana | Turan aporta un ensayo humano que valida el modelo. | No: usa fatiga simulada y personas proxy; se emplea como comparador de arquitectura. Green apoya el problema institucional. R2 aporta el corte,reparación y registro de contribución. | EC6–EC8 |
+
+**Fortalecimiento incorporado — v0.6.** Fortalece el argumento institucional y contrasta directamente con un trabajo reciente de guardas con fatiga, atribuyendo el antecedente matemático del trabajo generado. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/14WlEdfyjabpfQn55HppwxPhhjrPCuz_3OZgd-t1QEgg/edit . Sucesor: https://docs.google.com/document/d/1pz1XSPjOiC8NKEZkgTKH2Nf7D0GY796gILyCvbk98ok/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+12. Related work and scientific position
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+Why the institutional and allocation contracts belong together. Green's review of 41 oversight policies challenges the assumption that naming a human reviewer makes oversight effective and argues for institutional oversight. Turan's agent-guard preprint operationalizes a load-dependent reviewer model and shows how a chosen fatigue model can change the preferred escalation rate. These works strengthen the reason to design the receiving conditions, rather than count approvals. R2 supplies explicit artifacts for that design: an eligibility graph tied to competence, authority, evidence and useful time; a deficient-set witness; a least-cost recovery assignment; and a separate record of applied judgment and observed effect. [EC6–EC7]
+The generated-work calculation in §9.5 also has a mathematical lineage. Positive input-output systems, including the classical work of Hawkins and Simon, connect direct demand to the activity required to sustain it. R2 uses the same structural insight to expose feedback-generated coordination work: the workload solution must fit actual capacities, and recovery must preserve the required service while reducing the burden that prevents qualified delivery. It is then joined to the task-specific cuts and contribution experiment. This connects institutional design, an exact resource calculation and evidence about what the human actually added. [EC8]
+[EC6] Ben Green. The flaws of policies requiring human oversight of government algorithms. Computer Law & Security Review45(2022):105681. https://doi.org/10.1016/j.clsr.2022.105681 .
+[EC7] Emre Turan. Oversight Has a Capacity: Calibrating Agent Guards to a Subjective, Fatiguing Human. arXiv2606.08919v1,8June2026. https://arxiv.org/abs/2606.08919v1 .
+[EC8] David Hawkins and Herbert A. Simon. Note: Some Conditions of Macroeconomic Stability. Econometrica17(3/4)(1949):245–248. https://iiif.library.cmu.edu/file/Simon_box00029_fld02213_bdl0001_doc0001/Simon_box00029_fld02213_bdl0001_doc0001.pdf .
+
+12. Related work and scientific position
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.5 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.6 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+
+#### R3 — argumentos y contraargumentos
+
+| Afirmación examinada | Objeción fuerte | Resolución que sostiene el resultado | Evidencia |
+|---|---|---|---|
+| Límite de celdas puras y refinamiento | Un detector más potente recupera cualquier distinción ausente. | No si sólo recibe el mismo experimento; el refinamiento aporta la observación autorizada que cambia la región alcanzable. | Prop1/2 |
+| LP fijo y orden posterior | Dos presupuestos obligan a ordenar celdas de formas opuestas. | Ambos rankings son monótonos en el posterior; el prefijo común y la mezcla en frontera certifican el óptimo mínimo de los dos controles. | Theorem1 |
+| Consulta selectiva | La política conoce Z al decidir si consulta. | q sólo usa X y el sorteo es condicionalmente independiente; u,vson probabilidades conjuntas con límites de rama, no alertas condicionales. | Theorem2 |
+| Leyes posibles | El robusto puede elegir una política distinta por ley oculta. | La política se comparte y cada ley conserva prevalencia y presupuestos; la normalización dual es explícita. | Theorem3 |
+| Adquisición robusta | El dual inventa observaciones gratis en ramas sin alerta. | Cada consulta paga su coste esperado, incluso sin alerta; el máximo por bloque sale de una función afín enq. | Theorem4 |
+| Recepción ponderada | Asignar por posterior prueba que se evitó el fallo. | Optimiza el valor objetivo de respuesta admisible; la prevención causal requiere la comparación separada de §7. | Theorem5; §7 |
+| Cambio de contexto y fuente imperfecta | 50%a100%se interpreta como rendimiento desplegado. | Es una instancia construida con canal,disponibilidadyrecursos declarados; el resultado imperfecto tiene su frontera propia y un protocolo prospectivo. | §6.6–6.8 |
+| Calibración desde consultas | Los datos seleccionados se tratan como muestra aleatoria simple. | Propensión conocida positiva y registro previo permiten la reconstrucción ponderada; falta de positividad conserva una laguna de identificabilidad. | Prop4; EC9 |
+| Muestra diagnóstica finita | Detectar una discrepancia valida una alerta futura. | El muestreo certifica la oportunidad diagnóstica sobre su marco; la relación con evento futuro y efecto preventivo permanece separada. | §8.5 |
+| Relación con conformal prediction | Cobertura marginal implica sensibilidad y capacidad de intervención. | Son garantías distintas con una interfaz constructiva: observación calibrada,leyes admitidas,frontera con recursos y respuesta cualificada. | EC9; §§4–8 |
+
+**Fortalecimiento incorporado — v0.7.** Define una interfaz de uso entre calibración estadística y la frontera de alerta, con una distinción exacta de sus garantías. Impacto: Alto. Riesgo: Bajo: adición interpretativa, comparativa y bibliográfica, sin sustituir el modelo ni los resultados. Esfuerzo: Medio: investigación, contraste de fuentes, ejemplos, revisión y validación de preservación. Prioridad: Primera. Tanda de claims y fuentes. Instrucción de Iván: fortalecer con rigor, usar citas que trabajen para el argumento, incorporar/publicar los cambios sustentados y conservar el resto. Estado: aplicado al sucesor; no queda candidato editorial de esta tanda pendiente.
+
+Fuente antes: https://docs.google.com/document/d/1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI/edit . Sucesor: https://docs.google.com/document/d/1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg/edit . Ubicación: inserción inmediatamente antes del encabezado conservado.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. External neighbours and optional computational acceleration
+```
+
+**Texto después — adición y contexto conservado completos**
+
+```text
+A constructive interface to distribution-shift calibration. Tibshirani, Barber, Candès and Ramdas develop weighted conformal prediction when training and test covariate laws differ while the conditional response law is retained, using the corresponding density ratio. This supplies a precise methodological neighbour for qualifying evidence across populations. R3's logged-query reconstruction in §8.4 addresses a different selection mechanism: a known, positive query propensity determines which refined observations enter the calibration sample. In both cases the sampling relationship is an explicit part of the inference. [EC9]
+The two guarantees have different operational jobs. A calibrated prediction set can be an observation available before the cutoff; marginal coverage alone does not determine the sensitivity, false-positive burden or receiving capacity of the alert policy. For a binary event, the constant set {0,1} has coverage one while revealing no distinction between episodes; a resource-constrained warning still needs the separating observation. R3 uses the admitted joint laws to certify those quantities together and to price an additional observation when the target is otherwise unreachable. This gives external forecasting or calibration methods a concrete integration route: qualify the pre-cutoff observation and population, compute the resource-feasible warning frontier, and allocate a response that can still act in time. A stronger predictor therefore becomes a usable part of a certified warning-and-response architecture.
+[EC9] Ryan J. Tibshirani, Rina Foygel Barber, Emmanuel J. Candès and Aaditya Ramdas. Conformal Prediction Under Covariate Shift. NeurIPS2019,arXiv1904.06019. https://proceedings.neurips.cc/paper/2019/hash/8fb21ee7a2207526da55a679f0332de2-Abstract.html .
+
+11. External neighbours and optional computational acceleration
+```
+
+**Identificación de edición — antes**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.6, 6 December 2026P7 / R3
+```
+
+**Identificación de edición — después**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.7, 6 December 2026P7 / R3
+```
+
+Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
+
+### Verificación de las construcciones añadidas
+
+P1: dos estados con recompensa cero y una acción auto-bucle conservan valor cero y pueden exigir distinta respuesta de autoridad. P3: los cuatro menús de dos consultas se enumeraron; el mínimo para la respuesta es1y para identificar los tres estados es2. R1: esperanza0,1×100=10y coste máximo100no satisfacen el mismo techo10. R3: el conjunto binario constante{0,1}cubre siempre, sin separar episodios. Se trata de construcciones formales, no observaciones de rendimiento desplegado. No se activaron campañas, modelos, comunicaciones externas ni experimentos operativos.
+
+Quince pares literales de cuerpo y edición; fuentes y ejemplos añadidos, modelos anteriores conservados. Las 35 notas, las 34 figuras y las14 tablas anteriores se comprueban en la exportación. Firma: AGENT-IVAN-CODEX-QEA-CLAIMS-20261206; Iván Abril Palma; QEA-T078; SYNC-20261206-QEA-CLAIMS.
