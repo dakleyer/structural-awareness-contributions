@@ -1730,7 +1730,10 @@ Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079;
 
 ## Investigación de ResearchGate — QEA-T080
 
-Se publican 1 pares literales para incorporar la transferencia descrita. Son propuestas; la edición actual sigue intacta.
+**Estado vigente: incorporado y publicado en v0.9, QEA-T081.** Los 1 pares de esta lectura están cerrados. Su texto antes/aplicado completo queda en el [registro de incorporación](REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081); se retira de esta cola activa. La lectura y las decisiones por fuente se conservan debajo.
+
+
+Los pares de esta lectura se incorporaron en v0.9; véase el cierre y el historial de aplicación.
 
 **Lectura y relación:** P3 deriva una frontera finita de contexto para una r declarada; eso puede proporcionar información del régimen, pero no identifica automáticamente F ni su distribución. La cualificación de acciones de RA puede filtrar el contrato antes del matching de Theorem 5. R2 mantiene la comprobación de recursos y efecto aplicado. La nueva sección conserva el objetivo matemático: alertas verdaderas completadas.
 
@@ -1741,39 +1744,11 @@ Se publican 1 pares literales para incorporar la transferencia descrita. Son pro
 
 [Inventario y revisión de las 22 entradas y 27 enlaces PDF](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Los números cuentan registros y versiones, no auditorías independientes. Las fuentes y sus límites se explican con nombre, pasaje y receptor.
 
-### RG-R3-01 — Conecta contrato de respuesta, cualificación y objetivo de alerta sin confundir régimen con evento futuro.
-
-Estado: **propuesta publicada; no incorporada al manuscrito**. Impacto positivo esperado **Alto**; riesgo **Bajo**; esfuerzo **Bajo**; prioridad **Primera**. Fuente vigente: v0.8; corte T079. Ubicación: Antes del encabezado 6. A strict observation recovery with an exact certificate. Coincidencia literal única comprobada en la fuente nativa. El después conserva el pasaje previo completo; no hay retirada de información.
-
-**Texto antes — viejo literal completo**
-
-```text
-6. A strict observation recovery with an exact certificate
-```
-
-**Texto después — propuesto completo**
-
-```text
-5.2 Regime awareness, response admissibility and warning value
-
-A regime detector and a prospective failure detector answer different questions. Minimalistic Regime-Aware Early Warning Systems asks whether the observed process remains in its declared regime, then requires a separately admissible response. Its Pointwise Non-Inferiority criterion compares that response with inaction in every admitted state, including the relevant response costs. Author source: https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector , safety-governance sections and §8.
-
-That criterion can qualify the action library before constructing the eligible response edges in Theorem 5. In a finite admitted state set, verify U(w,a)≥U(w,inaction) for each required state w and proposed action a, using a fixed utility unit and recording the evidence behind the bound. A response carrying a positive attention or opportunity cost in a no-harm state fails this strict criterion when it produces no compensating benefit there. It may still be useful under a declared expected-utility criterion; that is a different response contract.
-
-Theorem 5 then optimizes expected completed true warnings over the resulting qualified assignments. Its objective is not automatically expected harm reduction or net utility. This separation makes the system design sharper: choose the response contract, verify its admissible actions, qualify their delivery and optimize the warning value the model actually defines. A context window sufficient for regime classification can help acquire the relevant distinction; it does not by itself establish the future-event law. P3's finite context certificate supplies one constructive route when its observation contract applies.
-
-6. A strict observation recovery with an exact certificate
-```
-
-**Justificación y dependencias:** Conecta contrato de respuesta, cualificación y objetivo de alerta sin confundir régimen con evento futuro. Se mantienen operación, alcance, evidencia y objetivo receptor de la fuente vigente.
-
-**Riesgo a controlar:** No convertir probabilidad de alerta verdadera en beneficio causal ni imponer Pointwise Non-Inferiority a todo contrato útil.
-
-**Instrucciones de Iván:** fortalecer con claridad y resultados propios, conservar información, una sola VNext por unidad y texto viejo/propuesto visible. Esta ficha publica la propuesta de investigación; no marca una aplicación inexistente. Los siete manuscritos actuales y todas las fuentes permanecen intactos.
-
-
 ### Comprobación y atribución de esta revisión
 
-Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
+Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. La incorporación conserva el pasaje anterior completo y todas las fuentes, ecuaciones, resultados, figuras, notas y programas existentes; sólo añade los bloques aprobados y los identificadores de edición. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
 
 Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.
+
+
+Edición incorporada: [v0.9](https://docs.google.com/document/d/1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo/edit). Predecesor íntegro: [v0.8](https://docs.google.com/document/d/1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.

@@ -7,69 +7,73 @@
   "articles": [
     {
       "id": "P1",
-      "drive": "https://docs.google.com/document/d/1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E/edit",
-      "version": "v1.5",
+      "drive": "https://docs.google.com/document/d/1kTi4OdR0Xj84UJ0FBHZhYM2zIJp-U6J9jUfHMi9rDsk/edit",
+      "version": "v1.6",
       "slug": "Obstruction_and_Interface_Sufficiency",
       "title": "El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto",
       "scope": "Static interface sufficiency and the coarsest stable memory for declared future operations.",
       "language": "es",
-      "predecessor_drive_id": "1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg",
+      "predecessor_drive_id": "1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E",
       "preserved_predecessor_drive_ids": [
         "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
         "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8",
         "1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g",
         "1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY",
-        "1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg"
+        "1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg",
+        "1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E"
       ]
     },
     {
       "id": "P2",
-      "drive": "https://docs.google.com/document/d/13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo/edit",
-      "version": "v0.8",
+      "drive": "https://docs.google.com/document/d/1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0/edit",
+      "version": "v0.9",
       "slug": "From_Component_Validity_to_Decision_Validity",
       "title": "De la validez de los componentes a la validez de la decisión",
       "scope": "Common acceptable-path witnesses, inclusion-minimal control conflicts and architectural evidence for a concrete decision.",
       "language": "es",
-      "predecessor_drive_id": "1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU",
+      "predecessor_drive_id": "13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo",
       "preserved_predecessor_drive_ids": [
         "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc",
         "15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw",
         "1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84",
-        "1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU"
+        "1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU",
+        "13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo"
       ]
     },
     {
       "id": "P3",
-      "drive": "https://docs.google.com/document/d/1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o/edit",
-      "version": "v0.10",
+      "drive": "https://docs.google.com/document/d/1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o/edit",
+      "version": "v0.11",
       "slug": "Minimal_Requalification_QUBO_Ising",
       "title": "De la obstrucción a la recalificación mínima — QUBO/Ising",
-      "scope": "Exact minimum-cost query selection with QUBO/Ising encoding and witness-driven global certification.",
+      "scope": "Exact minimum-cost query selection with QUBO/Ising encoding and witness-driven global certification. Finite minimum-history-window sufficiency with a minimality witness and complete-oracle call bound.",
       "language": "es",
-      "predecessor_drive_id": "1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw",
+      "predecessor_drive_id": "1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o",
       "preserved_predecessor_drive_ids": [
         "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
         "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0",
         "1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw",
         "1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0",
-        "1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw"
+        "1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw",
+        "1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o"
       ]
     },
     {
       "id": "P4",
-      "drive": "https://docs.google.com/document/d/1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw/edit",
-      "version": "v0.9",
+      "drive": "https://docs.google.com/document/d/10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc/edit",
+      "version": "v0.10",
       "slug": "Adaptive_Quantum_Assessment_Requalification",
       "title": "Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto",
-      "scope": "Adaptive assessment and quantified reuse of certificates under operator defects.",
+      "scope": "Adaptive assessment and quantified reuse of certificates under operator defects. Jointly executable certificate renewal under shared qualified resources.",
       "language": "es",
-      "predecessor_drive_id": "1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU",
+      "predecessor_drive_id": "1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw",
       "preserved_predecessor_drive_ids": [
         "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
         "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ",
         "1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg",
         "1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE",
-        "1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU"
+        "1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU",
+        "1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw"
       ]
     },
     {
@@ -117,13 +121,13 @@
     },
     {
       "id": "P7-R3",
-      "drive": "https://docs.google.com/document/d/1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY/edit",
-      "version": "v0.8",
+      "drive": "https://docs.google.com/document/d/1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo/edit",
+      "version": "v0.9",
       "slug": "Prospective_Warning_Frontiers",
       "title": "Prospective Warning of Systemic Failures from Partial Evidence",
       "scope": "Exact detection and acquisition, source-quality and receiving frontiers, logged-query calibration and priced finite-frame diagnosis.",
       "language": "en",
-      "predecessor_drive_id": "1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg",
+      "predecessor_drive_id": "1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY",
       "preserved_predecessor_drive_ids": [
         "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
         "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
@@ -131,7 +135,8 @@
         "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA",
         "1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I",
         "1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI",
-        "1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg"
+        "1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg",
+        "1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY"
       ]
     }
   ],
@@ -958,48 +963,48 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 49962,
-      "sha256": "6dfba3598d89dc7cf205d4b000317733af5b4bc5880f16ef067a7fb8b8e075cb"
+      "bytes": 47891,
+      "sha256": "d68cbc5d2202e1cdd07f598dada4f4791ae49607398c9c3c154b7e367562b924"
     },
     {
       "file": "P2_VNext.md",
-      "bytes": 34940,
-      "sha256": "3e0ffb54e6b66de3b8e62f0121090e74765d440ebf901181a1a60be052dea583"
+      "bytes": 33032,
+      "sha256": "578da5f435b0e7bb54e87c5138ac10336d4bd1d511bc7d0c4eb97b6c5fc6fd7e"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 58171,
-      "sha256": "cbae88440612adb7aa12029e9b770083e8a7b0eb6444875c49660d390d680ecd"
+      "bytes": 48010,
+      "sha256": "181232e46724efb287a47ea4dee6b1c628f473b25a47e8e5733446c0d41a983f"
     },
     {
       "file": "P4_VNext.md",
-      "bytes": 48369,
-      "sha256": "12ca57e91c520a0b83ae3a416b4f21d6c1e7d38900a4c7b40ab816c23112181a"
+      "bytes": 45709,
+      "sha256": "8904e0fcfeea912ccbc75eafd5ee6f8d5635d515ff20ae8d8198722af99c9dae"
     },
     {
       "file": "R1_VNext.md",
-      "bytes": 37920,
-      "sha256": "c863dc76a3b7fe5b8e55eb392c9f7e7603aacb68aaf8b8b3749cbc204d32aa8b"
+      "bytes": 38511,
+      "sha256": "79945ae0d522adaf923e7159fe5e96e42260ceb968d427d938d105b8e733ae02"
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 118444,
-      "sha256": "4e408a4663338d8d6518fa3bd9fb93c0bd7d6ca7699f502d990fdca427f4b791"
+      "bytes": 118989,
+      "sha256": "d3fb31805c023d7f5a3e37086c19cb7cf811e580fc52d5764344a5ff964e35a1"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 201202,
-      "sha256": "c798f8b9792f67a94517efb76633c510a76d764dbe1ce12153a18e7198d58723"
+      "bytes": 198623,
+      "sha256": "5ddde7990ef3abee9379bd822ff516be64601955364e31ae847a50f792c5abc7"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 266406,
-      "sha256": "059cd8466875b33e40c68d5a17b7f4a9667e130d2e1ee21906174841a44fd0bc"
+      "bytes": 293380,
+      "sha256": "028935705cd00675197d356a85f72d78fd63e6d54bdfb85fc56ea8ea1771dded"
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 18858,
-      "sha256": "10c79975beb739f2606684628a93dd342463d9b2cc6e3f5c8897b950989296c0"
+      "bytes": 19396,
+      "sha256": "0d7a33f3fa50f589123a99df2f4ece99932e3b5ce86dc1cb7e08d7837d64358e"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.7.md",
@@ -1030,6 +1035,61 @@
       "file": "reproduction/researchgate/researchgate_reuse_report.json",
       "bytes": 2191,
       "sha256": "ce1dc2d77fc1f8a5c91397d6c50e3d68192004009ea2aa9ddb012a2511de8fd1"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.9.md",
+      "bytes": 100707,
+      "sha256": "48afe42ffb2cbd54a6ca1dabcd7a354d90c8597e9f2014b2f956509c5f4859aa"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.6.pdf",
+      "bytes": 2001914,
+      "sha256": "7e68fd31bba311d5663edf458d525c14631bdf9a256670dbd81af04ba59a5fb7"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.6.docx",
+      "bytes": 1826064,
+      "sha256": "f806b6a30e171e0f1a31a3a5b47c061a04514e65846dbc38d708a34ae12876f7"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.9.pdf",
+      "bytes": 2666465,
+      "sha256": "87eeee2b9153ab8ac4e0fc11fb333900ffbbcce4b7956bb6324cc2655ec2daa3"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.9.docx",
+      "bytes": 4245783,
+      "sha256": "b3e2c1aa644b0df80f01af1d5c69baef051ff61a340ab49025717bd57abe8323"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.11.pdf",
+      "bytes": 2001679,
+      "sha256": "c3c0a015ab92162c6ef8ae7b09035e0c8c554fda8ba5864c765a235108ca5053"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.11.docx",
+      "bytes": 1786921,
+      "sha256": "99501e5d0a5121f7ef3334ba266350be49baddf39df06d6297adb0e455a1aba6"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.10.pdf",
+      "bytes": 2226237,
+      "sha256": "624efd2be5b018c7ab09a33ebe704332f738a9cce6d41c49836cd56b8f9c1dd3"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.10.docx",
+      "bytes": 4103382,
+      "sha256": "603bef3f00dafe639b172380c849f9ddf20c191073942973b8cd563ad1cb53b5"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.9.pdf",
+      "bytes": 732136,
+      "sha256": "a06dbeb990e06e7215ba3163ee958ccb35d9bf025e1721590221a09d8b1d20dd"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.9.docx",
+      "bytes": 2118474,
+      "sha256": "7bd6933a2faaef904f98cd5f3d92147006d76f26b468658e888c398ed380157b"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -4413,7 +4473,9 @@
         "impact": "Alto",
         "risk": "Bajo",
         "effort": "Bajo",
-        "status": "propuesta publicada; no incorporada al manuscrito"
+        "status": "applied and verified",
+        "previous_status": "propuesta publicada; no incorporada al manuscrito",
+        "applied_in": "QEA-T081"
       },
       {
         "id": "RG-P2-01",
@@ -4421,7 +4483,9 @@
         "impact": "Alto",
         "risk": "Bajo",
         "effort": "Bajo",
-        "status": "propuesta publicada; no incorporada al manuscrito"
+        "status": "applied and verified",
+        "previous_status": "propuesta publicada; no incorporada al manuscrito",
+        "applied_in": "QEA-T081"
       },
       {
         "id": "RG-P3-01",
@@ -4429,7 +4493,9 @@
         "impact": "Alto",
         "risk": "Medio",
         "effort": "Medio",
-        "status": "propuesta publicada; no incorporada al manuscrito"
+        "status": "applied and verified",
+        "previous_status": "propuesta publicada; no incorporada al manuscrito",
+        "applied_in": "QEA-T081"
       },
       {
         "id": "RG-P4-01",
@@ -4437,7 +4503,9 @@
         "impact": "Alto",
         "risk": "Bajo",
         "effort": "Medio",
-        "status": "propuesta publicada; no incorporada al manuscrito"
+        "status": "applied and verified",
+        "previous_status": "propuesta publicada; no incorporada al manuscrito",
+        "applied_in": "QEA-T081"
       },
       {
         "id": "RG-R3-01",
@@ -4445,7 +4513,9 @@
         "impact": "Alto",
         "risk": "Bajo",
         "effort": "Bajo",
-        "status": "propuesta publicada; no incorporada al manuscrito"
+        "status": "applied and verified",
+        "previous_status": "propuesta publicada; no incorporada al manuscrito",
+        "applied_in": "QEA-T081"
       },
       {
         "id": "RG-P3-02",
@@ -4453,7 +4523,9 @@
         "impact": "Alto",
         "risk": "Bajo",
         "effort": "Bajo",
-        "status": "propuesta publicada; depende de RG-P3-01"
+        "status": "applied and verified",
+        "previous_status": "propuesta publicada; depende de RG-P3-01",
+        "applied_in": "QEA-T081"
       },
       {
         "id": "RG-P3-03",
@@ -4461,7 +4533,9 @@
         "impact": "Alto",
         "risk": "Bajo",
         "effort": "Bajo",
-        "status": "propuesta publicada; depende de RG-P3-01"
+        "status": "applied and verified",
+        "previous_status": "propuesta publicada; depende de RG-P3-01",
+        "applied_in": "QEA-T081"
       }
     ],
     "source_identity_findings": [
@@ -4574,6 +4648,197 @@
     },
     "proof_location": "P3_VNext.md#investigación-de-researchgate--qea-t080",
     "report_location": "REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos",
-    "state": "review and exact proposals published; T079 manuscript editions unchanged"
+    "state": "seven prepared proposal pairs incorporated in five new manuscript editions; QEA-T081",
+    "previous_state": "review and exact proposals published; T079 manuscript editions unchanged"
+  },
+  "researchgate_incorporation": {
+    "task": "QEA-T081",
+    "authorization": "Iván: publica todo lo pendiente",
+    "source_proposal_commit": "b41e956464bc5097d0e7f36bbf393ad575639556",
+    "pairs": [
+      {
+        "id": "RG-P1-01",
+        "owner": "P1",
+        "status": "applied",
+        "version": "v1.6"
+      },
+      {
+        "id": "RG-P2-01",
+        "owner": "P2",
+        "status": "applied",
+        "version": "v0.9"
+      },
+      {
+        "id": "RG-P3-01",
+        "owner": "P3",
+        "status": "applied",
+        "version": "v0.11"
+      },
+      {
+        "id": "RG-P4-01",
+        "owner": "P4",
+        "status": "applied",
+        "version": "v0.10"
+      },
+      {
+        "id": "RG-R3-01",
+        "owner": "R3",
+        "status": "applied",
+        "version": "v0.9"
+      },
+      {
+        "id": "RG-P3-02",
+        "owner": "P3",
+        "status": "applied",
+        "version": "v0.11"
+      },
+      {
+        "id": "RG-P3-03",
+        "owner": "P3",
+        "status": "applied",
+        "version": "v0.11"
+      }
+    ],
+    "new_editions": [
+      {
+        "id": "P1",
+        "version": "v1.6",
+        "drive_id": "1kTi4OdR0Xj84UJ0FBHZhYM2zIJp-U6J9jUfHMi9rDsk",
+        "predecessor_drive_id": "1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E",
+        "files": [
+          "P1_Obstruction_and_Interface_Sufficiency_v1.6.pdf",
+          "P1_Obstruction_and_Interface_Sufficiency_v1.6.docx"
+        ]
+      },
+      {
+        "id": "P2",
+        "version": "v0.9",
+        "drive_id": "1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0",
+        "predecessor_drive_id": "13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo",
+        "files": [
+          "P2_From_Component_Validity_to_Decision_Validity_v0.9.pdf",
+          "P2_From_Component_Validity_to_Decision_Validity_v0.9.docx"
+        ]
+      },
+      {
+        "id": "P3",
+        "version": "v0.11",
+        "drive_id": "1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o",
+        "predecessor_drive_id": "1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o",
+        "files": [
+          "P3_Minimal_Requalification_QUBO_Ising_v0.11.pdf",
+          "P3_Minimal_Requalification_QUBO_Ising_v0.11.docx"
+        ]
+      },
+      {
+        "id": "P4",
+        "version": "v0.10",
+        "drive_id": "10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc",
+        "predecessor_drive_id": "1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw",
+        "files": [
+          "P4_Adaptive_Quantum_Assessment_Requalification_v0.10.pdf",
+          "P4_Adaptive_Quantum_Assessment_Requalification_v0.10.docx"
+        ]
+      },
+      {
+        "id": "R3",
+        "version": "v0.9",
+        "drive_id": "1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo",
+        "predecessor_drive_id": "1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY",
+        "files": [
+          "P7-R3_Prospective_Warning_Frontiers_v0.9.pdf",
+          "P7-R3_Prospective_Warning_Frontiers_v0.9.docx"
+        ]
+      }
+    ],
+    "remaining_editorial_pairs": 0,
+    "body_operations": {
+      "scientific_pairs": 7,
+      "version_identifiers": 5,
+      "provenance_additions": 5
+    },
+    "preservation": [
+      {
+        "id": "P1",
+        "pages": 15,
+        "figures": 6,
+        "tables": 2,
+        "notes": 0,
+        "all_old_assets_identical": true,
+        "docx_text_exact": true,
+        "mismatch": null,
+        "insertion_pages": [
+          5
+        ],
+        "sheets": 8
+      },
+      {
+        "id": "P2",
+        "pages": 24,
+        "figures": 7,
+        "tables": 5,
+        "notes": 0,
+        "all_old_assets_identical": true,
+        "docx_text_exact": true,
+        "mismatch": null,
+        "insertion_pages": [
+          7
+        ],
+        "sheets": 12
+      },
+      {
+        "id": "P3",
+        "pages": 17,
+        "figures": 6,
+        "tables": 2,
+        "notes": 0,
+        "all_old_assets_identical": true,
+        "docx_text_exact": true,
+        "mismatch": null,
+        "insertion_pages": [
+          8
+        ],
+        "sheets": 9
+      },
+      {
+        "id": "P4",
+        "pages": 16,
+        "figures": 7,
+        "tables": 2,
+        "notes": 0,
+        "all_old_assets_identical": true,
+        "docx_text_exact": true,
+        "mismatch": null,
+        "insertion_pages": [
+          7
+        ],
+        "sheets": 8
+      },
+      {
+        "id": "R3",
+        "pages": 33,
+        "figures": 4,
+        "tables": 1,
+        "notes": 14,
+        "all_old_assets_identical": true,
+        "docx_text_exact": true,
+        "mismatch": null,
+        "insertion_pages": [
+          11
+        ],
+        "sheets": 17
+      }
+    ],
+    "visual_review": {
+      "pages": 105,
+      "overviewSheets": 15,
+      "detailSheets": 6,
+      "result": "all pages checked in rendered overview; changed sections checked at larger size; no clipped text/figures or blank pages observed",
+      "docxRender": "native Google Docs PDF export; bundled LibreOffice unavailable; DOCX content/assets checked structurally"
+    },
+    "active_vnext_added": 0,
+    "core_corpus_sources_modified": 0,
+    "review_history": "REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081",
+    "queue_cleanup": "Applied literal blocks transferred from active owner VNext queues to the cumulative history; source reviews retained"
   }
 }

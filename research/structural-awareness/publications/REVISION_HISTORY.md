@@ -2248,3 +2248,298 @@ Primero P1 y P2, porque aclaran qué registro y qué obligación se evalúan. P3
 El beneficio es esperado y concreto, no eficacia ya medida. La propuesta formal V5 lleva riesgo medio por añadir una afirmación nueva y requerir separador completo; los otros seis pares tienen riesgo bajo. El coste de P3/P4 incluye lectura de prueba y mantenimiento del perfil/calendario. No hay una decisión de ejecución de campo, nueva campaña o adopción normativa en esta revisión.
 
 Firmado: AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206 · QEA-T080 · SYNC-20261206-QEA-RESEARCHGATE. Autor y responsable humano: Iván Abril Palma. Corte de manuscritos: T079, commit d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas de este bloque están publicadas y pendientes de incorporación; las auditorías y aplicaciones anteriores conservan sus estados.
+
+
+## Incorporación de las propuestas de ResearchGate — QEA-T081
+
+Iván autorizó «publica todo lo pendiente». Se incorporan los siete pares preparados en P1 v1.6, P2 v0.9, P3 v0.11, P4 v0.10 y R3 v0.9. R1 v0.6 y R2 v0.7 conservan sus textos. El corte T080 de arriba documenta el estado previo; desde esta incorporación los siete pares están **aplicados**, no pendientes.
+
+Cada nuevo cuerpo nativo y DOCX coincide exactamente con su predecesor más los pares acordados, el identificador de edición y una nota de procedencia. Se conservaron por identidad de bytes las 30 figuras y por contenido las 12 tablas y 14 notas de estas cinco fuentes. Los PDF suman 105 páginas: 15/24/17/16/33. Se revisó el conjunto renderizado y se ampliaron los pasajes nuevos. Los programas y resultados científicos previos no se modifican. Se conserva el suplemento A4-S1 y las versiones anteriores de todos los archivos.
+
+Los bloques aplicados se retiran de la cola activa de cada VNext y quedan íntegros en este historial, junto a su localización y valoración. Las auditorías y decisiones por fuente continúan en la misma VNext. No se crea ninguna VNext nueva.
+
+| Artículo | Edición incorporada | Predecesor íntegro | Pares aplicados |
+|---|---|---|---|
+| P1 | [v1.6](https://docs.google.com/document/d/1kTi4OdR0Xj84UJ0FBHZhYM2zIJp-U6J9jUfHMi9rDsk/edit) | [v1.5](https://docs.google.com/document/d/1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E/edit) | RG-P1-01 |
+| P2 | [v0.9](https://docs.google.com/document/d/1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0/edit) | [v0.8](https://docs.google.com/document/d/13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo/edit) | RG-P2-01 |
+| P3 | [v0.11](https://docs.google.com/document/d/1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o/edit) | [v0.10](https://docs.google.com/document/d/1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o/edit) | RG-P3-01, RG-P3-02, RG-P3-03 |
+| P4 | [v0.10](https://docs.google.com/document/d/10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc/edit) | [v0.9](https://docs.google.com/document/d/1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw/edit) | RG-P4-01 |
+| R3 | [v0.9](https://docs.google.com/document/d/1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo/edit) | [v0.8](https://docs.google.com/document/d/1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY/edit) | RG-R3-01 |
+
+### Textos científicos aplicados
+
+#### RG-P1-01 — Hace comprobable la pérdida en admisión con un testigo de dos estados y una reparación precisa.
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Ubicación: Antes del encabezado 4. El teorema de la obstrucción, con dos instancias. El viejo coincidía literalmente y una sola vez; la fuente anterior permanece intacta. Autorización: Iván, «publica todo lo pendiente».
+
+**Texto antes — viejo literal completo**
+
+```text
+4. El teorema de la obstrucción, con dos instancias
+```
+
+**Texto después — aplicado completo**
+
+```text
+3.3. La formación de la entrada: por qué un registro vacío no resuelve la decisión
+
+La suficiencia se comprueba sobre la observación que efectivamente recibe el decisor. Consideremos dos estados: en w₀ no ocurre el evento material y la captura funciona; en w₁ ocurre el evento, pero la captura lo omite. Ambos producen el mismo registro vacío, o(w₀)=o(w₁)=∅, mientras que la respuesta requerida difiere. D3-S1 da un testigo inmediato de insuficiencia. Repetir validadores sobre ese registro no separa el par.
+
+La reparación puede ser pequeña: una observación independiente que establezca la cobertura de captura, o un segundo canal que distinga esos estados. Una señal de fallo sólo ayuda si llega realmente al receptor y separa el par pertinente; no se supone disponible por escribirla en el modelo. Así, ausencia de registro, negativo comprobado y captura no cualificada conservan significados distintos. Esta es la traducción operativa del evento de formalización de The Given Universe, §4, y de sus Field Notes, A4: localizar qué distinción faltó al entrar y qué evidencia permite recuperarla. Fuente de autor: https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A . La construcción de dos estados es la instancia explicativa desarrollada aquí.
+
+4. El teorema de la obstrucción, con dos instancias
+```
+
+Justificación: Hace comprobable la pérdida en admisión con un testigo de dos estados y una reparación precisa. Se mantiene el contrato de operación y evidencia definido por el artículo.
+
+#### RG-P2-01 — Conserva evidencia y distingue desacuerdo registrado de obligaciones incompatibles.
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Ubicación: Antes del encabezado 4. Posición dentro de FG-TIDA: fuentes, receptor y acción. El viejo coincidía literalmente y una sola vez; la fuente anterior permanece intacta. Autorización: Iván, «publica todo lo pendiente».
+
+**Texto antes — viejo literal completo**
+
+```text
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Texto después — aplicado completo**
+
+```text
+3.4. Conservar el desacuerdo sin fabricar una contradicción
+
+Un expediente puede contener dos hechos compatibles: «la fuente A afirma φ para la versión v» y «la fuente B afirma ¬φ para esa versión». Es un registro de desacuerdo entre fuentes. El paso que exige revisión es promover ambos informes a una misma afirmación del receptor borrando quién los emitió, para qué alcance y con qué autoridad. En ese paso se pierde precisamente la información necesaria para resolver la discrepancia.
+
+El testigo conjunto de §3.3 debe usar los requisitos efectivamente aplicables. Si ambos predicados φ y ¬φ son obligaciones simultáneas sobre el mismo objeto y versión, no existe trayectoria que satisfaga los dos. Si son informes, alternativas o versiones distintas, primero se conserva esa relación y se determina cuál gobierna la decisión. La reparación es conservar la procedencia y resolver la obligación receptora; la mera supresión de un informe elimina evidencia. Given Universe — Field Notes, C1, aporta esta separación entre informes tipados y afirmaciones del objeto. Fuente de autor: https://www.researchgate.net/publication/407044212_the_given_universe_field_notes_previewpdf . La regla conecta la coherencia lógica con la trazabilidad y la autoridad sin atribuirles una identidad física.
+
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+Justificación: Conserva evidencia y distingue desacuerdo registrado de obligaciones incompatibles. Se mantiene el contrato de operación y evidencia definido por el artículo.
+
+#### RG-P3-01 — Convierte la frontera de contexto en un certificado finito de suficiencia y minimalidad.
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Ubicación: Antes del encabezado 7. Cambio de contexto: conservación y reconstrucción selectiva. El viejo coincidía literalmente y una sola vez; la fuente anterior permanece intacta. Autorización: Iván, «publica todo lo pendiente».
+
+**Texto antes — viejo literal completo**
+
+```text
+7. Cambio de contexto: conservación y reconstrucción selectiva
+```
+
+**Texto después — aplicado completo**
+
+```text
+6.3. Ventana histórica mínima con certificado
+
+El trabajo Minimalistic Regime-Aware Early Warning Systems plantea en §§8.2–8.4 cuánto contexto histórico basta para preservar una distinción de régimen. La formulación de este artículo resuelve una versión finita y verificable de esa pregunta. Fuente de autor: https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector . El resultado V5 siguiente es una derivación de esta revisión, no un teorema que se atribuya retrospectivamente a esa fuente.
+
+Proposición V5 — frontera finita de contexto. Fijemos W finito, observación inicial o y respuesta requerida r. Sean y₁,…,y_M observaciones históricas pasivas disponibles, ordenadas desde la más reciente. La ventana k conserva el registro inicial y los primeros k datos: o_k(w)=(o(w),y₁(w),…,y_k(w)), con 0≤k≤M. Sea U_k el conjunto de pares {w,w′} que cumplen o_k(w)=o_k(w′) y r(w)≠r(w′). Entonces U_(k+1)⊆U_k. Si U_M no es vacío, cualquiera de sus pares certifica que ninguna ventana admitida resuelve la pregunta. Si U_M es vacío, existe una menor ventana suficiente k*=min{k:U_k=∅}.
+
+Un separador completo que devuelva un par de U_k o certifique U_k=∅ permite hallar k* con, como máximo, 1+⌈log₂(M+1)⌉ llamadas. Primero se prueba M. Si resulta suficiente, una búsqueda binaria mantiene un extremo inferior insuficiente —o el centinela −1— y uno superior suficiente. Cada respuesta reduce el intervalo hasta que ambos extremos son consecutivos. Se conservan las respuestas y los pares encontrados. El certificado final consiste en suficiencia de k* y, cuando k*>0, un par de U_(k*−1). La inclusión de los conjuntos U_k prueba tanto la validez como la minimalidad. Si el coste C(k) es no decreciente, k* también alcanza el mínimo coste entre las ventanas suficientes, aunque otras ventanas puedan empatar. □
+
+Ejemplo. Tres estados a,b,c comparten la observación inicial. Sus historias, desde el dato más reciente, son a=(0,0,0), b=(0,1,0) y c=(0,0,1); la respuesta vale 0,0,1. El par a,c sigue indistinguible con dos datos y se separa con tres: k*=3. Con C(k)=k la menor ventana cuesta tres. Una consulta libre únicamente al tercer dato cuesta uno y también decide r. Elegir una ventana contigua y elegir consultas sueltas son contratos diferentes, y sus óptimos responden a esas restricciones.
+
+El número de llamadas no sustituye el coste del separador, la adquisición, los permisos, la validación ni el plazo útil. La monotonicidad se refiere al registro que retiene las observaciones anteriores: recalcular una media que las sustituye puede perder distinciones. Tampoco se deduce un horizonte uniforme para todos los sistemas reales a partir de este perfil finito. La reproducción independiente compara agrupación exhaustiva y búsqueda por testigos en 187.240 perfiles y conserva el contraejemplo entre ventana y consulta. Programa y resultados: reproduction/researchgate/verify_context_and_maintenance.py y researchgate_reuse_report.json.
+
+7. Cambio de contexto: conservación y reconstrucción selectiva
+```
+
+Justificación: Convierte la frontera de contexto en un certificado finito de suficiencia y minimalidad. Se conservan el perfil finito, las observaciones pasivas y el separador completo; resumen y conclusión se incorporan después del resultado.
+
+#### RG-P4-01 — Detecta renovaciones que pasan controles aislados pero fallan en su calendario compartido.
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Medio; prioridad Primera. Ubicación: Antes del encabezado 5. Actualización selectiva y cálculo variacional. El viejo coincidía literalmente y una sola vez; la fuente anterior permanece intacta. Autorización: Iván, «publica todo lo pendiente».
+
+**Texto antes — viejo literal completo**
+
+```text
+5. Actualización selectiva y cálculo variacional
+```
+
+**Texto después — aplicado completo**
+
+```text
+4.3. Renovaciones simultáneas y capacidad cualificada
+
+La cota H−ℓ de §4.2 tiene una consecuencia de planificación: ℓ debe cubrir el tiempo real de completar la renovación, incluida su espera por recursos compartidos. Dos renovaciones individualmente ejecutables pueden competir por la misma persona, instrumento o permiso y carecer de un calendario conjunto. La cualificación temporal se comprueba sobre ese calendario.
+
+Ejemplo. Dos certificados caducan en el instante 10. Cada renovación requiere dos minutos continuos de una misma persona cualificada. Si ésta sólo está disponible en [8,10), cada renovación aislada puede comenzar en 8; las dos juntas no pueden terminar. Si la disponibilidad es [6,10), los inicios 6 y 8 permiten completar ambas. La previsión de dos minutos por expediente no equivale a una cota conjunta de entrega de dos minutos.
+
+La comprobación reutiliza el modelo de recursos conjuntos de R2, §3.3: cada renovación es una obligación con fecha límite H_i, cualificación y consumo por intervalo; el plan reserva todos los recursos de cada tarea sin superponer usos incompatibles. En el modelo finito, una asignación completa que satisface esos consumos y termina a más tardar en cada H_i es el testigo de renovación conjunta. El resultado R4 conserva su condición: iniciar a tiempo y completar el sucesor antes de agotar el margen certificado. El nuevo testigo establece cuándo la capacidad permite cumplirla.
+
+Structural Conservation of Computational Exergy in Open Systems motiva contabilizar el trabajo de mantener la frontera; aquí se concreta en tiempo y recursos observables, sin equiparar bits con minutos o energía física. Fuente de autor: https://www.researchgate.net/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics . El puente operativo es una derivación de esta revisión y del contrato de R2. El calendario de dos renovaciones se reconstruye en reproduction/researchgate/verify_context_and_maintenance.py.
+
+5. Actualización selectiva y cálculo variacional
+```
+
+Justificación: Detecta renovaciones que pasan controles aislados pero fallan en su calendario compartido. Se conservan el recurso compartido, el plazo inclusivo y la latencia efectiva.
+
+#### RG-R3-01 — Conecta contrato de respuesta, cualificación y objetivo de alerta sin confundir régimen con evento futuro.
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Ubicación: Antes del encabezado 6. A strict observation recovery with an exact certificate. El viejo coincidía literalmente y una sola vez; la fuente anterior permanece intacta. Autorización: Iván, «publica todo lo pendiente».
+
+**Texto antes — viejo literal completo**
+
+```text
+6. A strict observation recovery with an exact certificate
+```
+
+**Texto después — aplicado completo**
+
+```text
+5.2 Regime awareness, response admissibility and warning value
+
+A regime detector and a prospective failure detector answer different questions. Minimalistic Regime-Aware Early Warning Systems asks whether the observed process remains in its declared regime, then requires a separately admissible response. Its Pointwise Non-Inferiority criterion compares that response with inaction in every admitted state, including the relevant response costs. Author source: https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector , safety-governance sections and §8.
+
+That criterion can qualify the action library before constructing the eligible response edges in Theorem 5. In a finite admitted state set, verify U(w,a)≥U(w,inaction) for each required state w and proposed action a, using a fixed utility unit and recording the evidence behind the bound. A response carrying a positive attention or opportunity cost in a no-harm state fails this strict criterion when it produces no compensating benefit there. It may still be useful under a declared expected-utility criterion; that is a different response contract.
+
+Theorem 5 then optimizes expected completed true warnings over the resulting qualified assignments. Its objective is not automatically expected harm reduction or net utility. This separation makes the system design sharper: choose the response contract, verify its admissible actions, qualify their delivery and optimize the warning value the model actually defines. A context window sufficient for regime classification can help acquire the relevant distinction; it does not by itself establish the future-event law. P3's finite context certificate supplies one constructive route when its observation contract applies.
+
+6. A strict observation recovery with an exact certificate
+```
+
+Justificación: Conecta contrato de respuesta, cualificación y objetivo de alerta sin confundir régimen con evento futuro. Se mantiene el contrato de operación y evidencia definido por el artículo.
+
+#### RG-P3-02 — Hace visible el resultado V5 sin convertir la cota de llamadas en una promesa de coste total.
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Siguiente. Ubicación: Resumen, segundo párrafo. El viejo coincidía literalmente y una sola vez; la fuente anterior permanece intacta. Autorización: Iván, «publica todo lo pendiente».
+
+**Texto antes — viejo literal completo**
+
+```text
+Una instancia de seis estados y tres fuentes produce siete bits y un mínimo único de coste cinco, verificado por enumeración de 128 asignaciones. El algoritmo variacional propone candidatos; la verificación clásica comprueba su cobertura, coste y vigencia. Se distinguen selección de consultas, búsqueda de insuficiencia y reparación controlada, y se establece qué trabajo puede conservarse bajo cambio. Se añade un selector por testigos que genera restricciones conforme las necesita, con terminación finita, certificado de optimalidad y contraste exacto frente al problema completo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas.
+```
+
+**Texto después — aplicado completo**
+
+```text
+Una instancia de seis estados y tres fuentes produce siete bits y un mínimo único de coste cinco, verificado por enumeración de 128 asignaciones. El algoritmo variacional propone candidatos; la verificación clásica comprueba su cobertura, coste y vigencia. Se distinguen selección de consultas, búsqueda de insuficiencia y reparación controlada, y se establece qué trabajo puede conservarse bajo cambio. Se añade un selector por testigos que genera restricciones conforme las necesita, con terminación finita, certificado de optimalidad y contraste exacto frente al problema completo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas. La extensión al contexto histórico encuentra la menor ventana suficiente en un perfil finito, o devuelve un par que certifica su insuficiencia; distingue ese objetivo de comprar consultas aisladas.
+```
+
+Justificación: Hace visible el resultado V5 sin convertir la cota de llamadas en una promesa de coste total. Se conservan el perfil finito, las observaciones pasivas y el separador completo; resumen y conclusión se incorporan después del resultado.
+
+#### RG-P3-03 — Integra el nuevo certificado en la contribución final y conserva todas las conclusiones anteriores.
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Siguiente. Ubicación: 12. Conclusión, segundo párrafo. El viejo coincidía literalmente y una sola vez; la fuente anterior permanece intacta. Autorización: Iván, «publica todo lo pendiente».
+
+**Texto antes — viejo literal completo**
+
+```text
+El beneficio arquitectónico es recuperar y mantener una base suficiente con trabajo dirigido y reutilización verificable. La vía variacional permite estudiar cómo obtener candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan vinculados en un contrato que sobrevive a los cambios sólo cuando sus condiciones siguen establecidas. El selector por testigos conserva ese mismo óptimo con una lista creciente de obligaciones, y hace explícito qué cota y qué comprobación permiten certificarlo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas.
+```
+
+**Texto después — aplicado completo**
+
+```text
+El beneficio arquitectónico es recuperar y mantener una base suficiente con trabajo dirigido y reutilización verificable. La vía variacional permite estudiar cómo obtener candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan vinculados en un contrato que sobrevive a los cambios sólo cuando sus condiciones siguen establecidas. El selector por testigos conserva ese mismo óptimo con una lista creciente de obligaciones, y hace explícito qué cota y qué comprobación permiten certificarlo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas. La frontera finita de contexto añade una decisión operativa: qué longitud de historia conserva la respuesta y qué par demuestra que una ventana más corta no basta.
+```
+
+Justificación: Integra el nuevo certificado en la contribución final y conserva todas las conclusiones anteriores. Se conservan el perfil finito, las observaciones pasivas y el separador completo; resumen y conclusión se incorporan después del resultado.
+
+### Identificadores y notas de edición
+
+#### P1 — identificación de v1.6
+
+Texto antes — párrafo de identificación completo:
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.5
+```
+
+Texto después — párrafo de identificación completo:
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.6
+```
+
+Adición de procedencia al final del documento, antes de su último salto de párrafo; no se retira el contexto anterior:
+
+```text
+Edición incorporada v1.6. QEA-T081, autorizada por Iván Abril Palma. Integra RG-P1-01 conforme a los pares publicados en la VNext única. Predecesor íntegro v1.5: https://docs.google.com/document/d/1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E/edit . Se conservan las figuras, tablas, notas, resultados y programas anteriores. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.
+```
+
+#### P2 — identificación de v0.9
+
+Texto antes — párrafo de identificación completo:
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.8. 5 de diciembre de 2026.
+```
+
+Texto después — párrafo de identificación completo:
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.9. 5 de diciembre de 2026.
+```
+
+Adición de procedencia al final del documento, antes de su último salto de párrafo; no se retira el contexto anterior:
+
+```text
+Edición incorporada v0.9. QEA-T081, autorizada por Iván Abril Palma. Integra RG-P2-01 conforme a los pares publicados en la VNext única. Predecesor íntegro v0.8: https://docs.google.com/document/d/13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo/edit . Se conservan las figuras, tablas, notas, resultados y programas anteriores. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.
+```
+
+#### P3 — identificación de v0.11
+
+Texto antes — párrafo de identificación completo:
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.10
+```
+
+Texto después — párrafo de identificación completo:
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.11
+```
+
+Adición de procedencia al final del documento, antes de su último salto de párrafo; no se retira el contexto anterior:
+
+```text
+Edición incorporada v0.11. QEA-T081, autorizada por Iván Abril Palma. Integra RG-P3-01, RG-P3-02, RG-P3-03 conforme a los pares publicados en la VNext única. Predecesor íntegro v0.10: https://docs.google.com/document/d/1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o/edit . Se conservan las figuras, tablas, notas, resultados y programas anteriores. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.
+```
+
+#### P4 — identificación de v0.10
+
+Texto antes — párrafo de identificación completo:
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.9
+```
+
+Texto después — párrafo de identificación completo:
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.10
+```
+
+Adición de procedencia al final del documento, antes de su último salto de párrafo; no se retira el contexto anterior:
+
+```text
+Edición incorporada v0.10. QEA-T081, autorizada por Iván Abril Palma. Integra RG-P4-01 conforme a los pares publicados en la VNext única. Predecesor íntegro v0.9: https://docs.google.com/document/d/1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw/edit . Se conservan las figuras, tablas, notas, resultados y programas anteriores. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.
+```
+
+#### R3 — identificación de v0.9
+
+Texto antes — párrafo de identificación completo:
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.8, 6 December 2026P7 / R3
+```
+
+Texto después — párrafo de identificación completo:
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.9, 6 December 2026P7 / R3
+```
+
+Adición de procedencia al final del documento, antes de su último salto de párrafo; no se retira el contexto anterior:
+
+```text
+Incorporated edition v0.9. QEA-T081, authorized by Iván Abril Palma. Adds RG-R3-01 exactly as published in the existing R3_VNext. Previous edition v0.8: https://docs.google.com/document/d/1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY/edit . All earlier figures, tables, notes, results and programmes remain. Agent: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.
+```
+
+### Cierre verificable
+
+Siete pares científicos aplicados, cinco identificadores y cinco adiciones de procedencia: 17 operaciones textuales declaradas. Todos los cuerpos completos coinciden con la transformación prevista; las notas nativas de R3 se conservan. Se publican cinco PDF, cinco DOCX y la edición Markdown de R3; las exportaciones anteriores siguen disponibles. El índice y el manifiesto identifican las nuevas ediciones. La reconstrucción ResearchGate publicada en T080 se conserva sin alterar.
+
+Revisión y aplicación serial: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. Autor y responsable: Iván Abril Palma. No quedan propuestas editoriales T080 pendientes. Los estudios prospectivos y el trabajo de campo mantienen su estado de investigación; esta publicación no los ejecuta.

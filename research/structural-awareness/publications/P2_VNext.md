@@ -302,7 +302,10 @@ Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079;
 
 ## Investigación de ResearchGate — QEA-T080
 
-Se publican 1 pares literales para incorporar la transferencia descrita. Son propuestas; la edición actual sigue intacta.
+**Estado vigente: incorporado y publicado en v0.9, QEA-T081.** Los 1 pares de esta lectura están cerrados. Su texto antes/aplicado completo queda en el [registro de incorporación](REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081); se retira de esta cola activa. La lectura y las decisiones por fuente se conservan debajo.
+
+
+Los pares de esta lectura se incorporaron en v0.9; véase el cierre y el historial de aplicación.
 
 **Lectura y relación:** La reparación de admisión de P1 y la de procedencia de P2 responden a pérdidas diferentes. No se elimina una discrepancia borrando un informe; el núcleo de conflicto sólo representa obligaciones simultáneas aplicables. R2 aporta la capacidad cualificada para resolver el desacuerdo cuando hace falta intervención.
 
@@ -315,37 +318,11 @@ Se publican 1 pares literales para incorporar la transferencia descrita. Son pro
 
 [Inventario y revisión de las 22 entradas y 27 enlaces PDF](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Los números cuentan registros y versiones, no auditorías independientes. Las fuentes y sus límites se explican con nombre, pasaje y receptor.
 
-### RG-P2-01 — Conserva evidencia y distingue desacuerdo registrado de obligaciones incompatibles.
-
-Estado: **propuesta publicada; no incorporada al manuscrito**. Impacto positivo esperado **Alto**; riesgo **Bajo**; esfuerzo **Bajo**; prioridad **Primera**. Fuente vigente: v0.8; corte T079. Ubicación: Antes del encabezado 4. Posición dentro de FG-TIDA: fuentes, receptor y acción. Coincidencia literal única comprobada en la fuente nativa. El después conserva el pasaje previo completo; no hay retirada de información.
-
-**Texto antes — viejo literal completo**
-
-```text
-4. Posición dentro de FG-TIDA: fuentes, receptor y acción
-```
-
-**Texto después — propuesto completo**
-
-```text
-3.4. Conservar el desacuerdo sin fabricar una contradicción
-
-Un expediente puede contener dos hechos compatibles: «la fuente A afirma φ para la versión v» y «la fuente B afirma ¬φ para esa versión». Es un registro de desacuerdo entre fuentes. El paso que exige revisión es promover ambos informes a una misma afirmación del receptor borrando quién los emitió, para qué alcance y con qué autoridad. En ese paso se pierde precisamente la información necesaria para resolver la discrepancia.
-
-El testigo conjunto de §3.3 debe usar los requisitos efectivamente aplicables. Si ambos predicados φ y ¬φ son obligaciones simultáneas sobre el mismo objeto y versión, no existe trayectoria que satisfaga los dos. Si son informes, alternativas o versiones distintas, primero se conserva esa relación y se determina cuál gobierna la decisión. La reparación es conservar la procedencia y resolver la obligación receptora; la mera supresión de un informe elimina evidencia. Given Universe — Field Notes, C1, aporta esta separación entre informes tipados y afirmaciones del objeto. Fuente de autor: https://www.researchgate.net/publication/407044212_the_given_universe_field_notes_previewpdf . La regla conecta la coherencia lógica con la trazabilidad y la autoridad sin atribuirles una identidad física.
-
-4. Posición dentro de FG-TIDA: fuentes, receptor y acción
-```
-
-**Justificación y dependencias:** Conserva evidencia y distingue desacuerdo registrado de obligaciones incompatibles. Se mantienen operación, alcance, evidencia y objetivo receptor de la fuente vigente.
-
-**Riesgo a controlar:** No cambiar el significado de las fuentes ni elevar un informe no resuelto a un hecho cualificado.
-
-**Instrucciones de Iván:** fortalecer con claridad y resultados propios, conservar información, una sola VNext por unidad y texto viejo/propuesto visible. Esta ficha publica la propuesta de investigación; no marca una aplicación inexistente. Los siete manuscritos actuales y todas las fuentes permanecen intactos.
-
-
 ### Comprobación y atribución de esta revisión
 
-Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
+Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. La incorporación conserva el pasaje anterior completo y todas las fuentes, ecuaciones, resultados, figuras, notas y programas existentes; sólo añade los bloques aprobados y los identificadores de edición. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
 
 Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.
+
+
+Edición incorporada: [v0.9](https://docs.google.com/document/d/1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0/edit). Predecesor íntegro: [v0.8](https://docs.google.com/document/d/13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.

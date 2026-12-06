@@ -372,3 +372,8 @@ La lectura encuentra reutilización ya incorporada. Se documenta el encaje y no 
 Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
 
 No hay otro teorema por cambiar el nombre a un coste ya incluido en J. Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.
+
+
+## Recepción de la incorporación ResearchGate — QEA-T081
+
+P3 v0.11 ya incorpora V5 para historias pasivas retenidas. R1 v0.6 conserva el problema más general de aclaración con cambio autorizado; no se transforma una operación que crea estado en una observación histórica. Los siete pares preparados de T080 se incorporaron en sus cinco propietarios; no hay otro cambio de texto pendiente para este receptor. [Registro completo](REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081). QEA-T081, AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, Iván Abril Palma.

@@ -478,7 +478,10 @@ Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079;
 
 ## Investigación de ResearchGate — QEA-T080
 
-Se publican 3 pares literales para incorporar la transferencia descrita. Son propuestas; la edición actual sigue intacta.
+**Estado vigente: incorporado y publicado en v0.11, QEA-T081.** Los 3 pares de esta lectura están cerrados. Su texto antes/aplicado completo queda en el [registro de incorporación](REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081); se retira de esta cola activa. La lectura y las decisiones por fuente se conservan debajo.
+
+
+Los pares de esta lectura se incorporaron en v0.11; véase el cierre y el historial de aplicación.
 
 **Lectura y relación:** R3 pregunta por un evento futuro y una ley de observación; el trabajo RA pregunta por régimen. V5 sólo exige la r declarada y un perfil finito, de modo que puede servir a cualquiera si se justifican sus observaciones. P1 aporta el criterio de suficiencia. R1 conserva una vía diferente para consultas autorizadas que cambian el estado; V5 no las modela como datos históricos pasivos.
 
@@ -491,89 +494,11 @@ Se publican 3 pares literales para incorporar la transferencia descrita. Son pro
 
 [Inventario y revisión de las 22 entradas y 27 enlaces PDF](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Los números cuentan registros y versiones, no auditorías independientes. Las fuentes y sus límites se explican con nombre, pasaje y receptor.
 
-### RG-P3-01 — Convierte la frontera de contexto en un certificado finito de suficiencia y minimalidad.
-
-Estado: **propuesta publicada; no incorporada al manuscrito**. Impacto positivo esperado **Alto**; riesgo **Medio**; esfuerzo **Medio**; prioridad **Primera**. Fuente vigente: v0.10; corte T079. Ubicación: Antes del encabezado 7. Cambio de contexto: conservación y reconstrucción selectiva. Coincidencia literal única comprobada en la fuente nativa. El después conserva el pasaje previo completo; no hay retirada de información.
-
-**Texto antes — viejo literal completo**
-
-```text
-7. Cambio de contexto: conservación y reconstrucción selectiva
-```
-
-**Texto después — propuesto completo**
-
-```text
-6.3. Ventana histórica mínima con certificado
-
-El trabajo Minimalistic Regime-Aware Early Warning Systems plantea en §§8.2–8.4 cuánto contexto histórico basta para preservar una distinción de régimen. La formulación de este artículo resuelve una versión finita y verificable de esa pregunta. Fuente de autor: https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector . El resultado V5 siguiente es una derivación de esta revisión, no un teorema que se atribuya retrospectivamente a esa fuente.
-
-Proposición V5 — frontera finita de contexto. Fijemos W finito, observación inicial o y respuesta requerida r. Sean y₁,…,y_M observaciones históricas pasivas disponibles, ordenadas desde la más reciente. La ventana k conserva el registro inicial y los primeros k datos: o_k(w)=(o(w),y₁(w),…,y_k(w)), con 0≤k≤M. Sea U_k el conjunto de pares {w,w′} que cumplen o_k(w)=o_k(w′) y r(w)≠r(w′). Entonces U_(k+1)⊆U_k. Si U_M no es vacío, cualquiera de sus pares certifica que ninguna ventana admitida resuelve la pregunta. Si U_M es vacío, existe una menor ventana suficiente k*=min{k:U_k=∅}.
-
-Un separador completo que devuelva un par de U_k o certifique U_k=∅ permite hallar k* con, como máximo, 1+⌈log₂(M+1)⌉ llamadas. Primero se prueba M. Si resulta suficiente, una búsqueda binaria mantiene un extremo inferior insuficiente —o el centinela −1— y uno superior suficiente. Cada respuesta reduce el intervalo hasta que ambos extremos son consecutivos. Se conservan las respuestas y los pares encontrados. El certificado final consiste en suficiencia de k* y, cuando k*>0, un par de U_(k*−1). La inclusión de los conjuntos U_k prueba tanto la validez como la minimalidad. Si el coste C(k) es no decreciente, k* también alcanza el mínimo coste entre las ventanas suficientes, aunque otras ventanas puedan empatar. □
-
-Ejemplo. Tres estados a,b,c comparten la observación inicial. Sus historias, desde el dato más reciente, son a=(0,0,0), b=(0,1,0) y c=(0,0,1); la respuesta vale 0,0,1. El par a,c sigue indistinguible con dos datos y se separa con tres: k*=3. Con C(k)=k la menor ventana cuesta tres. Una consulta libre únicamente al tercer dato cuesta uno y también decide r. Elegir una ventana contigua y elegir consultas sueltas son contratos diferentes, y sus óptimos responden a esas restricciones.
-
-El número de llamadas no sustituye el coste del separador, la adquisición, los permisos, la validación ni el plazo útil. La monotonicidad se refiere al registro que retiene las observaciones anteriores: recalcular una media que las sustituye puede perder distinciones. Tampoco se deduce un horizonte uniforme para todos los sistemas reales a partir de este perfil finito. La reproducción independiente compara agrupación exhaustiva y búsqueda por testigos en 187.240 perfiles y conserva el contraejemplo entre ventana y consulta. Programa y resultados: reproduction/researchgate/verify_context_and_maintenance.py y researchgate_reuse_report.json.
-
-7. Cambio de contexto: conservación y reconstrucción selectiva
-```
-
-**Justificación y dependencias:** Convierte la frontera de contexto en un certificado finito de suficiencia y minimalidad. V5 requiere el perfil finito, observaciones pasivas que conservan las anteriores y separador completo; RG-P3-02/03 dependen de RG-P3-01. La cota es de llamadas, no de coste total.
-
-**Riesgo a controlar:** No trasladar el resultado a una media que sustituye datos, a consultas con efectos o a un horizonte universal. La prueba y el certificado acotan el resultado finito.
-
-**Instrucciones de Iván:** fortalecer con claridad y resultados propios, conservar información, una sola VNext por unidad y texto viejo/propuesto visible. Esta ficha publica la propuesta de investigación; no marca una aplicación inexistente. Los siete manuscritos actuales y todas las fuentes permanecen intactos.
-
-
-### RG-P3-02 — Hace visible el resultado V5 sin convertir la cota de llamadas en una promesa de coste total.
-
-Estado: **propuesta publicada; depende de RG-P3-01**. Impacto positivo esperado **Alto**; riesgo **Bajo**; esfuerzo **Bajo**; prioridad **Siguiente**. Fuente vigente: v0.10; corte T079. Ubicación: Resumen, segundo párrafo. Coincidencia literal única comprobada en la fuente nativa. El después conserva el pasaje previo completo; no hay retirada de información.
-
-**Texto antes — viejo literal completo**
-
-```text
-Una instancia de seis estados y tres fuentes produce siete bits y un mínimo único de coste cinco, verificado por enumeración de 128 asignaciones. El algoritmo variacional propone candidatos; la verificación clásica comprueba su cobertura, coste y vigencia. Se distinguen selección de consultas, búsqueda de insuficiencia y reparación controlada, y se establece qué trabajo puede conservarse bajo cambio. Se añade un selector por testigos que genera restricciones conforme las necesita, con terminación finita, certificado de optimalidad y contraste exacto frente al problema completo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas.
-```
-
-**Texto después — propuesto completo**
-
-```text
-Una instancia de seis estados y tres fuentes produce siete bits y un mínimo único de coste cinco, verificado por enumeración de 128 asignaciones. El algoritmo variacional propone candidatos; la verificación clásica comprueba su cobertura, coste y vigencia. Se distinguen selección de consultas, búsqueda de insuficiencia y reparación controlada, y se establece qué trabajo puede conservarse bajo cambio. Se añade un selector por testigos que genera restricciones conforme las necesita, con terminación finita, certificado de optimalidad y contraste exacto frente al problema completo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas. La extensión al contexto histórico encuentra la menor ventana suficiente en un perfil finito, o devuelve un par que certifica su insuficiencia; distingue ese objetivo de comprar consultas aisladas.
-```
-
-**Justificación y dependencias:** Hace visible el resultado V5 sin convertir la cota de llamadas en una promesa de coste total. V5 requiere el perfil finito, observaciones pasivas que conservan las anteriores y separador completo; RG-P3-02/03 dependen de RG-P3-01. La cota es de llamadas, no de coste total.
-
-**Riesgo a controlar:** No trasladar el resultado a una media que sustituye datos, a consultas con efectos o a un horizonte universal. La prueba y el certificado acotan el resultado finito.
-
-**Instrucciones de Iván:** fortalecer con claridad y resultados propios, conservar información, una sola VNext por unidad y texto viejo/propuesto visible. Esta ficha publica la propuesta de investigación; no marca una aplicación inexistente. Los siete manuscritos actuales y todas las fuentes permanecen intactos.
-
-
-### RG-P3-03 — Integra el nuevo certificado en la contribución final y conserva todas las conclusiones anteriores.
-
-Estado: **propuesta publicada; depende de RG-P3-01**. Impacto positivo esperado **Alto**; riesgo **Bajo**; esfuerzo **Bajo**; prioridad **Siguiente**. Fuente vigente: v0.10; corte T079. Ubicación: 12. Conclusión, segundo párrafo. Coincidencia literal única comprobada en la fuente nativa. El después conserva el pasaje previo completo; no hay retirada de información.
-
-**Texto antes — viejo literal completo**
-
-```text
-El beneficio arquitectónico es recuperar y mantener una base suficiente con trabajo dirigido y reutilización verificable. La vía variacional permite estudiar cómo obtener candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan vinculados en un contrato que sobrevive a los cambios sólo cuando sus condiciones siguen establecidas. El selector por testigos conserva ese mismo óptimo con una lista creciente de obligaciones, y hace explícito qué cota y qué comprobación permiten certificarlo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas.
-```
-
-**Texto después — propuesto completo**
-
-```text
-El beneficio arquitectónico es recuperar y mantener una base suficiente con trabajo dirigido y reutilización verificable. La vía variacional permite estudiar cómo obtener candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan vinculados en un contrato que sobrevive a los cambios sólo cuando sus condiciones siguen establecidas. El selector por testigos conserva ese mismo óptimo con una lista creciente de obligaciones, y hace explícito qué cota y qué comprobación permiten certificarlo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas. La frontera finita de contexto añade una decisión operativa: qué longitud de historia conserva la respuesta y qué par demuestra que una ventana más corta no basta.
-```
-
-**Justificación y dependencias:** Integra el nuevo certificado en la contribución final y conserva todas las conclusiones anteriores. V5 requiere el perfil finito, observaciones pasivas que conservan las anteriores y separador completo; RG-P3-02/03 dependen de RG-P3-01. La cota es de llamadas, no de coste total.
-
-**Riesgo a controlar:** No trasladar el resultado a una media que sustituye datos, a consultas con efectos o a un horizonte universal. La prueba y el certificado acotan el resultado finito.
-
-**Instrucciones de Iván:** fortalecer con claridad y resultados propios, conservar información, una sola VNext por unidad y texto viejo/propuesto visible. Esta ficha publica la propuesta de investigación; no marca una aplicación inexistente. Los siete manuscritos actuales y todas las fuentes permanecen intactos.
-
-
 ### Comprobación y atribución de esta revisión
 
-Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
+Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. La incorporación conserva el pasaje anterior completo y todas las fuentes, ecuaciones, resultados, figuras, notas y programas existentes; sólo añade los bloques aprobados y los identificadores de edición. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
 
 La prueba de V5 y la reconstrucción exhaustiva cubren 187.240 perfiles. El ejemplo diferencia ventana mínima y consulta libre. Se conservan el testigo de insuficiencia y el par que acredita minimalidad. Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.
+
+
+Edición incorporada: [v0.11](https://docs.google.com/document/d/1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o/edit). Predecesor íntegro: [v0.10](https://docs.google.com/document/d/1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.

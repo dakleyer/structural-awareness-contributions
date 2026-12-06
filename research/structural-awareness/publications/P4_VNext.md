@@ -474,7 +474,10 @@ Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079;
 
 ## Investigación de ResearchGate — QEA-T080
 
-Se publican 1 pares literales para incorporar la transferencia descrita. Son propuestas; la edición actual sigue intacta.
+**Estado vigente: incorporado y publicado en v0.10, QEA-T081.** Los 1 pares de esta lectura están cerrados. Su texto antes/aplicado completo queda en el [registro de incorporación](REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081); se retira de esta cola activa. La lectura y las decisiones por fuente se conservan debajo.
+
+
+Los pares de esta lectura se incorporaron en v0.10; véase el cierre y el historial de aplicación.
 
 **Lectura y relación:** Receptor R2: las renovaciones consumen los recursos conjuntos de §3.3; el calendario permite verificar si la latencia ℓ de A4-R4 cubre realmente ambas. La renovación necesita un certificado sucesor que sostenga el uso, además de finalizar en plazo. La motivación térmica no sustituye este contrato operativo.
 
@@ -488,41 +491,11 @@ Se publican 1 pares literales para incorporar la transferencia descrita. Son pro
 
 [Inventario y revisión de las 22 entradas y 27 enlaces PDF](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Los números cuentan registros y versiones, no auditorías independientes. Las fuentes y sus límites se explican con nombre, pasaje y receptor.
 
-### RG-P4-01 — Detecta renovaciones que pasan controles aislados pero fallan en su calendario compartido.
-
-Estado: **propuesta publicada; no incorporada al manuscrito**. Impacto positivo esperado **Alto**; riesgo **Bajo**; esfuerzo **Medio**; prioridad **Primera**. Fuente vigente: v0.9; corte T079. Ubicación: Antes del encabezado 5. Actualización selectiva y cálculo variacional. Coincidencia literal única comprobada en la fuente nativa. El después conserva el pasaje previo completo; no hay retirada de información.
-
-**Texto antes — viejo literal completo**
-
-```text
-5. Actualización selectiva y cálculo variacional
-```
-
-**Texto después — propuesto completo**
-
-```text
-4.3. Renovaciones simultáneas y capacidad cualificada
-
-La cota H−ℓ de §4.2 tiene una consecuencia de planificación: ℓ debe cubrir el tiempo real de completar la renovación, incluida su espera por recursos compartidos. Dos renovaciones individualmente ejecutables pueden competir por la misma persona, instrumento o permiso y carecer de un calendario conjunto. La cualificación temporal se comprueba sobre ese calendario.
-
-Ejemplo. Dos certificados caducan en el instante 10. Cada renovación requiere dos minutos continuos de una misma persona cualificada. Si ésta sólo está disponible en [8,10), cada renovación aislada puede comenzar en 8; las dos juntas no pueden terminar. Si la disponibilidad es [6,10), los inicios 6 y 8 permiten completar ambas. La previsión de dos minutos por expediente no equivale a una cota conjunta de entrega de dos minutos.
-
-La comprobación reutiliza el modelo de recursos conjuntos de R2, §3.3: cada renovación es una obligación con fecha límite H_i, cualificación y consumo por intervalo; el plan reserva todos los recursos de cada tarea sin superponer usos incompatibles. En el modelo finito, una asignación completa que satisface esos consumos y termina a más tardar en cada H_i es el testigo de renovación conjunta. El resultado R4 conserva su condición: iniciar a tiempo y completar el sucesor antes de agotar el margen certificado. El nuevo testigo establece cuándo la capacidad permite cumplirla.
-
-Structural Conservation of Computational Exergy in Open Systems motiva contabilizar el trabajo de mantener la frontera; aquí se concreta en tiempo y recursos observables, sin equiparar bits con minutos o energía física. Fuente de autor: https://www.researchgate.net/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics . El puente operativo es una derivación de esta revisión y del contrato de R2. El calendario de dos renovaciones se reconstruye en reproduction/researchgate/verify_context_and_maintenance.py.
-
-5. Actualización selectiva y cálculo variacional
-```
-
-**Justificación y dependencias:** Detecta renovaciones que pasan controles aislados pero fallan en su calendario compartido. Se revisa también en R2_VNext; ℓ debe incluir espera y uso de recursos, con plazo inclusivo.
-
-**Riesgo a controlar:** No confundir duración aislada con latencia garantizada ni crear capacidad por cambiar el calendario del texto.
-
-**Instrucciones de Iván:** fortalecer con claridad y resultados propios, conservar información, una sola VNext por unidad y texto viejo/propuesto visible. Esta ficha publica la propuesta de investigación; no marca una aplicación inexistente. Los siete manuscritos actuales y todas las fuentes permanecen intactos.
-
-
 ### Comprobación y atribución de esta revisión
 
-Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
+Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. La incorporación conserva el pasaje anterior completo y todas las fuentes, ecuaciones, resultados, figuras, notas y programas existentes; sólo añade los bloques aprobados y los identificadores de edición. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
 
 Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.
+
+
+Edición incorporada: [v0.10](https://docs.google.com/document/d/10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc/edit). Predecesor íntegro: [v0.9](https://docs.google.com/document/d/1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.
