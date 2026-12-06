@@ -507,30 +507,9 @@ Edición incorporada: [v0.10](https://docs.google.com/document/d/10GvuXXPJ0c5WQc
 
 El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
 
-### MSG-P4-01 — Apertura propuesta
 
-Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.10, Drive 10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
-
-**Texto antes — viejo literal completo**
-
-```text
-Resumen
-```
-
-**Texto después — propuesto completo**
-
-```text
-Contribución central y clave de lectura
-
-Tesis central. Una garantía puede conservarse a través del cambio cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que el nuevo uso requiere.
-
-Aportación específica. El artículo da reglas de restricción y transporte de certificados, cotas corregidas para defectos verificados y una fecha límite de renovación que incluye el tiempo y los recursos de completarla. El protocolo prospectivo comprueba la capacidad de responder a cambios futuros con preparación y coste registrados.
-
-Idea que debe quedar. La continuidad se construye conservando prueba válida, identificando el cambio material y completando a tiempo la garantía que necesita la decisión vigente.
-
-Resumen
-```
-
-Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+**Incorporación:** el bloque inicial se aplica en [v0.11](https://docs.google.com/document/d/1Z4T86Vi_Ah3LWP5TrGqCS7lTc7ArxqeTPJz5Co3nwm8/edit). Su texto antes/aplicado completo queda en el [historial de incorporación](REVISION_HISTORY.md#aperturas-y-mapa-de-lectura-incorporados--qea-t082). El par MSG-P4-01 sale de esta cola activa; se conserva la revisión del propósito y el predecesor íntegro [v0.10](https://docs.google.com/document/d/10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc/edit).
 
 AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.
+
+Estado vigente: aplicado, cotejado y publicado. La intervención consta únicamente del bloque de apertura y del identificador de edición; no cambia el resumen ni las secciones previas. No queda un par de esta tanda pendiente.

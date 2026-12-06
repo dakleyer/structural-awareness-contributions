@@ -510,30 +510,9 @@ Edición incorporada: [v0.11](https://docs.google.com/document/d/1nrWCFUAZwmDjpn
 
 El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
 
-### MSG-P3-01 — Apertura propuesta
 
-Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.11, Drive 1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
-
-**Texto antes — viejo literal completo**
-
-```text
-Resumen
-```
-
-**Texto después — propuesto completo**
-
-```text
-Contribución central y clave de lectura
-
-Tesis central. La recalificación puede dirigirse a las distinciones exactas que faltan para responder a una pregunta, con un coste de adquisición explícito y un certificado de suficiencia.
-
-Aportación específica. El artículo transforma esas distinciones en selección mínima de consultas, una codificación QUBO/Ising exacta y un procedimiento por testigos que certifica el óptimo. Añade reserva frente a pérdidas de origen y la menor ventana histórica suficiente. La búsqueda variacional propone candidatos que se verifican contra el problema cualificado.
-
-Idea que debe quedar. El producto es un plan de información suficiente y de coste certificado para la decisión concreta: qué adquirir, cuánto cuesta y qué testigo demuestra que basta.
-
-Resumen
-```
-
-Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+**Incorporación:** el bloque inicial se aplica en [v0.12](https://docs.google.com/document/d/1q2vRM-Ui1oNMjw3m5Stm6GrYGHqz6NyVxUX2Y91rQIY/edit). Su texto antes/aplicado completo queda en el [historial de incorporación](REVISION_HISTORY.md#aperturas-y-mapa-de-lectura-incorporados--qea-t082). El par MSG-P3-01 sale de esta cola activa; se conserva la revisión del propósito y el predecesor íntegro [v0.11](https://docs.google.com/document/d/1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o/edit).
 
 AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.
+
+Estado vigente: aplicado, cotejado y publicado. La intervención consta únicamente del bloque de apertura y del identificador de edición; no cambia el resumen ni las secciones previas. No queda un par de esta tanda pendiente.

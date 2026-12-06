@@ -2559,3 +2559,351 @@ Iván pide que cada artículo comunique con fuerza su punto diferencial y qué d
 - **A4-S1:** Se contrastaron §§3.3–4.2, certificado de §6 y §9. El pegado del caso existe y falla A; no se anuncia inexistencia de todo pegado ni un certificado cohomológico ya derivado. La señal recibida sin revisión sigue fallando. El texto sigue siendo el suplemento de P4, no un octavo artículo principal.
 
 Los ocho pares completos se publican primero en sus VNext propietarias. La instrucción del usuario autoriza su incorporación; el cierre posterior identificará las ediciones aplicadas y retirará los pares de la cola activa. Revisión serial del mismo agente. Autor: Iván Abril Palma. QEA-T082, AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206.
+
+
+## Aperturas y mapa de lectura incorporados — QEA-T082
+
+Se incorporan ocho bloques iniciales —siete artículos principales y el suplemento UC21— que dicen expresamente la tesis, la aportación específica y la idea que debe retener el lector. El mapa común se coloca al principio de PUBLICATIONS. Las aperturas respetan el idioma y los resultados de cada fuente, mantienen el resumen anterior y hacen reconocible la función distinta de cada trabajo.
+
+La intervención consta de ocho adiciones y ocho identificadores de edición. No se cambian demostraciones, resultados, tablas, figuras, notas, programas ni bibliografía. Los pares preparados se retiran de las colas activas; aquí se conserva su viejo/aplicado completo. Autor e instrucción: Iván Abril Palma. Revisión serial: AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206, QEA-T082.
+
+| Texto | Mensaje que debe quedar | Fuente de soporte |
+|---|---|---|
+| P1 | Conservar la distinción que requiere la respuesta hace suficiente a la interfaz. | D3-S1, D3-D1/D2, D3-N1, §11 |
+| P2 | La decisión compuesta necesita una justificación verificable de su uso conjunto. | §3.3, diez requisitos, §10 |
+| P3 | La información que falta puede convertirse en un plan suficiente con coste y certificado. | V1–V5, instancia completa, §12 |
+| P4 | Conservar prueba aplicable y renovar en plazo construye continuidad bajo cambio. | A4-R1–R4, calendario conjunto, §10 |
+| R1 | Las fronteras de coste, riesgo y entrega identifican la obstrucción y la intervención que recupera viabilidad. | I1–I3, Theorems 1–4, §13 |
+| R2 | La aportación humana efectiva necesita capacidad cualificada ejecutable y trazabilidad hasta la decisión. | Matching/reparación, recursos conjuntos, retroacción, §§6–7/14 |
+| R3 | La alerta alcanzable depende de evidencia previa al corte y de respuesta cualificada a tiempo. | Theorems 1–6, §§8–10 |
+| A4-S1 | Llevar el cambio a la decisión y completar su recalificación restaura la admisibilidad de UC21. | §§3.3–4.2, certificado §6, §9 |
+
+El foco de P1 es la suficiencia; el de P2, la composición justificada; el de P3, la adquisición; y el de P4, la continuidad de garantías. R1 trata la frontera de recursos de una entrega legítima; R2, la intervención humana y su evidencia; R3, la alerta prospectiva y su recepción. El suplemento concreta el caso UC21 y conserva su función de anexo de P4.
+
+### MSG-P1-01 — Apertura incorporada en v1.7
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente exacta anterior: [v1.6](https://docs.google.com/document/d/1kTi4OdR0Xj84UJ0FBHZhYM2zIJp-U6J9jUfHMi9rDsk/edit). Edición incorporada: [v1.7](https://docs.google.com/document/d/1C_C1EeVyWuU14DsAGhWrz4qq4lTXbuvhWh08KE41eY4/edit). Ubicación: tras título/autoría, antes del resumen o de las notas editoriales iniciales. Coincidencia literal única comprobada.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — aplicado completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. Una interfaz permite responder exactamente a una pregunta cuando conserva todas las distinciones que esa respuesta exige. La corrección de los datos adquiere valor para la decisión al conservar esas distinciones.
+
+Aportación específica. El artículo entrega el criterio exacto de suficiencia, un par de estados como testigo cuando falla, la memoria estable necesaria para los usos futuros declarados y el menor error numérico que permite un resumen. Conecta esos resultados con la premisa material y la recalificación de la operación.
+
+Idea que debe quedar. Identificar qué diferencia necesita el receptor permite decidir qué información conseguir, qué prueba conservar y qué uso volver a justificar.
+
+Resumen
+```
+
+Justificación: Se contrastaron D3-S1, D3-D1/D2, D3-N1 y la conclusión. El foco es suficiencia de la interfaz para la respuesta, no el tamaño del resumen. P3 adquiere información y P4 conserva el certificado: sus productos se distinguen del criterio de P1.
+
+**Identificador de edición antes — párrafo literal completo**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.6
+```
+
+**Identificador de edición después — párrafo literal completo**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.7
+```
+
+Instrucciones de Iván: comunicar el punto diferencial con fuerza y dejar al lector una idea precisa. La apertura se apoya en los resultados existentes y no añade una promesa de eficacia o rendimiento fuera de ellos.
+
+### MSG-P2-01 — Apertura incorporada en v0.10
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente exacta anterior: [v0.9](https://docs.google.com/document/d/1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0/edit). Edición incorporada: [v0.10](https://docs.google.com/document/d/1uIe0JJF4D30zR0Y_ShZpwhe9b9JHgqaaPYuimwzrAcQ/edit). Ubicación: tras título/autoría, antes del resumen o de las notas editoriales iniciales. Coincidencia literal única comprobada.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — aplicado completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. Justificar una decisión compuesta exige comprobar el uso conjunto de sus resultados, las relaciones materiales entre ellos y las condiciones bajo las que la decisión puede ejecutarse.
+
+Aportación específica. El artículo convierte esa responsabilidad receptora en un producto verificable: un testigo que satisface conjuntamente las obligaciones o un núcleo de conflicto mínimo por inclusión que orienta la reparación. Lo desarrolla en requisitos de interoperabilidad, contratos de evaluación y pruebas prospectivas conectados con trabajos internacionales concretos.
+
+Idea que debe quedar. Ecosystem Awareness cualifica cómo la evidencia disponible sostiene esta decisión y cómo mantener esa justificación cuando cambian sus dependencias.
+
+Resumen
+```
+
+Justificación: Se contrastaron §3.3, el núcleo mínimo por inclusión, los diez requisitos y §10. El foco es la responsabilidad receptora y el producto verificable de composición; no se atribuye a este texto la invención de todas las piezas que compara.
+
+**Identificador de edición antes — párrafo literal completo**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.9. 5 de diciembre de 2026.
+```
+
+**Identificador de edición después — párrafo literal completo**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.10. 5 de diciembre de 2026.
+```
+
+Instrucciones de Iván: comunicar el punto diferencial con fuerza y dejar al lector una idea precisa. La apertura se apoya en los resultados existentes y no añade una promesa de eficacia o rendimiento fuera de ellos.
+
+### MSG-P3-01 — Apertura incorporada en v0.12
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente exacta anterior: [v0.11](https://docs.google.com/document/d/1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o/edit). Edición incorporada: [v0.12](https://docs.google.com/document/d/1q2vRM-Ui1oNMjw3m5Stm6GrYGHqz6NyVxUX2Y91rQIY/edit). Ubicación: tras título/autoría, antes del resumen o de las notas editoriales iniciales. Coincidencia literal única comprobada.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — aplicado completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. La recalificación puede dirigirse a las distinciones exactas que faltan para responder a una pregunta, con un coste de adquisición explícito y un certificado de suficiencia.
+
+Aportación específica. El artículo transforma esas distinciones en selección mínima de consultas, una codificación QUBO/Ising exacta y un procedimiento por testigos que certifica el óptimo. Añade reserva frente a pérdidas de origen y la menor ventana histórica suficiente. La búsqueda variacional propone candidatos que se verifican contra el problema cualificado.
+
+Idea que debe quedar. El producto es un plan de información suficiente y de coste certificado para la decisión concreta: qué adquirir, cuánto cuesta y qué testigo demuestra que basta.
+
+Resumen
+```
+
+Justificación: Se contrastaron V1–V5, la instancia completa y §12. El foco es obtener un plan de consultas suficiente con coste y certificado. La codificación exacta y la búsqueda variacional tienen funciones claras; la formulación no se convierte en una afirmación de ventaja cuántica medida.
+
+**Identificador de edición antes — párrafo literal completo**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.11
+```
+
+**Identificador de edición después — párrafo literal completo**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.12
+```
+
+Instrucciones de Iván: comunicar el punto diferencial con fuerza y dejar al lector una idea precisa. La apertura se apoya en los resultados existentes y no añade una promesa de eficacia o rendimiento fuera de ellos.
+
+### MSG-P4-01 — Apertura incorporada en v0.11
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente exacta anterior: [v0.10](https://docs.google.com/document/d/10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc/edit). Edición incorporada: [v0.11](https://docs.google.com/document/d/1Z4T86Vi_Ah3LWP5TrGqCS7lTc7ArxqeTPJz5Co3nwm8/edit). Ubicación: tras título/autoría, antes del resumen o de las notas editoriales iniciales. Coincidencia literal única comprobada.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — aplicado completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. Una garantía puede conservarse a través del cambio cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que el nuevo uso requiere.
+
+Aportación específica. El artículo da reglas de restricción y transporte de certificados, cotas corregidas para defectos verificados y una fecha límite de renovación que incluye el tiempo y los recursos de completarla. El protocolo prospectivo comprueba la capacidad de responder a cambios futuros con preparación y coste registrados.
+
+Idea que debe quedar. La continuidad se construye conservando prueba válida, identificando el cambio material y completando a tiempo la garantía que necesita la decisión vigente.
+
+Resumen
+```
+
+Justificación: Se contrastaron A4-R1–R4, el calendario conjunto y §10. El foco es continuidad de una garantía bajo cambio, con prueba reutilizable y renovación realizable. La precisión del cálculo y la aplicabilidad del certificado siguen siendo objetos distintos.
+
+**Identificador de edición antes — párrafo literal completo**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.10
+```
+
+**Identificador de edición después — párrafo literal completo**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.11
+```
+
+Instrucciones de Iván: comunicar el punto diferencial con fuerza y dejar al lector una idea precisa. La apertura se apoya en los resultados existentes y no añade una promesa de eficacia o rendimiento fuera de ellos.
+
+### MSG-R1-01 — Apertura incorporada en v0.7
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente exacta anterior: [v0.6](https://docs.google.com/document/d/1VmneMK_h6d9Dm5vAItZS9ScSCv6Ozs-iVY1q7rS5gMg/edit). Edición incorporada: [v0.7](https://docs.google.com/document/d/14vo4A1hNVcivZBS9jW7i-oPtQoiyDoWo5Vmf3KWzy8Y/edit). Ubicación: tras título/autoría, antes del resumen o de las notas editoriales iniciales. Coincidencia literal única comprobada.
+
+**Texto antes — viejo literal completo**
+
+```text
+Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
+```
+
+**Texto después — aplicado completo**
+
+```text
+Central contribution and reading guide
+
+Core claim. The information available before an irreversible effect determines a calculable frontier between cost, process-wide violation risk and legitimate completed delivery.
+
+Distinct contribution. For explicit information contracts, the paper combines bounds covering every admitted adaptive policy with attaining policies that locate exact feasibility boundaries. It prices both the acquisition of missing facts and authorized clarification that creates a required institutional state.
+
+Reader takeaway. A useful frontier identifies the obstruction and the information or authorized operation that restores feasibility at a certified cost. This turns an impossibility statement into a constructive resource decision.
+
+Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
+```
+
+Justificación: Se contrastaron I1–I3, Theorems 1–4 y §13. Las fronteras se sostienen con cotas para todas las políticas admitidas y controles que las alcanzan. La entrega legítima bajo coste duro y riesgo de proceso es una pregunta diferente de seleccionar una consulta suficiente en P3.
+
+**Identificador de edición antes — párrafo literal completo**
+
+```text
+Public preprint v0.6 | 5 December 2026 | R01 / P5
+```
+
+**Identificador de edición después — párrafo literal completo**
+
+```text
+Public preprint v0.7 | 5 December 2026 | R01 / P5
+```
+
+Instrucciones de Iván: comunicar el punto diferencial con fuerza y dejar al lector una idea precisa. La apertura se apoya en los resultados existentes y no añade una promesa de eficacia o rendimiento fuera de ellos.
+
+### MSG-R2-01 — Apertura incorporada en v0.8
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente exacta anterior: [v0.7](https://docs.google.com/document/d/1yQMFw7YLKr64p9R-qea9vHqA1FAIWcTAdbqzJPXYQSs/edit). Edición incorporada: [v0.8](https://docs.google.com/document/d/1mRcxfJLjJl51wdkLiZUMLsSyfnYonSeNrFvAFTJ1I-Q/edit). Ubicación: tras título/autoría, antes del resumen o de las notas editoriales iniciales. Coincidencia literal única comprobada.
+
+**Texto antes — viejo literal completo**
+
+```text
+Strengthening review: five agent perspectives; applied changes and exact checks published with this edition. Predecessor v0.1 preserved under its original Drive identity.
+```
+
+**Texto después — aplicado completo**
+
+```text
+Central contribution and reading guide
+
+Core claim. Effective human contribution requires an executable, qualified route from the judgment a decision needs to an intervention completed before its useful deadline.
+
+Distinct contribution. The paper derives coverage and bottleneck certificates, least-cost independently priced repairs, joint-resource feasibility and a threshold for work generated by coordination. It then separates performed review, receiving uptake and causal outcome evidence so that the contribution can be tested.
+
+Reader takeaway. Recover the qualified capacity that serves the binding obligations, reserve the resources needed to use it and follow its contribution into the decision. Generic free time and approval counts do not measure that delivered capability.
+
+Strengthening review: five agent perspectives; applied changes and exact checks published with this edition. Predecessor v0.1 preserved under its original Drive identity.
+```
+
+Justificación: Se contrastaron cobertura cualificada, reparación κ, recursos conjuntos, retroacción y §14. La aportación central une capacidad entregable con evidencia de contribución y comparación causal. El grafo no sustituye la observación de lo realizado ni identifica por sí mismo el efecto causal.
+
+**Identificador de edición antes — párrafo literal completo**
+
+```text
+Public preprint v0.7 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Identificador de edición después — párrafo literal completo**
+
+```text
+Public preprint v0.8 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Instrucciones de Iván: comunicar el punto diferencial con fuerza y dejar al lector una idea precisa. La apertura se apoya en los resultados existentes y no añade una promesa de eficacia o rendimiento fuera de ellos.
+
+### MSG-R3-01 — Apertura incorporada en v0.10
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente exacta anterior: [v0.9](https://docs.google.com/document/d/1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo/edit). Edición incorporada: [v0.10](https://docs.google.com/document/d/13re0OJu-_sL2eAmc5MfmLlxfxWOZX6Rm1uNl71n7ufE/edit). Ubicación: tras título/autoría, antes del resumen o de las notas editoriales iniciales. Coincidencia literal única comprobada.
+
+**Texto antes — viejo literal completo**
+
+```text
+OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
+```
+
+**Texto después — aplicado completo**
+
+```text
+Central contribution and reading guide
+
+Core claim. Prospective warning is determined by the evidence available before the cutoff and the qualified response that can use it in time.
+
+Distinct contribution. For declared finite event laws, the paper gives exact detection and information-acquisition frontiers with primal and dual certificates, including robust policies. It connects those frontiers to source availability, calibration, useful advance and qualified response allocation.
+
+Reader takeaway. The result identifies what limits the warning, which observation can recover it and which receiving capacity makes it actionable. Prediction, timely information and completed response become linked parts of a verifiable warning contract.
+
+OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
+```
+
+Justificación: Se contrastaron Theorems 1–6, §§8–10 y el contrato receptor. El foco es la alerta prospectiva alcanzable y su uso en plazo bajo una ley de eventos declarada, sin convertir la coincidencia predictiva en una prueba automática de prevención.
+
+**Identificador de edición antes — párrafo literal completo**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.9, 6 December 2026P7 / R3
+```
+
+**Identificador de edición después — párrafo literal completo**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.10, 6 December 2026P7 / R3
+```
+
+Instrucciones de Iván: comunicar el punto diferencial con fuerza y dejar al lector una idea precisa. La apertura se apoya en los resultados existentes y no añade una promesa de eficacia o rendimiento fuera de ellos.
+
+### MSG-A4-S1-01 — Apertura incorporada en v0.5
+
+Estado: **aplicado y cotejado**. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente exacta anterior: [v0.4](https://docs.google.com/document/d/1i3VTohp_zUWzz6pIzMr0g4WVS1Ar7YAkFF8CCZ8Gm0w/edit). Edición incorporada: [v0.5](https://docs.google.com/document/d/1NalQxfFdbfghnQFuVuyWPz2H8YbaWrBE2UJAJc4XLmg/edit). Ubicación: tras título/autoría, antes del resumen o de las notas editoriales iniciales. Coincidencia literal única comprobada.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — aplicado completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. En UC21 pueden seguir siendo válidos la identidad, el mandato y los registros locales mientras una dependencia modificada deja sin justificar la ejecución autorizada.
+
+Aportación específica. El anexo construye un caso finito cuyo pegado existe y viola la condición material de admisibilidad. Un certificado directo identifica la premisa comprometida y verifica cómo la recalificación completada restaura la operación; el control intermedio mantiene visible el fallo cuando sólo se ha recibido la señal.
+
+Idea que debe quedar. La continuidad de la autorización requiere llevar el cambio hasta la decisión afectada y completar su recalificación. El caso muestra exactamente qué información y qué trabajo deben llegar al receptor.
+
+Resumen
+```
+
+Justificación: Se contrastaron §§3.3–4.2, certificado de §6 y §9. El pegado del caso existe y falla A; no se anuncia inexistencia de todo pegado ni un certificado cohomológico ya derivado. La señal recibida sin revisión sigue fallando. El texto sigue siendo el suplemento de P4, no un octavo artículo principal.
+
+**Identificador de edición antes — párrafo literal completo**
+
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.4
+```
+
+**Identificador de edición después — párrafo literal completo**
+
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.5
+```
+
+Instrucciones de Iván: comunicar el punto diferencial con fuerza y dejar al lector una idea precisa. La apertura se apoya en los resultados existentes y no añade una promesa de eficacia o rendimiento fuera de ellos.
+
+
+
+### Comprobación de las aperturas
+
+Los ocho cuerpos nativos y ocho DOCX coinciden exactamente con las ocho adiciones publicadas y los ocho identificadores de edición. Se conservaron las 40 figuras por identidad de bytes, 15 tablas y 35 notas por contenido. Los PDF suman 173 páginas; las ocho primeras páginas muestran el mensaje central y se revisó el conjunto renderizado. Las tipografías originales de los encabezados/notas que seguían a la inserción se restituyeron antes de la exportación final. Los resúmenes y el resto de los textos se conservan.
+
+Se publican ocho PDF y ocho DOCX completos, junto a las ediciones Markdown existentes de R2/R3 actualizadas. Las versiones anteriores siguen disponibles y las VNext únicas conservan sus auditorías y el enlace al par aplicado; no queda propuesta de esta tanda en la cola activa. El índice comienza con el esquema de las preguntas y productos distintos de cada artículo. Fuente del plan preparado: commit 6a10a3f85265f8080858bfa24c8d46f297c7f0b8. Autorización e instrucción: Iván Abril Palma.

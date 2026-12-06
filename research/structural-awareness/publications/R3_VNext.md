@@ -1760,30 +1760,9 @@ Edición incorporada: [v0.9](https://docs.google.com/document/d/1SucLvsA7D7o3coi
 
 El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
 
-### MSG-R3-01 — Apertura propuesta
 
-Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.9, Drive 1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
-
-**Texto antes — viejo literal completo**
-
-```text
-OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
-```
-
-**Texto después — propuesto completo**
-
-```text
-Central contribution and reading guide
-
-Core claim. Prospective warning is determined by the evidence available before the cutoff and the qualified response that can use it in time.
-
-Distinct contribution. For declared finite event laws, the paper gives exact detection and information-acquisition frontiers with primal and dual certificates, including robust policies. It connects those frontiers to source availability, calibration, useful advance and qualified response allocation.
-
-Reader takeaway. The result identifies what limits the warning, which observation can recover it and which receiving capacity makes it actionable. Prediction, timely information and completed response become linked parts of a verifiable warning contract.
-
-OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
-```
-
-Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+**Incorporación:** el bloque inicial se aplica en [v0.10](https://docs.google.com/document/d/13re0OJu-_sL2eAmc5MfmLlxfxWOZX6Rm1uNl71n7ufE/edit). Su texto antes/aplicado completo queda en el [historial de incorporación](REVISION_HISTORY.md#aperturas-y-mapa-de-lectura-incorporados--qea-t082). El par MSG-R3-01 sale de esta cola activa; se conserva la revisión del propósito y el predecesor íntegro [v0.9](https://docs.google.com/document/d/1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo/edit).
 
 AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.
+
+Estado vigente: aplicado, cotejado y publicado. La intervención consta únicamente del bloque de apertura y del identificador de edición; no cambia el resumen ni las secciones previas. No queda un par de esta tanda pendiente.

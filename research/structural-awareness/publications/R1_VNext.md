@@ -385,30 +385,9 @@ P3 v0.11 ya incorpora V5 para historias pasivas retenidas. R1 v0.6 conserva el p
 
 El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
 
-### MSG-R1-01 — Apertura propuesta
 
-Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.6, Drive 1VmneMK_h6d9Dm5vAItZS9ScSCv6Ozs-iVY1q7rS5gMg. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
-
-**Texto antes — viejo literal completo**
-
-```text
-Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
-```
-
-**Texto después — propuesto completo**
-
-```text
-Central contribution and reading guide
-
-Core claim. The information available before an irreversible effect determines a calculable frontier between cost, process-wide violation risk and legitimate completed delivery.
-
-Distinct contribution. For explicit information contracts, the paper combines bounds covering every admitted adaptive policy with attaining policies that locate exact feasibility boundaries. It prices both the acquisition of missing facts and authorized clarification that creates a required institutional state.
-
-Reader takeaway. A useful frontier identifies the obstruction and the information or authorized operation that restores feasibility at a certified cost. This turns an impossibility statement into a constructive resource decision.
-
-Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
-```
-
-Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+**Incorporación:** el bloque inicial se aplica en [v0.7](https://docs.google.com/document/d/14vo4A1hNVcivZBS9jW7i-oPtQoiyDoWo5Vmf3KWzy8Y/edit). Su texto antes/aplicado completo queda en el [historial de incorporación](REVISION_HISTORY.md#aperturas-y-mapa-de-lectura-incorporados--qea-t082). El par MSG-R1-01 sale de esta cola activa; se conserva la revisión del propósito y el predecesor íntegro [v0.6](https://docs.google.com/document/d/1VmneMK_h6d9Dm5vAItZS9ScSCv6Ozs-iVY1q7rS5gMg/edit).
 
 AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.
+
+Estado vigente: aplicado, cotejado y publicado. La intervención consta únicamente del bloque de apertura y del identificador de edición; no cambia el resumen ni las secciones previas. No queda un par de esta tanda pendiente.

@@ -15,7 +15,7 @@ The programme develops one connected chain: preserve the decisive information, q
 | P7/R3 | What information and response make prospective warning attainable? | Exact detection/acquisition frontiers linked to calibration, useful advance and qualified dispatch. | Identify the limiting evidence and deliver the response that can use it. |
 | A4-S1, P4 supplement | What does the failure and its repair look like in UC21? | A finite compatible gluing that fails admissibility, its direct certificate and the repaired control. | Carry the change to the affected decision and complete its requalification. |
 
-The prepared openings state each paper's central claim, distinct contribution and reader takeaway; incorporation is in progress and the complete candidates are recorded in the existing owner VNext files. The map identifies the contribution within this collection; the proofs and comparisons in each paper establish the scope of its scientific claims.
+Each current paper opens with its own central claim, distinct contribution and reader takeaway. The exact applied passages are preserved in the cumulative revision history. The map identifies the contribution within this collection; the proofs and comparisons in each paper establish the scope of its scientific claims.
 
 **Iván Abril Palma — IMSV / Tegrity.AI. Public preprints; current editions incorporate the corpus results, the Tegrity.AI-derived additions and the FG-TIDA source-based strengthening documented below.**
 
@@ -29,14 +29,14 @@ This collection brings the publication programme into the existing Contributions
 
 | Article | Complete paper | Editable source | Focus |
 |---|---|---|---|
-| P1: El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto (v1.6; es) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.6.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.6.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
-| P2: De la validez de los componentes a la validez de la decisión (v0.9; es) | [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.9.pdf) | [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.9.docx) | Positioning: how component evidence supports a concrete decision. |
-| P3: De la obstrucción a la recalificación mínima — QUBO/Ising (v0.11; es) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.11.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.11.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
-| P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.10; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.10.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.10.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
-| A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.4; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
-| P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.6; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.6.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.6.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
-| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.7; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.7.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.7.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
-| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.9; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.9.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.9.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
+| P1: El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto (v1.7; es) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.7.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.7.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
+| P2: De la validez de los componentes a la validez de la decisión (v0.10; es) | [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.10.pdf) | [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.10.docx) | Positioning: how component evidence supports a concrete decision. |
+| P3: De la obstrucción a la recalificación mínima — QUBO/Ising (v0.12; es) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.12.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.12.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
+| P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.11; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.11.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.11.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
+| A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.5; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.5.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.5.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
+| P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.7; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.7.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.7.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
+| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.8; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.8.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.8.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
+| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.10; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.10.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.10.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
 
 **All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.7.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.8.md).
 
@@ -145,3 +145,8 @@ La revisión de las 22 entradas visibles y 27 enlaces PDF de autor encontró una
 ## ResearchGate additions incorporated
 
 The seven prepared changes are now incorporated in P1 v1.6, P2 v0.9, P3 v0.11, P4 v0.10 and P7/R3 v0.9. The table above links the complete PDF and DOCX editions. R1/R2 and the P4 supplement retain their current versions. [Exact applied passages and verification](REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081). The existing owner VNext files close the seven proposals; none remains in their active queue. Earlier versions and source research remain available.
+
+
+## Central claims made explicit
+
+The eight opening blocks and the reader map are incorporated. The collection still contains seven main papers and P4's UC21 supplement. [Purpose review, exact applied passages and preservation](REVISION_HISTORY.md#aperturas-y-mapa-de-lectura-incorporados--qea-t082). Existing results, source attribution and earlier editions remain intact. QEA-T082.

@@ -334,30 +334,9 @@ Edición incorporada: [v0.9](https://docs.google.com/document/d/1D3zoKb3Zv6_JV6G
 
 El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
 
-### MSG-P2-01 — Apertura propuesta
 
-Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.9, Drive 1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
-
-**Texto antes — viejo literal completo**
-
-```text
-Resumen
-```
-
-**Texto después — propuesto completo**
-
-```text
-Contribución central y clave de lectura
-
-Tesis central. Justificar una decisión compuesta exige comprobar el uso conjunto de sus resultados, las relaciones materiales entre ellos y las condiciones bajo las que la decisión puede ejecutarse.
-
-Aportación específica. El artículo convierte esa responsabilidad receptora en un producto verificable: un testigo que satisface conjuntamente las obligaciones o un núcleo de conflicto mínimo por inclusión que orienta la reparación. Lo desarrolla en requisitos de interoperabilidad, contratos de evaluación y pruebas prospectivas conectados con trabajos internacionales concretos.
-
-Idea que debe quedar. Ecosystem Awareness cualifica cómo la evidencia disponible sostiene esta decisión y cómo mantener esa justificación cuando cambian sus dependencias.
-
-Resumen
-```
-
-Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+**Incorporación:** el bloque inicial se aplica en [v0.10](https://docs.google.com/document/d/1uIe0JJF4D30zR0Y_ShZpwhe9b9JHgqaaPYuimwzrAcQ/edit). Su texto antes/aplicado completo queda en el [historial de incorporación](REVISION_HISTORY.md#aperturas-y-mapa-de-lectura-incorporados--qea-t082). El par MSG-P2-01 sale de esta cola activa; se conserva la revisión del propósito y el predecesor íntegro [v0.9](https://docs.google.com/document/d/1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0/edit).
 
 AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.
+
+Estado vigente: aplicado, cotejado y publicado. La intervención consta únicamente del bloque de apertura y del identificador de edición; no cambia el resumen ni las secciones previas. No queda un par de esta tanda pendiente.
