@@ -419,3 +419,14 @@ Iván Abril Palma. AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Revisión s
 El [historial acumulativo](REVISION_HISTORY.md#final-production-finish--qea-t091) conserva el plan completo antes/después, los estilos y la comprobación. El [commit anterior 32a5052](https://github.com/dakleyer/structural-awareness-contributions/commit/32a5052f1c0929db519ae3e7520f40624cbfd130) permite recuperar exactamente los PDF/DOCX anteriores a este acabado. El preparado publicado fue 05d100446aeddf30241daba79c03b627c8c2e67f. **Tanda aplicada: sale de la cola pendiente de esta VNext.** Las demás auditorías y propuestas permanecen.
 
 Prioridad Primera; impacto Alto en orientación y lectura; riesgo Bajo de contenido y Medio de composición, comprobado; esfuerzo Medio de validación. Iván Abril Palma; AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; revisión serial del mismo agente. QEA-T091; SYNC-20261206-QEA-PRODUCTION-FINISH.
+
+
+## Complete English edition applied — QEA-T092
+
+6 December 2026. **Applied and verified in v0.17.** [Complete English PDF](P2_From_Component_Validity_to_Decision_Validity_v0.17.pdf) · [Editable English DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.17.docx) · [Native English manuscript](https://docs.google.com/document/d/1TfLSNSRC56YI0m6KtzxnQgfTXIbZ7AXE3KWIes5qIYk/edit).
+
+The complete manuscript, tables, figure labels, captions and reference metadata are in English. Its Spanish predecessor v0.16 remains intact in [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.16.pdf), [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.16.docx) and [the authentic native source](https://docs.google.com/document/d/18hu-PhPbMoHZ4xmPMLXjVjLc6lDgT8oFWYt75CP2JDo/edit). The full literal Spanish/English pairs and label dictionary are in the [cumulative revision history](REVISION_HISTORY.md#complete-english-editions--qea-t092).
+
+27 pages and 7 figures verified. The exported body matches the final English text exactly. Mathematical symbols and scripted indices were checked against the source; source link targets remain intact. The embedded program is identical to its published source and runs with the same result. This translation has been applied and leaves no T092 candidate pending; earlier audits and unrelated proposals remain visible.
+
+Priority First; expected impact High for international readership; translation risk Medium, checked against source; preservation risk Low because the Spanish source remains intact; validation effort High. Iván Abril Palma; AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; serial same-agent review. SYNC-20261206-QEA-ENGLISH-EDITIONS.

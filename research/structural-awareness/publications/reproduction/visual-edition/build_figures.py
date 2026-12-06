@@ -1,5 +1,5 @@
 """Reproducible scientific figure edition, QEA-T088.
-Original geometry and all text are retained in the 32 restyled source diagrams.
+Original geometry is retained in the 32 source diagrams; their labels are translated using the explicit English map.
 Numerical exhibits are drawn from the manuscript equations, without fitted data.
 Python standard library + Pillow; render SVG with the adjacent bundled sharp helper.
 """
@@ -48,7 +48,7 @@ def restyle(src,caption):
  rule=ET.Element('{'+N+'}line',{'x1':'36','y1':'110','x2':'1164','y2':'110','stroke':C['grid'],'stroke-width':'1.4'})
  # No universal rule: several source diagrams have a column heading at this height.
  assert visible(root)==before,'A source label was lost'
- return ET.tostring(root,encoding='unicode'),{'source_label_sha256':digest(json.dumps(before,ensure_ascii=False)),'labels_preserved':True}
+ return ET.tostring(root,encoding='unicode'),{'source_label_sha256':digest(json.dumps(before,ensure_ascii=False)),'source_labels_accounted_for':True}
 class SVG:
  def __init__(self,h,title,sub,desc=''):
   self.h=h;self.s=[f'<svg xmlns="{N}" width="1200" height="{h}" viewBox="0 0 1200 {h}" role="img"><title>{escape(title)}</title><desc>{escape(desc)}</desc><defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="strokeWidth"><path d="M0,0 L8,4 L0,8" fill="{C["muted"]}"/></marker></defs>']
@@ -266,6 +266,29 @@ def apply_readability_polish(key, svg):
  assert before==[''.join(t.itertext()) for t in root.iter('{'+N+'}text')],key
  return ET.tostring(root,encoding='unicode')
 
+
+def apply_english_labels(key, svg, labels):
+ """Translate labels, retaining geometry, mathematical notation and relationships."""
+ root=ET.fromstring(svg)
+ for e in root.iter():
+  if e.text in labels:e.text=labels[e.text]
+  if e.tail in labels:e.tail=labels[e.tail]
+ # Fit translated lines within the existing canvas and containing panels.
+ boxes=[r for r in root.iter('{'+N+'}rect') if r.get('width') and r.get('height')]
+ for e in root.iter('{'+N+'}text'):
+  size=float(e.get('font-size','26'));x=float(e.get('x','0'));y=float(e.get('y','0'));anchor=e.get('text-anchor','start')
+  lines=[''.join(t.itertext()) for t in list(e) if t.tag=='{'+N+'}tspan' and t.get('x') is not None] or [''.join(e.itertext())]
+  allowed=(1170-x if anchor=='start' else x-30 if anchor=='end' else min(x-30,1170-x)*2)
+  for b in boxes:
+   bx=float(b.get('x','0'));by=float(b.get('y','0'));bw=float(b.get('width','0'));bh=float(b.get('height','0'))
+   if bw<1150 and bx+5<x<bx+bw-5 and by+12<y<by+bh-4:
+    a=(bx+bw-12-x if anchor=='start' else x-bx-12 if anchor=='end' else min(x-bx-10,bx+bw-x-10)*2)
+    if a>35:allowed=min(allowed,a)
+  font=ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf' if e.get('font-weight') in ('600','700') else 'C:/Windows/Fonts/arial.ttf',round(size))
+  width=max(font.getlength(s) for s in lines)
+  if width>allowed>0:e.set('font-size',str(round(size*allowed/width,2)))
+ return ET.tostring(root,encoding='unicode')
+
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--source-dir',default='../P1-P4');ap.add_argument('--out',default='.');ap.add_argument('--captions',default='figure-specifications.json');a=ap.parse_args()
  out=Path(a.out);out.mkdir(parents=True,exist_ok=True);spec=json.loads(Path(a.captions).read_text(encoding='utf8'));records=[]
@@ -273,6 +296,7 @@ def main():
   for i,name in enumerate(names,1):
    key=f'{paper}_F{i:02}';src=(Path(a.source_dir)/(name+'.svg')).read_text(encoding='utf8');svg,check=restyle(src,spec['existing'][paper][i-1]['caption'])
    svg=apply_readability_polish(key,svg)
+   svg=apply_english_labels(key,svg,spec.get('english_labels',{}))
    (out/(key+'.svg')).write_text(svg,encoding='utf8');records.append({'key':key,'paper':paper,'source':f'../P1-P4/{name}.svg','role':'retained scientific diagram','svg_sha256':digest(svg),**check})
  for key,svg in {**make_plots(spec),**new_exhibits()}.items():
   root=ET.fromstring(svg);desc=root.find('{'+N+'}desc')
@@ -280,8 +304,8 @@ def main():
   desc.text=(spec['existing'].get(paper,[])[idx]['caption'] if idx<len(spec['existing'].get(paper,[])) else spec['new'][paper])
   svg=ET.tostring(root,encoding='unicode');(out/(key+'.svg')).write_text(svg,encoding='utf8')
   records.append({'key':key,'paper':paper,'role':'new scientific exhibit' if key in ['R1_F03','R2_F03','R3_F05'] else 'redrawn exact construction','svg_sha256':digest(svg)})
- report={'task':'QEA-T088','source_commit':spec['source_commit'],'figures':records,'total':len(records),'verification':verify_math(),'readability_review':{'task':'QEA-T090','source_commit':'603be96d0668a2f7e975475fe46e6bdb2a2880bd','typography_only_figures':["P1_F01","P1_F04","P1_F05","P2_F01","P2_F07","P3_F05","A4-S1_F01","A4-S1_F04"],'unchanged_scientific_labels':True},'licence':'Original figure design CC BY-SA 4.0; source equations and attribution remain with the manuscripts.'}
+ report={'task':'QEA-T088','source_commit':spec['source_commit'],'figures':records,'total':len(records),'verification':verify_math(),'language_review':{'task':'QEA-T092','language':'en','source_commit':'23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab','label_translation':'explicit reviewed dictionary','geometry_preserved':True},'readability_review':{'task':'QEA-T090','source_commit':'603be96d0668a2f7e975475fe46e6bdb2a2880bd','typography_only_figures':["P1_F01","P1_F04","P1_F05","P2_F01","P2_F07","P3_F05","A4-S1_F01","A4-S1_F04"],'unchanged_scientific_labels':True},'licence':'Original figure design CC BY-SA 4.0; source equations and attribution remain with the manuscripts.'}
  assert len(records)==43
  (out/'figure-manifest.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
- print(json.dumps({'figures':len(records),'original_diagram_labels_preserved':32,'arithmetic':'passed'}))
+ print(json.dumps({'figures':len(records),'translated_diagrams_with_retained_geometry':32,'arithmetic':'passed'}))
 if __name__=='__main__':main()

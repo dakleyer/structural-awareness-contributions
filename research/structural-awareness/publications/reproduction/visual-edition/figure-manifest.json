@@ -7,288 +7,288 @@
       "paper": "P1",
       "source": "../P1-P4/D3_01.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "41936db4e423a7ce2e4c6b8cb6574e3d2d5614bd16c0fe551ce4e03596b48c31",
+      "svg_sha256": "c5da05883405e24e0bd4c8be411b9847cdcf5fbf5aa3231d7c49df04f53f678f",
       "source_label_sha256": "4a92c8e64286b46d7e1ee96df339c0ec743e01c0848b5737f180bf155ae8a2e3",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P1_F02",
       "paper": "P1",
       "source": "../P1-P4/D3_02.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "4263400638de73b7c1b9eb1427b5173e84eaf3c82b564463774166e1a7c746e3",
+      "svg_sha256": "e928354fcbf12cd3e52d222cfca2023007e53d4fcdc03163f38f96de71541b05",
       "source_label_sha256": "13dc2441718f919c8e3c6ef278a6044b7f159cef6223697ca3c1a2b99c3f2d97",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P1_F03",
       "paper": "P1",
       "source": "../P1-P4/D3_03.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "9e752a3332e947979d8bcb601fba08f5a00bb9930d499dedd8cdc24f2ee8c3df",
+      "svg_sha256": "ae842a9cdbdf87b72890a2b6cdea90a398a30a5bb34dd0baf528d66236592fa3",
       "source_label_sha256": "9b8e73bf5eb91847457c7db9fe3ca9627a88609daa7d38c28032459bca46f7c3",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P1_F04",
       "paper": "P1",
       "source": "../P1-P4/D3_04.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "19ed970c80fbfbe7d31ea6ae8f26debc48bab25b9f8c151e450ea9df008d7919",
+      "svg_sha256": "9b29bce2c50a146b1561aaac863419630815b8828cb5981a54082771e922309c",
       "source_label_sha256": "c192c5c87b1ef13d909a1c6e56050ff283504668812ab56e60b581b55bd8295c",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P1_F05",
       "paper": "P1",
       "source": "../P1-P4/D3_QAVA.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "70d3862920546d36ca74f2b17eae8c9c43c9e430a192c801813c2081a3871516",
+      "svg_sha256": "c3bd3a5490a2e6c69e02d368d331a8108b2683912a383a3c4daad880c21eaaf6",
       "source_label_sha256": "61311e1dc24f2778c48d6317212f66073ec77c5b7caab3a008be31f5ece3f54f",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P1_F06",
       "paper": "P1",
       "source": "../P1-P4/D3_05.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "b2e697491828bf73c074075d7d03f7380790d126b2357a9f3a86258e435336e4",
+      "svg_sha256": "49d9fac2d85c98cb8b44b152b9e996352779aa5d90cd740fc117f799f8116a48",
       "source_label_sha256": "259175a2e7390b40718922f8ab595a85470a06ac37a62d8a8450c4113fec18cb",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P2_F01",
       "paper": "P2",
       "source": "../P1-P4/D4_01.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "7c9e8f298beebb0a51feaddaeaffad9c111f0d913461826552e760f8aa10af26",
+      "svg_sha256": "7915905329ad96113479746c4e7f803575ffb3ba796acc766210098433766a51",
       "source_label_sha256": "a6d8737c48868372a912e8819d25041a03b38b1dbc195bc829e9b076f0977914",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P2_F02",
       "paper": "P2",
       "source": "../P1-P4/D4_02.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "b39020a06f4e726cbc4c1840b2056fbdd47a1f525edcda9108db6267c6aecfdc",
+      "svg_sha256": "1bef0d8d609a152e5dd1f17b263b29d2c3fc59c871352226082d5e67a732fdb1",
       "source_label_sha256": "d9d5c10119ed7221ef23f27d074b008bd5235d3c7ec77d61f52f2bd87daccaa3",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P2_F03",
       "paper": "P2",
       "source": "../P1-P4/D4_03.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "16ff365da9690340bbcbce1db9f51c6bac13c987ce84be9acbb118e7838691f3",
+      "svg_sha256": "90325c4f3471f622a2cb4e9aa92b2818aee07ca70a73ed0a994b93756b8ef812",
       "source_label_sha256": "86b2896a9624ac4ab34ed16738689d4fef534658f5966d8edb58908508cf385f",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P2_F04",
       "paper": "P2",
       "source": "../P1-P4/D4_04.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "dd3463a20ff0760ef5510d83c620d6c62d88645863e65fb9b1f88fcdfc86bbe6",
+      "svg_sha256": "a82b12a536865e5c855ac68cd100e32703b90cc1129adf84d3221de6935c614c",
       "source_label_sha256": "27d405c6100d8dbb0294b9c82d39b3d67f1445d2747a06d0f346cbbb8dd047af",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P2_F05",
       "paper": "P2",
       "source": "../P1-P4/D4_PQC.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "5287b6b1511921bdeee12f0a99d2fd6016f9940cd04d3b6118e76f2a3fc18cb3",
+      "svg_sha256": "928e67edbab685c929eb985fc82958e32ca2db8d3e2d81eb03405444049c0455",
       "source_label_sha256": "580ea47395fb84c95dd29281dc82572fe43ece6f4ea0c62c870fa26f39f2b399",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P2_F06",
       "paper": "P2",
       "source": "../P1-P4/D4_06.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "ddb526f214b052cfe73134794e59b22a1a6046a09d086ae8f9c06ae65e48e3b5",
+      "svg_sha256": "5fdae55a1ce8e419bf065cdbc5d0f98822965fe9d0cab2462711bdcb5ded4b78",
       "source_label_sha256": "287012b0852e83c8fe5a6b2667d7c3720dd51103f03c4425840cb75686416d40",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P2_F07",
       "paper": "P2",
       "source": "../P1-P4/D4_05.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "bd1befb911fe0d0f112b7ed3b043aec6412aa7587751d1b74c90fe2e328a2ab0",
+      "svg_sha256": "45800d6bce5c3eb0cb206c279bd98483c0cd4eff049e9fba9a56fbd569080fb1",
       "source_label_sha256": "988fe9a172581caebfadb197a71cfba3a45bd6f8cdeb38c4b35873d0aa4bfeda",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P3_F01",
       "paper": "P3",
       "source": "../P1-P4/A3_01.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "e9f2a7144852546cef8903eb9e408287459e8c46f75c9fb35e547f17fbc4d839",
+      "svg_sha256": "06caaa71b177b7bdc586e1c16253eb9ca2eeb6087e2a91cb58859e1844b59e88",
       "source_label_sha256": "d7ab6d9d5b6d27e1ac8eb811289387ba4ee0826458dd885083f4c28b46c8a730",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P3_F02",
       "paper": "P3",
       "source": "../P1-P4/A3_02.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "98be9da48eee96ab6f61863154380716b690adb07ff984936f1c73207b24b48f",
+      "svg_sha256": "3be93ed544f2abd22d095745d619b064bf78cd9ba1309c2dacaf63ff63038959",
       "source_label_sha256": "5cd3305b5f9fde17827191887c5f9b67ca439c96b622d44d3b158945d9214f4f",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P3_F03",
       "paper": "P3",
       "source": "../P1-P4/A3_03.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "551fb348f70b1d1624e29374d90e8017aac91c4d877b246637306747bfceb322",
+      "svg_sha256": "e9b1009ec81b59b1d70de5de855fbb1113133eb30255b35686783798a105a222",
       "source_label_sha256": "c5e99a527b131417f5159584c8483be1253c2dac7dd8790480cfeba553f19414",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P3_F04",
       "paper": "P3",
       "source": "../P1-P4/A3_05.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "a08ff112152e6ce347c4a1c88ffa51b899116240dd07c5b57c16e02f609bc1d3",
+      "svg_sha256": "fd61a2a04eb2c58ea41e283a50308860f2af28c9314efd0bf581a18dd4cc49d5",
       "source_label_sha256": "07b0476fcdc6d9b5764c45fb714b937c30be4b023f9ce4c8ac111236a333f79a",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P3_F05",
       "paper": "P3",
       "source": "../P1-P4/A3_RUTAS.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "7b62eef96e94210f3f20e6b4ba80a9d0206b7c6ecb15a73c4a1e46136fe63a62",
+      "svg_sha256": "3d3d5456109889bb836e10f0527a42165596e7dc3b45e5172d110b0500fd1ac6",
       "source_label_sha256": "4936b39e14441446836d4b979940cc11f61728e21af74d8addf51368b08f19b5",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P3_F06",
       "paper": "P3",
       "source": "../P1-P4/A3_04.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "85bfe3e08fbfc25a02500b9b8617fc89d7160176361cc1d654f1e4cd6f9a1bbc",
+      "svg_sha256": "2d22c976ffb00374838df44919901c606cfb22a709dad49768a940afb01058f3",
       "source_label_sha256": "928e139ccfcd290ac7e61e149f97e993c9ae6669aa377f263143a85ffbe0ec2f",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P4_F01",
       "paper": "P4",
       "source": "../P1-P4/A4_01.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "c281e02631d879e70e7936a362b7008449360dc564c49fa92a6e18838df1108f",
+      "svg_sha256": "3003ac5f0a5b6ceaecbc6d8a03f5f4428401d8cef1699de8d11c6c2b6177db01",
       "source_label_sha256": "97907fe13bc83c4772f61656193393c62229027d084623922a6ec5548aedff19",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P4_F02",
       "paper": "P4",
       "source": "../P1-P4/A4_02.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "2ebd936f8a2e5a62e18ca7ef3c5b8439b72a0bf47775a4fecca93c0bc3ea4c05",
+      "svg_sha256": "bb826423ef7c484eb640ca2dbe68cf804ce8c9ac083de9f48213ea2d616058f8",
       "source_label_sha256": "c8a2933c34d388c3ec9793433daa84d2342e72a3146756e18b73636473051ed7",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P4_F03",
       "paper": "P4",
       "source": "../P1-P4/A4_COTA.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "7dc593582ba5916920ed0ce1505d0e5144fd7ba6c5eef542e2827ba95b8d7635",
+      "svg_sha256": "28162803c76a764369053dff9f079801dd9113f3ae318f19f64b783b6dc4c92e",
       "source_label_sha256": "48dbfaaa831b018fe2d4629f6c6f719e51d76316f9146ef2bbf8512d58eb7da7",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P4_F04",
       "paper": "P4",
       "source": "../P1-P4/A4_03.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "9f665b35ae9c20afa070841a33667dc80d4711ed652e692496abd6f8f1dfc0de",
+      "svg_sha256": "23ab14284b8f0b26b809ad3a219ef0e24736a85375e0c5b861aac65959db81b3",
       "source_label_sha256": "c53deda3aad4086f2b3e609e220d0051dafcc7483bf3ac142ea86f3614924b9a",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P4_F05",
       "paper": "P4",
       "source": "../P1-P4/A4_04.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "c57d03296b86923ba579714a4ead974dbd4d77f90279854207c64fd1b0799c97",
+      "svg_sha256": "2d6d85f080b4541441195895a2088760eee45e7100e8ebb07ac1396e2834ffe0",
       "source_label_sha256": "8400ca6ede890df908df87e1fe339c9a1bd29bed12cf1c96ebbe747c6eb4c57f",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P4_F06",
       "paper": "P4",
       "source": "../P1-P4/A4_05.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "af668bffb112ee2306ccd2798f42e1bb24676281159f04f918b46db1492b2e56",
+      "svg_sha256": "039da91f5212a995cc4c5dde5d249af75894fda48928b81b4cadc542cbdc7f63",
       "source_label_sha256": "cd8c775a4cad25dd02499643f61861b868a0b424df7bc2fc9317aa92b38ee1ab",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "P4_F07",
       "paper": "P4",
       "source": "../P1-P4/A4_MODULOS.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "f3d75cefcb67aef44a5e523b2845fe16dafe5ba7bd75f885d27a4e042b34523b",
+      "svg_sha256": "0c8b05d57322c96bd144650e740ccab34b9bdbe41f3c9b93ea35efe616d7b263",
       "source_label_sha256": "fd73b8660b9126113b9b611d9ce6325255b07b77104ad1b1fb41020f8bbbb36a",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "A4-S1_F01",
       "paper": "A4-S1",
       "source": "../P1-P4/UC_01.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "aa1104ed1913c44dbebc614ea59be3855bc37e7c380b99286d1963c156596735",
+      "svg_sha256": "68c3c5b503b1e877905185f91fcdcd0634a2b42c045a804df67d244ed9dae494",
       "source_label_sha256": "ac1b5093265a7d5daee324f77a0f37eb0a7d1e8ad3fd9e2c7eeaf8b4cb6594a8",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "A4-S1_F02",
       "paper": "A4-S1",
       "source": "../P1-P4/UC_02.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "c10de7d6245a74e1300f5afd85c1060ec223c4fe5c6af8b055bf0290a87ad238",
+      "svg_sha256": "4d48989c8ae8f1612b400f831c66c5e7a81db4197758a1f335a6e743ebbdc6a8",
       "source_label_sha256": "a2eafe647cdf98e24037082f2ba447dc6338aab0cc372b5ec68d515f3741fc8b",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "A4-S1_F03",
       "paper": "A4-S1",
       "source": "../P1-P4/UC_03.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "713245e4d6daec71703f8ff69b176b74c2f8f81e2955b5340313ff223eaab50d",
+      "svg_sha256": "0ae57af2ff22fb8108990ae0e62eb539c6c16778abff7959cd412a480e8747af",
       "source_label_sha256": "b3f60b992b5a7534f0b43895391d6847b8bee9daddbc30e34d93cd09f4a278d7",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "A4-S1_F04",
       "paper": "A4-S1",
       "source": "../P1-P4/UC_04.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "ce353363e445376372a82a39a5ea7e911cd313a362e86439e42e9caa32f34df2",
+      "svg_sha256": "63928a9eab2a9c25af0ad16f588bb9d8c3629e99754207088e06f3a16685d2e3",
       "source_label_sha256": "486299819252522d79753a9b7d44a945b9e84c618fa55c408e5b004a75cff9fd",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "A4-S1_F05",
       "paper": "A4-S1",
       "source": "../P1-P4/UC_05.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "e6c982efda79f991ba73e8288ed9905e2863c947abab01663c2bce80bf8f6a8e",
+      "svg_sha256": "f096ec677d01b3a63a8cd25cb78c2f98cda2d11dc402e93c90351d8c994c6f5c",
       "source_label_sha256": "3b38b4dd762cbb183cf20e2b9b15650d2085aea902799eed49632168b19932aa",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "A4-S1_F06",
       "paper": "A4-S1",
       "source": "../P1-P4/UC_06.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "2fb6009027f85b9968cb03abc6a5fac9e9c8131ca993221ec5de868a1ef80485",
+      "svg_sha256": "0abc6eba353a1ad77d073ca7e614be2ff2796345eddf6d487d060edde092eaba",
       "source_label_sha256": "2e19c1c469caff619906140f9fe06a81b2344dbe5a1e193e04a653f241a66273",
-      "labels_preserved": true
+      "source_labels_accounted_for": true
     },
     {
       "key": "R1_F01",
@@ -362,6 +362,13 @@
     "exact_arithmetic_checks": "passed",
     "source_laws": "R1 §§4–6,9.4; R2 §§4,9.3; R3 §§6.1–6.8,8.2",
     "new_experiments": false
+  },
+  "language_review": {
+    "task": "QEA-T092",
+    "language": "en",
+    "source_commit": "23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab",
+    "label_translation": "explicit reviewed dictionary",
+    "geometry_preserved": true
   },
   "readability_review": {
     "task": "QEA-T090",

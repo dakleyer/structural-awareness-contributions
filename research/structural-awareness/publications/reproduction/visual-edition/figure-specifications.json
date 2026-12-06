@@ -2,88 +2,88 @@
   "existing": {
     "P1": [
       {
-        "caption": "Figura 1. Una reparación autorizada sobre v₀ debe recalificarse si la dependencia pasa a v₁ antes de ejecutar. Atestación, mandato y registro del cambio pueden seguir siendo correctos. Esquema de §1."
+        "caption": "Figure 1. An authorized repair on v₀ must be requalified if the dependency moves to v₁ before execution. Attestation, mandate, and change log can remain valid. Scheme of §1."
       },
       {
-        "caption": "Figura 2. Testigo exacto de insuficiencia: dos estados con igual información entregada requieren respuestas distintas. El resumen debe conservar las distinciones pertinentes para la pregunta. D3-S1, §3."
+        "caption": "Figure 2. Exact witness of insufficiency: two states with the same information provided require different responses. The summary must retain the distinctions relevant to the question. D3-S1, §3."
       },
       {
-        "caption": "Figura 3. El resumen y el soporte conservado pueden empatar para r₀; ante r₁, conservar la distinción abre una capacidad que el resumen reducido perdió. Las condiciones son las de D3-C2, §5."
+        "caption": "Figure 3. The summary and the preserved support can tie for r₀; for r₁, preserving the distinction enables a capability the reduced summary lost. The conditions are those of D3-C2, §5."
       },
       {
-        "caption": "Figura 4. La recalificación enriquece el resumen mediante consultas elegibles que separan todos los pares conflictivos. El dibujo ilustra la condición de cobertura D3-R1, §6."
+        "caption": "Figure 4. Requalification enriches the summary through eligible queries that separate all conflicting pairs. The drawing illustrates the D3-R1 coverage condition, §6."
       },
       {
-        "caption": "Figura 5. Mismas marginales locales, respuestas colectivas diferentes: el riesgo conjunto puede recorrer [0; 0,1]. La distinción requerida por la pregunta debe llegar al receptor. Ejemplo QAVA, proposición 1, y puente de §8."
+        "caption": "Figure 5. Same local marginals, different collective responses: the joint risk can range [0; 0,1]. The distinction required by the question must reach the receiver. Example QAVA, proposition 1, and bridge of §8."
       },
       {
-        "caption": "Figura 6. El empate R2 calibra el caso conocido. La capacidad se fija antes de R3; la evidencia legítima puede llegar después. Preparación repetida y adaptación se cuentan durante toda la trayectoria. §9 y [7]."
+        "caption": "Figure 6. The R2 tie calibrates the known case. Capacity is fixed before R3; legitimate evidence may arrive afterward. Repeated preparation and adaptation are counted throughout the trajectory. §9 and [7]."
       }
     ],
     "P2": [
       {
-        "caption": "Figura 1. La cualificación receptora relaciona resultados de origen y condiciones de uso para sostener una conclusión. La decisión sobre la acción conserva su autoridad propia. §§1 y 4."
+        "caption": "Figure 1. The receiving qualification relates the source results and conditions of use to support a conclusion. The decision regarding the action retains its own authority. §§1 and 4."
       },
       {
-        "caption": "Figura 2. Mapa de los ocho diferenciales acumulativos. La tabla de §3 detalla el objeto adicional y el comportamiento observable de cada uno."
+        "caption": "Figure 2. Map of the eight cumulative differentials. The table in §3 details the additional object and observable behavior of each."
       },
       {
-        "caption": "Figura 3. Interfaces propuestas con familias de garantías existentes. La aportación común es explicitar y comprobar el contrato receptor; el mapa no representa asignaciones o aprobaciones institucionales. §5."
+        "caption": "Figure 3. Proposed interfaces with existing guarantee families. The common contribution is to make explicit and verify the receiving contract; the map does not represent institutional allocations or approvals. §5."
       },
       {
-        "caption": "Figura 4. Fundamento formal, cálculo cuántico y garantías quantum-safe tienen objetos diferentes. La interfaz común pregunta qué garantía sostiene la decisión actual. §§6.1–6.2."
+        "caption": "Figure 4. Formal foundations, quantum computation, and quantum-safe guarantees have different objects. Their common interface asks which guarantee supports the current decision. §§6.1–6.2."
       },
       {
-        "caption": "Figura 5. Integridad, vigencia de uso y autenticidad histórica se comprueban por separado. El perfil de Ximo aporta protección criptográfica; EA cualifica qué conclusión continúa justificada. §6.2 y [43]."
+        "caption": "Figure 5. Integrity, validity of use, and historical authenticity are checked separately. Ximo's profile provides cryptographic protection; EA qualifies which conclusion remains justified. §6.2 and [43]."
       },
       {
-        "caption": "Figura 6. Guía de los diez requisitos: definir la base, mantener su validez y demostrar interoperabilidad y comportamiento prospectivo. El texto de RQ1–RQ10 conserva las obligaciones completas."
+        "caption": "Figure 6. Guide to the ten requirements: define the basis, maintain its validity, and demonstrate interoperability and forward-looking behavior. The text of RQ1–RQ10 retains the full obligations."
       },
       {
-        "caption": "Figura 7. Diseño de cuatro brazos para separar cualificación arquitectónica y cálculo. Todos conservan la misma pregunta, calidad y condición de decisión, con coste completo. §8."
+        "caption": "Figure 7. Four-arm design to separate architectural qualification and calculation. All retain the same question, quality, and decision condition, with full cost. §8."
       }
     ],
     "P3": [
       {
-        "caption": "Figura 1. Matriz exacta de cobertura de la instancia de §§4–5: tres pares, tres consultas y costes 3, 3 y 5. Cada marca indica que la consulta separa ese par."
+        "caption": "Figure 1. Exact coverage matrix of the §§4–5 instance: three pairs, three queries and costs 3, 3 and 5. Each mark indicates that the query separates that pair."
       },
       {
-        "caption": "Figura 2. Costes de las cinco coberturas factibles de la instancia. Qc es el óptimo único de coste cinco; las 128 asignaciones incluyen las holguras de la codificación. §5 y Anexo A."
+        "caption": "Figure 2. Costs of the instance's five feasible query menus. Qc is the unique optimum of cost five; the 128 assignments include the encoding's slack bits. §5 and Appendix A."
       },
       {
-        "caption": "Figura 3. Relación entre la formulación, la búsqueda variacional y la verificación clásica. La ejecución de las consultas y la autoridad para intervenir se comprueban por separado. §6."
+        "caption": "Figure 3. Relationship between formulation, variational search, and classical verification. The execution of queries and the authority to intervene are checked separately. §6."
       },
       {
-        "caption": "Figura 4. Contraejemplo exacto: cambiar sólo el coeficiente de x de −3 a −1 mueve el mínimo de (1,0) a (0,1). Actualización local de términos y cambio local del óptimo son propiedades diferentes. [10, §5]."
+        "caption": "Figure 4. Exact counterexample: changing only the coefficient of x from −3 to −1 moves the minimum from (1,0) to (0,1). Local updating of terms and local change of optimum are different properties. [10, §5]."
       },
       {
-        "caption": "Figura 5. El piloto distingue conformidad del plan e identificación de la regla. La verdad de referencia permanece en el registro de puntuación; el evaluador recibe sólo las observaciones autorizadas. Instancia de dominio propuesta, no ejecución del piloto. [11–12]."
+        "caption": "Figure 5. The pilot distinguishes between plan conformity and rule identification. The reference truth remains in the score record; the evaluator receives only the authorized observations. Proposed domain instance, not pilot execution. [11–12]."
       },
       {
-        "caption": "Figura 6. Las tres familias mantienen objetivos y certificados distintos: par testigo, cobertura suficiente o plan de intervención factible y autorizado. §10."
+        "caption": "Figure 6. The three families maintain different objectives and certifications: witness pair, sufficient coverage, or feasible and authorized intervention plan. §10."
       }
     ],
     "P4": [
       {
-        "caption": "Figura 1. Ejemplo de §1: con marginales 0,1 y 0,1 el riesgo conjunto admite [0; 0,1]; la independencia da 0,01. Una nueva cota cualificada 0,03 puede sostener el umbral 0,05. [5, proposición 1]."
+        "caption": "Figure 1. Example of §1: with marginals 0.1 and 0.1 the joint risk admits [0; 0.1]; independence gives 0.01. A new qualified bound 0.03 can sustain the threshold 0.05. [5, proposition 1]."
       },
       {
-        "caption": "Figura 2. Contrato, modelo, certificado y artefacto deben referenciar el mismo problema y sus condiciones vigentes. Las flechas muestran correspondencia, no una secuencia causal de ejecución. §2."
+        "caption": "Figure 2. Contract, model, certificate, and artifact must reference the same problem and its current conditions. The arrows show correspondence, not a causal sequence of execution. §2."
       },
       {
-        "caption": "Figura 3. Referencia analítica QAVA para p₀=0 y q=0,005: 1−0,995^T. Los puntos representan valores exactos del modelo sintético; a diez pasos la cota redondeada al alza es 0,04889. §4 y [5, ecuación 6]."
+        "caption": "Figure 3. QAVA analytical reference for p₀=0 and q=0.005: 1−0.995^T. The points represent exact values of the synthetic model; at ten steps the bound rounded up is 0.04889. §4 and [5, equation 6]."
       },
       {
-        "caption": "Figura 4. Dos resultados positivos: restringir estados y evoluciones ya cubiertos conserva el certificado sin aumentar la cota; una reexpresión unitaria fiel transporta la misma cota. Se mantienen los supuestos de A4-R1/R2, §4."
+        "caption": "Figure 4. Two positive results: restricting states and evolutions already covered preserves the certificate without increasing the bound; a faithful unitary restatement carries over the same bound. The assumptions of A4-R1/R2, §4 are maintained."
       },
       {
-        "caption": "Figura 5. La revisión dirigida conserva las rutas cuya garantía sigue siendo aplicable y revalida o reconstruye las afectadas. Esquema de continuidad selectiva de §§3 y 5."
+        "caption": "Figure 5. The targeted review preserves routes whose guarantee remains applicable and revalidates or rebuilds those affected. Selective continuity scheme of §§3 and 5."
       },
       {
-        "caption": "Figura 6. R2 → congelación → R3 organiza la evaluación. T1–T3 prueban cambios; CP1–CP2 comprueban conservación y estabilidad del cálculo. La tabla de §7 especifica los resultados verificables."
+        "caption": "Figure 6. R2 → freeze → R3 organizes the assessment. T1–T3 introduce changes; CP1–CP2 check preservation and computational stability. The table in §7 states the verifiable results."
       },
       {
-        "caption": "Figura 7. Tres verificaciones coordinadas: cota robusta del certificado, precisión/coste del cálculo fijado y utilidad prospectiva de la alerta. Comparten contrato y trazabilidad, pero cada una conserva su referencia y criterio de éxito. §7, QAVA y propuesta Ximo v0.4."
+        "caption": "Figure 7. Three coordinated verifications: robust certificate threshold, fixed calculation accuracy/cost, and prospective alert utility. They share a contract and traceability, but each retains its reference and success criteria. §7, QAVA and Ximo proposal v0.4."
       }
     ],
     "R1": [
@@ -118,22 +118,22 @@
     ],
     "A4-S1": [
       {
-        "caption": "Figura 1. Una autorización puede conservar identidad y mandato mientras cambia su dependencia material. La responsabilidad adicional es llevar ese cambio hasta la conclusión receptora y completar su recalificación. Esquema de UC21-R."
+        "caption": "Figure 1. An authorization may retain its identity and mandate while its material dependency changes. The additional responsibility is to carry that change to the receiving entity's conclusion and complete its requalification. UC21-R Outline."
       },
       {
-        "caption": "Figura 2. Los contextos comparten s₀, s₁ y m. El estado real s₁ aparece en la construcción matemática; su presencia en un contexto no supone que el receptor ya lo haya observado. §3.1."
+        "caption": "Figure 2. Contexts share s₀, s₁, and m. The actual state s₁ appears in the mathematical construction; its presence in a context does not imply that the receiver has already observed it. §3.1."
       },
       {
-        "caption": "Figura 3. Cuatro controles positivos y negativos distinguen estado conservado, cambio sin señal, señal recibida sin revisión y recalificación completada. Atestación y mandato se mantienen válidos en las cuatro columnas. §§3–4."
+        "caption": "Figure 3. Four positive and negative controls distinguish preserved status, change without signal, signal received without review, and completed requalification. Attestation and mandate remain valid in all four columns. §§3–4."
       },
       {
-        "caption": "Figura 4. Dos registros locales en verde pueden ocultar disposiciones receptoras distintas. Conservar señal, versión y estado de recalificación permite separar el caso obstruido del caso restaurado. §5 y D3-S1."
+        "caption": "Figure 4. Two local registers in green may conceal different receiving arrangements. Retaining signal, version, and requalification status allows separating the obstructed case from the restored case. §5 and D3-S1."
       },
       {
-        "caption": "Figura 5. El certificado directo verifica compatibilidad y la cláusula material. La construcción cohomológica conserva una ruta propia: soporte, módulo, restricciones, complejo relativo y prueba de correspondencia. §6."
+        "caption": "Figure 5. The direct certificate verifies compatibility and the material clause. The cohomological construction maintains its own path: support, module, restrictions, relative complex, and proof of correspondence. §6."
       },
       {
-        "caption": "Figura 6. R2 calibra el caso conocido; después se fijan mecanismos y recursos. R3 pone a prueba una capacidad previa, admite evidencia legítima nueva y cuenta la adaptación y cualquier nueva preparación. Protocolo de §8."
+        "caption": "Figure 6. R2 calibrates the known case; then mechanisms and resources are established. R3 tests prior capability, admits legitimate new evidence, and accounts for adaptation and any new preparation. Protocol of §8."
       }
     ]
   },
@@ -142,5 +142,395 @@
     "R2": "Figure 3. A Hall certificate makes the qualified-capacity bottleneck visible. Six specialist obligations share four eligible slots; two general obligations have eight separate general slots. The twelve nominal opportunities serve six of eight obligations, and the specialist deficiency is two. Two additional compatible specialist slots restore full coverage; four additional general slots leave coverage unchanged. The graph and profile bars reproduce the unit-review construction in §§4 and 9.3.",
     "R3": "Figure 5. Sensitivity precision is governed by observed failures. For the fixed-policy independent-failure statement in §8.2, an absolute error of five percentage points and failure probability η=0.05 require ceil(log(2/η)/(2×0.05²))=738 failure episodes under the stated Hoeffding bound. At prevalence 0.001, 738,000 episodes contain 738 failures in expectation. The prevalence panels show this planning expectation, separately from the required observed failure count; calibration and policy selection retain their own contracts."
   },
-  "source_commit": "30bc1362854b438dd63694b80609c2b9c854d89e"
+  "source_commit": "30bc1362854b438dd63694b80609c2b9c854d89e",
+  "english_labels": {
+    "El dato cambia; la autorización conserva su historia": "The data change; the authorization retains its history",
+    "Ejemplo de reparación diferida: la pregunta es si la base sigue siendo válida ahora.": "Deferred repair: does the basis remain valid for the operation now?",
+    "1. Se autoriza": "1. Authorization",
+    "Estado de referencia v₀": "Reference state v₀",
+    "Mandato y atestación válidos": "Valid mandate and attestation",
+    "2. Cambia el estado": "2. State change",
+    "Nuevo estado v₁": "New state v₁",
+    "El cambio queda registrado": "The change is recorded",
+    "3. Se va a ejecutar": "3. Pending execution",
+    "¿Sigue justificada": "Is the same repair",
+    "la misma reparación?": "still justified?",
+    "Autorizar con v₀": "Authorize on v₀",
+    "Observar v₁": "Observe v₁",
+    "Recalificar el uso": "Requalify its use",
+    "Una interfaz basta cuando conserva las diferencias necesarias": "An interface suffices when it preserves the required distinctions",
+    "Estado admisible": "Admissible state",
+    "Información entregada": "Information delivered",
+    "Respuesta requerida": "Required response",
+    "Mundo w": "World w",
+    "Mundo w′": "World w′",
+    "Mismo resumen": "Same summary",
+    "Respuesta r(w)": "Response r(w)",
+    "Otra: r(w′)": "Different: r(w′)",
+    "Si r(w) ≠ r(w′), ese resumen no permite responder exactamente.": "If r(w) ≠ r(w′), this summary cannot determine the exact response.",
+    "Conservar una distinción permite responder una pregunta posterior": "Preserving a distinction enables a later question to be answered",
+    "SA-O2 y cambio de pregunta: valor positivo de la información preservada.": "SA-O2 and a new question: positive value of preserved information.",
+    "REPRESENTACIÓN": "REPRESENTATION",
+    "PREGUNTA INICIAL": "INITIAL QUESTION",
+    "NUEVA PREGUNTA": "NEW QUESTION",
+    "Resumen reducido": "Reduced summary",
+    "Descarta la traza": "Discards the trace",
+    "Soporte conservado": "Preserved support",
+    "Retiene la distinción": "Retains the distinction",
+    "Ambos pueden": "Both can",
+    "responder r₀": "answer r₀",
+    "Misma capacidad": "Same capacity",
+    "para r₀": "for r₀",
+    "No distingue": "Cannot distinguish",
+    "Si perdió lo necesario": "If required information was lost",
+    "Puede distinguir": "Can distinguish",
+    "Si r₁ se lee del soporte": "If r₁ can be read from support",
+    "Recalificar es separar los pares que la decisión necesita": "Requalification separates the pairs the decision must distinguish",
+    "Antes de consultar": "Before the query",
+    "Respuestas diferentes": "Different responses",
+    "Consulta elegible Q": "Eligible query Q",
+    "Disponible y autorizada": "Available and authorized",
+    "Aporta la distinción": "Supplies the distinction",
+    "Después de consultar": "After the query",
+    "Resumen enriquecido": "Enriched summary",
+    "Respuesta determinada": "Determinate response",
+    "Q₁ separa este par": "Q₁ separates this pair",
+    "Q₁ o Q₂ lo separa": "Q₁ or Q₂ separates it",
+    "Q₂ separa este par": "Q₂ separates this pair",
+    "Los mismos controles locales permiten riesgos conjuntos distintos": "The same local controls permit different joint risks",
+    "Ejemplo QAVA: p(fallo 1) = p(fallo 2) = 0,1.": "QAVA example: p(failure 1) = p(failure 2) = 0.1.",
+    "Resumen local": "Local summary",
+    "Marginal 1: 0,1": "Marginal 1: 0.1",
+    "Marginal 2: 0,1": "Marginal 2: 0.1",
+    "Pregunta receptora": "Receiving question",
+    "¿Qué riesgo de fallo": "What joint failure risk",
+    "conjunto queda sustentado?": "does the evidence support?",
+    "0,01": "0.01",
+    "0,05": "0.05",
+    "0,1": "0.1",
+    "Intervalo compatible con las marginales: [0; 0,1]": "Interval compatible with the marginals: [0; 0.1]",
+    "0,01 requiere independencia justificada": "0.01 requires justified independence",
+    "El empate en el caso conocido abre la prueba prospectiva": "A tie on the known case opens the prospective test",
+    "Se puntúan capacidad previa, adaptación y coste completo durante la trayectoria.": "Score prior capacity, adaptation and full cost throughout the trajectory.",
+    "R2: caso reparado": "R2: repaired case",
+    "Fijar capacidades": "Freeze capacities",
+    "R3: contexto nuevo": "R3: new context",
+    "Antes del cambio": "Before the change",
+    "Durante la operación": "During operation",
+    "Mecanismo general instalado": "General mechanism installed",
+    "Fuentes, permisos y reglas fijados": "Sources, permissions and rules fixed",
+    "Preparación incluida en el coste": "Preparation included in cost",
+    "Evidencia legítima disponible": "Legitimate evidence available",
+    "Reconocimiento y revisión dirigida": "Recognition and directed review",
+    "Continuidad y coste observados": "Continuity and cost observed",
+    "Preparar después de conocer R3 abre otra preparación y otro registro de costes.": "Preparation after learning R3 opens a new preparation phase and cost record.",
+    "La responsabilidad propia: cualificar el uso conjunto": "The receiver's responsibility: qualify the joint use",
+    "Fuentes de origen": "Originating sources",
+    "Resultados válidos": "Valid results",
+    "Contexto de operación": "Operational context",
+    "Pregunta y dependencias": "Question and dependencies",
+    "Receptor EA": "EA receiver",
+    "¿Qué justifica el conjunto": "What does the combination justify",
+    "para esta operación?": "for this operation?",
+    "¿Qué cambia su validez?": "What changes its validity?",
+    "Decisor": "Decision-maker",
+    "Política y autoridad": "Policy and authority",
+    "Decisión sobre acción": "Decision on action",
+    "La fuente acredita su resultado; el receptor su composición; el decisor autoriza.": "The source supports its result; the receiver its composition; the decision-maker authorizes.",
+    "Ocho diferenciales que se refuerzan entre sí": "Eight mutually reinforcing distinctions",
+    "Composición": "Composition",
+    "Relaciones entre resultados": "Relations between results",
+    "Pregunta vigente": "Current question",
+    "Base válida para ese uso": "Valid basis for that use",
+    "Plasticidad": "Plasticity",
+    "Adaptación del contexto": "Context adaptation",
+    "Distinción preservada": "Preserved distinction",
+    "Información para revisar": "Information for review",
+    "Continuidad": "Continuity",
+    "Conservar lo justificado": "Preserve what remains justified",
+    "Suficiencia operativa": "Operational sufficiency",
+    "Capacidad dentro del plazo": "Capacity within the deadline",
+    "Ventaja prospectiva": "Prospective advantage",
+    "Preparación y coste total": "Preparation and total cost",
+    "Cuántica situada": "Situated quantum work",
+    "Problema y cálculo vigentes": "Current problem and computation",
+    "Interoperar con garantías existentes; explicitar el contrato receptor": "Interoperate with existing guarantees; specify the receiving contract",
+    "Los grupos conservan sus objetos y propietarios. El mapa representa interfaces propuestas.": "Groups retain their objects and owners. This map shows proposed interfaces.",
+    "Identidad y evidencia": "Identity and evidence",
+    "Procedencia y eventos": "Provenance and events",
+    "Gestión y evaluación": "Management and assessment",
+    "Cuántica y transición": "Quantum work and transition",
+    "Contrato receptor EA": "EA receiving contract",
+    "Conclusión y base identificadas": "Identified conclusion and basis",
+    "Relaciones materiales y límites": "Material relations and limits",
+    "Revisión, continuidad y coste": "Review, continuity and cost",
+    "Producto: requisitos, perfiles y pruebas": "Product: requirements, profiles and tests",
+    "reutilizables entre implementaciones.": "reusable across implementations.",
+    "Tres líneas cuánticas con garantías distintas": "Three quantum strands with distinct guarantees",
+    "Fundamento formal": "Formal foundations",
+    "Composición y preguntas": "Composition and questions",
+    "Herramientas quantum-like": "Quantum-like tools",
+    "Cálculo cuántico": "Quantum computation",
+    "Estimación y optimización": "Estimation and optimization",
+    "Modelo y acceso definidos": "Defined model and access",
+    "Garantías quantum-safe": "Quantum-safe guarantees",
+    "Criptografía y claves": "Cryptography and keys",
+    "Migración y agilidad": "Migration and agility",
+    "Pregunta común: ¿qué garantía sostiene ahora esta decisión?": "Common question: which guarantee supports this decision now?",
+    "Tres pruebas diferentes para la misma evidencia": "Three distinct tests for the same evidence",
+    "Perfil poscuántico de Ximo y cualificación del uso por el receptor.": "Ximo's post-quantum profile and qualification of use by the receiver.",
+    "1. Integridad": "1. Integrity",
+    "Mensaje alterado": "Altered message",
+    "La firma no valida": "The signature fails verification",
+    "Rechazar el registro": "Reject the record",
+    "2. Vigencia de uso": "2. Validity for use",
+    "Auténtica y caducada": "Authentic and expired",
+    "Autenticidad conservada": "Authenticity preserved",
+    "Recalificar la conclusión": "Requalify the conclusion",
+    "3. Historia verificable": "3. Verifiable history",
+    "Tras migrar las claves": "After key migration",
+    "Material de validación": "Validation material",
+    "Comprobar el acto histórico": "Verify the historical act",
+    "Proteger un registro y justificar su uso actual son obligaciones conectadas.": "Protecting a record and justifying its current use are connected obligations.",
+    "Diez requisitos unidos por una responsabilidad verificable": "Ten requirements linked by a verifiable responsibility",
+    "Definir la base": "Define the basis",
+    "Pregunta, relaciones materiales,": "Question, material relations,",
+    "límites e información pendiente": "limits and missing information",
+    "Mantener la validez": "Maintain validity",
+    "Revisión, continuidad, capacidad,": "Review, continuity, capacity,",
+    "problema cuántico y conservación": "quantum problem and preservation",
+    "Interoperar y demostrar": "Interoperate and demonstrate",
+    "Propietarios y semántica soportada;": "Owners and supported semantics;",
+    "prueba prospectiva y coste completo": "prospective test and full cost",
+    "Separar el aporte arquitectónico del recurso de cálculo": "Separate architectural contribution from computational resources",
+    "Cálculo clásico": "Classical computation",
+    "Convencional competente": "Competent conventional system",
+    "+ solución clásica": "+ classical solution",
+    "+ solución cuántica": "+ quantum solution",
+    "Adaptación EA": "EA adaptation",
+    "Base": "Conventional",
+    "convencional": "baseline",
+    "Capacidad": "EA",
+    "EA": "capacity",
+    "Misma pregunta y condiciones de decisión; preparación y adaptación contabilizadas.": "Same question and decision conditions; preparation and adaptation accounted for.",
+    "Tres consultas para separar tres pares conflictivos": "Three queries separate three conflicting pairs",
+    "Instancia matemática: seis estados (g,t); cada par comparte g y difiere en t.": "Mathematical instance: six states (g,t); each pair shares g and differs in t.",
+    "PAR QUE DEBE SEPARARSE": "PAIR TO BE SEPARATED",
+    "Coste completo": "Full cost",
+    " cubre los tres pares por 5; Q": " covers all three pairs for 5; Q",
+    " los cubren por 6.": " cover them for 6.",
+    "El mínimo exacto es cinco": "The exact minimum is five",
+    "Las cinco coberturas factibles de la instancia; costes estipulados, no tiempos medidos.": "The instance's five feasible covers; stipulated costs, not measured runtimes.",
+    "128 asignaciones binarias enumeradas; una única asignación de energía mínima.": "128 binary assignments enumerated; a unique minimum-energy assignment.",
+    "La búsqueda cuántica propone; la verificación comprueba": "Quantum search proposes; verification checks",
+    "Problema cualificado": "Qualified problem",
+    "Pares, fuentes y costes": "Pairs, sources and costs",
+    "Restricciones y versión": "Constraints and version",
+    "Codificación QUBO": "QUBO encoding",
+    "Energía y penalizaciones": "Energy and penalties",
+    "Hamiltoniano diagonal": "Diagonal Hamiltonian",
+    "Circuito variacional": "Variational circuit",
+    "Preparar y medir": "Prepare and measure",
+    "Candidatos y energías": "Candidates and energies",
+    "Optimizador clásico": "Classical optimizer",
+    "Ajusta los parámetros": "Adjusts the parameters",
+    "Repite la búsqueda": "Repeats the search",
+    "Verificador clásico": "Classical verifier",
+    "Cobertura, coste y perfil": "Coverage, cost and profile",
+    "Consulta aún elegible": "Query still eligible",
+    "Un cambio local de coeficiente puede cambiar ambos bits": "A local coefficient change can change both bits",
+    "Las cuatro asignaciones se evalúan exactamente; cada energía tiene un mínimo único.": "All four assignments are evaluated exactly; each energy has a unique minimum.",
+    "Sólo cambia −3x a −x": "Only −3x changes to −x",
+    "El óptimo cambia de (1,0) a (0,1): conservar términos no garantiza búsqueda local.": "The optimum changes from (1,0) to (0,1): retaining terms does not ensure local search.",
+    "Un plan puede ser conforme sin identificar la regla aplicada": "A plan can conform without identifying the rule actually used",
+    "Instancia propuesta: dos vehículos, cuatro grupos y seis planes candidatos.": "Proposed instance: two vehicles, four groups and six candidate plans.",
+    "Entrada autorizada": "Authorized input",
+    "Plan y registros elegibles": "Eligible plan and records",
+    "Versiones y tiempo de acceso": "Versions and access time",
+    "Dos reglas declaradas": "Two declared rules",
+    "Puntualidad / ocupación": "Punctuality / occupancy",
+    "Restricciones duras primero": "Hard constraints first",
+    "Referencia reservada": "Held-out reference",
+    "Estado y regla reales": "Actual state and rule",
+    "Sólo para puntuar": "For scoring only",
+    "Q1: conformidad": "Q1: conformance",
+    "¿Puede la regla declarada seleccionar": "Can the declared rule select",
+    "ese plan en el estado admitido?": "this plan in the admitted state?",
+    "Q2: identificación": "Q2: identification",
+    "¿Qué regla se aplicó efectivamente?": "Which rule was actually used?",
+    "Puede seguir abierta aunque Q1 cierre.": "May remain open after Q1 is settled.",
+    "El verificador separa respuesta sustentada, ambigüedad y nueva observación útil.": "The verifier separates a supported answer, ambiguity and a useful new observation.",
+    "Tres familias: tres objetivos y tres certificados": "Three families: three objectives and three certificates",
+    "PC: buscar insuficiencia": "PC: find insufficiency",
+    "Encontrar un par conflictivo": "Find a conflicting pair",
+    "Igual información entregada": "Same information delivered",
+    "Respuestas distintas": "Different responses",
+    "Seleccionar consultas": "Select queries",
+    "Separar todos los pares": "Separate every pair",
+    "Cobertura suficiente": "Sufficient coverage",
+    "Fuentes elegibles": "Eligible sources",
+    "PR: reparar": "PR: repair",
+    "Elegir intervenciones": "Select interventions",
+    "Acciones factibles y autorizadas": "Feasible, authorized actions",
+    "Nueva base verificada": "New basis verified",
+    "La precisión del cálculo no sustituye la validez de su modelo": "Computational precision does not replace model validity",
+    "Dos marginales de fallo 0,1 y 0,1; umbral de política τ = 0,05.": "Two failure marginals of 0.1 and 0.1; policy threshold τ = 0.05.",
+    "0,00": "0.00",
+    "0,03": "0.03",
+    "0,10": "0.10",
+    "Sólo marginales": "Marginals alone",
+    "Rango conjunto admisible": "Admissible joint range",
+    "0,01 con independencia": "0.01 under independence",
+    "Evidencia cualificada": "Qualified evidence",
+    "Cota conjunta ≤ 0,03": "Joint bound ≤ 0.03",
+    "La garantía robusta depende del conjunto admitido, no sólo de una estimación puntual.": "The robust guarantee depends on the admitted set, not just a point estimate.",
+    "Cuatro objetos que deben seguir correspondiéndose": "Four objects whose correspondence must be maintained",
+    "Contrato receptor K": "Receiving contract K",
+    "Operación, pregunta y autoridad": "Operation, question and authority",
+    "Precisión, tolerancia y plazo": "Precision, tolerance and deadline",
+    "Modelo M": "Model M",
+    "Dependencias, estados y evolución": "Dependencies, states and evolution",
+    "Fallo F y horizonte T": "Failure F and horizon T",
+    "Certificado W": "Certificate W",
+    "Garantía y condiciones de validez": "Guarantee and validity conditions",
+    "Versión del problema cubierta": "Covered problem version",
+    "Artefacto de cálculo A": "Computational artifact A",
+    "Preparación, oráculo o Hamiltoniano": "Preparation, oracle or Hamiltonian",
+    "Acceso, circuito y parámetros": "Access, circuit and parameters",
+    "Una referencia analítica exacta para comprobar el certificado": "An exact analytical reference for checking the certificate",
+    "Modelo absorbente sintético: p₀ = 0; q = 0,005; cota = 1 − 0,995^T.": "Synthetic absorbing model: p₀ = 0; q = 0.005; bound = 1 − 0.995^T.",
+    "0,02": "0.02",
+    "0,04": "0.04",
+    "R₁₀ ≤ 0,04889": "R₁₀ ≤ 0.04889",
+    "redondeado al alza": "rounded upward",
+    "Horizonte T (pasos)": "Horizon T (steps)",
+    "Cota R_T": "Bound R_T",
+    "Dos vías positivas para conservar un certificado": "Two positive routes to preserve a certificate",
+    "Restricción del problema": "Problem restriction",
+    "Reexpresión unitaria fiel": "Faithful unitary re-expression",
+    "C anterior": "C previous",
+    "C nuevo": "C new",
+    "y canales Φ": "and channels Φ",
+    "Mismos F y T; evoluciones cubiertas": "Same F and T; covered evolutions",
+    "La cota no aumenta": "The bound does not increase",
+    "Mismo problema y horizonte": "Same problem and horizon",
+    "La cota se conserva": "The bound is preserved",
+    "Revisar lo afectado y conservar las otras ramas": "Review the affected part and retain the other branches",
+    "Esquema de continuidad selectiva: la correspondencia se verifica en cada ruta.": "Selective continuity: correspondence is verified on every route.",
+    "Evidencia": "Evidence",
+    "Modelo / certificado": "Model / certificate",
+    "Uso receptor": "Receiving use",
+    "Dependencia nueva": "New dependency",
+    "Relación afectada": "Affected relation",
+    "Revisar obligaciones": "Review obligations",
+    "Revalidar o rehacer": "Revalidate or rebuild",
+    "Nueva conclusión": "New conclusion",
+    "para esta rama": "for this branch",
+    "Base conservada": "Preserved basis",
+    "Sin cambio material": "No material change",
+    "Garantía aplicable": "Applicable guarantee",
+    "Reuso comprobado": "Verified reuse",
+    "respaldada": "supported",
+    "Un protocolo prospectivo con cambios y controles positivos": "A prospective protocol with changes and positive controls",
+    "R2: empate documentado": "R2: documented tie",
+    "Congelar reglas y recursos": "Freeze rules and resources",
+    "R3: cambio no preparado": "R3: unprepared change",
+    "CAMBIOS QUE EXIGEN REVISIÓN": "CHANGES REQUIRING REVIEW",
+    "Dependencia entre fuentes": "Dependency between sources",
+    "Actualización selectiva": "Selective update",
+    "Nueva pregunta receptora": "New receiving question",
+    "CONTROLES QUE DEBEN CONSERVAR VALOR": "CONTROLS THAT MUST PRESERVE VALUE",
+    "CP1: garantía conservable": "CP1: preservable guarantee",
+    "Restricción o transporte demostrado": "Proven restriction or transport",
+    "CP2: mismo cálculo": "CP2: same computation",
+    "Precisión y cobertura estadísticas": "Statistical precision and coverage",
+    "Certificado, cálculo y alerta conservan pruebas propias": "Certificate, computation and warning retain their own proof obligations",
+    "Certificado robusto": "Robust certificate",
+    "Sobre todos los estados / canales admitidos": "Over all admitted states / channels",
+    "Cota y tolerancia de política": "Bound and policy tolerance",
+    "Cálculo fijado": "Fixed computation",
+    "QAE / comparador clásico, mismo problema": "QAE / classical comparator, same problem",
+    "Error, confianza y coste total": "Error, confidence and total cost",
+    "Alerta prospectiva": "Prospective warning",
+    "Señales disponibles antes de la hora límite": "Signals available before the cutoff",
+    "Antelación, falsas alarmas y utilidad": "Useful advance, false alarms and utility",
+    "El contrato enlaza las tres preguntas; una prueba no reemplaza a las otras.": "The contract links all three questions; one test does not replace the others.",
+    "Controles en verde; una premisa de la operación cambia": "Controls are green; an operational premise changes",
+    "Autorización": "Authorization",
+    "Base de referencia: v₀": "Reference basis: v₀",
+    "Atestación y mandato válidos": "Valid attestation and mandate",
+    "Cambio de contexto": "Context change",
+    "La dependencia pasa a v₁": "The dependency moves to v₁",
+    "El origen registra el cambio": "The origin records the change",
+    "Ejecución receptora": "Receiving execution",
+    "¿Se preserva la base?": "Is the basis preserved?",
+    "¿Se completó la revisión?": "Was the review completed?",
+    "Trabajo adicional: relacionar el cambio con la conclusión": "Additional work: relate the change to the conclusion",
+    "y recalificar la operación dentro de su ventana útil.": "and requalify the operation within its useful window.",
+    "La coincidencia de los datos no decide la admisibilidad": "Agreement on the data does not determine admissibility",
+    "Contextos del modelo; cada participante conserva su observación declarada.": "Model contexts; each participant retains its declared observation.",
+    "C₁: autorización": "C₁: authorization",
+    "Atestación, mandato, base": "Attestation, mandate, basis",
+    "C₂: dependencia": "C₂: dependency",
+    "Cambio y versiones": "Change and versions",
+    "C₃: ejecución": "C₃: execution",
+    "Señal y revisión": "Signal and review",
+    "s₁ es estado real; incluirlo en C₃ no supone que el receptor ya lo conozca.": "s₁ is the actual state; inclusion in C₃ does not mean the receiver already knows it.",
+    "La señal recibida y la revisión completada no equivalen": "A received signal is not a completed review",
+    "Atestación y mandato válidos en los cuatro controles.": "Attestation and mandate are valid in all four controls.",
+    "Sin cambio": "No change",
+    "de base": "of basis",
+    "Cambio": "Change",
+    "sin señal": "without signal",
+    "Señal sin": "Signal without",
+    "recalificar": "requalification",
+    "Revisión": "Review",
+    "completada": "completed",
+    "Estado s₁": "State s₁",
+    "Señal n": "Signal n",
+    "Revisión r_q": "Review r_q",
+    "Admisible A": "Admissible A",
+    "SÍ": "YES",
+    "La recuperación conserva el nuevo estado: restaura la justificación de su uso.": "Recovery retains the new state: it restores justification for its use.",
+    "El resumen pierde una diferencia que el receptor necesita": "The summary loses a distinction the receiver needs",
+    "Cambio; revisión pendiente": "Change; review pending",
+    "Operación no justificada": "Operation unjustified",
+    "Cambio; revisión completada": "Change; review completed",
+    "Operación justificada": "Operation justified",
+    "Mismo vector local": "Same local vector",
+    "Interfaz suficiente": "Sufficient interface",
+    "Conserva versión, señal": "Preserves version, signal",
+    "y revisión aplicable": "and applicable review",
+    "Un agregado del vector perdido no puede reconstruir esa distinción.": "An aggregate of the lost vector cannot reconstruct that distinction.",
+    "Un certificado directo; una extensión matemática con ruta propia": "A direct certificate; a mathematical extension with its own route",
+    "Certificado actual": "Current certificate",
+    "Secciones y solapamientos": "Sections and overlaps",
+    "Pegado único g": "Unique gluing g",
+    "Cláusula material incumplida": "Material clause violated",
+    "Control positivo restaurado": "Positive control restored",
+    "Desarrollo cohomológico": "Cohomological development",
+    "Soporte y módulo abeliano": "Support and Abelian module",
+    "Restricciones y complejo relativo": "Restrictions and relative complex",
+    "Cálculo de la obstrucción": "Compute the obstruction",
+    "Correspondencia con la operación": "Correspondence with the operation",
+    "La prueba de admisibilidad se verifica sin presuponer un invariante no calculado.": "The admissibility proof is checked without assuming an uncomputed invariant.",
+    "El empate conocido no termina la comparación prospectiva": "The known tie does not end the prospective comparison",
+    "Congelar capacidades": "Freeze capacities",
+    "Preparación previa": "Prior preparation",
+    "Mecanismo general, fuentes y permisos": "General mechanism, sources and permissions",
+    "Reglas de actualización y recursos": "Update rules and resources",
+    "Coste de preparación registrado": "Preparation cost recorded",
+    "Adaptación observable": "Observable adaptation",
+    "Evidencia legítima que llega después": "Legitimate evidence arriving later",
+    "Revisión dirigida y continuidad": "Directed review and continuity",
+    "Nueva reparación = nueva preparación": "New repair = new preparation",
+    "Capacidad previa al cambio; adaptación y coste completo durante la trayectoria.": "Pre-change capacity; adaptation and full cost throughout the trajectory."
+  },
+  "language": "en",
+  "translation": {
+    "task": "QEA-T092",
+    "source_commit": "23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab",
+    "geometry": "preserved",
+    "source_files": "frozen Spanish source SVGs; labels translated in presentation assets only"
+  }
 }

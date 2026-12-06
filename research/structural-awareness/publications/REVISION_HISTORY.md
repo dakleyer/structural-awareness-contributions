@@ -116791,3 +116791,14659 @@ Final verification summary:
 ```
 
 Iván Abril Palma. Assisted author/reviewer: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Serial production review; QEA-T091; SYNC-20261206-QEA-PRODUCTION-FINISH.
+
+
+## Complete English editions — QEA-T092
+
+6 December 2026. **Applied.** P1–P4 and the UC21 supplement are now complete English reading editions. The Spanish manuscripts at commit `23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab` remain preserved. R1–R3 retain their existing English editions. This is a language and presentation correction, with the original mathematical claims, results, references and runnable examples retained.
+
+The native translation facility supplied the initial draft. Serial source-by-source review corrected its mathematical terminology and symbol corruption, restored the executable code exactly, and checked all source link targets and scripted indices. The 32 diagrams use the reviewed English label dictionary in the existing figure specifications; their original geometric relationships and numerical meaning remain. This is the same agent's review, not an independent second auditor.
+
+The plan below records every native source paragraph in order, including table cells and unchanged code, with the **complete literal old text** and **complete final English text**. The authentic Spanish PDF/DOCX predecessors remain under their original names. Empty/image paragraphs remain accounted for; diagrams and their labels are recorded separately.
+
+Priority First; expected impact High for international readership; risk Medium for mathematical translation and Low for preservation of the untouched Spanish sources; effort High for source comparison, code roundtrip, figure review and exported-page validation. Ivan authorized English correction and publication. QEA-T092; AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; SYNC-20261206-QEA-ENGLISH-EDITIONS.
+
+<details><summary>Complete applied Spanish / English paragraph pairs</summary>
+
+```json
+[
+  {
+    "article": "P1",
+    "source_version": "v1.13",
+    "source_document": "https://docs.google.com/document/d/1HEhF4oYja7hle9dGk6cFBrCVolw1aT_Hwiek6U8_RRQ/edit",
+    "source_commit": "23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab",
+    "English_version": "v1.14",
+    "English_document": "https://docs.google.com/document/d/1ZknMOwyh-iEabmK-pWjqCD2OtceA7wyCkLQ2kL9QP2w/edit",
+    "status": "applied; no translation candidate pending",
+    "pairs": [
+      {
+        "source_paragraph": 0,
+        "source_start_index": 1,
+        "source_end_index": 111,
+        "before_literal_complete": "Artículo 1 (Dossier-D3) — El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto\n",
+        "after_literal_complete": "Paper 1 (Dossier-D3) — The Obstruction Theorem and Interface Sufficiency under Context Change\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 1,
+        "source_start_index": 111,
+        "source_end_index": 210,
+        "before_literal_complete": "Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.13\n",
+        "after_literal_complete": "Local consistency, preservation of distinctions, and requalification of the receiving decision — v1.14 (English edition, 6 December 2026)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 2,
+        "source_start_index": 210,
+        "source_end_index": 271,
+        "before_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+        "after_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. December 5, 2026.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 3,
+        "source_start_index": 271,
+        "source_end_index": 311,
+        "before_literal_complete": "Contribución central y clave de lectura\n",
+        "after_literal_complete": "Central contribution and reading guide\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 4,
+        "source_start_index": 311,
+        "source_end_index": 312,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 5,
+        "source_start_index": 312,
+        "source_end_index": 583,
+        "before_literal_complete": "Tesis central. Tener datos correctos no asegura que baste con ellos para decidir. Una interfaz permite responder exactamente a una pregunta cuando conserva todas las distinciones que esa respuesta exige. Ahí adquiere la corrección de los datos su valor para la decisión.\n",
+        "after_literal_complete": "Core claim. Correct data are not automatically sufficient for a decision. An interface determines the answer to a question exactly when it preserves every distinction that answer requires. This is how data correctness acquires its value for the decision.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 6,
+        "source_start_index": 583,
+        "source_end_index": 584,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 7,
+        "source_start_index": 584,
+        "source_end_index": 904,
+        "before_literal_complete": "Aportación específica. El artículo entrega el criterio exacto de suficiencia, un par de estados como testigo cuando falla, la memoria estable necesaria para los usos futuros declarados y el menor error numérico que permite un resumen. Conecta esos resultados con la premisa material y la recalificación de la operación.\n",
+        "after_literal_complete": "Distinct contribution. The paper gives the exact sufficiency criterion, a separating pair of states when it fails, the stable memory needed for declared future uses, and the smallest numerical error attainable from a summary. It connects these results to material premises and requalification of the receiving operation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 8,
+        "source_start_index": 904,
+        "source_end_index": 905,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 9,
+        "source_start_index": 905,
+        "source_end_index": 1100,
+        "before_literal_complete": "Idea que debe quedar. La pregunta del receptor marca la diferencia que hay que conservar. Identificarla permite saber qué información conseguir, qué prueba guardar y qué uso volver a justificar.\n",
+        "after_literal_complete": "Reader takeaway. The receiver's question determines which distinction must be preserved. Identifying that distinction tells us what information to acquire, which proofs to retain, and which use to justify again.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 10,
+        "source_start_index": 1100,
+        "source_end_index": 1101,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 11,
+        "source_start_index": 1101,
+        "source_end_index": 1109,
+        "before_literal_complete": "Resumen\n",
+        "after_literal_complete": "Abstract\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 12,
+        "source_start_index": 1109,
+        "source_end_index": 1492,
+        "before_literal_complete": "Un sistema puede conservar resultados locales correctos y perder la justificación de la operación que esos resultados debían sostener. Este artículo caracteriza cuándo una premisa queda sin preservar ni recalificar y cuándo la información entregada permite distinguir los casos que requieren respuestas diferentes. La suficiencia es relativa a la pregunta, al dominio y al contexto.\n",
+        "after_literal_complete": "A system can retain correct local results and lose the justification for the operation those results were meant to support. This article characterizes when a premise is neither preserved nor requalified and when the information provided allows for distinguishing cases that require different responses. Sufficiency is relative to the question, the domain, and the context.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 13,
+        "source_start_index": 1492,
+        "source_end_index": 1826,
+        "before_literal_complete": "El artículo aplica estos resultados a la reparación diferida y a la delegación UC21. El objetivo es conseguir la distinción que necesita la decisión, conservar las pruebas válidas y evitar reconstrucciones innecesarias. El Artículo 3 desarrolla la selección de consultas que conecta este trabajo con la computación cuántica. [1–7,13]\n",
+        "after_literal_complete": "The article applies these results to deferred repair and UC21 delegation. The aim is to achieve the distinction needed for the decision, preserve valid evidence, and avoid unnecessary reconstructions. Article 3 elaborates on the query selection that connects this work to quantum computing. [1–7,13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 14,
+        "source_start_index": 1826,
+        "source_end_index": 2359,
+        "before_literal_complete": "La extensión dinámica establece qué información debe conservar la interfaz a lo largo de las operaciones. Un refinamiento finito mínimo construye esa memoria, y una palabra testigo —una secuencia concreta de operaciones— muestra por qué hace falta cada distinción. Para respuestas numéricas se obtiene además el radio de error óptimo de cada fibra, es decir, de cada grupo de estados que produce el mismo resumen. Dos resúmenes de igual tamaño pueden tener errores distintos: el ejemplo muestra que sólo uno satisface la tolerancia.\n",
+        "after_literal_complete": "Dynamic extension determines what information the interface should retain throughout operations. A minimum finite refinement builds this memory, and a witness word—a specific sequence of operations—shows why each distinction is necessary. For numerical responses, the optimal error radius of each fiber is also obtained; that is, of each group of states that produces the same summary. Two summaries of the same size can have different errors: the example shows that only one satisfies the tolerance.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 15,
+        "source_start_index": 2359,
+        "source_end_index": 2361,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 16,
+        "source_start_index": 2361,
+        "source_end_index": 2561,
+        "before_literal_complete": "Figura 1. Una reparación autorizada sobre v₀ debe recalificarse si la dependencia pasa a v₁ antes de ejecutar. Atestación, mandato y registro del cambio pueden seguir siendo correctos. Esquema de §1.\n",
+        "after_literal_complete": "Figure 1. An authorized repair on v₀ must be requalified if the dependency moves to v₁ before execution. Attestation, mandate, and change log can remain valid. Scheme of §1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 17,
+        "source_start_index": 2561,
+        "source_end_index": 2593,
+        "before_literal_complete": "1. El problema en una operación\n",
+        "after_literal_complete": "1. The problem in an operation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 18,
+        "source_start_index": 2593,
+        "source_end_index": 2854,
+        "before_literal_complete": "A las diez, la reparación está autorizada: la dependencia se encuentra en v₀. Antes de ejecutarla, otro participante la cambia a v₁. La identidad del ejecutor sigue siendo válida. El mandato continúa en vigor. El control local registra correctamente el cambio.\n",
+        "after_literal_complete": "At ten o'clock, the repair is authorized: the dependency is in v₀. Before executing it, another participant changes it to v₁. The executor's identity remains valid. The mandate remains in effect. Local control successfully records the change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 19,
+        "source_start_index": 2854,
+        "source_end_index": 3023,
+        "before_literal_complete": "Todo eso puede seguir siendo cierto y dejar al receptor ante una pregunta nueva: «¿La autorización anterior sigue justificando esta reparación sobre el estado actual?».\n",
+        "after_literal_complete": "All of that may still be true and leave the recipient with a new question: \"Does the previous authorization still justify this repair on the current state?\"\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 20,
+        "source_start_index": 3023,
+        "source_end_index": 3414,
+        "before_literal_complete": "El cambio no borra los datos correctos; cambia la relación que la operación necesita entre ellos. La autorización se apoyaba en una premisa, esa premisa ha cambiado y la ejecución sigue pendiente. Quien produjo el dato puede conocer el cambio y responder correctamente a su propia tarea. Para justificar la operación, ese conocimiento tiene que llegar a quien revisa la conclusión afectada.\n",
+        "after_literal_complete": "The change doesn't erase the correct data; it changes the relationship the operation requires between them. The authorization was based on a premise; that premise has changed, and the execution is still pending. The person who produced the data can be aware of the change and respond appropriately to their own task. To justify the operation, this knowledge must reach the person reviewing the affected conclusion.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 21,
+        "source_start_index": 3414,
+        "source_end_index": 3638,
+        "before_literal_complete": "Entre saber y poder decidir hay tres condiciones que conviene ver por separado: que alguien tenga la información, que la entregue y que lo entregado baste. La primera no asegura la segunda; la segunda no asegura la tercera.\n",
+        "after_literal_complete": "There are three conditions between knowing and being able to decide that should be considered separately: that someone has the information, that they share it, and that what they share is sufficient. The first does not guarantee the second; the second does not guarantee the third.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 22,
+        "source_start_index": 3638,
+        "source_end_index": 3985,
+        "before_literal_complete": "Ésa es la separación que estudia el artículo. Se conserva lo que sigue siendo válido y se dirige el trabajo hacia la conclusión que perdió su base: qué información necesita y qué parte continúa justificada. Revisar esa justificación para el uso actual es recalificar. Un conjunto de semáforos, por sí solo, no cuenta la relación entre las piezas.\n",
+        "after_literal_complete": "That's the separation the article examines. It retains what remains valid and directs the work toward the conclusion that lost its foundation: what information is needed and what part remains justified. Revising that justification for current use is requalifying. A set of traffic lights, by itself, doesn't account for the relationship between the pieces.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 23,
+        "source_start_index": 3985,
+        "source_end_index": 4030,
+        "before_literal_complete": "2. Definiciones y objeto de la cualificación\n",
+        "after_literal_complete": "2. Definitions and purpose of the qualification\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 24,
+        "source_start_index": 4030,
+        "source_end_index": 4277,
+        "before_literal_complete": "Cada afirmación se interpreta para una operación q, un receptor p, un contexto c, un horizonte h y un perfil κ. El perfil hace explícitas las condiciones de la evaluación: evidencia admitida, versiones, autoridad, método y capacidad de respuesta.\n",
+        "after_literal_complete": "Each statement is interpreted for an operation q, a receiver p, a context c, a horizon h, and a profile κ. The profile makes explicit the conditions of the evaluation: admitted evidence, versions, authority, method, and responsiveness.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 25,
+        "source_start_index": 4277,
+        "source_end_index": 4521,
+        "before_literal_complete": "El contexto reúne las condiciones que dan significado a la operación y a sus premisas. Un cambio puede alterar la pregunta, la validez de una fuente o la relación entre resultados, aunque los valores de esos resultados sigan siendo los mismos.\n",
+        "after_literal_complete": "The context encompasses the conditions that give meaning to the operation and its premises. A change can alter the question, the validity of a source, or the relationship between results, even if the values of those results remain the same.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 26,
+        "source_start_index": 4521,
+        "source_end_index": 4522,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 27,
+        "source_start_index": 4525,
+        "source_end_index": 4532,
+        "before_literal_complete": "Objeto\n",
+        "after_literal_complete": "Object\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 28,
+        "source_start_index": 4533,
+        "source_end_index": 4561,
+        "before_literal_complete": "Definición en este artículo\n",
+        "after_literal_complete": "Definition in this article\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 29,
+        "source_start_index": 4563,
+        "source_end_index": 4566,
+        "before_literal_complete": "Wκ\n",
+        "after_literal_complete": "Wκ\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 30,
+        "source_start_index": 4567,
+        "source_end_index": 4691,
+        "before_literal_complete": "Clase declarada de estados admisibles del modelo, con condiciones de interpretación fijadas antes de comprobar suficiencia.\n",
+        "after_literal_complete": "Declared class of admissible states of the model, with interpretation conditions set before verifying sufficiency.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 31,
+        "source_start_index": 4693,
+        "source_end_index": 4705,
+        "before_literal_complete": "oκ : Wκ → S\n",
+        "after_literal_complete": "oκ : Wκ → S\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 32,
+        "source_start_index": 4706,
+        "source_end_index": 4819,
+        "before_literal_complete": "Información efectivamente disponible al receptor: resultados y calificadores entregados por una ruta autorizada.\n",
+        "after_literal_complete": "Information actually available to the recipient: results and qualifiers delivered via an authorized route.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 33,
+        "source_start_index": 4821,
+        "source_end_index": 4833,
+        "before_literal_complete": "rκ : Wκ → V\n",
+        "after_literal_complete": "rκ : Wκ → V\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 34,
+        "source_start_index": 4834,
+        "source_end_index": 4982,
+        "before_literal_complete": "Pregunta receptora independiente del resumen. V distingue justified, not-justified y not-evaluable cuando el perfil necesita esa tercera respuesta.\n",
+        "after_literal_complete": "Independent receiving question of the summary. V distinguishes justified, not-justified and not-evaluable when the profile needs that third answer.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 35,
+        "source_start_index": 4984,
+        "source_end_index": 4992,
+        "before_literal_complete": "Pj / Rj\n",
+        "after_literal_complete": "Pj / Rj\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 36,
+        "source_start_index": 4993,
+        "source_end_index": 5098,
+        "before_literal_complete": "Premisa material j preservada / recalificación de esa premisa efectivamente completada dentro del plazo.\n",
+        "after_literal_complete": "Material premise j preserved / requalification of that premise effectively completed within the deadline.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 37,
+        "source_start_index": 5100,
+        "source_end_index": 5111,
+        "before_literal_complete": "U(rκ | oκ)\n",
+        "after_literal_complete": "U(rκ | oκ)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 38,
+        "source_start_index": 5112,
+        "source_end_index": 5213,
+        "before_literal_complete": "Pares de estados que el resumen identifica y para los que la pregunta requiere respuestas distintas.\n",
+        "after_literal_complete": "Pairs of states that the summary identifies and for which the question requires distinct answers.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 39,
+        "source_start_index": 5215,
+        "source_end_index": 5222,
+        "before_literal_complete": "Qi / J\n",
+        "after_literal_complete": "Qi / J\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 40,
+        "source_start_index": 5223,
+        "source_end_index": 5327,
+        "before_literal_complete": "Consulta o prueba suplementaria elegible / subconjunto de fuentes seleccionado para separar esos pares.\n",
+        "after_literal_complete": "Eligible supplemental query or test / selected subset of sources to separate those pairs.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 41,
+        "source_start_index": 5329,
+        "source_end_index": 5337,
+        "before_literal_complete": "UNKNOWN\n",
+        "after_literal_complete": "UNKNOWN\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 42,
+        "source_start_index": 5338,
+        "source_end_index": 5460,
+        "before_literal_complete": "Ausencia de evaluación efectiva que el perfil debe conservar. No concede permiso ni constituye una quinta región A/B/C/D.\n",
+        "after_literal_complete": "Lack of effective evaluation that the profile must retain. It does not grant permission nor constitute a fifth region A/B/C/D.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 43,
+        "source_start_index": 5461,
+        "source_end_index": 5462,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 44,
+        "source_start_index": 5462,
+        "source_end_index": 5733,
+        "before_literal_complete": "La admisibilidad material booleana se denota aκ: expresa si se cumple la condición material. La respuesta cualificada, rκ, expresa qué puede establecerse con la base disponible. Distinguirlas evita tratar una falta de conocimiento como si fuera el valor de la condición.\n",
+        "after_literal_complete": "Boolean material admissibility is denoted aκ: it expresses whether the material condition is met. The qualified response, rκ, expresses what can be established with the available basis. Distinguishing between them avoids treating a lack of knowledge as if it were the value of the condition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 45,
+        "source_start_index": 5733,
+        "source_end_index": 5939,
+        "before_literal_complete": "Con un perfil completamente evaluado, rκ puede reducirse a aκ. Si falta una determinación material, la respuesta queda not-evaluable. Un permiso y una predicción de riesgo siguen siendo objetos diferentes.\n",
+        "after_literal_complete": "With a fully evaluated profile, rκ may reduce to aκ. If a material determination is missing, the response remains not-evaluable. Permission and a risk prediction remain distinct objects.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 46,
+        "source_start_index": 5939,
+        "source_end_index": 6318,
+        "before_literal_complete": "A/B/C/D conserva la semántica canónica 00M: A es el resultado entregado por un proceso; B, su base y reserva caracterizada; C, una exploración fundada todavía sin base de evaluación caracterizada; D, una barrera efectiva de evaluación del efecto pertinente. Son roles relativos a proceso, pregunta, capacidad y tiempo. Ninguno representa una fracción cerrada del ecosistema. [1]\n",
+        "after_literal_complete": "A/B/C/D retains the canonical 00M semantics: A is the result delivered by a process; B, its characterized basis and reserve; C, a well-founded exploration still without a characterized evaluation basis; D, an effective barrier to evaluating the relevant effect. These are roles related to process, question, capacity, and time. None represents a closed fraction of the ecosystem. [1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 47,
+        "source_start_index": 6318,
+        "source_end_index": 6368,
+        "before_literal_complete": "3. Condición exacta de suficiencia de la interfaz\n",
+        "after_literal_complete": "3. Exact interface sufficiency condition\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 48,
+        "source_start_index": 6368,
+        "source_end_index": 6640,
+        "before_literal_complete": "Proposición D3-S1 — factorización relativa a la pregunta. El resumen oκ es suficiente para rκ en Wκ si y solo si, para todos w,w′ ∈ Wκ, oκ(w)=oκ(w′) implica rκ(w)=rκ(w′). Equivalentemente, existe un decodificador de respuestas dκ sobre la imagen del resumen con rκ=dκ∘oκ.\n",
+        "after_literal_complete": "Proposition D3-S1 — question-relative factorization. The summary oκ is sufficient for rκ in Wκ if and only if, for all w,w′ ∈ Wκ, oκ(w)=oκ(w′) implies rκ(w)=rκ(w′). Equivalently, there exists a response decoder dκ over the summary image with rκ=dκ∘oκ.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 49,
+        "source_start_index": 6640,
+        "source_end_index": 7145,
+        "before_literal_complete": "Prueba. Si existe dκ, entradas iguales producen respuestas iguales. En la otra dirección, si cada fibra de oκ tiene una respuesta única, se define dκ(s) como esa respuesta para cualquier estado que produzca s; la definición es consistente por hipótesis. Es la condición de 00M §4.1 aplicada a la operación receptora. En un dominio finito explícito con funciones computables puede construirse por tabla; sobre un dominio general la factorización matemática no aporta por sí sola un algoritmo efectivo. [1]\n",
+        "after_literal_complete": "Proof. If dκ exists, equal inputs produce equal responses. Conversely, if each fiber of oκ has a unique response, then dκ(s) is defined as that response for any state that produces s; the definition is consistent by hypothesis. This is the condition of 00M §4.1 applied to the receiving operation. In a finite explicit domain with computable functions, it can be constructed from a table; over a general domain, mathematical factorization alone does not provide an effective algorithm. [1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 50,
+        "source_start_index": 7145,
+        "source_end_index": 7147,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 51,
+        "source_start_index": 7147,
+        "source_end_index": 7350,
+        "before_literal_complete": "Figura 2. Testigo exacto de insuficiencia: dos estados con igual información entregada requieren respuestas distintas. El resumen debe conservar las distinciones pertinentes para la pregunta. D3-S1, §3.\n",
+        "after_literal_complete": "Figure 2. Exact witness of insufficiency: two states with the same information provided require different responses. The summary must retain the distinctions relevant to the question. D3-S1, §3.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 52,
+        "source_start_index": 7350,
+        "source_end_index": 7780,
+        "before_literal_complete": "Corolario — límite de indistinguibilidad. Si existe un par w,w′ con el mismo resumen y respuestas distintas, ninguna función de ese resumen responde correctamente en ambos. Una transformación ulterior, un agregado de puntuaciones o una aleatorización con la misma ley de entrada no crea la distinción que se perdió. El requisito es semántico: la implementación debe conservar o conseguir información que separe ese par. [1, §6.3]\n",
+        "after_literal_complete": "Corollary—boundary of indistinguishability. If there exists a pair w, w′ with the same summary and different responses, no function of that summary responds correctly in both. Further transformation, aggregation of scores, or randomization with the same input law does not create the lost distinction. The requirement is semantic: the implementation must preserve or acquire information that separates that pair. [1, §6.3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 53,
+        "source_start_index": 7780,
+        "source_end_index": 8165,
+        "before_literal_complete": "La condición exacta permite distintas formas de representar la información. Los calificadores de premisa, dependencia, vigencia, recalificación, conflicto y UNKNOWN realizan el contrato de manera operativa. También pueden servir un hash, una prueba o un resultado receptor ya cualificado, si determinan la misma respuesta bajo el perfil y permiten comprobar las obligaciones exigidas.\n",
+        "after_literal_complete": "The exact condition allows for different ways of representing the information. The qualifiers for premise, dependency, validity, requalification, conflict, and UNKNOWN operationalize the contract. They can also serve as a hash, a test, or a pre-qualified recipient result, if they determine the same response under the profile and allow verification of the required obligations.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 54,
+        "source_start_index": 8165,
+        "source_end_index": 8329,
+        "before_literal_complete": "Por eso se comprueba tanto qué campo se transporta como qué función se ejecuta con él. Entregar el campo no garantiza haber realizado la comprobación que requiere.\n",
+        "after_literal_complete": "Therefore, both the field being transported and the function being executed with it are checked. Simply submitting the field does not guarantee that the necessary check has been performed.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 55,
+        "source_start_index": 8329,
+        "source_end_index": 8580,
+        "before_literal_complete": "El resumen mínimo se define respecto de la tarea. Para una familia de preguntas ℛ, defínase w≈ℛw′ si todas las preguntas r∈ℛ les asignan la misma respuesta. Todo resumen suficiente debe distinguir los estados que pertenecen a clases diferentes de ≈ℛ.\n",
+        "after_literal_complete": "The minimum summary is task-relative. For a family of questions ℛ, define w≈ℛw′ when every r∈ℛ gives the same answer in both states. Every sufficient summary must distinguish states belonging to different ≈ℛ classes.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 56,
+        "source_start_index": 8580,
+        "source_end_index": 8899,
+        "before_literal_complete": "El cociente Wκ/≈ℛ agrupa exactamente los estados que esas preguntas no necesitan distinguir. Es la representación informacional más gruesa que conserva todas sus respuestas, y admite muchas codificaciones. Lo necesario son esas distinciones; una lista concreta de nombres de campos es sólo una forma de representarlas.\n",
+        "after_literal_complete": "The quotient Wκ/≈ℛ groups together exactly the states that these questions do not need to distinguish. It is the coarsest informational representation that retains all its answers and allows for many encodings. What is necessary are these distinctions; a specific list of field names is only one way to represent them.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 57,
+        "source_start_index": 8899,
+        "source_end_index": 8979,
+        "before_literal_complete": "3.1. Suficiencia dinámica: qué debe conservar la interfaz para el siguiente uso\n",
+        "after_literal_complete": "3.1. Dynamic sufficiency: what the interface must retain for the next use\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 58,
+        "source_start_index": 8979,
+        "source_end_index": 8980,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 59,
+        "source_start_index": 8980,
+        "source_end_index": 9467,
+        "before_literal_complete": "La condición D3-S1 responde a la pregunta actual. Para reutilizar una interfaz durante una secuencia de operaciones hace falta además que sus distinciones sobrevivan a las transiciones del perfil. Fijemos W finito, una observación o y una respuesta r=d∘o, junto con un conjunto finito Σ de operaciones deterministas totales F_u:W→W. Las operaciones y su elegibilidad pertenecen al modelo declarado; una diferencia en acciones permitidas también debe conservarse en la salida del perfil.\n",
+        "after_literal_complete": "Condition D3-S1 answers the current question. To reuse an interface during a sequence of operations, its distinctions must also survive profile transitions. Let's fix a finite W, an observation o, and a response r=d∘o, along with a finite set Σ of total deterministic operations F_u:W→W. The operations and their eligibility belong to the declared model; a difference in allowed actions must also be preserved in the profile output.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 60,
+        "source_start_index": 9467,
+        "source_end_index": 9468,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 61,
+        "source_start_index": 9468,
+        "source_end_index": 10137,
+        "before_literal_complete": "Proposición D3-D1 — cociente operativo exacto. Existen transiciones sobre la imagen del resumen, F̄_u, tales que o∘F_u=F̄_u∘o para todo u, si y sólo si o(w)=o(w′) implica o(F_u(w))=o(F_u(w′)) para todos los estados y operaciones. Prueba. La igualdad hace independiente del representante la definición F̄_u(o(w))=o(F_u(w)). La existencia de F̄_u obliga a esa misma igualdad. Por inducción, cualquier palabra finita de operaciones puede ejecutarse sobre el cociente y conserva la respuesta r de cada paso. Es la especialización determinista de la suficiencia dinámica reconstruida en PR60; el refinamiento de modelos tiene su antecedente clásico en Dean y Givan. [18–19]\n",
+        "after_literal_complete": "Proposition D3-D1 — exact operating quotient. There exist transitions on the summary image, F̄_u, such that o∘F_u=F̄_u∘o for all u, if and only if o(w)=o(w′) implies o(F_u(w))=o(F_u(w′)) for all states and operations. Proof. The equality makes the definition F̄_u(o(w))=o(F_u(w)) representative-independent. The existence of F̄_u forces this same equality. By induction, any finite word of operations can be performed on the quotient and preserves the answer r at each step. This is the deterministic specialization of dynamic sufficiency reconstructed in PR60; model refinement has its classical antecedent in Dean and Givan. [18–19]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 62,
+        "source_start_index": 10137,
+        "source_end_index": 10138,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 63,
+        "source_start_index": 10138,
+        "source_end_index": 10227,
+        "before_literal_complete": "El resultado es constructivo. Sea R₀ la equivalencia de observación o(w)=o(w′). Iteramos\n",
+        "after_literal_complete": "The result is constructive. Let R₀ be the observation equivalence o(w)=o(w′). We iterate\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 64,
+        "source_start_index": 10227,
+        "source_end_index": 10276,
+        "before_literal_complete": "Rₖ₊₁ = Rₖ ∩ ⋂_{u∈Σ}{(w,w′):(F_u(w),F_u(w′))∈Rₖ}.\n",
+        "after_literal_complete": "Rₖ₊₁ = Rₖ ∩ ⋂_{u∈Σ}{(w,w′):(F_u(w),F_u(w′))∈Rₖ}.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 65,
+        "source_start_index": 10276,
+        "source_end_index": 10411,
+        "before_literal_complete": "Cada iteración sólo divide clases. Se alcanza una equivalencia estable R∞ después de, como máximo, |W|−|W/R₀| refinamientos estrictos.\n",
+        "after_literal_complete": "Each iteration only splits classes. A stable equivalence R∞ is reached after, at most, |W|−|W/R₀| strict refinements.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 66,
+        "source_start_index": 10411,
+        "source_end_index": 10412,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 67,
+        "source_start_index": 10412,
+        "source_end_index": 10912,
+        "before_literal_complete": "Proposición D3-D2 — memoria estable más gruesa que conserva la interfaz. R∞ es la mayor equivalencia estable contenida en R₀. Prueba. Las intersecciones y preimágenes conservan equivalencias. Un paso estricto aumenta el número de clases y éste no supera |W|. En el punto fijo, cada operación lleva una clase a otra de forma bien definida. Si S⊆R₀ ya es estable, la inducción da S⊆Rₖ para todo k y por tanto S⊆R∞. La minimalidad se refiere a refinamientos de la interfaz actual bajo esas operaciones.\n",
+        "after_literal_complete": "Proposition D3-D2 — coarsest stable memory preserving the interface. R∞ is the largest stable equivalence contained in R₀. Proof. Intersections and inverse images preserve equivalence relations. A strict step increases the number of classes, which cannot exceed |W|. At the fixed point, every operation maps one class to another in a well-defined way. If S⊆R₀ is already stable, induction gives S⊆Rₖ for every k, and hence S⊆R∞. Minimality concerns refinements of the current interface under those operations.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 68,
+        "source_start_index": 10912,
+        "source_end_index": 10913,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 69,
+        "source_start_index": 10913,
+        "source_end_index": 11196,
+        "before_literal_complete": "Cada separación se explica mediante una secuencia de uso. Si las salidas ya difieren, basta la palabra vacía: no hay que ejecutar ninguna operación. Si los estados sucesores se distinguen mediante una palabra v, los estados anteriores se distinguen ejecutando primero u y después v.\n",
+        "after_literal_complete": "Each separation is explained by a usage sequence. If the outputs already differ, the empty word is sufficient: no operation needs to be executed. If successor states are distinguished by a word v, previous states are distinguished by executing u first and then v.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 70,
+        "source_start_index": 11196,
+        "source_end_index": 11375,
+        "before_literal_complete": "Un recorrido del grafo de pares obtiene esa palabra testigo. El resultado dice qué uso futuro necesita la distinción adicional y permite pedir el contexto que cumple esa función.\n",
+        "after_literal_complete": "A traversal of the pairwise graph yields that witness word. The result indicates which future usage requires the additional distinction and allows us to request the context that fulfills that function.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 71,
+        "source_start_index": 11375,
+        "source_end_index": 11376,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 72,
+        "source_start_index": 11376,
+        "source_end_index": 11753,
+        "before_literal_complete": "Ejemplo. Para estados (x,z)∈{0,1}², la salida actual o=x y la operación u∈{0,1} definida por x⁺=x⊕uz, z⁺=z, dos clases bastan para informar del presente. Los estados 00 y 01 tienen la misma salida, pero u=1 produce salidas 0 y 1. El refinamiento obtiene cuatro clases en un paso; la palabra testigo es (1). Una consulta elegible sobre z puede realizar esa memoria enriquecida.\n",
+        "after_literal_complete": "Example. For states (x,z)∈{0,1}², the current output o=x and the operation u∈{0,1} defined by x⁺=x⊕uz, z⁺=z, two classes are sufficient to report the present. States 00 and 01 have the same output, but u=1 produces outputs 0 and 1. Refinement yields four classes in one step; the witness word is (1). An eligible query on z can perform this enriched memory.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 73,
+        "source_start_index": 11753,
+        "source_end_index": 11754,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 74,
+        "source_start_index": 11754,
+        "source_end_index": 12317,
+        "before_literal_complete": "El producto para la arquitectura es una obligación concreta de observación, con una secuencia que la justifica. La síntesis del modelo identifica la distinción necesaria; la selección de fuentes de D3-R1 y del Artículo 3 comprueba cómo adquirirla. Una respuesta conservadora puede seguir siendo adecuada para otro contrato; aquí se certifica una respuesta exacta a las trazas declaradas. La reconstrucción exhaustiva contrasta refinamiento y búsqueda independiente de palabras en 5.832 modelos de tres estados y dos operaciones, con 17.496 cotejos de pares. [20]\n",
+        "after_literal_complete": "The product for architecture is a concrete obligation of observation, with a sequence that justifies it. The synthesis of the model identifies the necessary distinction; the selection of sources from D3-R1 and Article 3 verifies how to acquire it. A conservative response may still be adequate for another contract; here, an exact response to the declared traces is certified. The exhaustive reconstruction contrasts refinement and independent word search in 5,832 three-state, two-operation models, with 17,496 pairwise comparisons. [20]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 75,
+        "source_start_index": 12317,
+        "source_end_index": 12318,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 76,
+        "source_start_index": 12318,
+        "source_end_index": 12397,
+        "before_literal_complete": "3.2. Precisión de una respuesta numérica: cuánto pierde exactamente el resumen\n",
+        "after_literal_complete": "3.2. Accuracy of a numerical response: exactly how much does the summary lose?\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 77,
+        "source_start_index": 12397,
+        "source_end_index": 12398,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 78,
+        "source_start_index": 12398,
+        "source_end_index": 12701,
+        "before_literal_complete": "Hasta aquí, D3-S1 exige una respuesta exacta. Para una cantidad numérica q:W→R puede admitirse un error absoluto η, siempre con valores y unidades definidos sobre un W finito no vacío. La tolerancia se refiere a esa cantidad; justified, not-justified y not-evaluable conservan sus significados propios.\n",
+        "after_literal_complete": "Up to this point, D3-S1 requires an exact answer. For a numerical quantity q:W→R, an absolute error η may be admitted, always with values and units defined on a finite, non-empty W. The tolerance refers to this quantity; justified, not-justified, and not-evaluable retain their original meanings.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 79,
+        "source_start_index": 12701,
+        "source_end_index": 12892,
+        "before_literal_complete": "Una misma salida s puede corresponder a varios estados. Sus valores extremos son m_s=min{q(w):o(w)=s} y M_s=max{q(w):o(w)=s}. Ese intervalo muestra cuánto deja abierto el resumen. [4, §§5–6]\n",
+        "after_literal_complete": "A single output s can correspond to several states. Its extreme values are m_s=min{q(w):o(w)=s} and M_s=max{q(w):o(w)=s}. This interval shows how much the summary leaves open. [4, §§5–6]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 80,
+        "source_start_index": 12892,
+        "source_end_index": 12893,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 81,
+        "source_start_index": 12893,
+        "source_end_index": 13027,
+        "before_literal_complete": "Proposición D3-N1 — radio exacto de una interfaz numérica. El menor error absoluto garantizable por un decodificador numérico de o es\n",
+        "after_literal_complete": "Proposition D3-N1 — exact radius of a numeric interface. The smallest absolute error guaranteeable by a numeric decoder of o is\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 82,
+        "source_start_index": 13027,
+        "source_end_index": 13081,
+        "before_literal_complete": "E*(o)=min_d max_w |d(o(w))−q(w)|=(1/2)max_s(M_s−m_s).\n",
+        "after_literal_complete": "E*(o)=min_d max_w |d(o(w))−q(w)|=(1/2)max_s(M_s−m_s).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 83,
+        "source_start_index": 13081,
+        "source_end_index": 13216,
+        "before_literal_complete": "Lo alcanza d*(s)=(m_s+M_s)/2. Por tanto existe una respuesta con error máximo η si y sólo si cada fibra tiene diámetro como máximo 2η.\n",
+        "after_literal_complete": "The bound is attained by d*(s)=(m_s+M_s)/2. A response with maximum error η therefore exists if and only if every fiber has diameter at most 2η.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 84,
+        "source_start_index": 13216,
+        "source_end_index": 13217,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 85,
+        "source_start_index": 13217,
+        "source_end_index": 13614,
+        "before_literal_complete": "Prueba. Dentro de una fibra, para cualquier valor comunicado z, |M_s−m_s|≤|M_s−z|+|z−m_s|. Alguno de los dos errores es al menos la mitad del diámetro. El punto medio alcanza exactamente esa mitad para todos los valores de la fibra. Tomar el máximo sobre fibras demuestra la igualdad y el criterio de tolerancia. Si o′ refina o, cada nueva fibra es un subconjunto de una antigua y E*(o′)≤E*(o). ∎\n",
+        "after_literal_complete": "Proof. Within a fiber, for any given value of z, |M_s−m_s|≤|M_s−z|+|z−m_s|. Either of the two errors is at least half the diameter. The midpoint reaches exactly that half for all values of the fiber. Taking the maximum over fibers proves the equality and tolerance criterion. If o′ refines o, each new fiber is a subset of an old one and E*(o′)≤E*(o). ∎\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 86,
+        "source_start_index": 13614,
+        "source_end_index": 13615,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 87,
+        "source_start_index": 13615,
+        "source_end_index": 13992,
+        "before_literal_complete": "Ejemplo con la misma cantidad de datos. Cuatro estados admitidos tienen riesgos 0,01; 0,03; 0,07; 0,09. Un resumen de dos clases que agrupe {0,01;0,03} y {0,07;0,09} tiene E*=0,01. Otro resumen de dos clases que agrupe {0,01;0,09} y {0,03;0,07} tiene E*=0,04. Ambos entregan una de dos etiquetas; sólo el primero cumple η=0,015. El tamaño del mensaje no decide su suficiencia.\n",
+        "after_literal_complete": "Example with the same amount of data. Four admitted states have risks 0.01, 0.03, 0.07, and 0.09. A two-class summary grouping {0.01, 0.03} and {0.07, 0.09} has E* = 0.01. Another two-class summary grouping {0.01, 0.09} and {0.03, 0.07} has E* = 0.04. Both return one of two labels; only the first satisfies η = 0.015. Message size does not determine sufficiency.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 88,
+        "source_start_index": 13992,
+        "source_end_index": 13993,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 89,
+        "source_start_index": 13993,
+        "source_end_index": 14437,
+        "before_literal_complete": "Para la pregunta «¿q≤0,05?», la primera agrupación permite resolver ambas clases. En la segunda, cada clase admite respuestas opuestas. El receptor puede comunicar el intervalo [m_s,M_s], afirmar el umbral si M_s≤τ, rechazarlo si m_s>τ y conservar not-evaluable para esa pregunta cuando el intervalo cruza τ. Una estimación central por sí sola no certifica el umbral. La conclusión sobre riesgo tampoco constituye autorización de la operación.\n",
+        "after_literal_complete": "For the question \"is q ≤ 0.05?\", the first grouping allows for resolving both classes. In the second, each class allows for opposing answers. The receiver can communicate the interval [m_s, M_s], affirm the threshold if M_s ≤ τ, reject it if m_s > τ, and retain \"not evaluable\" for that question when the interval crosses τ. A central tendency estimate alone does not certify the threshold. Nor does the conclusion regarding risk constitute authorization for the operation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 90,
+        "source_start_index": 14437,
+        "source_end_index": 14438,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 91,
+        "source_start_index": 14438,
+        "source_end_index": 14987,
+        "before_literal_complete": "El resultado ofrece dos productos: una cota cuantitativa del error preservado y un testigo extremo que dirige la siguiente consulta hacia la fibra que impide la tolerancia. El Artículo 3 decide cómo adquirir esa distinción; el Artículo 4 mantiene vigente la cota que la utiliza. Son versiones operativas del principio de relevancia para la pregunta, no una nueva medida global del residual. La reconstrucción enumera decodificadores sobre una rejilla que contiene todos los puntos medios de sus instancias y contrasta además cada refinamiento. [21]\n",
+        "after_literal_complete": "The result offers two products: a quantitative bound of the preserved error and an extreme witness that directs the next query toward the fiber that prevents tolerance. Article 3 decides how to acquire that distinction; Article 4 maintains the bound that uses it. These are operational versions of the question-relevance principle, not a new global measure of the residual. The reconstruction enumerates decoders on a grid that contains all the midpoints of their instances and further contrasts each refinement. [21]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 92,
+        "source_start_index": 14987,
+        "source_end_index": 14988,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 93,
+        "source_start_index": 14988,
+        "source_end_index": 15071,
+        "before_literal_complete": "3.3. La formación de la entrada: por qué un registro vacío no resuelve la decisión\n",
+        "after_literal_complete": "3.3. Input Formation: Why an Empty Record Does Not Resolve the Decision\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 94,
+        "source_start_index": 15071,
+        "source_end_index": 15072,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 95,
+        "source_start_index": 15072,
+        "source_end_index": 15497,
+        "before_literal_complete": "La suficiencia se comprueba sobre la observación que efectivamente recibe el decisor. Consideremos dos estados: en w₀ no ocurre el evento material y la captura funciona; en w₁ ocurre el evento, pero la captura lo omite. Ambos producen el mismo registro vacío, o(w₀)=o(w₁)=∅, mientras que la respuesta requerida difiere. D3-S1 da un testigo inmediato de insuficiencia. Repetir validadores sobre ese registro no separa el par.\n",
+        "after_literal_complete": "Sufficiency is verified based on the observation actually received by the decision-maker. Consider two states: in w₀ the material event does not occur and the capture works; in w₁ the event occurs, but the capture misses it. Both produce the same empty record, o(w₀)=o(w₁)=∅, while the required response differs. D3-S1 provides an immediate indicator of insufficiency. Repeating validators on that record does not separate the pair.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 96,
+        "source_start_index": 15497,
+        "source_end_index": 15498,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 97,
+        "source_start_index": 15498,
+        "source_end_index": 15895,
+        "before_literal_complete": "La reparación puede ser pequeña: una observación independiente que establezca la cobertura de captura, o un segundo canal que distinga esos estados. Una señal de fallo sólo ayuda si llega realmente al receptor y separa el par pertinente; no se supone disponible por escribirla en el modelo. Así, ausencia de registro, negativo comprobado y captura no cualificada conservan significados distintos.\n",
+        "after_literal_complete": "The repair may be small: an independent observation establishing capture coverage, or a second channel separating the states. A failure signal helps only if it actually reaches the receiver and separates the relevant pair; writing it into the model does not make it available. An absent record, a verified negative, and unqualified capture therefore remain distinct.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 98,
+        "source_start_index": 15895,
+        "source_end_index": 16219,
+        "before_literal_complete": "Esta es la traducción operativa del evento de formalización de The Given Universe, §4, y de sus Field Notes, A4: localizar qué distinción faltó al entrar y qué evidencia permite recuperarla. Fuente de autor: The Given Universe — texto de autor . La construcción de dos estados es la instancia explicativa desarrollada aquí.\n",
+        "after_literal_complete": "This is the operational translation of the formalization event in The Given Universe, §4, and its Field Notes, A4: to locate what distinction was missing upon entering and what evidence allows it to be recovered. Author's source: The Given Universe — author's text The two-state construction is the explanatory instance developed here.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 99,
+        "source_start_index": 16219,
+        "source_end_index": 16220,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 100,
+        "source_start_index": 16220,
+        "source_end_index": 16272,
+        "before_literal_complete": "4. El teorema de la obstrucción, con dos instancias\n",
+        "after_literal_complete": "4. The obstruction theorem, with two instances\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 101,
+        "source_start_index": 16272,
+        "source_end_index": 16627,
+        "before_literal_complete": "La estructura local/global se representa con variables X, contextos de observación Ci que cubren X y secciones locales σi. El haz de eventos permite restringir cada sección a sus solapamientos. Cuando todas las secciones concretas son compatibles, existe un pegado g que reproduce sus valores. A ese estado se aplica la admisibilidad de la operación. [8]\n",
+        "after_literal_complete": "The local/global structure is represented by variables X, observation contexts Ci covering X, and local sections σi. The event sheaf allows each section to be restricted to its overlaps. When all the specified sections are compatible, a gluing g reproduces their values. The operation's admissibility is then evaluated at that state. [8]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 102,
+        "source_start_index": 16627,
+        "source_end_index": 16932,
+        "before_literal_complete": "Teorema D3-O1 — obstrucción para premisas con escape. Sea aκ(g)=∧j∈J(Pj(g)∨Rj(g)). Una familia compatible está materialmente obstruida para esa operación si y solo si existe j con ¬Pj(g)∧¬Rj(g). Conserva admisibilidad si y solo si para todo j se preserva la premisa o consta su recalificación completada.\n",
+        "after_literal_complete": "Theorem D3-O1 — obstruction for premises with an escape route. Let aκ(g)=∧j∈J(Pj(g)∨Rj(g)). A compatible family is materially obstructed for that operation if and only if there is a j with ¬Pj(g)∧¬Rj(g). It preserves admissibility if and only if every premise j is preserved or its completed requalification is recorded.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 103,
+        "source_start_index": 16932,
+        "source_end_index": 17371,
+        "before_literal_complete": "Prueba. El pegado fija el estado g de la familia. Su admisibilidad es falsa precisamente cuando una conjunción contiene al menos una cláusula falsa; Pj∨Rj es falsa exactamente cuando ambos predicados son falsos. La caracterización permite identificar qué obligación está comprometida y cuál es su vía positiva de restauración. Es una equivalencia dentro del modelo de premisas declarado, no una inferencia de causalidad desde un semáforo.\n",
+        "after_literal_complete": "Proof. The gluing fixes the family's state g. Its admissibility is false precisely when the conjunction contains at least one false clause; Pj∨Rj is false exactly when both predicates are false. This characterization identifies the affected obligation and its positive restoration route. It is an equivalence within the declared premise model, rather than a causal inference from a status indicator.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 104,
+        "source_start_index": 17371,
+        "source_end_index": 17918,
+        "before_literal_complete": "UC21-R se expresa con a (atestación), m (mandato), s₀ (estado referenciado), c (cambio), s₁ (estado efectivo), n (señal recibida en plazo) y r_q (recalificación completada y aplicable). Los contextos son C₁={a,m,s₀}, C₂={c,s₀,s₁}, C₃={n,r_q,s₁,m}. Las secciones (valid,in-force,v₀), (1,v₀,v₁), (0,0,v₁,in-force) son compatibles. Para P≡[s₁=s₀] y R≡[n=1∧r_q=1], el pegado tiene ¬P y ¬R: la operación está obstruida. El control intermedio n=1,r_q=0 conserva esa obstrucción. El anexo UC21 v0.3 desarrolla el mismo registro y su verificación exacta.\n",
+        "after_literal_complete": "UC21-R uses a (attestation), m (mandate), s₀ (referenced state), c (change), s₁ (actual state), n (signal received in time), and r_q (completed, applicable requalification). The contexts are C₁={a,m,s₀}, C₂={c,s₀,s₁}, C₃={n,r_q,s₁,m}. The sections (valid,in-force,v₀), (1,v₀,v₁), (0,0,v₁,in-force) are compatible. For P≡[s₁=s₀] and R≡[n=1∧r_q=1], their gluing has ¬P and ¬R: the operation is obstructed. The intermediate control n=1,r_q=0 preserves that obstruction. The UC21 supplement v0.3 develops the same record and its exact verification.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 105,
+        "source_start_index": 17918,
+        "source_end_index": 18125,
+        "before_literal_complete": "C₂ contiene las dos versiones y permite establecer que hubo un cambio. Para que eso ayude al receptor, el cambio debe vincularse con la autorización utilizada y llegar al proceso encargado de recalificarla.\n",
+        "after_literal_complete": "C₂ contains both versions and allows it to be established that a change occurred. For this to be helpful to the recipient, the change must be linked to the authorization used and reach the process responsible for requalifying it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 106,
+        "source_start_index": 18125,
+        "source_end_index": 18336,
+        "before_literal_complete": "La comprobación transversal sigue, por tanto, la información y la responsabilidad que llegan efectivamente al receptor, aplicando D3-S1. Contar en cuántos conjuntos aparecen las variables no comprueba esa ruta.\n",
+        "after_literal_complete": "The cross-checking process therefore follows the information and responsibility that actually reach the recipient, applying D3-S1. Counting how many sets the variables appear in does not check that route.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 107,
+        "source_start_index": 18336,
+        "source_end_index": 18629,
+        "before_literal_complete": "UC21-R′ conserva la misma dependencia modificada y completa la recalificación: R=1. La operación vuelve a estar justificada si el nuevo resultado cubre efectivamente la acción. Se conserva la autorización utilizable tras esa revisión, mientras los resultados no afectados mantienen su estado.\n",
+        "after_literal_complete": "UC21-R′ retains the same modified dependency and completes the requalification: R=1. The operation is again justified if the new result effectively covers the action. The authorization is retained after this review, while the unaffected results maintain their status.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 108,
+        "source_start_index": 18629,
+        "source_end_index": 19084,
+        "before_literal_complete": "UC21-D repite la estructura con una delegación: h₀ es el alcance de autoridad referenciado; h₁, el efectivo tras una restricción; R registra la redelegación o cualificación válida completada. Identidad e intermediario pueden seguir correctos y la operación perder su base de autoridad. El mismo teorema identifica la obligación comprometida. Son escenarios construidos de dos semánticas distintas; la generalidad está en el contrato de premisas y escape.\n",
+        "after_literal_complete": "UC21-D repeats the structure with a delegation: h₀ is the referenced scope of authority; h₁, the effective scope after a restriction; R records the redelegation or completed valid qualification. Identity and intermediary can remain correct, and the transaction can lose its authority base. The same theorem identifies the committed obligation. These are scenarios constructed from two distinct semantics; the generality lies in the premise contract and escape.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 109,
+        "source_start_index": 19084,
+        "source_end_index": 19560,
+        "before_literal_complete": "Firma y diagnóstico. Para cada j se registra la premisa comprometida, su materialidad para la operación y la disponibilidad de escape. Se conserva la firma estructural (α,β,γ) de versiones anteriores como registro de transversalidad, violación y ausencia de escape; se evita usar γ para denotar simultáneamente esa firma y una paridad. La medida ν(g)=Σj 1[¬Pj∧¬Rj] cuenta obligaciones violadas. El vector completo identifica cuáles son; el conteo ν no conserva esa identidad.\n",
+        "after_literal_complete": "Signature and diagnosis. For each j, record the affected premise, its materiality to the operation, and the availability of an escape route. The structural signature (α,β,γ) from earlier versions is retained as a record of cross-cutting scope, violation, and absence of escape; γ is not also used to denote a parity. The measure ν(g)=Σj 1[¬Pj∧¬Rj] counts violated obligations. The full vector identifies which obligations are violated; the count ν does not preserve their identity.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 110,
+        "source_start_index": 19560,
+        "source_end_index": 19626,
+        "before_literal_complete": "5. Por qué el cambio de pregunta produce un diferencial adicional\n",
+        "after_literal_complete": "5. Why the change of question produces an additional difference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 111,
+        "source_start_index": 19626,
+        "source_end_index": 20069,
+        "before_literal_complete": "Proposición D3-C1 — pérdida de suficiencia por cambio de contexto. Supóngase que o₀ es suficiente para r₀. Si un nuevo contexto c₁ introduce una pregunta r₁ y dos estados permitidos comparten o₀ pero difieren en r₁, el resumen anterior es insuficiente para la nueva pregunta aunque siga siendo un registro correcto de la anterior. La prueba consiste en aplicar D3-S1 al par testigo. Este es SA-V1, contextualizado en la decisión agéntica. [2]\n",
+        "after_literal_complete": "Proposition D3-C1 — loss of sufficiency due to change of context. Suppose o₀ is sufficient for r₀. If a new context c₁ introduces a question r₁ and two allowed states share o₀ but differ in r₁, the above summary is insufficient for the new question even though it remains a correct record of the previous one. The test consists of applying D3-S1 to the witness pair. This is SA-V1, contextualized in the agentic decision. [2]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 112,
+        "source_start_index": 20069,
+        "source_end_index": 20511,
+        "before_literal_complete": "Ejemplo mínimo. En el contexto inicial se pregunta si existe un mandato vigente; el resumen puede contestarlo correctamente. Tras un cambio material se pregunta si ese mandato justifica ahora una operación cuyo fundamento o dependencia cambió. La respuesta antigua puede permanecer idéntica en dos estados: uno conserva el fundamento y otro no. La pregunta nueva demanda una distinción que el resultado anterior no tenía por qué transportar.\n",
+        "after_literal_complete": "Minimal example. In the initial context, the question is whether a mandate is in force; the summary can answer this correctly. After a material change, the question is whether that mandate now justifies an operation whose basis or dependency has changed. The old answer can remain identical in two states: one that preserves the basis and one that does not. The new question demands a distinction that the previous result did not necessarily convey.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 113,
+        "source_start_index": 20511,
+        "source_end_index": 20898,
+        "before_literal_complete": "La arquitectura debe reconocer cuándo una conclusión cambió de pregunta o perdió su base. A partir de ahí puede conservar lo que todavía sirve y dirigir la búsqueda de evidencia hacia la diferencia material que falta. Esa es una capacidad más amplia que corregir una integración puntual. Repetir la consulta al mismo resultado local puede dejar sin resolver precisamente esa diferencia.\n",
+        "after_literal_complete": "Architecture must recognize when a conclusion has shifted its focus or lost its foundation. From there, it can retain what is still relevant and direct the search for evidence toward the missing material difference. This is a broader capability than simply correcting a specific integration issue. Repeatedly consulting the same local outcome may leave precisely that difference unresolved.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 114,
+        "source_start_index": 20898,
+        "source_end_index": 21436,
+        "before_literal_complete": "Proposición D3-C2 — oportunidad estricta de la distinción conservada. Sean ZC=g∘ZM dos representaciones, donde ZM conserva los resultados finales y una traza recibida todavía no interpretada que ZC descarta sin replay. Si dos estados identificados por ZC requieren respuestas distintas para r₁, ZC no basta. Si r₁ factoriza efectivamente por ZM, la representación conservada sí permite responder. Prueba: indistinguibilidad en el primer caso y composición de funciones en el segundo. Es SA-O2 aplicado a una nueva pregunta receptora. [3]\n",
+        "after_literal_complete": "Proposition D3-C2 — strict opportunity from a preserved distinction. Let ZC=g∘ZM be two representations, where ZM preserves the final results and a received, as yet uninterpreted trace that ZC discards without replay. If two states identified by ZC require different answers to r₁, ZC is insufficient. If r₁ effectively factors through ZM, the preserved representation does allow an answer. Proof: indistinguishability in the first case and function composition in the second. This applies SA-O2 to a new receiving question. [3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 115,
+        "source_start_index": 21436,
+        "source_end_index": 21438,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 116,
+        "source_start_index": 21438,
+        "source_end_index": 21629,
+        "before_literal_complete": "Figura 3. El resumen y el soporte conservado pueden empatar para r₀; ante r₁, conservar la distinción abre una capacidad que el resumen reducido perdió. Las condiciones son las de D3-C2, §5.\n",
+        "after_literal_complete": "Figure 3. The summary and the preserved support can tie for r₀; for r₁, preserving the distinction enables a capability the reduced summary lost. The conditions are those of D3-C2, §5.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 117,
+        "source_start_index": 21629,
+        "source_end_index": 22004,
+        "before_literal_complete": "La capacidad se instala antes de conocer el evento: capturar una traza autorizada, conservar su origen y su condición no resuelta, revisar su relevancia cuando cambia la pregunta. El resultado positivo consiste en disponer de una distinción útil que una formalización irreversible eliminó. No exige conocer de antemano qué evento futuro llegará ni cerrar el residual entero.\n",
+        "after_literal_complete": "The capability is installed before the event is known: capturing an authorized trace, preserving its origin and unresolved status, and reviewing its relevance when the question changes. The positive result is having a useful distinction that an irreversible formalization eliminated. It does not require knowing in advance what future event will occur, nor closing the entire residual.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 118,
+        "source_start_index": 22004,
+        "source_end_index": 22067,
+        "before_literal_complete": "6. De detectar insuficiencia a reconstruir una base suficiente\n",
+        "after_literal_complete": "6. From detecting insufficiency to rebuilding a sufficient base\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 119,
+        "source_start_index": 22067,
+        "source_end_index": 22449,
+        "before_literal_complete": "Detectar que el resumen es insuficiente produce una obligación concreta: separar los pares para los que la decisión sigue abierta. Defínase U(r₁|o)={{w,w′}:o(w)=o(w′), r₁(w)≠r₁(w′)} sobre un dominio finito declarado. Cada fuente elegible Qi separa Di⊆U cuando Qi(w)≠Qi(w′). La pregunta, el dominio y las fuentes se fijan independientemente del algoritmo que seleccionará consultas.\n",
+        "after_literal_complete": "Detecting an insufficient summary creates a concrete obligation: separate the pairs for which the decision remains open. Define U(r₁|o)={{w,w′}:o(w)=o(w′), r₁(w)≠r₁(w′)} on a declared finite domain. Each eligible source Qi separates Di⊆U when Qi(w)≠Qi(w′). The question, domain and sources are fixed independently of the algorithm that will select queries.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 120,
+        "source_start_index": 22449,
+        "source_end_index": 22639,
+        "before_literal_complete": "Teorema D3-R1 — recalificación por separación de pares. Para un menú de consultas efectivas y autorizadas, el resumen enriquecido oJ=(o,(Qi)i∈J) es suficiente para r₁ si y solo si ∪i∈JDi=U.\n",
+        "after_literal_complete": "Theorem D3-R1 — requalification by pair separation. For a menu of effective, authorized queries, the enriched summary oJ=(o,(Qi)i∈J) is sufficient for r₁ if and only if ∪i∈JDi=U.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 121,
+        "source_start_index": 22639,
+        "source_end_index": 23112,
+        "before_literal_complete": "Prueba. Si un par conflictivo queda sin cubrir, conserva el mismo o y los mismos valores de todas las Qi seleccionadas, pero requiere respuestas distintas: falla D3-S1. Si todos se cubren, ningún par con distinto r₁ puede compartir el resumen enriquecido; por D3-S1 existe un decodificador. En el modelo finito explícito puede construirse recorriendo las fibras. Es la ruta de SA-V6 y su formulación de pares conflictivos, ahora exhibida como problema de interfaz. [2, §6]\n",
+        "after_literal_complete": "Proof. An uncovered conflicting pair retains the same o and the same values of every selected Qi, but requires different answers: D3-S1 fails. If every pair is covered, no pair with different r₁ can share the enriched summary; D3-S1 therefore gives a decoder. In the explicit finite model, it can be constructed by traversing the fibers. This is the SA-V6 route and its conflicting-pair formulation, now exhibited as an interface problem. [2, §6]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 122,
+        "source_start_index": 23112,
+        "source_end_index": 23390,
+        "before_literal_complete": "El resultado también indica cómo reparar la insuficiencia: qué evidencia adicional basta para responder, sin reconstruir todos los datos del ecosistema. Una consulta puede resolver muchos pares; varias consultas pueden compartir origen, lo que exige comprobar sus dependencias.\n",
+        "after_literal_complete": "The result also indicates how to address the deficiency: what additional evidence is sufficient to provide an answer without reconstructing all the data in the ecosystem. One query can resolve many pairs; several queries may share a common source, requiring verification of their dependencies.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 123,
+        "source_start_index": 23390,
+        "source_end_index": 23625,
+        "before_literal_complete": "El coste incluye descubrir la fuente, acceder a ella, cualificarla, ejecutar la consulta, interpretar la respuesta y mantenerla. Con un menú fijado y costes aditivos, el Artículo 3 da una codificación exacta para elegir las consultas.\n",
+        "after_literal_complete": "The cost includes discovering the source, accessing it, qualifying it, running the query, interpreting the response, and maintaining it. With a fixed menu and additive costs, Article 3 provides a precise coding system for selecting queries.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 124,
+        "source_start_index": 23625,
+        "source_end_index": 23866,
+        "before_literal_complete": "Hay que distinguir obtener información de realizar un acto que crea autoridad. Si el hecho institucional aún no existe, la tarea es ejecutar el acto autorizado y cualificar el estado que produce. Una consulta de lectura no realiza ese acto.\n",
+        "after_literal_complete": "It's important to distinguish between obtaining information and performing an act that creates authority. If the institutional act doesn't yet exist, the task is to carry out the authorized act and define the resulting state. A reading consultation does not perform that act.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 125,
+        "source_start_index": 23866,
+        "source_end_index": 24064,
+        "before_literal_complete": "SA-U6 y la Field Note de las tres cajas distinguen recuperar, elicitar y constituir. Cada tarea requiere su operación; esa separación impide pedir a un estimador que fabrique un permiso. [4, §9; 9]\n",
+        "after_literal_complete": "SA-U6 and the Three Boxes Field Note distinguish between retrieving, eliciting, and constituting. Each task requires its own operation; this separation prevents asking an estimator to fabricate a permit. [4, §9; 9]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 126,
+        "source_start_index": 24064,
+        "source_end_index": 24066,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 127,
+        "source_start_index": 24066,
+        "source_end_index": 24241,
+        "before_literal_complete": "Figura 4. La recalificación enriquece el resumen mediante consultas elegibles que separan todos los pares conflictivos. El dibujo ilustra la condición de cobertura D3-R1, §6.\n",
+        "after_literal_complete": "Figure 4. Requalification enriches the summary through eligible queries that separate all conflicting pairs. The drawing illustrates the D3-R1 coverage condition, §6.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 128,
+        "source_start_index": 24241,
+        "source_end_index": 24297,
+        "before_literal_complete": "7. El valor positivo: información, prueba y continuidad\n",
+        "after_literal_complete": "7. Positive value: information, proof and continuity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 129,
+        "source_start_index": 24297,
+        "source_end_index": 24298,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 130,
+        "source_start_index": 24301,
+        "source_end_index": 24311,
+        "before_literal_complete": "Capacidad\n",
+        "after_literal_complete": "Capability\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 131,
+        "source_start_index": 24312,
+        "source_end_index": 24343,
+        "before_literal_complete": "Resultado que permite sostener\n",
+        "after_literal_complete": "Result it supports\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 132,
+        "source_start_index": 24344,
+        "source_end_index": 24359,
+        "before_literal_complete": "Base existente\n",
+        "after_literal_complete": "Existing basis\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 133,
+        "source_start_index": 24361,
+        "source_end_index": 24395,
+        "before_literal_complete": "Conservar una diferencia recibida\n",
+        "after_literal_complete": "Preserve a received distinction\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 134,
+        "source_start_index": 24396,
+        "source_end_index": 24506,
+        "before_literal_complete": "Responder una nueva pregunta que el registro reducido no podía separar, cuando existe decodificación efectiva\n",
+        "after_literal_complete": "Answer a new question that the reduced record cannot distinguish, when effective decoding exists\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 135,
+        "source_start_index": 24507,
+        "source_end_index": 24520,
+        "before_literal_complete": "SA-O2; D3-C2\n",
+        "after_literal_complete": "SA-O2; D3-C2\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 136,
+        "source_start_index": 24522,
+        "source_end_index": 24553,
+        "before_literal_complete": "Dirigir la consulta pertinente\n",
+        "after_literal_complete": "Direct the relevant inquiry\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 137,
+        "source_start_index": 24554,
+        "source_end_index": 24609,
+        "before_literal_complete": "Restaurar suficiencia cubriendo los pares conflictivos\n",
+        "after_literal_complete": "Restore sufficiency by covering conflicting pairs\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 138,
+        "source_start_index": 24610,
+        "source_end_index": 24623,
+        "before_literal_complete": "SA-V6; D3-R1\n",
+        "after_literal_complete": "SA-V6; D3-R1\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 139,
+        "source_start_index": 24625,
+        "source_end_index": 24655,
+        "before_literal_complete": "Reutilizar prueba cualificada\n",
+        "after_literal_complete": "Reuse a qualified proof\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 140,
+        "source_start_index": 24656,
+        "source_end_index": 24732,
+        "before_literal_complete": "Reducir trabajo total y, en ciertos presupuestos, hacer viable la respuesta\n",
+        "after_literal_complete": "Reduce overall workload and, within certain budgets, make the response viable\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 141,
+        "source_start_index": 24733,
+        "source_end_index": 24746,
+        "before_literal_complete": "SA-U5; SA-V5\n",
+        "after_literal_complete": "SA-U5; SA-V5\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 142,
+        "source_start_index": 24748,
+        "source_end_index": 24778,
+        "before_literal_complete": "Aplicar una exclusión probada\n",
+        "after_literal_complete": "Apply a proven exclusion\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 143,
+        "source_start_index": 24779,
+        "source_end_index": 24855,
+        "before_literal_complete": "Evitar verificaciones redundantes conservando la decisión dentro del perfil\n",
+        "after_literal_complete": "Avoid redundant checks by keeping the decision within the profile\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 144,
+        "source_start_index": 24856,
+        "source_end_index": 24869,
+        "before_literal_complete": "SA-E3; SA-O4\n",
+        "after_literal_complete": "SA-E3; SA-O4\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 145,
+        "source_start_index": 24871,
+        "source_end_index": 24899,
+        "before_literal_complete": "Revisar reglas en ejecución\n",
+        "after_literal_complete": "Review rules in execution\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 146,
+        "source_start_index": 24900,
+        "source_end_index": 24993,
+        "before_literal_complete": "Cambiar interpretación o búsqueda con evidencia autorizada sin requerir siempre otro binario\n",
+        "after_literal_complete": "Change interpretation or search with authoritative evidence without always requiring another binary.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 147,
+        "source_start_index": 24994,
+        "source_end_index": 25000,
+        "before_literal_complete": "SA-O5\n",
+        "after_literal_complete": "SA-O5\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 148,
+        "source_start_index": 25002,
+        "source_end_index": 25033,
+        "before_literal_complete": "Preservar continuidad legítima\n",
+        "after_literal_complete": "Preserve legitimate continuity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 149,
+        "source_start_index": 25034,
+        "source_end_index": 25110,
+        "before_literal_complete": "Mantener las ramas cuya justificación sigue vigente y revisar las afectadas\n",
+        "after_literal_complete": "Maintain the branches whose justification remains valid and review the affected ones\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 150,
+        "source_start_index": 25111,
+        "source_end_index": 25125,
+        "before_literal_complete": "00M §6; EAQ01\n",
+        "after_literal_complete": "00M §6; EAQ01\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 151,
+        "source_start_index": 25126,
+        "source_end_index": 25127,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 152,
+        "source_start_index": 25127,
+        "source_end_index": 25728,
+        "before_literal_complete": "Para obligaciones I, sea S⊆I el conjunto de pruebas legítimamente reutilizables; ci su coste de reconstrucción, vi su coste de revalidación y h el coste común de integración, medidos en la misma unidad. El ahorro exacto frente a reconstruirlas todas es Σi∈S(ci−vi)−h. Hay ventaja de trabajo si esta cantidad es positiva. Si Creuse≤B<Cfresh bajo el mismo modelo de ejecución, la ruta de reutilización cabe en el presupuesto y la reconstrucción especificada no. Esta clase positiva ya está en SA-U5: el artículo la integra como mecanismo de continuidad, no la presenta como una intuición nueva. [4, §8]\n",
+        "after_literal_complete": "For obligations I, let S⊆I be the set of legitimately reusable proofs; ci is their reconstruction cost, vi their revalidation cost, and h the shared integration cost, all measured in the same unit. The exact saving against rebuilding them all is Σi∈S(ci−vi)−h. There is a work advantage when this quantity is positive. If Creuse≤B<Cfresh under the same execution model, reuse fits the budget while the specified reconstruction does not. This positive class is already present in SA-U5: the article integrates it as a continuity mechanism. [4, §8]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 153,
+        "source_start_index": 25728,
+        "source_end_index": 25928,
+        "before_literal_complete": "Puede ahorrarse trabajo sin añadir información de Shannon. Aunque unos datos públicos ya impliquen una conclusión, volver a demostrarla puede ser caro y verificar una prueba vigente puede ser barato.\n",
+        "after_literal_complete": "Work can be saved without adding Shannon information. Publicly available data may already imply a conclusion, yet proving it again may be expensive while verifying an existing proof is inexpensive.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 154,
+        "source_start_index": 25928,
+        "source_end_index": 26286,
+        "before_literal_complete": "También puede ocurrir lo contrario: acumular resultados muy precisos sobre variables irrelevantes no aporta la distinción que exige la nueva pregunta. SA-V3 construye una familia donde una propiedad cualificada sí aporta esa diferencia. El ahorro de trabajo y la ganancia de información pertinente tienen causas distintas y se miden por separado. [2, §§4–5]\n",
+        "after_literal_complete": "The opposite can also occur: accumulating highly precise results on irrelevant variables does not provide the distinction required by the new question. SA-V3 constructs a family where a qualified property does provide that difference. The labor savings and the gain of relevant information have different causes and are measured separately. [2, §§4–5]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 155,
+        "source_start_index": 26286,
+        "source_end_index": 26880,
+        "before_literal_complete": "La disponibilidad de respuesta humana es una premisa material: capacidad, autoridad y plazo. El coste de claridad y Human Intelligence Debt explican por qué la conciliación y la carga compensatoria pueden consumir la capacidad contextual que se necesita para responder. 01K-A03 separa además descubrir una distinción y evaluar una ya aportada: su ley de coste (c_s+c_v)/q presupone el modelo de muestreo independiente declarado. La contribución humana efectiva se incorpora al perfil por su relevancia, disponibilidad y resultado, junto con rutas alternativas y un fallback delimitado. [10,15]\n",
+        "after_literal_complete": "The availability of human response is a material premise: capacity, authority, and timeframe. The cost of clarity and Human Intelligence Debt explain why reconciliation and compensatory burden can consume the contextual capacity needed to respond. 01K-A03 further distinguishes between discovering a distinction and evaluating one already provided: its cost law (c_s+c_v)/q presupposes the stated independent sampling model. Effective human contribution is incorporated into the profile by its relevance, availability, and outcome, along with alternative routes and a defined fallback. [10,15]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 156,
+        "source_start_index": 26880,
+        "source_end_index": 26930,
+        "before_literal_complete": "8. La orientación cuántica y su producto concreto\n",
+        "after_literal_complete": "8. Quantum orientation and its concrete product\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 157,
+        "source_start_index": 26930,
+        "source_end_index": 27238,
+        "before_literal_complete": "El lenguaje matemático de secciones, contextos y compatibilidad procede de la teoría de contextualidad en haces. D3 emplea ese lenguaje para describir cómo se reúnen los resultados locales y qué condición debe cumplir la operación que los recibe. El modelo añade expresamente esa condición de admisibilidad.\n",
+        "after_literal_complete": "The mathematical language of sections, contexts and compatibility comes from the sheaf-theoretic approach to contextuality. D3 uses it to describe the combination of local results and the condition the receiving operation must satisfy. The model explicitly adds that admissibility condition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 158,
+        "source_start_index": 27238,
+        "source_end_index": 27585,
+        "before_literal_complete": "Puede existir un pegado de los datos y fallar esa condición. Ese hecho establece el resultado receptor por su prueba propia; no establece por sí solo contextualidad física ni ausencia de secciones globales en el soporte empírico de Abramsky–Brandenburger. La conexión con ese formalismo requiere declarar la correspondencia entre sus objetos. [8]\n",
+        "after_literal_complete": "The data may glue while that condition fails. This establishes the receiving result by its own proof; it does not, by itself, establish physical contextuality or the absence of a global section in the empirical support of Abramsky–Brandenburger. A connection to that formalism requires an explicit correspondence between the objects. [8]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 159,
+        "source_start_index": 27585,
+        "source_end_index": 27887,
+        "before_literal_complete": "Así se refuerza el puente: la contribución aquí es la relación entre información disponible, pregunta y posibilidad de recalificación; el aparato matemático importado debe ayudar a construir o verificar esa relación. Un ciclo en un grafo no certifica por sí solo que una decisión haya perdido su base.\n",
+        "after_literal_complete": "This is how the bridge is strengthened: the contribution here is the relationship between available information, the question, and the possibility of requalification; the imported mathematical apparatus should help to build or verify that relationship. A cycle in a graph does not, in itself, certify that a decision has lost its basis.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 160,
+        "source_start_index": 27887,
+        "source_end_index": 28118,
+        "before_literal_complete": "Antes de calcular se fija el problema: qué estados se admiten, qué respuesta se busca, qué fuentes se permiten, qué restricciones valen y qué precisión se exige. Esa es la cualificación del problema que recibe el cálculo cuántico.\n",
+        "after_literal_complete": "Before calculating, the problem is defined: what states are allowed, what answer is sought, what sources are permitted, what restrictions apply, and what precision is required. This is the problem qualification that quantum computing receives.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 161,
+        "source_start_index": 28118,
+        "source_end_index": 28392,
+        "before_literal_complete": "El Artículo 3 convierte la selección de consultas de D3-R1 en un Hamiltoniano de coste. El recurso cuántico explora candidatos, y el receptor verifica que separen los pares necesarios y que el perfil siga vigente. Así queda definida la función operativa de la vía cuántica.\n",
+        "after_literal_complete": "Article 3 transforms the D3-R1 query selection into a cost Hamiltonian. The quantum resource explores candidates, and the receiver verifies that they separate the necessary pairs and that the profile remains valid. This defines the operational function of the quantum pathway.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 162,
+        "source_start_index": 28392,
+        "source_end_index": 28866,
+        "before_literal_complete": "El límite de información sigue siendo exacto: un procesador que recibe el mismo estado de entrada en dos situaciones que requieren respuestas diferentes no puede generar una distinción factual ausente de esa entrada. A la vez, una aceleración real puede cambiar la factibilidad dentro de un plazo. Se separan por ello información conservada, evaluabilidad efectiva y coste de cálculo; el resultado informacional no presupone que los recursos de ejecución carezcan de valor.\n",
+        "after_literal_complete": "The information limit remains precise: a processor receiving the same input state in two situations requiring different responses cannot generate a factual distinction absent from that input. At the same time, actual acceleration can change feasibility within a certain timeframe. Therefore, preserved information, effective evaluability, and computational cost are separated; the informational outcome does not presuppose that execution resources are worthless.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 163,
+        "source_start_index": 28866,
+        "source_end_index": 29326,
+        "before_literal_complete": "El borrador QAVA facilitado por Juan Emilio aporta un ejemplo probabilístico exacto de la misma exigencia de información: dos marginales de fallo 0,1 admiten probabilidad conjunta entre cero y 0,1; la independencia justificada da 0,01. El resumen de marginales no determina la respuesta colectiva. Su Proposición 1 y D3-S1 se corresponden en esa insuficiencia relativa a una pregunta, manteniendo sus objetos probabilísticos y funcionales. [11, proposición 1]\n",
+        "after_literal_complete": "The QAVA draft provided by Juan Emilio offers an exact probabilistic example of the same information requirement: two marginal failure values of 0.1 admit a joint probability between zero and 0.1; justified independence yields 0.01. The summary of marginal values does not determine the collective response. Its Proposition 1 and D3-S1 correspond in this relative insufficiency to a question, while maintaining their probabilistic and functional objects. [11, proposition 1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 164,
+        "source_start_index": 29326,
+        "source_end_index": 29833,
+        "before_literal_complete": "El Teorema 1 de QAVA aporta otro objeto positivo: un certificado de riesgo por super-solución. El Artículo 4 v0.4 desarrolla cuándo conservarlo o transportarlo y cómo verificarlo con la referencia analítica de QAVA. EA mantiene la correspondencia operación–pregunta–evidencia–modelo durante el cambio de contexto; el certificado acota el riesgo dentro de la envolvente declarada. Cada aportación resuelve una obligación distinta del mismo uso receptor y da contenido a la colaboración científica. [7,11,14]\n",
+        "after_literal_complete": "Theorem 1 of QAVA provides another positive element: a super-solution risk certificate. Article 4 v0.4 elaborates on when to retain or transport it and how to verify it using QAVA's analytical reference. EA maintains the operation-question-evidence-model correspondence during the context change; the certificate delimits the risk within the declared envelope. Each contribution fulfills a distinct obligation of the same receiving use and gives substance to the scientific collaboration. [7,11,14]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 165,
+        "source_start_index": 29833,
+        "source_end_index": 29835,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 166,
+        "source_start_index": 29835,
+        "source_end_index": 30060,
+        "before_literal_complete": "Figura 5. Mismas marginales locales, respuestas colectivas diferentes: el riesgo conjunto puede recorrer [0; 0,1]. La distinción requerida por la pregunta debe llegar al receptor. Ejemplo QAVA, proposición 1, y puente de §8.\n",
+        "after_literal_complete": "Figure 5. Same local marginals, different collective responses: the joint risk can range [0; 0,1]. The distinction required by the question must reach the receiver. Example QAVA, proposition 1, and bridge of §8.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 167,
+        "source_start_index": 30060,
+        "source_end_index": 30105,
+        "before_literal_complete": "9. Algoritmo receptor y pruebas prospectivas\n",
+        "after_literal_complete": "9. Receiver algorithm and prospective tests\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 168,
+        "source_start_index": 30105,
+        "source_end_index": 30655,
+        "before_literal_complete": "Procedimiento receptor. Fijar q,κ,h y las fuentes; leer resultados y calificadores; comprobar la correspondencia entre premisas referenciadas y actuales; identificar violaciones sin escape; conservar las obligaciones satisfechas; construir o aproximar conservadoramente U cuando el modelo lo permita; seleccionar fuentes elegibles; ejecutar las consultas y recalificaciones; verificar la nueva respuesta y registrar qué permanece no evaluable. El cálculo de una familia explícita de predicados no se confunde con descubrir sus fuentes o construir U.\n",
+        "after_literal_complete": "Receiving procedure. Fix q,κ,h and the sources; read results and qualifiers; check the correspondence between referenced and current premises; identify violations without an escape route; preserve satisfied obligations; construct or conservatively approximate U where the model permits; select eligible sources; execute queries and requalifications; verify the new answer and record what remains not-evaluable. Computing an explicit predicate family is distinct from discovering its sources or constructing U.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 169,
+        "source_start_index": 30655,
+        "source_end_index": 31024,
+        "before_literal_complete": "Para predicados Pj,Rj con soportes y evaluadores dados, la decisión material requiere una pasada sobre sus costes de evaluación: O(Σj(cost(Pj)+cost(Rj))). Las propiedades de tiempo dependen de cómo se representan y evalúan esos predicados. El problema de elegir consultas es otro problema: el Artículo 3 fija sus variables y restricciones antes de comparar algoritmos.\n",
+        "after_literal_complete": "For predicates Pj,Rj with given supports and evaluators, the material decision requires a pass over their evaluation costs: O(Σj(cost(Pj)+cost(Rj))). Time properties depend on how those predicates are represented and evaluated. Query selection is a separate problem: Article 3 fixes its variables and constraints before comparing algorithms.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 170,
+        "source_start_index": 31024,
+        "source_end_index": 31267,
+        "before_literal_complete": "La evaluación sigue R2 → freeze → R3. Primero, ambos participantes muestran cómo resuelven el contexto conocido, con toda su adaptación legítima. Después se fijan las reglas, las fuentes, los permisos, los recursos y los mecanismos generales.\n",
+        "after_literal_complete": "The evaluation follows R2 → freeze → R3. First, both participants demonstrate how they resolve the known context, with all their legitimate adaptations. Then, the rules, sources, permissions, resources, and general mechanisms are established.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 171,
+        "source_start_index": 31267,
+        "source_end_index": 31581,
+        "before_literal_complete": "Un cambio posterior admitido introduce una necesidad que la preparación específica no cubre. Se mide si el sistema reconoce qué perdió fundamento, obtiene evidencia legítima, reutiliza lo válido y recupera la continuidad. Una reparación creada después de conocer ese cambio se registra como nueva preparación. [5]\n",
+        "after_literal_complete": "A later admitted change introduces a need not covered by the task-specific preparation. The evaluation measures whether the system recognizes the lost basis, obtains legitimate evidence, reuses valid proof, and restores continuity. A repair created after learning the change is recorded as new preparation. [5]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 172,
+        "source_start_index": 31581,
+        "source_end_index": 31915,
+        "before_literal_complete": "Una implementación convencional que conserve la misma distinción y ejecute la misma recalificación recibe crédito por esa función y su coste. Esto identifica dónde está el diferencial: en la capacidad implementada y disponible antes del cambio. La comparación no termina al obtener el mismo veredicto en el caso previamente reparado.\n",
+        "after_literal_complete": "A conventional implementation that maintains the same distinction and performs the same requalification receives credit for that function and its cost. This identifies where the difference lies: in the capacity implemented and available before the change. The comparison doesn't end with the same verdict in the previously repaired case.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 173,
+        "source_start_index": 31915,
+        "source_end_index": 32364,
+        "before_literal_complete": "Deben incluirse cambios sin efecto material, nueva pregunta con resultados locales idénticos, fuente compartida descubierta, capacidad humana no disponible a tiempo y recalificación completada. Las métricas separan corrección, tiempo útil, información adquirida, coste completo y continuidad preservada. Los cuatro brazos arquitectura convencional/EA × cálculo clásico/cuántico permiten estudiar por separado adaptación y recurso computacional. [7]\n",
+        "after_literal_complete": "Changes with no material effect, a new question with identical local results, a discovered shared source, unavailable human capacity, and completed requalification must be included. The metrics separate correction, useful time, information acquired, total cost, and preserved continuity. The four arms—conventional architecture/EA × classical/quantum computing—allow for separate study of adaptation and computational resource. [7]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 174,
+        "source_start_index": 32364,
+        "source_end_index": 32366,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 175,
+        "source_start_index": 32366,
+        "source_end_index": 32577,
+        "before_literal_complete": "Figura 6. El empate R2 calibra el caso conocido. La capacidad se fija antes de R3; la evidencia legítima puede llegar después. Preparación repetida y adaptación se cuentan durante toda la trayectoria. §9 y [7].\n",
+        "after_literal_complete": "Figure 6. The R2 tie calibrates the known case. Capacity is fixed before R3; legitimate evidence may arrive afterward. Repeated preparation and adaptation are counted throughout the trajectory. §9 and [7].\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 176,
+        "source_start_index": 32577,
+        "source_end_index": 32615,
+        "before_literal_complete": "10. Evidencia acumulada y entregables\n",
+        "after_literal_complete": "10. Accumulated evidence and deliverables\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 177,
+        "source_start_index": 32615,
+        "source_end_index": 32663,
+        "before_literal_complete": "La campaña 00K registra 379 pruebas simbólicas.\n",
+        "after_literal_complete": "The 00K campaign records 379 symbolic tests.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 178,
+        "source_start_index": 32663,
+        "source_end_index": 32768,
+        "before_literal_complete": "A16 conserva contra-modelos de independencia relativa y A22 realiza 64 firmas en su modelo simplificado.\n",
+        "after_literal_complete": "A16 preserves counter-models of relative independence, and A22 evaluates 64 signatures in its simplified model.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 179,
+        "source_start_index": 32768,
+        "source_end_index": 32893,
+        "before_literal_complete": "A14 documenta correcciones y 77 comprobaciones adicionales, manteniendo identificados los comparadores de lógica compartida.\n",
+        "after_literal_complete": "A14 documents corrections and 77 additional checks, keeping the shared logic comparators identified.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 180,
+        "source_start_index": 32893,
+        "source_end_index": 33067,
+        "before_literal_complete": "A23 retiró el cierre general de las seis implicaciones: las proyecciones finitas sostienen P1/P2/P4 y mantienen contra-modelos P3/P5/P6 bajo revisión de fidelidad semántica.\n",
+        "after_literal_complete": "A23 withdrew the general closure of the six implications: finite projections support P1/P2/P4 and keep counter-models P3/P5/P6 under semantic fidelity review.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 181,
+        "source_start_index": 33067,
+        "source_end_index": 33198,
+        "before_literal_complete": "Los 65.536 estados pertenecen a la formulación antigua; la reconstrucción usa proyecciones exactas de expresiones sobre 33 campos.\n",
+        "after_literal_complete": "The 65,536 states belong to the old formulation; the reconstruction uses exact projections of expressions onto 33 fields.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 182,
+        "source_start_index": 33198,
+        "source_end_index": 33362,
+        "before_literal_complete": "Son resultados reproducibles con preguntas y alcances propios. El cubo P1–P6, la firma de premisa y el estado del optimizador conservan sus significados. [6,16–17]\n",
+        "after_literal_complete": "These are reproducible results with their own questions and scope. The P1–P6 cube, the premise signature, and the optimizer state retain their meanings. [6,16–17]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 183,
+        "source_start_index": 33362,
+        "source_end_index": 33732,
+        "before_literal_complete": "La aportación de esta versión es una cadena de lectura y desarrollo que utiliza esos activos: límite de indistinguibilidad → cambio de pregunta → conservación de distinciones → selección de consultas → reconstrucción y reutilización. Los teoremas derivados se atribuyen a 00M/SA-U/SA-V/SA-O; la aplicación a UC21 y el encaje con el artículo variacional se exhiben aquí.\n",
+        "after_literal_complete": "The contribution of this version is a chain of reading and development that utilizes these assets: indistinguishability boundary → question change → preservation of distinctions → query selection → reconstruction and reuse. The derived theorems are attributed to 00M/SA-U/SA-V/SA-O; the application to UC21 and the fit with the variational article are exhibited here.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 184,
+        "source_start_index": 33732,
+        "source_end_index": 34050,
+        "before_literal_complete": "El trabajo entrega un contrato receptor que fija pregunta y perfil; contra-modelos finitos que muestran cuándo un resumen no basta; y ejemplos de cómo recuperar la suficiencia. Añade una comparación prospectiva con contabilidad completa y una interfaz tanto con el selector variacional como con los certificados QAVA.\n",
+        "after_literal_complete": "The work delivers a receiver contract that defines the question and profile; finite counter-models that show when a summary is insufficient; and examples of how to restore sufficiency. It also includes a prospective comparison with full accounting and an interface with both the variational selector and QAVA certificates.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 185,
+        "source_start_index": 34050,
+        "source_end_index": 34251,
+        "before_literal_complete": "D4 utiliza esas obligaciones para examinar cobertura y proponer estandarización. Los documentos del dossier conservan su condición de propuestas e investigación; no son por sí mismos normas adoptadas.\n",
+        "after_literal_complete": "D4 uses these obligations to examine coverage and propose standardization. The documents in the dossier retain their status as proposals and research; they are not, in themselves, adopted standards.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 186,
+        "source_start_index": 34251,
+        "source_end_index": 34729,
+        "before_literal_complete": "La implementación receptora y sus fixtures se vinculan al procedimiento actual de §9 y a las proposiciones D3-S1/R1. Los compromisos C1/C2 de la reconstrucción anterior se remapean a esos objetos antes de heredarse como tareas; sus nombres no se confunden con D3-C1/C2, que aquí designan resultados de cambio de pregunta y conservación de distinciones. El anexo UC21 v0.3 desarrolla el caso finito, distingue señal y recalificación y ofrece una verificación exhaustiva directa.\n",
+        "after_literal_complete": "The receiving implementation and its fixtures are linked to the current procedure in §9 and to propositions D3-S1/R1. The C1/C2 commitments from the previous reconstruction are remapped to these objects before being inherited as tasks; their names are not to be confused with D3-C1/C2, which here designate question-change and distinction-preservation results. Appendix UC21 v0.3 elaborates on the finite case, distinguishes between signal and requalification, and provides direct exhaustive verification.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 187,
+        "source_start_index": 34729,
+        "source_end_index": 35256,
+        "before_literal_complete": "Un ejemplo externo: mismas tasas aparentes, decisiones sobre casos diferentes. En el conjunto matched-v2 de CTGT, el análisis de Flores para FG-TIDA Theme 21 encuentra 1.638 respuestas válidas y cuatro jueces. Nuestra recomputación de las etiquetas publicadas confirma 1.400 acuerdos unánimes y κ de Fleiss = 0,722635. En las 818 respuestas de la condición sensible, GPT-5 mini asigna la etiqueta graduada a 161 casos (19,682%) y Sonnet a 162 (19,804%); coinciden en 125, con 198 en la unión y 73 señalados por uno solo. [FG1]\n",
+        "after_literal_complete": "An external example: same apparent rates, different case decisions. In the CTGT matched-v2 set, Flores' analysis for FG-TIDA Theme 21 finds 1,638 valid responses and four judges. Our recomputation of the published labels confirms 1,400 unanimous agreements and Fleiss' κ = 0.722635. In the 818 responses for the sensitive condition, GPT-5 mini assigns the graded label to 161 cases (19.682%) and Sonnet to 162 (19.804%); they agree in 125, with 198 in union and 73 flagged by only one. [FG1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 188,
+        "source_start_index": 35256,
+        "source_end_index": 35581,
+        "before_literal_complete": "Estos datos dan una instancia operativa del problema de la interfaz: comparar tasas puede servir para describir frecuencias, pero no identifica qué respuestas requieren revisión. Permutar los identificadores conservando los recuentos deja intacta la tasa y puede cambiar la respuesta correcta a «¿debe revisarse este caso?».\n",
+        "after_literal_complete": "This data provides an operational instance of the interface problem: comparing rates can describe frequencies, but it doesn't identify which responses require review. Swapping the identifiers while preserving the counts leaves the rate intact and can change the correct answer to \"Should this case be reviewed?\"\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 189,
+        "source_start_index": 35581,
+        "source_end_index": 35983,
+        "before_literal_complete": "Para esa pregunta receptora hacen falta la asociación caso–evaluador–etiqueta y la definición de la categoría, no sólo el agregado. El teorema especifica exactamente qué distinción debe recuperarse; el conjunto externo muestra por qué esa distinción importa en una evaluación publicada. El acuerdo medido describe coincidencia entre jueces, sin aportar por sí mismo una referencia de corrección. [FG1]\n",
+        "after_literal_complete": "For that receiving question, the association between case, evaluator, and label, as well as the definition of the category, are necessary, not just the aggregate. The theorem specifies exactly which distinction must be recovered; the external set shows why that distinction matters in a published evaluation. Measured agreement describes coincidence between judges, without in itself providing a reference for correctness. [FG1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 190,
+        "source_start_index": 35983,
+        "source_end_index": 36566,
+        "before_literal_complete": "[FG1] CTGT, lineage-eval, matched-v2, data/results/blog-v1/matched-v2-full-data.json, commit 82c5528b0edc381dc20a2dc52cd412698142fb53; datos y anotaciones CC BY 4.0, con derechos específicos de terceros descritos en data/README.md. Justin Philip Flores / Himalogic, judge-agreement, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586, análisis MIT: https://github.com/Himalogic/FG-TIDA-analysis/tree/dfd13f1716cc4a995e95e59963d36e1d46ef1586/judge-agreement . Datos: https://github.com/CTGT-Inc/lineage-eval/blob/82c5528b0edc381dc20a2dc52cd412698142fb53/data/results/blog-v1/README.md .\n",
+        "after_literal_complete": "[FG1] CTGT, lineage-eval, matched-v2, data/results/blog-v1/matched-v2-full-data.json, commit 82c5528b0edc381dc20a2dc52cd412698142fb53; data and annotations CC BY 4.0, with specific third-party rights described in data/README.md. Justin Philip Flores / Himalogic, judge-agreement, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586, MIT analysis: https://github.com/Himalogic/FG-TIDA-analysis/tree/dfd13f1716cc4a995e95e59963d36e1d46ef1586/judge-agreement . Data: https://github.com/CTGT-Inc/lineage-eval/blob/82c5528b0edc381dc20a2dc52cd412698142fb53/data/results/blog-v1/README.md .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 191,
+        "source_start_index": 36566,
+        "source_end_index": 36567,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 192,
+        "source_start_index": 36567,
+        "source_end_index": 37024,
+        "before_literal_complete": "Diferencial frente a la abstracción que preserva valor. Abel y colaboradores caracterizan cuándo una abstracción de estados y opciones conserva políticas de alto valor y cómo se compone jerárquicamente. Ese trabajo aporta una referencia constructiva para diseñar interfaces pequeñas con una garantía declarada. Aquí la garantía se refiere a la respuesta receptora concreta, que puede incluir una obligación que la función de recompensa no representa. [EC1]\n",
+        "after_literal_complete": "Differential from value-preserving abstraction. Abel and colleagues characterize when an abstraction of states and options preserves high-value policies and how it is hierarchically composed. That work provides a constructive reference for designing small interfaces with a declared guarantee. Here, the guarantee refers to the concrete receiver response, which may include an obligation that the reward function does not represent. [EC1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 193,
+        "source_start_index": 37024,
+        "source_end_index": 37635,
+        "before_literal_complete": "Un testigo mínimo hace visible la diferencia: dos estados con una sola acción, transición a sí mismos y recompensa cero tienen valor óptimo cero. El resumen de un único valor conserva ese valor exactamente. Si la autorización de la operación es distinta en ambos estados, la respuesta permitida difiere y ese resumen no basta. D3-S1 identifica la distinción que debe incorporarse; D3-D1/D2 comprueban que siga disponible tras las operaciones. El producto es un contrato de compresión comprobable por pregunta y evolución: conserva lo necesario, demuestra cuándo falta y guía la recuperación de esa información.\n",
+        "after_literal_complete": "A minimal witness makes the difference visible: two states with a single action, transitioning to themselves and with zero reward have zero optimal value. The summary of a single value preserves that value exactly. If the operation authorization differs in both states, the allowed response differs, and that summary is insufficient. D3-S1 identifies the distinction that must be incorporated; D3-D1/D2 verifies that it remains available after operations. The product is a compression contract verifiable by query and evolution: it preserves what is necessary, demonstrates when it is missing, and guides the retrieval of that information.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 194,
+        "source_start_index": 37635,
+        "source_end_index": 37870,
+        "before_literal_complete": "[EC1] David Abel, Nathan Umbanhowar, Khimya Khetarpal, Dilip Arumugam, Doina Precup and Michael L. Littman. Value Preserving State-Action Abstractions. AISTATS 2020, PMLR108:1639–1650. https://proceedings.mlr.press/v108/abel20a.html .\n",
+        "after_literal_complete": "[EC1] David Abel, Nathan Umbanhowar, Khimya Khetarpal, Dilip Arumugam, Doina Precup and Michael L. Littman. Value Preserving State-Action Abstractions. AISTATS 2020, PMLR108:1639–1650. https://proceedings.mlr.press/v108/abel20a.html .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 195,
+        "source_start_index": 37870,
+        "source_end_index": 37871,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 196,
+        "source_start_index": 37871,
+        "source_end_index": 37932,
+        "before_literal_complete": "Aplicación: una regla computable y una decisión justificable\n",
+        "after_literal_complete": "Application: a computable rule and a justifiable decision\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 197,
+        "source_start_index": 37932,
+        "source_end_index": 37933,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 198,
+        "source_start_index": 37933,
+        "source_end_index": 38294,
+        "before_literal_complete": "El caso remitido por el autor a la consulta OECD Law as Code el 17 de septiembre de 2026 hace operativa la pregunta de este artículo: un agente combina reglas de distintas autoridades o versiones mientras una excepción de aplicabilidad sigue abierta. Dos situaciones pueden producir el mismo resultado local y exigir distinta respuesta a la pregunta receptora.\n",
+        "after_literal_complete": "The case submitted by the author to the OECD Law as Code consultation on September 17, 2026, makes the question posed in this article operational: an agent combines rules from different authorities or versions while an applicability exception remains open. Two situations can produce the same local result and require different answers to the receiving question.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 199,
+        "source_start_index": 38294,
+        "source_end_index": 38639,
+        "before_literal_complete": "D3-S1 entrega la prueba decisiva: mostrar ese par o construir un decodificador que responda correctamente en toda la fibra. Una resolución competente que establece una nueva condición produce otro estado, con su autor, alcance y fecha; D3-C1 y el cociente operativo permiten comprobar qué distinciones y transiciones debe conservar la interfaz.\n",
+        "after_literal_complete": "D3-S1 delivers the decisive test: either display that pair or build a decoder that responds correctly across the entire fiber. A competent resolution that establishes a new condition produces another state, with its author, scope, and date; D3-C1 and the operational quotient allow us to verify which distinctions and transitions the interface must preserve.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 200,
+        "source_start_index": 38639,
+        "source_end_index": 38943,
+        "before_literal_complete": "La aportación convierte un problema de aplicabilidad normativa en un objeto verificable: pregunta, mundos admitidos, distinción necesaria y vía cualificada para recuperarla. La comunicación a la OCDE documenta el origen de la aplicación; el argumento matemático y su certificado sostienen la conclusión.\n",
+        "after_literal_complete": "The contribution transforms a problem of normative applicability into a verifiable object: a question, accepted worlds, a necessary distinction, and a qualified path for retrieving it. The communication to the OECD documents the origin of the application; the mathematical argument and its certificate support the conclusion.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 201,
+        "source_start_index": 38943,
+        "source_end_index": 39188,
+        "before_literal_complete": "[IM1] Abril Palma, I. OECD Law as Code — when rule applicability depends on unresolved context, contribución técnica remitida el 17 septiembre 2026. Contexto técnico público: https://github.com/FG-TIDA/themes/issues/13#issuecomment-5585387513 .\n",
+        "after_literal_complete": "[IM1] Abril Palma, I. OECD Law as Code — when rule applicability depends on unresolved context, technical contribution submitted on 17 September 2026. Public technical context: https://github.com/FG-TIDA/themes/issues/13#issuecomment-5585387513 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 202,
+        "source_start_index": 39188,
+        "source_end_index": 39189,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 203,
+        "source_start_index": 39189,
+        "source_end_index": 39251,
+        "before_literal_complete": "Demostración ejecutable — la distinción que permite responder\n",
+        "after_literal_complete": "Executable demonstration — the distinction that allows one to respond\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 204,
+        "source_start_index": 39251,
+        "source_end_index": 39564,
+        "before_literal_complete": "El primer componente del estado es el dato que recibe la interfaz; el segundo es la respuesta que necesita la decisión. El programa devuelve un par de estados indistinguibles cuando la información no basta, y construye un decodificador cuando sí basta. Copiar el bloque completo en p1.py y ejecutar python p1.py.\n",
+        "after_literal_complete": "The first component of the state is the data received by the interface; the second is the response required for the decision. The program returns a pair of indistinguishable states when the information is insufficient, and constructs a decoder when it is. Copy the entire block into p1.py and run python p1.py.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 205,
+        "source_start_index": 39564,
+        "source_end_index": 39565,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 206,
+        "source_start_index": 39565,
+        "source_end_index": 39633,
+        "before_literal_complete": "\"\"\"Interface sufficiency: return a decoder or a separating pair.\"\"\"\n",
+        "after_literal_complete": "\"\"\"Interface sufficiency: return a decoder or a separating pair.\"\"\"\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 207,
+        "source_start_index": 39633,
+        "source_end_index": 39663,
+        "before_literal_complete": "from itertools import product\n",
+        "after_literal_complete": "from itertools import product\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 208,
+        "source_start_index": 39663,
+        "source_end_index": 39675,
+        "before_literal_complete": "import json\n",
+        "after_literal_complete": "import json\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 209,
+        "source_start_index": 39675,
+        "source_end_index": 39676,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 210,
+        "source_start_index": 39676,
+        "source_end_index": 39694,
+        "before_literal_complete": "if not __debug__:\n",
+        "after_literal_complete": "if not __debug__:\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 211,
+        "source_start_index": 39694,
+        "source_end_index": 39761,
+        "before_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "after_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 212,
+        "source_start_index": 39761,
+        "source_end_index": 39762,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 213,
+        "source_start_index": 39762,
+        "source_end_index": 39803,
+        "before_literal_complete": "worlds = list(product((0, 1), repeat=2))\n",
+        "after_literal_complete": "worlds = list(product((0, 1), repeat=2))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 214,
+        "source_start_index": 39803,
+        "source_end_index": 39835,
+        "before_literal_complete": "answer = lambda world: world[1]\n",
+        "after_literal_complete": "answer = lambda world: world[1]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 215,
+        "source_start_index": 39835,
+        "source_end_index": 39836,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 216,
+        "source_start_index": 39836,
+        "source_end_index": 39858,
+        "before_literal_complete": "def certify(observe):\n",
+        "after_literal_complete": "def certify(observe):\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 217,
+        "source_start_index": 39858,
+        "source_end_index": 39872,
+        "before_literal_complete": "    seen = {}\n",
+        "after_literal_complete": "    seen = {}\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 218,
+        "source_start_index": 39872,
+        "source_end_index": 39897,
+        "before_literal_complete": "    for world in worlds:\n",
+        "after_literal_complete": "    for world in worlds:\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 219,
+        "source_start_index": 39897,
+        "source_end_index": 39948,
+        "before_literal_complete": "        value, key = answer(world), observe(world)\n",
+        "after_literal_complete": "        value, key = answer(world), observe(world)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 220,
+        "source_start_index": 39948,
+        "source_end_index": 39998,
+        "before_literal_complete": "        if key in seen and seen[key][0] != value:\n",
+        "after_literal_complete": "        if key in seen and seen[key][0] != value:\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 221,
+        "source_start_index": 39998,
+        "source_end_index": 40039,
+        "before_literal_complete": "            return {\"sufficient\": False,\n",
+        "after_literal_complete": "            return {\"sufficient\": False,\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 222,
+        "source_start_index": 40039,
+        "source_end_index": 40093,
+        "before_literal_complete": "                    \"witness\": [seen[key][1], world]}\n",
+        "after_literal_complete": "                    \"witness\": [seen[key][1], world]}\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 223,
+        "source_start_index": 40093,
+        "source_end_index": 40128,
+        "before_literal_complete": "        seen[key] = (value, world)\n",
+        "after_literal_complete": "        seen[key] = (value, world)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 224,
+        "source_start_index": 40128,
+        "source_end_index": 40171,
+        "before_literal_complete": "    return {\"sufficient\": True, \"decoder\":\n",
+        "after_literal_complete": "    return {\"sufficient\": True, \"decoder\":\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 225,
+        "source_start_index": 40171,
+        "source_end_index": 40235,
+        "before_literal_complete": "            [[key, value] for key, (value, _) in seen.items()]}\n",
+        "after_literal_complete": "            [[key, value] for key, (value, _) in seen.items()]}\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 226,
+        "source_start_index": 40235,
+        "source_end_index": 40236,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 227,
+        "source_start_index": 40236,
+        "source_end_index": 40277,
+        "before_literal_complete": "coarse = certify(lambda world: world[0])\n",
+        "after_literal_complete": "coarse = certify(lambda world: world[0])\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 228,
+        "source_start_index": 40277,
+        "source_end_index": 40316,
+        "before_literal_complete": "refined = certify(lambda world: world)\n",
+        "after_literal_complete": "refined = certify(lambda world: world)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 229,
+        "source_start_index": 40316,
+        "source_end_index": 40374,
+        "before_literal_complete": "assert not coarse[\"sufficient\"] and refined[\"sufficient\"]\n",
+        "after_literal_complete": "assert not coarse[\"sufficient\"] and refined[\"sufficient\"]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 230,
+        "source_start_index": 40374,
+        "source_end_index": 40432,
+        "before_literal_complete": "print(json.dumps({\"coarse\": coarse, \"refined\": refined}))\n",
+        "after_literal_complete": "print(json.dumps({\"coarse\": coarse, \"refined\": refined}))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 231,
+        "source_start_index": 40432,
+        "source_end_index": 40433,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 232,
+        "source_start_index": 40433,
+        "source_end_index": 40558,
+        "before_literal_complete": "Resultado: la interfaz reducida falla con los estados (0,0) y (0,1); la interfaz enriquecida conserva las cuatro respuestas.\n",
+        "after_literal_complete": "Result: the reduced interface fails with states (0,0) and (0,1); the enriched interface preserves all four responses.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 233,
+        "source_start_index": 40558,
+        "source_end_index": 40662,
+        "before_literal_complete": "Fuente completa y comprobación conjunta: p1.py y run_all.py en el paquete reproducible de esta edición.\n",
+        "after_literal_complete": "Full source and joint verification: p1.py and run_all.py in the reproducible package of this edition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 234,
+        "source_start_index": 40662,
+        "source_end_index": 40663,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 235,
+        "source_start_index": 40663,
+        "source_end_index": 40678,
+        "before_literal_complete": "11. Conclusión\n",
+        "after_literal_complete": "11. Conclusion\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 236,
+        "source_start_index": 40678,
+        "source_end_index": 41047,
+        "before_literal_complete": "La pregunta del receptor da unidad al resultado: hay que preservar las distinciones que su operación exige. Si una premisa material deja de sostenerse y su recalificación no está completada, la composición pierde admisibilidad aunque los resultados locales sigan siendo correctos. Si cambia la pregunta, también puede cambiar la información que basta para responderla.\n",
+        "after_literal_complete": "The receiver's question gives unity to the result: the distinctions required by its operation must be preserved. If a material premise ceases to hold and its requalification is not completed, the composition loses admissibility even if the local results remain correct. If the question changes, the information sufficient to answer it may also change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 237,
+        "source_start_index": 41047,
+        "source_end_index": 41399,
+        "before_literal_complete": "Ecosystem Awareness convierte esa separación en trabajo concreto: conservar fronteras y evidencias revisables, reconocer la conclusión que pierde su base, conseguir la distinción pertinente y mantener las pruebas aplicables. Las clases positivas de información, la reducción de esfuerzo y la plasticidad operacional del corpus sustentan ese recorrido.\n",
+        "after_literal_complete": "Ecosystem Awareness translates this separation into concrete work: preserving boundaries and revisable evidence, recognizing conclusions that lose their basis, achieving the relevant distinction, and maintaining applicable evidence. Positive information classes, reduced effort, and the operational plasticity of the corpus support this process.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 238,
+        "source_start_index": 41399,
+        "source_end_index": 41831,
+        "before_literal_complete": "La conexión con cuántica consiste en mantener cualificado el problema que se calcula y seleccionar la recalificación necesaria con verificación posterior. La extensión dinámica entrega una memoria estable y la secuencia de uso que justifica cada distinción nueva. La extensión numérica entrega el radio de error óptimo por fibra: el ejemplo demuestra que dos resúmenes de igual tamaño pueden diferir en si satisfacen la tolerancia.\n",
+        "after_literal_complete": "The connection to quantum mechanics involves maintaining the qualification of the problem being calculated and selecting the necessary requalification with subsequent verification. Dynamic extension provides a stable memory and the usage sequence that justifies each new distinction. Numerical extension provides the optimal error radius per fiber: the example demonstrates that two summaries of equal size can differ in whether they satisfy the tolerance.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 239,
+        "source_start_index": 41831,
+        "source_end_index": 41899,
+        "before_literal_complete": "Anexo A. Conservación de resultados y precisión de las definiciones\n",
+        "after_literal_complete": "Annex A. Preservation of results and accuracy of definitions\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 240,
+        "source_start_index": 41899,
+        "source_end_index": 42380,
+        "before_literal_complete": "La v0.6 se conserva íntegra en old. Se mantienen sus instancias UC21-R/UC21-D, el predicado de premisa con escape, el límite de puntuaciones derivadas de veredictos y el canal de falsación. Esta versión hace explícita la diferencia entre conocimiento en una fuente y suficiencia entregada al receptor; expresa la necesidad de interfaz mediante factorización y equivalencia de respuestas; distingue conteo ν y vector diagnóstico; y desarrolla las fuentes SA-V/SA-O/SA-U existentes.\n",
+        "after_literal_complete": "Version 0.6 is preserved in its entirety in old. Its UC21-R/UC21-D instances, the premise predicate with escape, the verdict-derived score limit, and the falsification channel are maintained. This version explicitly distinguishes between knowledge in a source and sufficiency delivered to the receiver; expresses the need for an interface through factorization and response equivalence; distinguishes between ν count and diagnostic vector; and expands upon the existing SA-V/SA-O/SA-U sources.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 241,
+        "source_start_index": 42380,
+        "source_end_index": 42885,
+        "before_literal_complete": "El antiguo detector de paridad se conserva como diagnóstico opcional de violaciones ya cualificadas: χ=(Σj vj) mod 2, con vj=1[¬Pj∧¬Rj]. χ=1 implica que existe una violación; χ=0 permite cero o un número par de violaciones. En un ciclo, esa paridad puede representarse en H¹(Cn,Z₂), pero su utilidad operacional exige especificar de dónde llegan los indicadores y qué verificación ahorra. Se preserva el cálculo algebraico sin identificarlo automáticamente con el certificado cohomológico de otro modelo.\n",
+        "after_literal_complete": "The earlier parity detector is retained as an optional diagnostic for already qualified violations: χ=(Σj vj) mod 2, with vj=1[¬Pj∧¬Rj]. χ=1 implies that a violation exists; χ=0 permits zero or an even number of violations. On a cycle, that parity can be represented in H¹(Cn,Z₂), but its operational utility requires specifying where the indicators come from and which verification it saves. The algebraic calculation is preserved without automatically identifying it with another model's cohomological certificate.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 242,
+        "source_start_index": 42885,
+        "source_end_index": 43350,
+        "before_literal_complete": "Los cinco grupos de calificadores siguen siendo un perfil operativo: premisa/versión/ventana; dependencia y correspondencia; recalificación completada; UNKNOWN; conflicto. Su necesidad se demuestra respecto de una pregunta y una clase de implementaciones: un mecanismo equivalente puede codificarlos de otra manera. La condición matemática general está en D3-S1 y D3-R1. Esta separación permite defender la obligación semántica sin depender de un formato concreto.\n",
+        "after_literal_complete": "The five groups of qualifiers remain an operational profile: premise/version/window; dependency and correspondence; completed requalification; UNKNOWN; conflict. Their necessity is demonstrated with respect to a question and a class of implementations: an equivalent mechanism can encode them differently. The general mathematical condition is in D3-S1 and D3-R1. This separation allows the semantic obligation to be defended without depending on a specific format.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 243,
+        "source_start_index": 43350,
+        "source_end_index": 43378,
+        "before_literal_complete": "Referencias y localizadores\n",
+        "after_literal_complete": "References and locators\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 244,
+        "source_start_index": 43378,
+        "source_end_index": 43466,
+        "before_literal_complete": "[1] 00M, A/B/C/D Semantics and Mathematical Plausibility, v0.8, §§1/4/6. Texto completo\n",
+        "after_literal_complete": "[1] 00M, A/B/C/D Semantics and Mathematical Plausibility, v0.8, §§1/4/6. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 245,
+        "source_start_index": 43466,
+        "source_end_index": 43543,
+        "before_literal_complete": "[2] SA-MATH-VALUE-01, v0.3, SA-V1–SA-V7, especialmente §§3–7. Texto completo\n",
+        "after_literal_complete": "[2] SA-MATH-VALUE-01, v0.3, SA-V1–SA-V7, especially §§3–7. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 246,
+        "source_start_index": 43543,
+        "source_end_index": 43596,
+        "before_literal_complete": "[3] SA-MATH-OP-01, v0.1, SA-O2/O4/O5. Texto completo\n",
+        "after_literal_complete": "[3] SA-MATH-OP-01, v0.1, SA-O2/O4/O5. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 247,
+        "source_start_index": 43596,
+        "source_end_index": 43728,
+        "before_literal_complete": "[4] Mathematical Utility of Metasyntactic Operations, contenido v0.5 en nombre estable v0.1, §§8–12; SA-U5/U6/U8/U9. Texto completo\n",
+        "after_literal_complete": "[4] Mathematical Utility of Metasyntactic Operations, content v0.5 in stable name v0.1, §§8–12; SA-U5/U6/U8/U9. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 248,
+        "source_start_index": 43728,
+        "source_end_index": 43786,
+        "before_literal_complete": "[5] Principio R2 reparada/freeze/R3, v0.2. Texto completo\n",
+        "after_literal_complete": "[5] Principle R2 repaired/freeze/R3, v0.2. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 249,
+        "source_start_index": 43786,
+        "source_end_index": 43869,
+        "before_literal_complete": "[6] Campaña 00K y A16/A22/A23, con sus notas actuales de auditoría. Texto completo\n",
+        "after_literal_complete": "[6] Campaign 00K and A16/A22/A23, with their current audit notes. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 250,
+        "source_start_index": 43869,
+        "source_end_index": 43901,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 251,
+        "source_start_index": 43901,
+        "source_end_index": 43917,
+        "before_literal_complete": "Diagnóstico A22\n",
+        "after_literal_complete": "Diagnosis A22\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 252,
+        "source_start_index": 43917,
+        "source_end_index": 43949,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 253,
+        "source_start_index": 43949,
+        "source_end_index": 44040,
+        "before_literal_complete": "[7] EAQ01, Ecosystem Awareness y cuántica: recalificación adaptativa, v0.1. Texto completo\n",
+        "after_literal_complete": "[7] EAQ01, Ecosystem Awareness and quantum: adaptive requalification, v0.1. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 254,
+        "source_start_index": 44040,
+        "source_end_index": 44166,
+        "before_literal_complete": "[8] Abramsky y Brandenburger (2011), The Sheaf-Theoretic Structure of Non-Locality and Contextuality, §§2–3/6. Texto completo\n",
+        "after_literal_complete": "[8] Abramsky and Brandenburger (2011), The Sheaf-Theoretic Structure of Non-Locality and Contextuality, §§2–3/6. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 255,
+        "source_start_index": 44166,
+        "source_end_index": 44252,
+        "before_literal_complete": "[9] Field Note: About Cats, Boxes and Enterprise Management Decisions. Texto completo\n",
+        "after_literal_complete": "[9] Field Note: About Cats, Boxes and Enterprise Management Decisions. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 256,
+        "source_start_index": 44252,
+        "source_end_index": 44366,
+        "before_literal_complete": "[10] Field Note: What Goes Unpriced Is Paid in Human Intelligence, actualización 3 noviembre 2026. Texto completo\n",
+        "after_literal_complete": "[10] Field Note: What Goes Unpriced Is Paid in Human Intelligence, updated 3 November 2026. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 257,
+        "source_start_index": 44366,
+        "source_end_index": 44515,
+        "before_literal_complete": "[11] QAVA, Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI, discussion draft, 2 páginas. Texto completo\n",
+        "after_literal_complete": "[11] QAVA, Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI, discussion draft, 2 pages. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 258,
+        "source_start_index": 44515,
+        "source_end_index": 44722,
+        "before_literal_complete": "Lectura canónica: README, guía y manifiesto en el commit 3dca288580c20480581c67a21f3a8998a17f5cb0; 02A conserva la derivación de P1–P6; 01A-A01 conserva FH-C/FH-E como hipótesis comparativas. Texto completo\n",
+        "after_literal_complete": "Canonical reading: README, guide and manifest in commit 3dca288580c20480581c67a21f3a8998a17f5cb0; 02A retains the derivation of P1–P6; 01A-A01 retains FH-C/FH-E as comparative hypotheses. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 259,
+        "source_start_index": 44722,
+        "source_end_index": 44754,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 260,
+        "source_start_index": 44754,
+        "source_end_index": 44786,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 261,
+        "source_start_index": 44786,
+        "source_end_index": 44844,
+        "before_literal_complete": "[12] SA-MATH-METAEX-01, v0.1, SA-E3/E5/E6. Texto completo\n",
+        "after_literal_complete": "[12] SA-MATH-METAEX-01, v0.1, SA-E3/E5/E6. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 262,
+        "source_start_index": 44844,
+        "source_end_index": 44931,
+        "before_literal_complete": "[13] Artículo 3, v0.5, selección de consultas y QUBO/Ising verificable. Texto completo\n",
+        "after_literal_complete": "[13] Article 3, v0.5, query selection and verifiable QUBO/Ising. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 263,
+        "source_start_index": 44931,
+        "source_end_index": 45025,
+        "before_literal_complete": "[14] Artículo 4 v0.4, contrato operativo y pruebas de recalificación cuántica. Texto completo\n",
+        "after_literal_complete": "[14] Article 4 v0.4, operating contract and quantum requalification tests. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 264,
+        "source_start_index": 45025,
+        "source_end_index": 45136,
+        "before_literal_complete": "[15] 01K-A03, Human contribution, statistical search and the B–C frontier, v0.1, §§3–4. Fuente: Texto completo\n",
+        "after_literal_complete": "[15] 01K-A03, Human contribution, statistical search and the B–C frontier, v0.1, §§3–4. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 265,
+        "source_start_index": 45136,
+        "source_end_index": 45221,
+        "before_literal_complete": "[16] 00L-A14, correcciones tras auditoría transversal, §§1–3. Fuente: Texto completo\n",
+        "after_literal_complete": "[16] 00L-A14, corrections following cross-sectional audit, §§1–3. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 266,
+        "source_start_index": 45221,
+        "source_end_index": 45311,
+        "before_literal_complete": "[17] 00K-A23, revisión de suficiencia y fidelidad de proyecciones. Fuente: Texto completo\n",
+        "after_literal_complete": "[17] 00K-A23, review of sufficiency and accuracy of projections. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 267,
+        "source_start_index": 45311,
+        "source_end_index": 45531,
+        "before_literal_complete": "[18] Tegrity.AI. Formal core: dynamic sufficiency, §2–3, PR60, y Cuatro mecanismos para aumentar el poder explicativo y reutilizable del corpus, DG1, PR58. Borradores abiertos en los cortes fijados. Fuentes: PR60 y DG1.\n",
+        "after_literal_complete": "[18] Tegrity.AI. Formal core: dynamic sufficiency, §2–3, PR60, and Four mechanisms to increase the explanatory and reusable power of the corpus, DG1, PR58. Open drafts in the fixed cuts. Sources: PR60 and DG1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 268,
+        "source_start_index": 45531,
+        "source_end_index": 45740,
+        "before_literal_complete": "[19] Dean, T., y Givan, R. (1997). Model Minimization in Markov Decision Processes. AAAI-97, 106–111. Vecino metodológico para particiones estables; aquí se usa el modelo determinista declarado. Texto fuente.\n",
+        "after_literal_complete": "[19] Dean, T., and Givan, R. (1997). Model Minimization in Markov Decision Processes. AAAI-97, 106–111. Methodological neighbor for stable partitions; here the declared deterministic model is used. Source text.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 269,
+        "source_start_index": 45740,
+        "source_end_index": 45909,
+        "before_literal_complete": "[20] Reconstrucción exacta de las ampliaciones del corpus a artículos, QEA-T074: refinamiento, palabras testigo y tres desarrollos complementarios. Código y resultados.\n",
+        "after_literal_complete": "[20] Exact reconstruction of the corpus extensions to articles, QEA-T074: refinement, witness words and three complementary developments. Code and results.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 270,
+        "source_start_index": 45909,
+        "source_end_index": 46238,
+        "before_literal_complete": "[21] Reconstrucción exacta de la segunda pasada Tegrity/corpus, QEA-T076: radio numérico, diversidad de fuentes, vida útil y carga realimentada. Código y resultados: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py\n",
+        "after_literal_complete": "[21] Exact reconstruction of the second pass Tegrity/corpus, QEA-T076: numerical radius, source diversity, lifetime, and feedback load. Code and results: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 271,
+        "source_start_index": 46238,
+        "source_end_index": 46283,
+        "before_literal_complete": "Anexo B. Historial de ediciones y atribución\n",
+        "after_literal_complete": "Appendix B. Edition history and attribution\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 272,
+        "source_start_index": 46283,
+        "source_end_index": 46689,
+        "before_literal_complete": "Predecesor directo: Artículo 1 v1.0, Drive 1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU, conservado íntegro en old. Esta edición v1.1 añade suficiencia dinámica, refinamiento y palabras testigo, con prueba y reconstrucción exacta. Las pruebas estáticas, instancias UC21, tablas, figuras y atribuciones anteriores permanecen. La única revisión propietaria es P1_VNext en el índice público de publicaciones.\n",
+        "after_literal_complete": "Direct predecessor: Paper 1 v1.0, Drive 1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU, preserved in full in old. The v1.1 edition added dynamic sufficiency, refinement, and witness words, with proof and exact reconstruction. Static proofs, UC21 instances, tables, figures, and prior attribution remain. The document's single review file is P1_VNext in the public publications index.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 273,
+        "source_start_index": 46689,
+        "source_end_index": 47047,
+        "before_literal_complete": "Antecedente de reconstrucción D3 v0.6, Drive 19bs5qv5BHuIFYasnkmbHdEYZE7kxRdDMv2nzpuLzYSs, autor de reconstrucción AGENT-KIMI-QEA-D3-REBUILD-20261205, contribución QEA-C-WG-D3-REBUILD15. Archivado intacto antes de crear v0.7. Los originales y sus versiones anteriores conservan sus IDs y autoría; no se atribuye al redactor actual la autoría de las fuentes.\n",
+        "after_literal_complete": "Background of D3 Rebuild v0.6, Drive 19bs5qv5BHuIFYasnkmbHdEYZE7kxRdDMv2nzpuLzYSs, Rebuild author AGENT-KIMI-QEA-D3-REBUILD-20261205, contribution QEA-C-WG-D3-REBUILD15. Archived intact before creating v0.7. The originals and their earlier versions retain their IDs and authorship; the current editor is not credited with the source material.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 274,
+        "source_start_index": 47047,
+        "source_end_index": 47553,
+        "before_literal_complete": "Versión 1.1. Contribution ID QEA-C-CORPUS-P1-11; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida con reconstrucción matemática exacta. Procedencia conservada: v1.0 QEA-C-INTEGRATE-D3-10, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; la reconstrucción anterior mantiene la atribución ya registrada en este anexo. Fuentes y colaboradores conservan su autoría; no se asignan nuevas coautorías.\n",
+        "after_literal_complete": "Version 1.1. Contribution ID QEA-C-CORPUS-P1-11; QEA-T074, parent QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; author and responsible party Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Assisted editing with exact mathematical reconstruction. Provenance retained: v1.0 QEA-C-INTEGRATE-D3-10, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; the previous reconstruction maintains the attribution already recorded in this appendix. Sources and contributors retain their authorship; no new co-authorships are assigned.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 275,
+        "source_start_index": 47553,
+        "source_end_index": 47554,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 276,
+        "source_start_index": 47554,
+        "source_end_index": 47971,
+        "before_literal_complete": "Edición actual incorporada v1.2: QEA-C-S2-P1-12; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. Se añaden prueba y ejemplo de esta segunda pasada; se conservan todas las figuras, tablas, fuentes y resultados anteriores. Predecesor v1.1: https://docs.google.com/document/d/1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8/edit . Pares aplicados en la misma P1_VNext.\n",
+        "after_literal_complete": "Recorded edition incorporating v1.2: QEA-C-S2-P1-12; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. A test and example from this second pass have been added; all previous figures, tables, sources, and results have been retained. Predecessor v1.1: https://docs.google.com/document/d/1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8/edit . Pairs applied in the same P1_VNext.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 277,
+        "source_start_index": 47971,
+        "source_end_index": 47972,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 278,
+        "source_start_index": 47972,
+        "source_end_index": 48369,
+        "before_literal_complete": "Edición incorporada v1.6. QEA-T081, autorizada por Iván Abril Palma. Integra RG-P1-01 conforme a los pares publicados en la VNext única. Predecesor íntegro v1.5: https://docs.google.com/document/d/1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E/edit . Se conservan las figuras, tablas, notas, resultados y programas anteriores. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.\n",
+        "after_literal_complete": "Incorporated edition v1.6. QEA-T081, authorized by Iván Abril Palma. Integrates RG-P1-01 according to the pairs published in the single VNext. Complete predecessor v1.5: https://docs.google.com/document/d/1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E/edit The figures, tables, notes, results, and previous programs are retained. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 279,
+        "source_start_index": 48369,
+        "source_end_index": 48370,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      }
+    ],
+    "headers_and_footers": {
+      "headers_before_literal": [
+        {
+          "text": "Artículo 1: Suficiencia de interfaces\n"
+        }
+      ],
+      "headers_after_literal": [
+        {
+          "text": "Paper 1: Interface sufficiency\n"
+        }
+      ],
+      "footers_before_literal": [
+        {
+          "text": "Iván Abril Palma · P1 · v1.13 · Preprint\n"
+        }
+      ],
+      "footers_after_literal": [
+        {
+          "text": "Iván Abril Palma · P1 · v1.14 · Preprint\n"
+        }
+      ]
+    }
+  },
+  {
+    "article": "P2",
+    "source_version": "v0.16",
+    "source_document": "https://docs.google.com/document/d/18hu-PhPbMoHZ4xmPMLXjVjLc6lDgT8oFWYt75CP2JDo/edit",
+    "source_commit": "23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab",
+    "English_version": "v0.17",
+    "English_document": "https://docs.google.com/document/d/1TfLSNSRC56YI0m6KtzxnQgfTXIbZ7AXE3KWIes5qIYk/edit",
+    "status": "applied; no translation candidate pending",
+    "pairs": [
+      {
+        "source_paragraph": 0,
+        "source_start_index": 1,
+        "source_end_index": 67,
+        "before_literal_complete": "D4 — De la validez de los componentes a la validez de la decisión\n",
+        "after_literal_complete": "Paper 2 (Dossier-D4) — From Component Validity to Decision Validity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 1,
+        "source_start_index": 67,
+        "source_end_index": 186,
+        "before_literal_complete": "Posición diferencial de Ecosystem Awareness en la normalización internacional y en la evaluación asistida por cuántica\n",
+        "after_literal_complete": "Ecosystem Awareness's distinctive contribution to international standardization and quantum-assisted assessment\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 2,
+        "source_start_index": 186,
+        "source_end_index": 282,
+        "before_literal_complete": "Artículo de investigación y propuesta de estandarización. Versión 0.16. 5 de diciembre de 2026.\n",
+        "after_literal_complete": "Research article and standardization proposal. Version 0.17. English edition, 6 December 2026; original manuscript, 5 December 2026.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 3,
+        "source_start_index": 282,
+        "source_end_index": 343,
+        "before_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+        "after_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. December 5, 2026.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 4,
+        "source_start_index": 343,
+        "source_end_index": 383,
+        "before_literal_complete": "Contribución central y clave de lectura\n",
+        "after_literal_complete": "Central contribution and reading guide\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 5,
+        "source_start_index": 383,
+        "source_end_index": 384,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 6,
+        "source_start_index": 384,
+        "source_end_index": 603,
+        "before_literal_complete": "Tesis central. Las piezas pueden ser correctas y la decisión seguir sin justificar. Justificarla exige comprobar qué permiten concluir juntas, qué relaciones materiales las unen y bajo qué condiciones puede ejecutarse.\n",
+        "after_literal_complete": "Core claim. The components can be correct while the decision remains unjustified. Justifying it requires checking what they support jointly, which material relations connect them, and under what conditions the operation may proceed.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 7,
+        "source_start_index": 603,
+        "source_end_index": 604,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 8,
+        "source_start_index": 604,
+        "source_end_index": 984,
+        "before_literal_complete": "Aportación específica. El artículo convierte esa responsabilidad receptora en un producto verificable: un testigo que satisface conjuntamente las obligaciones o un núcleo de conflicto mínimo por inclusión que orienta la reparación. Lo desarrolla en requisitos de interoperabilidad, contratos de evaluación y pruebas prospectivas conectados con trabajos internacionales concretos.\n",
+        "after_literal_complete": "Distinct contribution. The paper turns this receiving responsibility into a verifiable product: a witness jointly satisfying the obligations, or an inclusion-minimal conflict that directs repair. It develops interoperability requirements, assessment contracts, and prospective tests linked to specific international work.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 9,
+        "source_start_index": 984,
+        "source_end_index": 985,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 10,
+        "source_start_index": 985,
+        "source_end_index": 1180,
+        "before_literal_complete": "Idea que debe quedar. La evidencia cobra su significado al sostener una decisión concreta. Ecosystem Awareness cualifica ese uso y cómo mantener su justificación cuando cambian las dependencias.\n",
+        "after_literal_complete": "Reader takeaway. Evidence becomes meaningful when it supports a specific decision. Ecosystem Awareness qualifies that use and how its justification can be maintained when dependencies change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 11,
+        "source_start_index": 1180,
+        "source_end_index": 1181,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 12,
+        "source_start_index": 1181,
+        "source_end_index": 1189,
+        "before_literal_complete": "Resumen\n",
+        "after_literal_complete": "Abstract\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 13,
+        "source_start_index": 1189,
+        "source_end_index": 1839,
+        "before_literal_complete": "Resultados válidos por separado pueden dejar sin justificar la decisión que los utiliza conjuntamente. Ecosystem Awareness sitúa su posición diferencial en cualificar esa base receptora, sus relaciones materiales y su continuidad cuando cambia el contexto. Este artículo identifica la responsabilidad y la compara con trabajos concretos de FG-TIDA —confianza e identidad humana y de agentes de inteligencia artificial en la Unión Internacional de Telecomunicaciones—, IETF —protocolos de Internet—, OpenID —identidad digital—, W3C —estándares de la Web—, NIST —riesgo y evaluación—, ISO/IEC —normalización internacional— y ETSI —telecomunicaciones—.\n",
+        "after_literal_complete": "Results that are valid individually may fail to justify a decision that uses them together. Ecosystem Awareness qualifies the basis available to the receiver, its material relationships, and its continuity under context change. This paper identifies that responsibility and compares it with specific work from FG-TIDA (trust and identity of humans and artificial intelligence agents at the International Telecommunication Union), IETF (Internet protocols), OpenID (digital identity), W3C (Web standards), NIST (risk and assessment), ISO/IEC (international standardization), and ETSI (telecommunications).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 14,
+        "source_start_index": 1839,
+        "source_end_index": 2327,
+        "before_literal_complete": "La orientación cuántica exige mantener la correspondencia entre la decisión real y el modelo, certificado y artefacto de cálculo que la evalúa. El artículo desarrolla ocho diferenciales acumulativos, diez requisitos de interoperabilidad y cinco familias de prueba, con preparación prospectiva, coste completo y conservación de garantías aplicables. [1–8] Un certificado de testigo conjunto y de conflicto mínimo convierte la compatibilidad entre controles en un diagnóstico reproducible.\n",
+        "after_literal_complete": "Quantum-assisted assessment requires maintaining correspondence between the actual decision and the model, certificate, and computational artifact used to evaluate it. The paper develops eight cumulative contributions, ten interoperability requirements, and five test families, recording prospective preparation, full cost, and the conditions for preserving guarantees. [1–8] A joint witness and an inclusion-minimal conflict certificate turn control compatibility into a reproducible diagnostic.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 15,
+        "source_start_index": 2327,
+        "source_end_index": 2329,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 16,
+        "source_start_index": 2329,
+        "source_end_index": 2515,
+        "before_literal_complete": "Figura 1. La cualificación receptora relaciona resultados de origen y condiciones de uso para sostener una conclusión. La decisión sobre la acción conserva su autoridad propia. §§1 y 4.\n",
+        "after_literal_complete": "Figure 1. The receiving qualification relates the source results and conditions of use to support a conclusion. The decision regarding the action retains its own authority. §§1 and 4.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 17,
+        "source_start_index": 2515,
+        "source_end_index": 2584,
+        "before_literal_complete": "1. La contribución: una responsabilidad arquitectónica identificable\n",
+        "after_literal_complete": "1. The contribution: an identifiable architectural responsibility\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 18,
+        "source_start_index": 2584,
+        "source_end_index": 2778,
+        "before_literal_complete": "Dos referencias son auténticas, actuales y correctas. Parecen corroborarse. Después se descubre que las dos proceden de una misma fuente: ya no pueden contarse como corroboración independiente.\n",
+        "after_literal_complete": "Two references are authentic, current, and correct. They appear to corroborate each other. Then it is discovered that both come from the same source: they can no longer be considered as independent corroboration.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 19,
+        "source_start_index": 2778,
+        "source_end_index": 2893,
+        "before_literal_complete": "Las referencias no se han vuelto falsas. Lo que hay que revisar es la conclusión que descansaba en su combinación.\n",
+        "after_literal_complete": "The references themselves haven't become false. What needs to be reviewed is the conclusion that was based on their combination.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 20,
+        "source_start_index": 2893,
+        "source_end_index": 3148,
+        "before_literal_complete": "La misma pregunta reaparece cuando el resultado histórico de una evaluación permanece, pero cambian su finalidad, una dependencia externa o la capacidad de respuesta. El resultado sigue ahí; la cualificación receptora examina qué uso permite ahora. [1,8]\n",
+        "after_literal_complete": "The same question arises again when the historical outcome of an assessment remains, but its purpose, external dependence, or responsiveness changes. The outcome is still there; the receiving qualification examines what use it now allows. [1,8]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 21,
+        "source_start_index": 3148,
+        "source_end_index": 3588,
+        "before_literal_complete": "El producto propuesto por EA hace visible ese paso: una posición receptora cualificada, expresada en una declaración atribuida que permite entender y revisar la decisión. Dice qué operación y qué pregunta están en juego, qué resultados se usan y hasta dónde llegan, qué relaciones materiales los conectan y qué condiciones sostienen la conclusión. Deja también a la vista lo no establecido, la ventana útil y la ruta para volver a revisar.\n",
+        "after_literal_complete": "EA's proposed product makes this step visible: a qualified receiving position, expressed in an attributed statement that makes the decision understandable and reviewable. It identifies the operation and question, the results used and their scope, the material relations connecting them, and the conditions supporting the conclusion. It also exposes what remains unestablished, the useful window, and the route for renewed review.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 22,
+        "source_start_index": 3588,
+        "source_end_index": 3782,
+        "before_literal_complete": "Cada responsabilidad conserva su dueño. La fuente conserva la propiedad de su resultado; el receptor responde del significado de su uso conjunto; la autoridad competente decide sobre la acción.\n",
+        "after_literal_complete": "Each responsibility retains its owner. The source retains ownership of its result; the recipient is responsible for the meaning of its combined use; the competent authority decides on the action.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 23,
+        "source_start_index": 3782,
+        "source_end_index": 4086,
+        "before_literal_complete": "El diferencial tiene dos dimensiones. La composicional pregunta qué puede concluirse al reunir las piezas: lo que cada una acredita no determina automáticamente lo que acreditan juntas. La prospectiva pregunta si el sistema reconocerá que un contexto posterior deja sin fundamento una inferencia previa.\n",
+        "after_literal_complete": "The differential has two dimensions. The compositional dimension asks what can be concluded by putting the pieces together: what each piece proves does not automatically determine what they prove together. The prospective dimension asks whether the system will recognize that a subsequent context invalidates a previous inference.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 24,
+        "source_start_index": 4086,
+        "source_end_index": 4297,
+        "before_literal_complete": "Para comprobar ambas se distingue la reparación preparada después de conocer el caso de la capacidad general que ya estaba disponible antes del cambio. La prueba y el coste deben registrar esa diferencia. [2–4]\n",
+        "after_literal_complete": "To verify both, a distinction is made between the repair prepared after understanding the case and the general capacity that was already available before the change. The test and the cost must reflect this difference. [2–4]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 25,
+        "source_start_index": 4297,
+        "source_end_index": 4802,
+        "before_literal_complete": "El artículo hace cinco aportaciones: identifica el producto receptor y su propietario; sitúa las diferencias frente a trabajos internacionales concretos; conecta esa función con objetos de evaluación cuántica; formula requisitos de interoperabilidad y pruebas observables; y propone un programa editorial que conserva las responsabilidades de los grupos de origen. La necesidad de esa función se argumenta por su objeto y comportamiento, no por una supuesta ausencia de controles en los demás organismos.\n",
+        "after_literal_complete": "The article makes five contributions: it identifies the receiving product and its owner; it situates the differences in relation to specific international work; it connects this function to objects of quantum evaluation; it formulates interoperability requirements and observable tests; and it proposes an editorial program that preserves the responsibilities of the originating groups. The need for this function is argued based on its purpose and behavior, not on a supposed lack of controls in other organizations.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 26,
+        "source_start_index": 4802,
+        "source_end_index": 4848,
+        "before_literal_complete": "2. Método de comparación y unidad de análisis\n",
+        "after_literal_complete": "2. Comparison method and unit of analysis\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 27,
+        "source_start_index": 4848,
+        "source_end_index": 5182,
+        "before_literal_complete": "La comparación utiliza el corte documental del 5 de diciembre de 2026. Examina obligaciones técnicas que puedan localizarse en un documento, sección, entregable o discusión identificable. Conserva el estado de cada fuente: norma publicada, RFC informativo, borrador, propuesta de charter, discusión, marco de gestión o investigación.\n",
+        "after_literal_complete": "The comparison uses the document cutoff date of December 5, 2026. It examines technical obligations that can be located in an identifiable document, section, deliverable, or discussion. It preserves the status of each source: published standard, informational RFC, draft, charter proposal, discussion, management framework, or research.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 28,
+        "source_start_index": 5182,
+        "source_end_index": 5348,
+        "before_literal_complete": "El alcance público de una norma permite comparar su objeto. Las cláusulas no consultadas permanecen sin determinar: no se les atribuye una obligación ni su ausencia.\n",
+        "after_literal_complete": "The public scope of a rule allows for comparison of its object. Unconsulted clauses remain undetermined: neither an obligation nor its absence is attributed to them.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 29,
+        "source_start_index": 5348,
+        "source_end_index": 5605,
+        "before_literal_complete": "La comparación sigue la ruta hasta el receptor. Para cada fuente pregunta qué objeto produce, quién lo cualifica, qué conclusión permite, qué relaciones necesita al combinarlo con otros resultados, qué cambio exige revisión y cómo se prueba esa obligación.\n",
+        "after_literal_complete": "The comparison traces the path to the receiver. For each source, it asks what object it produces, who qualifies it, what conclusion it allows, what relationships it needs when combined with other results, what change requires revision, and how that obligation is proven.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 30,
+        "source_start_index": 5605,
+        "source_end_index": 5952,
+        "before_literal_complete": "Se llama cobertura explícita a lo que la fuente especifica; cobertura parcial a las piezas reutilizables que ofrece; interfaz abierta a la comparación que la propia fuente deja planteada; e incremento propuesto a la obligación formulada aquí. Poder transportar dos resultados no establece todavía quién justifica el significado de usarlos juntos.\n",
+        "after_literal_complete": "Explicit coverage is what a source specifies; partial coverage is the reusable material it offers; an open interface is the comparison left open by the source itself; and a proposed extension is the obligation formulated here. The ability to transport two results does not yet establish who justifies the meaning of using them jointly.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 31,
+        "source_start_index": 5952,
+        "source_end_index": 6460,
+        "before_literal_complete": "El cubo utilizado en D1 es una herramienta de localización, no una arquitectura adoptada por FG-TIDA. Aquí se conserva su diccionario: X corresponde a funciones técnicas; Y al ciclo de vida; Z a familias de obligaciones. L6 significa uso y posicionamiento ecosistémico; Z1 semántica, Z2 aseguramiento, Z3 gobernanza y Z4 perfiles de aplicación. La región L4–L6 × F3–F5 × Z2/Z3 concentra el uso conjunto, la actuación y la revisión de su suficiencia. No demuestra por geometría que una región esté vacía. [8]\n",
+        "after_literal_complete": "The cube used in D1 is a localization tool, not an architecture adopted by FG-TIDA. Its dictionary is retained here: X corresponds to technical functions; Y to the life cycle; Z to families of obligations. L6 signifies ecosystem use and positioning; Z1 semantics; Z2 assurance; Z3 governance; and Z4 application profiles. The region L4–L6 × F3–F5 × Z2/Z3 concentrates joint use, performance, and the review of its sufficiency. It does not demonstrate geometrically that a region is empty. [8]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 32,
+        "source_start_index": 6460,
+        "source_end_index": 6938,
+        "before_literal_complete": "A/B/C/D califica relaciones con un proceso, pregunta, capacidad y momento. A es el resultado producido; B su base establecida, límites y reserva caracterizada; C una vía fundada de exploración todavía no caracterizada; D aquello cuyo efecto queda fuera de una vía efectiva de evaluación en las condiciones actuales. No son territorios asignados a organismos. La observación de límites o indicios puede orientar una revisión sin convertir el contenido de D en dato conocido. [1]\n",
+        "after_literal_complete": "A/B/C/D qualifies relationships with a process, question, capacity, and moment. A is the produced result; B its established basis, limits, and characterized reserve; C a well-founded path of exploration not yet characterized; D that whose effect remains outside an effective path of evaluation under current conditions. These are not territories assigned to organizations. Observing limits or indications can guide a review without making the content of D a known fact. [1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 33,
+        "source_start_index": 6938,
+        "source_end_index": 7011,
+        "before_literal_complete": "3. Diferenciales acumulativos y comportamiento que los hace comprobables\n",
+        "after_literal_complete": "3. Mutually reinforcing distinctions and their verifiable behavior\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 34,
+        "source_start_index": 7011,
+        "source_end_index": 7012,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 35,
+        "source_start_index": 7015,
+        "source_end_index": 7027,
+        "before_literal_complete": "Diferencial\n",
+        "after_literal_complete": "Distinction\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 36,
+        "source_start_index": 7028,
+        "source_end_index": 7045,
+        "before_literal_complete": "Objeto adicional\n",
+        "after_literal_complete": "Additional object\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 37,
+        "source_start_index": 7046,
+        "source_end_index": 7067,
+        "before_literal_complete": "Resultado observable\n",
+        "after_literal_complete": "Observable result\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 38,
+        "source_start_index": 7069,
+        "source_end_index": 7095,
+        "before_literal_complete": "D1. Composición receptora\n",
+        "after_literal_complete": "D1. Receiving composition\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 39,
+        "source_start_index": 7096,
+        "source_end_index": 7139,
+        "before_literal_complete": "Relación material entre resultados válidos\n",
+        "after_literal_complete": "Material relationship between valid results\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 40,
+        "source_start_index": 7140,
+        "source_end_index": 7188,
+        "before_literal_complete": "Revisa corroboración sin invalidar las fuentes.\n",
+        "after_literal_complete": "Check for corroboration without invalidating the sources.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 41,
+        "source_start_index": 7190,
+        "source_end_index": 7217,
+        "before_literal_complete": "D2. Validez de la pregunta\n",
+        "after_literal_complete": "D2. Validity of the question\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 42,
+        "source_start_index": 7218,
+        "source_end_index": 7267,
+        "before_literal_complete": "Correspondencia entre base, operación y contexto\n",
+        "after_literal_complete": "Correspondence between base, operation and context\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 43,
+        "source_start_index": 7268,
+        "source_end_index": 7317,
+        "before_literal_complete": "Detecta que un resultado ya no sostiene ese uso.\n",
+        "after_literal_complete": "It detects that a result no longer supports that usage.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 44,
+        "source_start_index": 7319,
+        "source_end_index": 7346,
+        "before_literal_complete": "D3. Plasticidad contextual\n",
+        "after_literal_complete": "D3. Contextual Plasticity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 45,
+        "source_start_index": 7347,
+        "source_end_index": 7406,
+        "before_literal_complete": "Revisión de reglas y representación con evidencia legítima\n",
+        "after_literal_complete": "Review of rules and representation with legitimate evidence\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 46,
+        "source_start_index": 7407,
+        "source_end_index": 7464,
+        "before_literal_complete": "Adapta alcance sin requerir un parche específico previo.\n",
+        "after_literal_complete": "It adapts its scope without requiring a specific patch beforehand.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 47,
+        "source_start_index": 7466,
+        "source_end_index": 7490,
+        "before_literal_complete": "D4. Frontera preservada\n",
+        "after_literal_complete": "D4. Preserved frontier\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 48,
+        "source_start_index": 7491,
+        "source_end_index": 7540,
+        "before_literal_complete": "Distinciones recibidas todavía no interpretables\n",
+        "after_literal_complete": "Received distinctions not yet interpreted\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 49,
+        "source_start_index": 7541,
+        "source_end_index": 7597,
+        "before_literal_complete": "Permite revisión posterior sin inventar su significado.\n",
+        "after_literal_complete": "It allows for later review without inventing its meaning.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 50,
+        "source_start_index": 7599,
+        "source_end_index": 7625,
+        "before_literal_complete": "D5. Continuidad selectiva\n",
+        "after_literal_complete": "D5. Selective continuity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 51,
+        "source_start_index": 7626,
+        "source_end_index": 7676,
+        "before_literal_complete": "Partes afectadas y partes que siguen justificadas\n",
+        "after_literal_complete": "Affected parts and parts that remain justified\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 52,
+        "source_start_index": 7677,
+        "source_end_index": 7731,
+        "before_literal_complete": "Conserva acción respaldada y limita sólo lo afectado.\n",
+        "after_literal_complete": "It retains the backed action and limits only what is affected.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 53,
+        "source_start_index": 7733,
+        "source_end_index": 7759,
+        "before_literal_complete": "D6. Suficiencia operativa\n",
+        "after_literal_complete": "D6. Operational sufficiency\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 54,
+        "source_start_index": 7760,
+        "source_end_index": 7811,
+        "before_literal_complete": "Control y respuesta realmente disponibles en plazo\n",
+        "after_literal_complete": "Control and response truly available on time\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 55,
+        "source_start_index": 7812,
+        "source_end_index": 7862,
+        "before_literal_complete": "No presupone revisión humana o técnica ilimitada.\n",
+        "after_literal_complete": "It does not presuppose unlimited human or technical review.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 56,
+        "source_start_index": 7864,
+        "source_end_index": 7896,
+        "before_literal_complete": "D7. Ventaja prospectiva y coste\n",
+        "after_literal_complete": "D7. Prospective advantage and cost\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 57,
+        "source_start_index": 7897,
+        "source_end_index": 7945,
+        "before_literal_complete": "Preparación y adaptación durante la trayectoria\n",
+        "after_literal_complete": "Preparation and adaptation during the journey\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 58,
+        "source_start_index": 7946,
+        "source_end_index": 7998,
+        "before_literal_complete": "Distingue reparación posterior de capacidad previa.\n",
+        "after_literal_complete": "Distinguishes subsequent repair from previous capacity.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 59,
+        "source_start_index": 8000,
+        "source_end_index": 8032,
+        "before_literal_complete": "D8. Evaluación cuántica situada\n",
+        "after_literal_complete": "D8. Situated Quantum Evaluation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 60,
+        "source_start_index": 8033,
+        "source_end_index": 8085,
+        "before_literal_complete": "Modelo, certificado y algoritmo usados para decidir\n",
+        "after_literal_complete": "Model, certificate, and algorithm used to decide\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 61,
+        "source_start_index": 8086,
+        "source_end_index": 8143,
+        "before_literal_complete": "Conserva o reconstruye el cálculo según su base vigente.\n",
+        "after_literal_complete": "Preserve or reconstruct the calculation according to its current basis.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 62,
+        "source_start_index": 8144,
+        "source_end_index": 8145,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 63,
+        "source_start_index": 8145,
+        "source_end_index": 8601,
+        "before_literal_complete": "Estos diferenciales se apoyan mutuamente. Conservar una distinción sin ruta de revisión puede producir almacenamiento inútil; revisar sin dependencia puede provocar una reconstrucción global; detectar sin continuidad puede detener innecesariamente operaciones legítimas; y calcular más rápido sin comprobar la pregunta puede acelerar una conclusión que dejó de estar respaldada. El objeto normativo es el ciclo completo que conecta esas responsabilidades.\n",
+        "after_literal_complete": "These distinctions are mutually reinforcing. Maintaining a distinction without a review path can lead to useless storage; reviewing without dependencies can cause a global rebuild; detecting without continuity can unnecessarily halt legitimate operations; and calculating faster without verifying the question can hasten a conclusion that is no longer supported. The normative object is the complete cycle that connects these responsibilities.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 64,
+        "source_start_index": 8601,
+        "source_end_index": 8603,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 65,
+        "source_start_index": 8603,
+        "source_end_index": 8745,
+        "before_literal_complete": "Figura 2. Mapa de los ocho diferenciales acumulativos. La tabla de §3 detalla el objeto adicional y el comportamiento observable de cada uno.\n",
+        "after_literal_complete": "Figure 2. Map of the eight cumulative differentials. The table in §3 details the additional object and observable behavior of each.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 66,
+        "source_start_index": 8745,
+        "source_end_index": 8785,
+        "before_literal_complete": "3.1. El fundamento acumulado del corpus\n",
+        "after_literal_complete": "3.1. The accumulated foundation of the corpus\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 67,
+        "source_start_index": 8785,
+        "source_end_index": 9100,
+        "before_literal_complete": "Tres resultados del corpus explican el fundamento. SA-O2 estudia la información perdida: si un reporte elimina una distinción que necesita una pregunta posterior, ningún decodificador del reporte vuelve a separar esos estados. Un soporte que conserve la distinción sí puede servir, si permite leerla efectivamente.\n",
+        "after_literal_complete": "Three results from the corpus explain the rationale. SA-O2 studies lost information: if a report eliminates a distinction that requires a subsequent query, no decoder of the report can separate those states again. A medium that preserves the distinction can be useful, if it allows it to be read effectively.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 68,
+        "source_start_index": 9100,
+        "source_end_index": 9477,
+        "before_literal_complete": "SA-O4 estudia el trabajo que se puede evitar: caracteriza cuándo un criterio certificado conserva la decisión y produce ahorro neto, contando su descubrimiento, instalación y renovación. SA-O5 estudia cómo revisar durante la ejecución el estado de las reglas y su interpretación. Cada resultado declara su objeto y sus condiciones; ninguno presupone información ilimitada. [3]\n",
+        "after_literal_complete": "SA-O4 studies the work that can be avoided: it characterizes when a certified criterion preserves the decision and produces net savings, taking into account its discovery, installation, and renewal. SA-O5 studies how to review the status of the rules and their interpretation during execution. Each result states its object and conditions; none presupposes unlimited information. [3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 69,
+        "source_start_index": 9477,
+        "source_end_index": 9904,
+        "before_literal_complete": "La campaña 00K registra 379 pruebas simbólicas; A16 aporta seis contra-modelos de independencia relativa y A22 enumera 64 firmas P1–P6 con 68 tests en su modelo simplificado. La familia A6/P6 contrasta evidencia repetida y dependencia transitiva con controles que igualan otras señales. A14 añade correcciones y 77 comprobaciones dirigidas, conservando el carácter de instrumentación de los comparadores con lógica compartida.\n",
+        "after_literal_complete": "The 00K campaign records 379 symbolic tests; A16 provides six counter-models of relative independence, and A22 lists 64 P1–P6 signatures with 68 tests in its simplified model. The A6/P6 family contrasts repeated evidence and transitive dependence with controls that match other signals. A14 adds corrections and 77 targeted checks, preserving the instrumental character of the comparators with shared logic.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 70,
+        "source_start_index": 9904,
+        "source_end_index": 10294,
+        "before_literal_complete": "A23 retira el cierre general: P1/P2/P4 quedan como implicaciones de proyección finita y P3/P5/P6 conservan contra-modelos bajo revisión semántica. Sus 65.536 estados son del modelo antiguo; la reconstrucción de 33 campos verifica proyecciones exactas de cada expresión. Esa trazabilidad permite reutilizar resultados concretos y dirigir la revisión de las obligaciones abiertas. [37,39–40]\n",
+        "after_literal_complete": "A23 removes the general closure: P1/P2/P4 remain as finite projection implications and P3/P5/P6 retain counter-models under semantic review. Its 65,536 states are from the old model; the reconstruction of 33 fields verifies exact projections of each expression. This traceability allows for the reuse of specific results and guides the review of open obligations. [37,39–40]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 71,
+        "source_start_index": 10294,
+        "source_end_index": 10661,
+        "before_literal_complete": "D3 v1.0 organiza la vía formal complementaria: escenarios de evaluación, condiciones de admisibilidad, suficiencia relativa a una pregunta, conservación de distinciones y selección de consultas que restauran la respuesta. D4 utiliza esos resultados como fundamento del contrato receptor y sus perfiles, con las fuentes y la revisión científica de cada documento. [5]\n",
+        "after_literal_complete": "D3 v1.0 organizes the complementary formal pathway: evaluation scenarios, admissibility conditions, relative sufficiency to a question, preservation of distinctions, and selection of queries that restore the answer. D4 uses these results as the basis for the recipient contract and its profiles, with the sources and scientific review of each document. [5]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 72,
+        "source_start_index": 10661,
+        "source_end_index": 10727,
+        "before_literal_complete": "3.2. Por qué el empate en la reparación no elimina el diferencial\n",
+        "after_literal_complete": "3.2. Why a tie in the repair does not eliminate the differential\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 73,
+        "source_start_index": 10727,
+        "source_end_index": 10928,
+        "before_literal_complete": "La trayectoria R2/freeze/R3 empieza por un caso conocido. La solución convencional puede configurarse y repararse hasta demostrar que lo resuelve; alcanzar esa igualdad sirve como base de comparación.\n",
+        "after_literal_complete": "The R2/freeze/R3 path begins with a known case. The conventional solution can be configured and refined until it is shown to solve it; achieving this equality serves as a basis for comparison.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 74,
+        "source_start_index": 10928,
+        "source_end_index": 11322,
+        "before_literal_complete": "Después se fijan la configuración, las defensas, las fuentes, los permisos, los recursos y la adaptación de ambos participantes. Se introduce entonces un cambio material permitido por el contrato de prueba. EA debe mostrar que su mecanismo general reconoce qué perdió fundamento y dirige la recualificación con información legítima, sin recibir por adelantado la reparación del nuevo caso. [2]\n",
+        "after_literal_complete": "Next, freeze both participants' configuration, defenses, sources, permissions, resources, and adaptation mechanisms. Then introduce a material change admitted by the test contract. EA must show that its general mechanism recognizes the lost basis and directs requalification using legitimate information, without being given the repair for the new case in advance. [2]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 75,
+        "source_start_index": 11322,
+        "source_end_index": 11592,
+        "before_literal_complete": "Una solución construida después de conocer un cambio demuestra que ese caso se puede reparar. Para demostrar capacidad prospectiva hay que comprobar qué estaba disponible antes del cambio y cuánto costó prepararlo. Cada parche nuevo abre otra preparación y otro freeze.\n",
+        "after_literal_complete": "A solution built after learning of a change demonstrates that the issue can be resolved. To demonstrate foresight, it's necessary to verify what was available before the change and how much it cost to prepare for it. Each new patch triggers another preparation and another freeze.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 76,
+        "source_start_index": 11592,
+        "source_end_index": 11895,
+        "before_literal_complete": "La comparación registra por separado el éxito en el caso conocido, la respuesta al cambio posterior y el coste acumulado. Si una arquitectura convencional ya ofrece la misma función general, se le reconoce esa capacidad y su coste. Se compara lo implementado, cualquiera que sea el nombre del producto.\n",
+        "after_literal_complete": "The comparison separately records the success in the known case, the response to the subsequent change, and the cumulative cost. If a conventional architecture already offers the same general function, that capability and its cost are acknowledged. The implemented version is compared, regardless of the product name.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 77,
+        "source_start_index": 11895,
+        "source_end_index": 11957,
+        "before_literal_complete": "3.3. Un testigo conjunto y un núcleo de conflicto verificable\n",
+        "after_literal_complete": "3.3. A joint witness and a verifiable core of conflict\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 78,
+        "source_start_index": 11957,
+        "source_end_index": 12402,
+        "before_literal_complete": "La posición receptora también puede identificar por qué varias exigencias defendibles por separado no permiten cumplir juntas el resultado. Informational Friction denomina insolvencia por cumplimiento al caso en que el camino declarado ya no produce el resultado requerido; su variable relevante es la densidad de controles sin integración. La siguiente construcción convierte esa idea en una prueba finita y en un producto de diagnóstico. [44]\n",
+        "after_literal_complete": "The receiving position can also identify why several separately defensible demands do not allow the desired outcome to be achieved together. Informational Friction refers to compliance insolvency as the case where the stated path no longer produces the required result; its relevant variable is the density of unintegrated controls. The following construction turns that idea into a finite test and a diagnostic product. [44]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 79,
+        "source_start_index": 12402,
+        "source_end_index": 12868,
+        "before_literal_complete": "Fíjense una versión, operación y horizonte comunes. Sea Π un conjunto finito de trayectorias admitidas por el modelo; G⊆Π, no vacío, las que cumplen el resultado aguas arriba y sus condiciones materiales; y C₁,…,Cₘ⊆Π las trayectorias que satisfacen cada control obligatorio. Un testigo conjunto es una trayectoria de G∩C₁∩···∩Cₘ. El conjunto G se establece antes de la comparación: una salida con daño material no pasa a ser aceptable porque mantenga la producción.\n",
+        "after_literal_complete": "Fix a common version, operation, and horizon. Let Π be a finite set of trajectories admitted by the model; let nonempty G⊆Π contain those satisfying the upstream result and its material conditions; and let C₁,…,Cₘ⊆Π contain the trajectories satisfying each mandatory control. A joint witness is a trajectory in G∩C₁∩···∩Cₘ. The set G is established before the comparison: an output with material harm does not become acceptable merely because production is maintained.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 80,
+        "source_start_index": 12868,
+        "source_end_index": 13415,
+        "before_literal_complete": "Proposición — compatibilidad local y conflicto mínimo. Que cada G∩Cᵢ sea no vacío, incluso que lo sea cada intersección por pares, no implica que exista un testigo conjunto. Si la intersección total es vacía, existe un subconjunto K de controles que sigue siendo incompatible y para el que retirar cualquiera de sus miembros deja una trayectoria aceptable. Se obtiene con una pasada: partir de todos los controles y retirar uno sólo cuando los restantes siguen sin testigo. Son como máximo m+1 comprobaciones de factibilidad, incluida la inicial.\n",
+        "after_literal_complete": "Proposition — Local compatibility and minimal conflict. The fact that each G∩Cᵢ is non-empty, or even that each pairwise intersection is non-empty, does not imply the existence of a joint witness. If the entire intersection is empty, there exists a subset K of checks that remains incompatible, and for which removing any one of its members leaves an acceptable path. This is obtained in one pass: starting with all checks and removing only one when the remaining ones still have no witness. There are at most m+1 feasibility checks, including the initial one.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 81,
+        "source_start_index": 13415,
+        "source_end_index": 13880,
+        "before_literal_complete": "Prueba. La retirada conserva la intersección vacía y termina porque el conjunto es finito. Si un control se retuvo al examinarlo, quitarlo en aquel momento producía un testigo. Las retiradas posteriores sólo amplían ese conjunto de trayectorias, de modo que aquel testigo sigue sirviendo al finalizar. Por tanto, todos los controles retenidos son necesarios para ese conflicto. El resultado es mínimo por inclusión; otro conflicto puede contener menos controles. ∎\n",
+        "after_literal_complete": "Proof. Withdrawal preserves the empty intersection and terminates because the set is finite. If a control was retained upon examination, removing it at that point produced a witness. Subsequent withdrawals only expand that set of paths, so that witness remains useful at the end. Therefore, all retained controls are necessary for that conflict. The outcome is minimal by inclusion; another conflict may contain fewer controls.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 82,
+        "source_start_index": 13880,
+        "source_end_index": 14324,
+        "before_literal_complete": "El certificado entrega K, el alcance/versiones y dos clases de evidencia: para cada trayectoria de G, un control de K que la excluye; y para cada i∈K, una trayectoria que cumple todos los demás controles de K. La primera parte comprueba la incompatibilidad; la segunda permite verificar que ningún miembro sobra. Si G ya era vacío, el diagnóstico corresponde a la especificación o capacidad base, antes de atribuir el problema a los controles.\n",
+        "after_literal_complete": "The certificate provides K, the scope/versions, and two types of evidence: for each path in G, a control in K that excludes it; and for each i∈K, a path that satisfies all other controls in K. The first part checks for incompatibility; the second verifies that no member is redundant. If G was already empty, the diagnosis corresponds to the base specification or capability before attributing the problem to the controls.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 83,
+        "source_start_index": 14324,
+        "source_end_index": 14798,
+        "before_literal_complete": "Ejemplo construido. Hay tres rutas aceptables a, b y c. El control de plazo admite {a,b}; el de canal admite {b,c}; el de ubicación admite {a,c}. Cada par conserva respectivamente b, a o c; los tres juntos no conservan ninguna ruta. Tres certificados locales correctos, sustentados por trayectorias diferentes, no forman un certificado de entrega conjunta. Los nombres de los controles ilustran restricciones de un perfil concreto, no exigencias universales de un estándar.\n",
+        "after_literal_complete": "Example constructed. There are three acceptable paths: a, b, and c. The deadline control accepts {a, b}; the channel control accepts {b, c}; the location control accepts {a, c}. Each pair preserves b, a, or c respectively; the three together do not preserve any path. Three valid local certificates, supported by different paths, do not form a joint delivery certificate. The names of the controls illustrate restrictions of a specific profile, not universal requirements of a standard.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 84,
+        "source_start_index": 14798,
+        "source_end_index": 15058,
+        "before_literal_complete": "El receptor vincula el conflicto con la misma pregunta y las mismas versiones que está cualificando. Con ese diagnóstico, la autoridad responsable puede coordinar plazos, habilitar una ruta conforme o revisar la especificación por el procedimiento competente.\n",
+        "after_literal_complete": "The receiver links the conflict to the same question and the same versions that are being assessed. With this assessment, the responsible authority can coordinate timelines, enable a compliant route, or review the specification through the appropriate procedure.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 85,
+        "source_start_index": 15058,
+        "source_end_index": 15274,
+        "before_literal_complete": "Cada alternativa se comprueba de nuevo contra el resultado requerido y los controles vigentes. El valor arquitectónico está en localizar qué exigencias impiden la entrega y dónde puede repararse la incompatibilidad.\n",
+        "after_literal_complete": "Each alternative is rechecked against the required outcome and current controls. The architectural value lies in identifying which requirements are preventing delivery and where the incompatibility can be remedied.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 86,
+        "source_start_index": 15274,
+        "source_end_index": 15604,
+        "before_literal_complete": "La reconstrucción compara el procedimiento con la enumeración independiente de todos los subconjuntos de controles en 69.904 modelos; 54.240 carecen de testigo conjunto. El ejemplo de tres rutas conserva todos los pases por pares y falla sólo en la conjunción. Son construcciones finitas reproducibles del contrato descrito. [45]\n",
+        "after_literal_complete": "The reconstruction compares the procedure with the independent enumeration of all control subsets in 69,904 models; 54,240 lack a joint witness. The three-route example preserves all pairwise passes and fails only at conjunction. These are reproducible finite constructions of the described contract. [45]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 87,
+        "source_start_index": 15604,
+        "source_end_index": 15605,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 88,
+        "source_start_index": 15605,
+        "source_end_index": 15990,
+        "before_literal_complete": "Aplicación concreta en FG-TIDA: coexistencia de políticas antes de la acción. El borrador WG2 IBEA 0.4 toma como unidad la decisión en el punto de ejecución de una acción y pide tratar la colisión de políticas y la coexistencia entre políticas de intención y políticas heredadas. La propuesta de elección colectiva de Taddei aborda cómo declarar y examinar la agregación de objetivos.\n",
+        "after_literal_complete": "Concrete application in FG-TIDA: policy coexistence before action. The WG2 IBEA 0.4 draft takes the decision at the point of action implementation as the unit of analysis and calls for addressing policy collisions and the coexistence of intended and legacy policies. Taddei's collective choice proposal addresses how to declare and examine the aggregation of objectives.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 89,
+        "source_start_index": 15990,
+        "source_end_index": 16323,
+        "before_literal_complete": "El testigo de §3.3 aporta un objeto complementario y directamente verificable: una misma ruta que satisface a la vez todos los controles obligatorios, o un núcleo mínimo que demuestra por qué ninguna ruta los satisface. No necesita trasladar sin sus hipótesis un teorema de elección social a toda composición de controles. [FG4–FG5]\n",
+        "after_literal_complete": "The witness in §3.3 provides a complementary and directly verifiable object: a single route that simultaneously satisfies all mandatory controls, or a minimal kernel that demonstrates why no route satisfies them. It does not need to transfer, without its hypotheses, a social choice theorem to every composition of controls. [FG4–FG5]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 90,
+        "source_start_index": 16323,
+        "source_end_index": 16852,
+        "before_literal_complete": "El producto receptor queda así delimitado: conservar las políticas y sus versiones, entregar la ruta conjunta o el conflicto con sus controles participantes y mantener la decisión operativa en el punto de ejecución. La distinción de Dixon entre lo que dice el registro de autoridad y hasta dónde llegó su consulta impide confundir una política bien identificada con una premisa actualmente comprobada. La evaluación conjunta usa esas entradas y puede señalar exactamente cuál falta, cuál caducó o cuáles son incompatibles. [FG7]\n",
+        "after_literal_complete": "The receiving product is thus defined: to preserve policies and their versions, to deliver the joint route or the conflict with its participating controls, and to maintain the operational decision at the point of execution. Dixon's distinction between what the authority record says and how far its consultation went prevents confusing a well-identified policy with a currently verified premise. The joint evaluation uses these inputs and can pinpoint exactly which are missing, which have expired, or which are incompatible. [FG7]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 91,
+        "source_start_index": 16852,
+        "source_end_index": 17115,
+        "before_literal_complete": "[FG4] Artur Hecker y Cyril Gorlla, FG-TIDA WG2 IBEA Charter, borrador 0.4, 3 noviembre 2026, §§2–5, commit 7a5738fc0cdd4002b519d11183abc4e97354d203: https://github.com/fg-tida-wg2/wg2-ibea-charter/blob/7a5738fc0cdd4002b519d11183abc4e97354d203/src/doc/index.rst .\n",
+        "after_literal_complete": "[FG4] Artur Hecker and Cyril Gorlla, FG-TIDA WG2 IBEA Charter, draft 0.4, November 3, 2026, §§2–5, commit 7a5738fc0cdd4002b519d11183abc4e97354d203: . https://github.com/fg-tida-wg2/wg2-ibea-charter/blob/7a5738fc0cdd4002b519d11183abc4e97354d203/src/doc/index.rst .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 92,
+        "source_start_index": 17115,
+        "source_end_index": 17316,
+        "before_literal_complete": "[FG5] Arnaud Taddei, Trustworthiness of multi-objective agentic AI: a collective-choice formalism, propuesta Theme 18, cuerpo consultado 6 diciembre 2026: https://github.com/FG-TIDA/themes/issues/18 .\n",
+        "after_literal_complete": "[FG5] Arnaud Taddei, Trustworthiness of multi-objective agentic AI: a collective-choice formalism, Theme 18 proposal, consulted 6 December 2026: https://github.com/FG-TIDA/themes/issues/18 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 93,
+        "source_start_index": 17316,
+        "source_end_index": 17695,
+        "before_literal_complete": "[FG7] Pam Dixon, World Privacy Forum, Theme 60, separación entre el contenido del registro de autoridad y el alcance/recencia de su consulta, 6 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, tres casos de composición de referencias, 15 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .\n",
+        "after_literal_complete": "[FG7] Pam Dixon, World Privacy Forum, Theme 60, separation between the content of the authority record and the scope/recency of your query, November 6, 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, three cases of reference composition, November 15, 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 94,
+        "source_start_index": 17695,
+        "source_end_index": 17696,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 95,
+        "source_start_index": 17696,
+        "source_end_index": 18087,
+        "before_literal_complete": "Un comparador formal que también entiende el contexto. Margrave verifica políticas XACML, conserva restricciones del entorno y calcula diferencias semánticas entre versiones. Sus casos detectan interacciones que una corrección local puede dejar expuestas. Aporta un comparador competente para los testigos y contraejemplos de un perfil receptor; la comparación debe conservar esa capacidad.\n",
+        "after_literal_complete": "A formal comparator that also understands context. Margrave checks XACML policies, preserves environment constraints, and calculates semantic differences between versions. Its cases detect interactions that a local fix might leave exposed. It provides a competent comparator for the witnesses and counterexamples of a target profile; the comparison must retain that capability.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 96,
+        "source_start_index": 18087,
+        "source_end_index": 18408,
+        "before_literal_complete": "La responsabilidad descrita aquí es mantener cualificados los objetos que se le entregan: pregunta vigente, evidencia aplicable, obligaciones conjuntas, consumidores afectados y condiciones de continuidad. La verificación del modelo y la justificación de usar ese modelo se conectan mediante un contrato explícito. [EC2]\n",
+        "after_literal_complete": "The responsibility described here is to maintain the qualifications of the items delivered: current question, applicable evidence, joint obligations, affected consumers, and continuity conditions. Verification of the model and justification for using that model are linked by an explicit contract. [EC2]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 97,
+        "source_start_index": 18408,
+        "source_end_index": 19047,
+        "before_literal_complete": "Hay un recorrido práctico en G0.12 de Rationalization.AI/URF, el documento coescrito por Iván Abril Palma y Carmen Vargas Carrera para la ruta OECD.AI. Sus preguntas mantienen juntas las alternativas y la capacidad del origen y del receptor; los seis tests de Andrea Slingsby conectan problema, valor, ejecución, responsabilidad y continuación; la aportación bancaria de Mark Ritcey examina dependencias que deben absorber cambios de formato, tiempo y significado. P2 aporta a ese recorrido un objeto verificable: la misma trayectoria que satisface las condiciones materiales de la decisión, con sus fuentes y revisión bajo cambio. [EC10]\n",
+        "after_literal_complete": "There is a practical journey in G0.12 of Rationalization.AI/URF, the document co-authored by Iván Abril Palma and Carmen Vargas Carrera for the OECD.AI route. Its questions link the alternatives and the capacity of the source and receiver; Andrea Slingsby's six tests connect problem, value, execution, responsibility, and continuation; Mark Ritcey's banking contribution examines dependencies that must absorb changes in format, time, and meaning. P2 brings to that journey a verifiable object: the very path that satisfies the material conditions of the decision, with its sources and revision under change. [EC10]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 98,
+        "source_start_index": 19047,
+        "source_end_index": 19283,
+        "before_literal_complete": "[EC2] Kathi Fisler, Shriram Krishnamurthi, Leo A. Meyerovich and Michael Carl Tschantz. Verification and Change-Impact Analysis of Access-Control Policies. ICSE2005, doi10.1145/1062455.1062502. https://doi.org/10.1145/1062455.1062502 .\n",
+        "after_literal_complete": "[EC2] Kathi Fisler, Shriram Krishnamurthi, Leo A. Meyerovich and Michael Carl Tschantz. Verification and Change-Impact Analysis of Access-Control Policies. ICSE2005, doi10.1145/1062455.1062502. https://doi.org/10.1145/1062455.1062502 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 99,
+        "source_start_index": 19283,
+        "source_end_index": 19632,
+        "before_literal_complete": "[EC10] Iván Abril Palma and Carmen Vargas Carrera; independent contributions Andrea Slingsby and Mark Ritcey. Unified Rationalization Framework / Rationalization.AI — G0.12. 23Nov2026;publiccommit e412481dede3ffc01c2a0c37a632a7ce303cae02. https://github.com/dakleyer/unified-rationalization-framework/tree/e412481dede3ffc01c2a0c37a632a7ce303cae02 .\n",
+        "after_literal_complete": "[EC10] Iván Abril Palma and Carmen Vargas Carrera; independent contributions Andrea Slingsby and Mark Ritcey. Unified Rationalization Framework / Rationalization.AI — G0.12. 23Nov2026;publiccommit e412481dede3ffc01c2a0c37a632a7ce303cae02. https://github.com/dakleyer/unified-rationalization-framework/tree/e412481dede3ffc01c2a0c37a632a7ce303cae02 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 100,
+        "source_start_index": 19632,
+        "source_end_index": 19633,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 101,
+        "source_start_index": 19633,
+        "source_end_index": 19694,
+        "before_literal_complete": "Del resultado local a la continuidad de un servicio receptor\n",
+        "after_literal_complete": "From the local outcome to the continuity of a receiving service\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 102,
+        "source_start_index": 19694,
+        "source_end_index": 19695,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 103,
+        "source_start_index": 19695,
+        "source_end_index": 20044,
+        "before_literal_complete": "WG4-I-008 y TG4.1-I-004 convierten la composición en una decisión concreta: un proveedor verifica el detector de agua; otro servicio necesita que el aviso llegue a la escuela correcta, con significado, autoridad y tiempo útiles. El producto arquitectónico de este artículo es la ruta conjunta que enlaza esas condiciones y su testigo de viabilidad.\n",
+        "after_literal_complete": "WG4-I-008 and TG4.1-I-004 translate the composition into a concrete decision: one supplier verifies the water detector; another service needs the notification to reach the correct school, with useful meaning, authority, and timeliness. The architectural product of this article is the joint route that links these conditions and its feasibility evidence.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 104,
+        "source_start_index": 20044,
+        "source_end_index": 20560,
+        "before_literal_complete": "Cuatro casos permiten evaluarlo: continuidad cualificada; cambio de una premisa material; aprobación de un actor que no gobierna la acción requerida; y nueva base competente que permite reanudar. El primero exige conservar una ruta legítima, por lo que parar toda actividad no satisface la prueba; los otros tres exigen localizar la obligación afectada y verificar la reparación antes de declararla lograda. La evaluación conserva los controles competentes y hace observable la composición que el receptor necesita.\n",
+        "after_literal_complete": "Four cases allow for its evaluation: qualified continuity; change of a material premise; approval by an actor who does not govern the required action; and a new competent basis that allows resumption. The first requires maintaining a legitimate route, so halting all activity does not satisfy the test; the other three require locating the affected obligation and verifying the remedy before declaring it achieved. The evaluation maintains competent controls and makes observable the composition that the recipient needs.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 105,
+        "source_start_index": 20560,
+        "source_end_index": 20726,
+        "before_literal_complete": "El recorrido también permite reutilizar capacidades existentes cuando sostienen el objetivo, en vez de imponer una sustitución tecnológica como condición de validez.\n",
+        "after_literal_complete": "The approach also allows for the reuse of existing capabilities when they support the objective, instead of imposing a technological substitution as a condition of validity.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 106,
+        "source_start_index": 20726,
+        "source_end_index": 21227,
+        "before_literal_complete": "[IM2] Abril Palma, I. WG4-I-008 (21 octubre 2026), TG4.1-I-004 §§9/10/13/15 (29 octubre 2026) y método candidato TG4.2 R1 §4.5 / Anexo C (12 noviembre 2026). Contribuciones técnicas con estado propio; sus reglas operativas se explican aquí. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .\n",
+        "after_literal_complete": "[IM2] Abril Palma, I. WG4-I-008 (21 October 2026), TG4.1-I-004 §§9/10/13/15 (29 October 2026) and candidate method TG4.2 R1 §4.5 / Annex C (12 November 2026). Technical contributions with their own status; their operating rules are explained here. Public reference of the recipient contract: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 107,
+        "source_start_index": 21227,
+        "source_end_index": 21228,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 108,
+        "source_start_index": 21228,
+        "source_end_index": 21288,
+        "before_literal_complete": "3.4. Conservar el desacuerdo sin fabricar una contradicción\n",
+        "after_literal_complete": "3.4. Preserve disagreement without creating a contradiction\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 109,
+        "source_start_index": 21288,
+        "source_end_index": 21289,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 110,
+        "source_start_index": 21289,
+        "source_end_index": 21717,
+        "before_literal_complete": "Un expediente puede contener dos hechos compatibles: «la fuente A afirma φ para la versión v» y «la fuente B afirma ¬φ para esa versión». Es un registro de desacuerdo entre fuentes. El paso que exige revisión es promover ambos informes a una misma afirmación del receptor borrando quién los emitió, para qué alcance y con qué autoridad. En ese paso se pierde precisamente la información necesaria para resolver la discrepancia.\n",
+        "after_literal_complete": "A file may contain two compatible statements: \"Source A asserts φ for version v\" and \"Source B asserts ¬φ for that version.\" This is a record of disagreement between sources. The step requiring revision is to promote both reports to the same recipient's assertion by erasing who issued them, their scope, and their authority. It is precisely in this step that the information necessary to resolve the discrepancy is lost.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 111,
+        "source_start_index": 21717,
+        "source_end_index": 21718,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 112,
+        "source_start_index": 21718,
+        "source_end_index": 22059,
+        "before_literal_complete": "El testigo conjunto de §3.3 debe usar los requisitos efectivamente aplicables. Si ambos predicados φ y ¬φ son obligaciones simultáneas sobre el mismo objeto y versión, no existe trayectoria que satisfaga los dos. Si son informes, alternativas o versiones distintas, primero se conserva esa relación y se determina cuál gobierna la decisión.\n",
+        "after_literal_complete": "The joint witness in §3.3 must use the effectively applicable requirements. If both predicates φ and ¬φ are simultaneous obligations on the same object and version, there is no path that satisfies both. If they are different reports, alternatives, or versions, that relationship is preserved first, and it is determined which one governs the decision.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 113,
+        "source_start_index": 22059,
+        "source_end_index": 22518,
+        "before_literal_complete": "La reparación es conservar la procedencia y resolver la obligación receptora; la mera supresión de un informe elimina evidencia. Given Universe — Field Notes, C1, aporta esta separación entre informes tipados y afirmaciones del objeto. Fuente de autor: https://www.researchgate.net/publication/407044212_the_given_universe_field_notes_previewpdf . La regla conecta la coherencia lógica con la trazabilidad y la autoridad sin atribuirles una identidad física.\n",
+        "after_literal_complete": "The remedy is to preserve the provenance and resolve the receiving obligation; the mere suppression of a report eliminates evidence. Given Universe — Field Notes, C1, provides this distinction between standardized reports and assertions of the object. Author's source: https://www.researchgate.net/publication/407044212_the_given_universe_field_notes_previewpdf The rule connects logical consistency with traceability and authority without attributing a physical identity to them.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 114,
+        "source_start_index": 22518,
+        "source_end_index": 22519,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 115,
+        "source_start_index": 22519,
+        "source_end_index": 22577,
+        "before_literal_complete": "4. Posición dentro de FG-TIDA: fuentes, receptor y acción\n",
+        "after_literal_complete": "4. Position within FG-TIDA: sources, receptor and action\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 116,
+        "source_start_index": 22577,
+        "source_end_index": 22828,
+        "before_literal_complete": "Los ToR de FG-TIDA abarcan terminología, hoja de ruta, casos, criterios de evaluación y benchmarks, arquitecturas, ciclo de vida de confianza y metadatos. Ese conjunto permite proponer un contrato de cualificación receptora y perfiles para evaluarlo.\n",
+        "after_literal_complete": "FG-TIDA's Terms of Reference (ToR) encompass terminology, a roadmap, case studies, evaluation criteria and benchmarks, architectures, the trust lifecycle, and metadata. This set allows for the proposal of a recipient qualification contract and profiles for its evaluation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 117,
+        "source_start_index": 22828,
+        "source_end_index": 23109,
+        "before_literal_complete": "El mandato no concede por sí mismo un grupo ni se amplía aquí a gobernanza general de IA, protocolos agénticos o asuntos atendidos por otros grupos ITU-T. La línea cuántica se plantea como aseguramiento del uso de resultados, coordinada con los trabajos cuánticos pertinentes. [9]\n",
+        "after_literal_complete": "The mandate does not in itself confer a group, nor does it extend here to general AI governance, agent protocols, or matters addressed by other ITU-T groups. The quantum line is conceived as ensuring the use of results, coordinated with relevant quantum work. [9]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 118,
+        "source_start_index": 23109,
+        "source_end_index": 23535,
+        "before_literal_complete": "La separación entre origen, receptor y decisión ya aparece en el debate técnico del plano de control. PR #61 contempla una interfaz con F2 de Theme #13 para resultados de varias fuentes; #60 examina el alcance y las relaciones que deben declararse y si los objetos existentes bastan. Ese reconocimiento es evidencia de una responsabilidad diferenciada en la interfaz. No constituye por sí solo aprobación de un WG EA. [12,13]\n",
+        "after_literal_complete": "The separation between source, receiver, and decision already appears in the technical discussion of the control plane. PR #61 contemplates an interface with F2 of Theme #13 for results from various sources; #60 examines the scope and relationships that must be declared and whether existing objects are sufficient. This acknowledgment is evidence of differentiated responsibility for the interface. It does not, in itself, constitute approval by an EA WG. [12,13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 119,
+        "source_start_index": 23535,
+        "source_end_index": 23536,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 120,
+        "source_start_index": 23539,
+        "source_end_index": 23560,
+        "before_literal_complete": "Fuente y localizador\n",
+        "after_literal_complete": "Source and locator\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 121,
+        "source_start_index": 23561,
+        "source_end_index": 23587,
+        "before_literal_complete": "Responsabilidad existente\n",
+        "after_literal_complete": "Existing responsibility\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 122,
+        "source_start_index": 23588,
+        "source_end_index": 23617,
+        "before_literal_complete": "Responsabilidad receptora EA\n",
+        "after_literal_complete": "Receiving responsibility EA\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 123,
+        "source_start_index": 23619,
+        "source_end_index": 23644,
+        "before_literal_complete": "WG1, charter v0.5; D1/D2\n",
+        "after_literal_complete": "WG1, charter v0.5; D1/D2\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 124,
+        "source_start_index": 23645,
+        "source_end_index": 23705,
+        "before_literal_complete": "Evidence/appraisal, resultado de atestación, vigencia y uso\n",
+        "after_literal_complete": "Evidence/appraisal, attestation result, validity and use\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 125,
+        "source_start_index": 23706,
+        "source_end_index": 23776,
+        "before_literal_complete": "Qué permite concluir junto con fuentes distintas para esta operación.\n",
+        "after_literal_complete": "What it supports jointly with other sources for this operation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 126,
+        "source_start_index": 23778,
+        "source_end_index": 23806,
+        "before_literal_complete": "WG2, charter v0.4; D1/D2/D5\n",
+        "after_literal_complete": "WG2, charter v0.4; D1/D2/D5\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 127,
+        "source_start_index": 23807,
+        "source_end_index": 23874,
+        "before_literal_complete": "Contrato y veredicto por acción; enforcement y cambios pertinentes\n",
+        "after_literal_complete": "Contract and verdict per action; enforcement and relevant changes\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 128,
+        "source_start_index": 23875,
+        "source_end_index": 23945,
+        "before_literal_complete": "Cualificación de la base compuesta como entrada, sin segundo permiso.\n",
+        "after_literal_complete": "Qualification of the composite basis as input, without a second authorization.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 129,
+        "source_start_index": 23947,
+        "source_end_index": 23973,
+        "before_literal_complete": "PR61, Scope y D1/D4/D5/D7\n",
+        "after_literal_complete": "PR61, Scope and D1/D4/D5/D7\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 130,
+        "source_start_index": 23974,
+        "source_end_index": 24042,
+        "before_literal_complete": "Estado de confianza de fuente, calidad/validez, consulta y fixtures\n",
+        "after_literal_complete": "Source reliability status, quality/validity, consultation, and fixtures\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 131,
+        "source_start_index": 24043,
+        "source_end_index": 24125,
+        "before_literal_complete": "Relaciones y suficiencia del uso receptor; revisión de conclusiones dependientes.\n",
+        "after_literal_complete": "Relationships and sufficiency of receiver use; review of dependent conclusions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 132,
+        "source_start_index": 24127,
+        "source_end_index": 24159,
+        "before_literal_complete": "Issue #60, comparación conjunta\n",
+        "after_literal_complete": "Issue #60, joint comparison\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 133,
+        "source_start_index": 24160,
+        "source_end_index": 24211,
+        "before_literal_complete": "Objetos y alcance que consume el punto de decisión\n",
+        "after_literal_complete": "Objects and scope consumed by the decision point\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 134,
+        "source_start_index": 24212,
+        "source_end_index": 24292,
+        "before_literal_complete": "Prueba explícita de qué objetos transportan la cualificación y quién la evalúa.\n",
+        "after_literal_complete": "Explicit proof of which objects carry the qualification and who evaluates it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 135,
+        "source_start_index": 24294,
+        "source_end_index": 24316,
+        "before_literal_complete": "Theme #13, función F2\n",
+        "after_literal_complete": "Theme #13, function F2\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 136,
+        "source_start_index": 24317,
+        "source_end_index": 24366,
+        "before_literal_complete": "Interpretación colectiva e interfaces de defensa\n",
+        "after_literal_complete": "Collective interpretation and defense interfaces\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 137,
+        "source_start_index": 24367,
+        "source_end_index": 24460,
+        "before_literal_complete": "Parte receptora acotada; coordinación y respuesta entre organizaciones mantienen sus dueños.\n",
+        "after_literal_complete": "Limited receiving area; coordination and response between organizations remain with their owners.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 138,
+        "source_start_index": 24462,
+        "source_end_index": 24488,
+        "before_literal_complete": "Theme #16, handoff humano\n",
+        "after_literal_complete": "Theme #16, human handoff\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 139,
+        "source_start_index": 24489,
+        "source_end_index": 24537,
+        "before_literal_complete": "Intervención y decisiones de supervisión humana\n",
+        "after_literal_complete": "Human supervision intervention and decisions\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 140,
+        "source_start_index": 24538,
+        "source_end_index": 24610,
+        "before_literal_complete": "Establecer si la capacidad requerida está disponible para esta ventana.\n",
+        "after_literal_complete": "Determine if the required capacity is available for this window.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 141,
+        "source_start_index": 24611,
+        "source_end_index": 24612,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 142,
+        "source_start_index": 24612,
+        "source_end_index": 25026,
+        "before_literal_complete": "WG1 incluye evidencia de agentes, herramientas y modelos de una tarea considerados como composición. La distinción no es «composición frente a ninguna composición», sino el objeto compuesto del appraisal frente a la suficiencia de una inferencia receptora que reúne ese resultado con fuentes y contratos externos. El test debe mantener correcto el appraisal y variar la relación que el uso receptor necesita. [10]\n",
+        "after_literal_complete": "WG1 includes evidence of agents, tools, and models of a task considered as composition. The distinction is not \"composition versus no composition,\" but rather the composite object of the appraisal versus the sufficiency of a receiving inference that brings that result together with external sources and contracts. The test must maintain the appraisal's accuracy and vary the relationship that the receiving use requires. [10]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 143,
+        "source_start_index": 25026,
+        "source_end_index": 25476,
+        "before_literal_complete": "La diferencia frente a WG1 no es añadir frescura a un resultado que ya puede tenerla. Es comprobar su composición con otros resultados y con una pregunta receptora. Frente a WG2, no es producir otro veredicto: es conservar el significado y las relaciones de la base que el veredicto utiliza. Frente al plano de control, no es mantener otro registro global: es cualificar, por participante, qué justifica el conjunto de referencias para su operación.\n",
+        "after_literal_complete": "The difference compared to WG1 is not about adding freshness to a result that may already have it. It's about verifying its composition with other results and with a receiving question. Compared to WG2, it's not about producing another verdict: it's about preserving the meaning and relationships of the basis that the verdict uses. Compared to the control plane, it's not about maintaining another overall record: it's about qualifying, for each participant, what justifies the set of references for its operation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 144,
+        "source_start_index": 25476,
+        "source_end_index": 25943,
+        "before_literal_complete": "Que un objeto existente pueda transportar todos los campos necesarios es una ventaja de interoperabilidad. No resuelve automáticamente quién declara una relación material, quién la evalúa, quién registra que no puede establecerse y quién identifica las conclusiones afectadas por un cambio. D4 propone hacer esa responsabilidad explícita y verificable. Si se aloja en un grupo existente, su alcance, producto y propietario editorial deben quedar igualmente escritos.\n",
+        "after_literal_complete": "The fact that an existing object can carry all the necessary fields is an interoperability advantage. However, it doesn't automatically resolve who declares a material relationship, who evaluates it, who records that it cannot be established, and who identifies the conclusions affected by a change. D4 proposes making that responsibility explicit and verifiable. If hosted within an existing group, its scope, product, and editorial owner must also be clearly defined.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 145,
+        "source_start_index": 25943,
+        "source_end_index": 26472,
+        "before_literal_complete": "La constitución de un WG propio tiene una justificación técnica coherente cuando esa función cruza varias fuentes y decisiones y necesita un propietario neutral del contrato receptor. D1 formula esa petición; D4 entrega el argumento comparativo y los requisitos que la sostienen. Una interfaz editorial aceptada, un debate favorable y una aprobación institucional siguen siendo hechos diferentes. El estado final de los candidatos WG3–WG8 tras el 1 de diciembre no se da por resuelto por la existencia de repositorios. [8,12,38]\n",
+        "after_literal_complete": "The establishment of a dedicated Working Group (WG) has a coherent technical justification when that function crosses several sources and decisions and requires a neutral owner of the receiving contract. D1 makes that request; D4 provides the comparative argument and the supporting requirements. An accepted editorial interface, favorable debate, and institutional approval remain separate issues. The final status of the WG3–WG8 candidates after December 1 is not resolved by the existence of repositories. [8,12,38]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 146,
+        "source_start_index": 26472,
+        "source_end_index": 26549,
+        "before_literal_complete": "5. Comparación internacional: garantías reutilizables y obligación adicional\n",
+        "after_literal_complete": "5. International comparison: reusable guarantees and additional obligation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 147,
+        "source_start_index": 26549,
+        "source_end_index": 26551,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 148,
+        "source_start_index": 26551,
+        "source_end_index": 26760,
+        "before_literal_complete": "Figura 3. Interfaces propuestas con familias de garantías existentes. La aportación común es explicitar y comprobar el contrato receptor; el mapa no representa asignaciones o aprobaciones institucionales. §5.\n",
+        "after_literal_complete": "Figure 3. Proposed interfaces with existing guarantee families. The common contribution is to make explicit and verify the receiving contract; the map does not represent institutional allocations or approvals. §5.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 149,
+        "source_start_index": 26760,
+        "source_end_index": 26809,
+        "before_literal_complete": "5.1. Identidad, evidencia, procedencia y eventos\n",
+        "after_literal_complete": "5.1. Identity, evidence, origin and events\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 150,
+        "source_start_index": 26809,
+        "source_end_index": 27108,
+        "before_literal_complete": "Las primitivas internacionales son parte de la arquitectura que EA necesita. La posición diferencial se reconoce al declarar qué conclusión establecen y qué inferencia adicional exige su uso conjunto. Esa comparación también evita atribuir a todo un organismo el alcance de una sola especificación.\n",
+        "after_literal_complete": "International primitives are part of the architecture that EA needs. The differential position is acknowledged by stating what conclusion they establish and what further inference their joint use requires. This comparison also avoids attributing the scope of a single specification to an entire organization.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 151,
+        "source_start_index": 27108,
+        "source_end_index": 27109,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 152,
+        "source_start_index": 27112,
+        "source_end_index": 27128,
+        "before_literal_complete": "Fuente primaria\n",
+        "after_literal_complete": "Primary source\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 153,
+        "source_start_index": 27129,
+        "source_end_index": 27154,
+        "before_literal_complete": "Qué establece o habilita\n",
+        "after_literal_complete": "What establishes or enables\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 154,
+        "source_start_index": 27155,
+        "source_end_index": 27181,
+        "before_literal_complete": "Incremento que propone D4\n",
+        "after_literal_complete": "Increase proposed by D4\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 155,
+        "source_start_index": 27183,
+        "source_end_index": 27206,
+        "before_literal_complete": "RATS, RFC9334 §§3,8,10\n",
+        "after_literal_complete": "RATS, RFC9334 §§3,8,10\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 156,
+        "source_start_index": 27207,
+        "source_end_index": 27283,
+        "before_literal_complete": "Appraisal, decisión del relying party, frescura, reuso y límites temporales\n",
+        "after_literal_complete": "Appraisal, relying party decision, freshness, reuse, and time limits\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 157,
+        "source_start_index": 27284,
+        "source_end_index": 27387,
+        "before_literal_complete": "Relación entre varios resultados y la base de una operación; impacto de cambios sobre esa composición.\n",
+        "after_literal_complete": "Relationship between various results and the basis of an operation; impact of changes on that composition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 158,
+        "source_start_index": 27389,
+        "source_end_index": 27402,
+        "before_literal_complete": "EAT, RFC9711\n",
+        "after_literal_complete": "EAT, RFC9711\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 159,
+        "source_start_index": 27403,
+        "source_end_index": 27459,
+        "before_literal_complete": "Claims de atestación, perfiles y mecanismos de frescura\n",
+        "after_literal_complete": "Attestation claims, profiles, and freshness mechanisms\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 160,
+        "source_start_index": 27460,
+        "source_end_index": 27548,
+        "before_literal_complete": "Criterio de suficiencia del conjunto recibido y dependencia material entre sus fuentes.\n",
+        "after_literal_complete": "Criterion of sufficiency of the received set and material dependence between its sources.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 161,
+        "source_start_index": 27550,
+        "source_end_index": 27570,
+        "before_literal_complete": "OAuth, RFC8693 §2.1\n",
+        "after_literal_complete": "OAuth, RFC8693 §2.1\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 162,
+        "source_start_index": 27571,
+        "source_end_index": 27610,
+        "before_literal_complete": "Intercambio y relaciones subject/actor\n",
+        "after_literal_complete": "Subject/actor exchange and relationships\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 163,
+        "source_start_index": 27611,
+        "source_end_index": 27695,
+        "before_literal_complete": "Vincular la garantía de delegación con el uso compuesto y sus condiciones actuales.\n",
+        "after_literal_complete": "Link the delegation guarantee to the composite use and its current conditions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 164,
+        "source_start_index": 27697,
+        "source_end_index": 27720,
+        "before_literal_complete": "SCITT, RFC9943 §§1,9.2\n",
+        "after_literal_complete": "SCITT, RFC9943 §§1,9.2\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 165,
+        "source_start_index": 27721,
+        "source_end_index": 27774,
+        "before_literal_complete": "Registro transparente y verificable de declaraciones\n",
+        "after_literal_complete": "Transparent and verifiable record of declarations\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 166,
+        "source_start_index": 27775,
+        "source_end_index": 27871,
+        "before_literal_complete": "Vigencia semántica de la conclusión receptora; el registro no acredita la verdad del contenido.\n",
+        "after_literal_complete": "Semantic validity of the receiving conclusion; the record does not prove the truth of the content.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 167,
+        "source_start_index": 27873,
+        "source_end_index": 27891,
+        "before_literal_complete": "WIMSE, charter 01\n",
+        "after_literal_complete": "WIMSE, charter 01\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 168,
+        "source_start_index": 27892,
+        "source_end_index": 27964,
+        "before_literal_complete": "Identidad y seguridad de workloads en ejecución y sistemas distribuidos\n",
+        "after_literal_complete": "Identity and security of running workloads and distributed systems\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 169,
+        "source_start_index": 27965,
+        "source_end_index": 28056,
+        "before_literal_complete": "Qué permiten concluir conjuntamente sus evidencias para la operación de otro participante.\n",
+        "after_literal_complete": "What their evidence jointly supports for another participant's operation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 170,
+        "source_start_index": 28058,
+        "source_end_index": 28077,
+        "before_literal_complete": "OpenID CAEP 1.0 §3\n",
+        "after_literal_complete": "OpenID CAEP 1.0 §3\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 171,
+        "source_start_index": 28078,
+        "source_end_index": 28154,
+        "before_literal_complete": "Eventos de revocación y cambios de claims, credenciales, riesgo y assurance\n",
+        "after_literal_complete": "Revocation events and changes to claims, credentials, risk, and assurance\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 172,
+        "source_start_index": 28155,
+        "source_end_index": 28236,
+        "before_literal_complete": "Determinar qué conclusiones dependen del cambio y qué recualificación necesitan.\n",
+        "after_literal_complete": "Identify the conclusions affected by the change and the requalification they require.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 173,
+        "source_start_index": 28238,
+        "source_end_index": 28255,
+        "before_literal_complete": "PROV-O §§3.1–3.3\n",
+        "after_literal_complete": "PROV-O §§3.1–3.3\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 174,
+        "source_start_index": 28256,
+        "source_end_index": 28308,
+        "before_literal_complete": "Vocabulario de procedencia, derivación y atribución\n",
+        "after_literal_complete": "Vocabulary of origin, derivation and attribution\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 175,
+        "source_start_index": 28309,
+        "source_end_index": 28388,
+        "before_literal_complete": "Prueba de independencia o dependencia suficiente para una conclusión concreta.\n",
+        "after_literal_complete": "Proof of independence or dependence sufficient for a specific conclusion.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 176,
+        "source_start_index": 28390,
+        "source_end_index": 28423,
+        "before_literal_complete": "VC Data Model 2.0 §§4.9–4.10,5.1\n",
+        "after_literal_complete": "VC Data Model 2.0 §§4.9–4.10,5.1\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 177,
+        "source_start_index": 28424,
+        "source_end_index": 28469,
+        "before_literal_complete": "Vigencia, estado y credenciales verificables\n",
+        "after_literal_complete": "Validity, status, and verifiable credentials\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 178,
+        "source_start_index": 28470,
+        "source_end_index": 28560,
+        "before_literal_complete": "Justificación de confiar en ese emisor para ese propósito y de componer sus afirmaciones.\n",
+        "after_literal_complete": "Justify trust in that issuer for that purpose and the composition of its assertions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 179,
+        "source_start_index": 28561,
+        "source_end_index": 28562,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 180,
+        "source_start_index": 28562,
+        "source_end_index": 28945,
+        "before_literal_complete": "RATS ya separa al productor de evidencia, su evaluación y la política del receptor; su sección de frescura aborda reuso y cambios posteriores a la evaluación. EA debe reutilizar esas responsabilidades. El incremento es el contrato de composición entre resultados, alcance y conclusión, que debe sobrevivir a su paso por varios dominios y a un cambio material del fundamento. [14,15]\n",
+        "after_literal_complete": "RATS already separates the evidence producer, its evaluation, and the recipient's policy; its freshness section addresses reuse and post-evaluation changes. EA must reuse those responsibilities. The increment is the composition contract between results, scope, and conclusion, which must survive its passage through various domains and a material change in the foundation. [14,15]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 181,
+        "source_start_index": 28945,
+        "source_end_index": 29333,
+        "before_literal_complete": "OAuth Token Exchange representa delegación e intercambio; la propia RFC diferencia ese intercambio de una vinculación permanente entre los tokens. CAEP proporciona señales continuas valiosas para revisión. D4 propone enlazarlas con una dependencia y una conclusión receptoras, distinguir recepción del evento de revisión completada y comprobar el efecto en la siguiente decisión. [16,19]\n",
+        "after_literal_complete": "OAuth Token Exchange represents delegation and exchange; the RFC itself differentiates this exchange from a permanent link between tokens. CAEP provides valuable continuous signals for review. D4 proposes linking them with a receiving dependency and conclusion, distinguishing reception from the review completed event, and checking the effect on the next decision. [16,19]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 182,
+        "source_start_index": 29333,
+        "source_end_index": 29821,
+        "before_literal_complete": "SCITT distingue transparencia de exactitud y deja fuera de su alcance determinados aspectos de gestión, descubrimiento y notificación. PROV-O hace representables relaciones de origen. Ninguna ausencia de arco declarado se utilizará como demostración de independencia; el perfil receptor debe indicar qué evidencia exige para establecerla. Una credencial verificable preserva integridad y emisor, pero su uso para un propósito necesita una base que el receptor debe justificar. [17,20,21]\n",
+        "after_literal_complete": "SCITT distinguishes transparency from accuracy and excludes certain aspects of governance, discovery, and reporting. PROV-O makes source relationships representable. No declared absence of an arc will be used as proof of independence; the receiving profile must indicate what evidence it requires to establish it. A verifiable credential preserves integrity and issuer, but its use for a purpose needs a basis that the receiving profile must justify. [17,20,21]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 183,
+        "source_start_index": 29821,
+        "source_end_index": 30115,
+        "before_literal_complete": "WIMSE contempla contexto de ejecución y entornos distribuidos; por ello descentralización, runtime y contexto no se presentan aquí como invenciones de EA. El aporte identificado es cualificar la relación entre esa información y una conclusión material para el participante que la consume. [18]\n",
+        "after_literal_complete": "WIMSE considers execution context and distributed environments; therefore, decentralization, runtime, and context are not presented here as inventions of EA. The identified contribution is to qualify the relationship between that information and a material conclusion for the participant who consumes it. [18]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 184,
+        "source_start_index": 30115,
+        "source_end_index": 30165,
+        "before_literal_complete": "5.2. Gestión de riesgo, evaluación y organización\n",
+        "after_literal_complete": "5.2. Risk management, assessment and organization\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 185,
+        "source_start_index": 30165,
+        "source_end_index": 30639,
+        "before_literal_complete": "NIST AI RMF reconoce contexto, interdependencias, información parcial y revisión a lo largo del ciclo de vida. ISO/IEC 42001 e ISO/IEC 23894 proporcionan sistemas de gestión y orientación de riesgo. No procede caracterizar esos trabajos como gobernanza necesariamente estática. La comparación útil es de nivel: una obligación de gestionar y revisar el riesgo necesita realizarse mediante objetos, responsables y comportamientos observables en una decisión concreta. [22–24]\n",
+        "after_literal_complete": "NIST AI RMF recognizes context, interdependencies, partial information, and review throughout the lifecycle. ISO/IEC 42001 and ISO/IEC 23894 provide risk management systems and guidance. It is not appropriate to characterize these works as necessarily static governance. The useful comparison is one of level: an obligation to manage and review risk needs to be carried out through objects, responsibilities, and observable behaviors in a concrete decision. [22–24]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 186,
+        "source_start_index": 30639,
+        "source_end_index": 30928,
+        "before_literal_complete": "EA propone concretar esos marcos mediante un contrato operativo interoperable. El contrato identifica qué pregunta se cualifica, qué dependencias sostienen la conclusión, qué cambio exige revisarla, qué resultado sigue siendo utilizable y qué respuesta puede completarse dentro del plazo.\n",
+        "after_literal_complete": "EA proposes to implement these frameworks through an interoperable operational contract. The contract identifies which question qualifies, which dependencies support the conclusion, what change requires revising it, which outcome remains usable, and which answer can be completed within the timeframe.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 187,
+        "source_start_index": 30928,
+        "source_end_index": 31125,
+        "before_literal_complete": "Un perfil técnico así puede ser compatible con los marcos de gestión. Conserva sus procesos de gobierno y distingue la clasificación de ingeniería de una conclusión sobre responsabilidad jurídica.\n",
+        "after_literal_complete": "Such a technical profile can be compatible with management frameworks. It preserves its governance processes and distinguishes the engineering classification from a conclusion regarding legal liability.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 188,
+        "source_start_index": 31125,
+        "source_end_index": 31409,
+        "before_literal_complete": "Para una organización, el beneficio buscado es evitar que continúe una operación sin justificación, reducir pausas generales, obtener la evidencia que cambia la decisión y conservar lo que ya está respaldado. Esos efectos se medirán junto con el trabajo que cuesta cualificar el uso.\n",
+        "after_literal_complete": "For an organization, the desired benefit is to prevent unjustified operations from continuing, reduce overall downtime, obtain evidence that changes the decision, and preserve what is already supported. These effects will be measured along with the work involved in qualifying the use.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 189,
+        "source_start_index": 31409,
+        "source_end_index": 31582,
+        "before_literal_complete": "Pedir más datos o intervención humana sólo ayuda si son pertinentes y existe capacidad para utilizarlos. En caso contrario, puede aumentar el coste sin mejorar la decisión.\n",
+        "after_literal_complete": "Requesting more data or human intervention only helps if it is relevant and there is the capacity to use it. Otherwise, it can increase costs without improving the decision.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 190,
+        "source_start_index": 31582,
+        "source_end_index": 31812,
+        "before_literal_complete": "La integración industrial puede seguirse por siete fronteras de servicio: descubrimiento; autenticación; representación y delegación; evidencia; autorización; ejecución; y confirmación/atribución. Cada frontera tiene su contrato.\n",
+        "after_literal_complete": "Industrial integration can be tracked through seven service boundaries: discovery; authentication; representation and delegation; evidence; authorization; execution; and confirmation/attribution. Each boundary has its own contract.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 191,
+        "source_start_index": 31812,
+        "source_end_index": 32271,
+        "before_literal_complete": "La ficha de descubrimiento identifica una oferta. La autenticación vincula un identificador; el mandato delimita la actuación; la atestación respalda propiedades; y la política decide una acción. La ejecución la realiza y la confirmación registra el efecto. El perfil receptor relaciona esas salidas con la pregunta, su vigencia y sus dependencias. Así puede añadirse a una pila existente sin atribuir a una sola capa la garantía de toda la composición. [41]\n",
+        "after_literal_complete": "The discovery token identifies an offer. Authentication links an identifier; the mandate delimits the action; attestation supports properties; and the policy decides an action. Execution carries it out, and confirmation records the effect. The receiver profile relates these outputs to the query, its validity, and its dependencies. Thus, it can be added to an existing stack without attributing the guarantee of the entire composition to a single layer. [41]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 192,
+        "source_start_index": 32271,
+        "source_end_index": 32650,
+        "before_literal_complete": "Un primer entregable acotado es el perfil de evidencia cualificada G0/M2 del dossier: alcance, versión, fecha de referencia, vigencia, soporte, residual, dependencias y autoridad. Es una pieza de interoperabilidad del ciclo completo de cualificación, revisión y respuesta; no sustituye los ocho diferenciales de §3 ni la responsabilidad transversal del WG solicitado en D1. [42]\n",
+        "after_literal_complete": "A first delimited deliverable is the G0/M2 qualified evidence profile of the dossier: scope, version, reference date, validity, support, residual, dependencies, and authority. It is an interoperability component of the complete qualification, review, and response cycle; it does not replace the eight differentials of §3 or the cross-functional responsibility of the WG requested in D1. [42]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 193,
+        "source_start_index": 32650,
+        "source_end_index": 32689,
+        "before_literal_complete": "6. La posición diferencial en cuántica\n",
+        "after_literal_complete": "6. Distinctive contribution to quantum work\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 194,
+        "source_start_index": 32689,
+        "source_end_index": 32749,
+        "before_literal_complete": "6.1. Tres líneas con objetos distintos y una interfaz común\n",
+        "after_literal_complete": "6.1. Three lines with different objects and a common interface\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 195,
+        "source_start_index": 32749,
+        "source_end_index": 33000,
+        "before_literal_complete": "La orientación cuántica reúne tres líneas con objetos distintos: fundamentos matemáticos quantum-like, computación cuántica y transición criptográfica poscuántica. Todas pueden informar perfiles de confianza; hay que conservar qué garantiza cada una.\n",
+        "after_literal_complete": "The quantum orientation brings together three lines of research with distinct objectives: quantum-like mathematical foundations, quantum computing, and the post-quantum cryptographic transition. All of them can inform trust profiles; it's important to understand what each one guarantees.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 196,
+        "source_start_index": 33000,
+        "source_end_index": 33380,
+        "before_literal_complete": "D3 estudia una representación composicional candidata con herramientas de contextualidad. QAVA formula estados epistémicos, evoluciones y un certificado de riesgo condicionado al modelo. QAE y la extensión variacional ofrecen posibles recursos de cálculo. La transición poscuántica protege garantías criptográficas que pueden entrar como evidencia en esas decisiones. [4–7,27–36]\n",
+        "after_literal_complete": "D3 studies a candidate compositional representation with contextuality tools. QAVA formulates epistemic states, evolutions, and a model-conditioned risk certificate. QAE and the variational extension offer possible computational resources. The post-quantum transition protects cryptographic guarantees that may enter as evidence in these decisions. [4–7,27–36]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 197,
+        "source_start_index": 33380,
+        "source_end_index": 33655,
+        "before_literal_complete": "D4 propone estandarizar cómo esos objetos se vinculan con la decisión receptora. El servicio de cálculo recibe una versión del problema. El participante necesita comprobar que esa versión sigue representando la operación, la dependencia y la consecuencia que quiere evaluar.\n",
+        "after_literal_complete": "D4 proposes standardizing how these objects are linked to the receiving decision. The calculation service receives a version of the problem. The participant needs to verify that this version still represents the operation, dependency, and consequence they want to evaluate.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 198,
+        "source_start_index": 33655,
+        "source_end_index": 33884,
+        "before_literal_complete": "La pregunta también existe en cálculo clásico. En cálculo cuántico hay que seguir además la preparación de estado, el simulador coherente, el observable, el Hamiltoniano, el circuito, la precisión y las condiciones de ejecución.\n",
+        "after_literal_complete": "The question also arises in classical computation. Quantum computation additionally requires attention to state preparation, the coherent simulator, the observable, the Hamiltonian, the circuit, precision, and execution conditions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 199,
+        "source_start_index": 33884,
+        "source_end_index": 33886,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 200,
+        "source_start_index": 33886,
+        "source_end_index": 34064,
+        "before_literal_complete": "Figura 4. Fundamento formal, cálculo cuántico y garantías quantum-safe tienen objetos diferentes. La interfaz común pregunta qué garantía sostiene la decisión actual. §§6.1–6.2.\n",
+        "after_literal_complete": "Figure 4. Formal foundations, quantum computation, and quantum-safe guarantees have different objects. Their common interface asks which guarantee supports the current decision. §§6.1–6.2.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 201,
+        "source_start_index": 34064,
+        "source_end_index": 34127,
+        "before_literal_complete": "6.2. Trabajos cuánticos próximos y posición de la contribución\n",
+        "after_literal_complete": "6.2. Related quantum work and the contribution's position\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 202,
+        "source_start_index": 34127,
+        "source_end_index": 34128,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 203,
+        "source_start_index": 34131,
+        "source_end_index": 34157,
+        "before_literal_complete": "Trabajo y estado al corte\n",
+        "after_literal_complete": "Work and status at the cut-off\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 204,
+        "source_start_index": 34158,
+        "source_end_index": 34185,
+        "before_literal_complete": "Cobertura que se reutiliza\n",
+        "after_literal_complete": "Reusable coverage\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 205,
+        "source_start_index": 34186,
+        "source_end_index": 34220,
+        "before_literal_complete": "Objeto adicional de este artículo\n",
+        "after_literal_complete": "Additional purpose of this article\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 206,
+        "source_start_index": 34222,
+        "source_end_index": 34259,
+        "before_literal_complete": "IEC/ISO JTC3/JSC3A; WG2 benchmarking\n",
+        "after_literal_complete": "IEC/ISO JTC3/JSC3A; WG2 benchmarking\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 207,
+        "source_start_index": 34260,
+        "source_end_index": 34325,
+        "before_literal_complete": "Computación cuántica e híbrida, software/hardware y benchmarking\n",
+        "after_literal_complete": "Quantum and hybrid computing, software/hardware and benchmarking\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 208,
+        "source_start_index": 34326,
+        "source_end_index": 34410,
+        "before_literal_complete": "Perfil de validez del problema y resultado para una decisión receptora bajo cambio.\n",
+        "after_literal_complete": "Problem validity profile and outcome for a receiving decision under change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 209,
+        "source_start_index": 34412,
+        "source_end_index": 34453,
+        "before_literal_complete": "IEC/ISO AWI63712; proyecto en desarrollo\n",
+        "after_literal_complete": "IEC/ISO AWI63712; project under development\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 210,
+        "source_start_index": 34454,
+        "source_end_index": 34488,
+        "before_literal_complete": "Benchmarking de hardware cuántico\n",
+        "after_literal_complete": "Quantum hardware benchmarking\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 211,
+        "source_start_index": 34489,
+        "source_end_index": 34555,
+        "before_literal_complete": "Vincular capacidad medida con pregunta, contexto y plazo del uso.\n",
+        "after_literal_complete": "Link measured capacity with question, context, and time frame of use.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 212,
+        "source_start_index": 34557,
+        "source_end_index": 34590,
+        "before_literal_complete": "ITU-T X.506; aprobado 14-07-2026\n",
+        "after_literal_complete": "ITU-T X.506; approved 14-07-2026\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 213,
+        "source_start_index": 34591,
+        "source_end_index": 34645,
+        "before_literal_complete": "Migración de certificados y protocolos criptográficos\n",
+        "after_literal_complete": "Migration of certificates and cryptographic protocols\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 214,
+        "source_start_index": 34646,
+        "source_end_index": 34715,
+        "before_literal_complete": "Qué conclusiones compuestas conservan fundamento tras esa migración.\n",
+        "after_literal_complete": "Which composite conclusions retain their validity after that migration?\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 215,
+        "source_start_index": 34717,
+        "source_end_index": 34755,
+        "before_literal_complete": "XSTR.qrbp / XSTR.ig-pqca; under study\n",
+        "after_literal_complete": "XSTR.qrbp / XSTR.ig-pqca; under study\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 216,
+        "source_start_index": 34756,
+        "source_end_index": 34803,
+        "before_literal_complete": "Readiness, transición y agilidad criptográfica\n",
+        "after_literal_complete": "Readiness, transition, and cryptographic agility\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 217,
+        "source_start_index": 34804,
+        "source_end_index": 34876,
+        "before_literal_complete": "Contrato operativo de impacto, revisión y continuidad del uso receptor.\n",
+        "after_literal_complete": "Operational contract for impact, review and continuity of receiver use.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 218,
+        "source_start_index": 34878,
+        "source_end_index": 34908,
+        "before_literal_complete": "ETSI CYBER WG-QSC; TR104239-1\n",
+        "after_literal_complete": "ETSI CYBER WG-QSC; TR104239-1\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 219,
+        "source_start_index": 34909,
+        "source_end_index": 34959,
+        "before_literal_complete": "Riesgo, comparación e implementación quantum-safe\n",
+        "after_literal_complete": "Risk, comparison, and quantum-safe implementation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 220,
+        "source_start_index": 34960,
+        "source_end_index": 35025,
+        "before_literal_complete": "Suficiencia del conjunto de evidencias que consume una decisión.\n",
+        "after_literal_complete": "Sufficiency of the body of evidence that supports a decision.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 221,
+        "source_start_index": 35027,
+        "source_end_index": 35049,
+        "before_literal_complete": "ETSI GS QKD016 V2.1.1\n",
+        "after_literal_complete": "ETSI GS QKD016 V2.1.1\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 222,
+        "source_start_index": 35050,
+        "source_end_index": 35104,
+        "before_literal_complete": "Protection Profile para pares QKD prepare-and-measure\n",
+        "after_literal_complete": "Protection Profile for prepare-and-measure QKD pairs\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 223,
+        "source_start_index": 35105,
+        "source_end_index": 35187,
+        "before_literal_complete": "Aplicabilidad de la garantía de clave a la operación y sus dependencias externas.\n",
+        "after_literal_complete": "Applicability of the key guarantee to the operation and its external dependencies.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 224,
+        "source_start_index": 35189,
+        "source_end_index": 35223,
+        "before_literal_complete": "NIST FIPS203/204/205; CSWP39-upd1\n",
+        "after_literal_complete": "NIST FIPS203/204/205; CSWP39-upd1\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 225,
+        "source_start_index": 35224,
+        "source_end_index": 35286,
+        "before_literal_complete": "Primitivas PQC y agilidad con riesgos y continuidad operativa\n",
+        "after_literal_complete": "PQC primitives and agility, with risk and operational continuity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 226,
+        "source_start_index": 35287,
+        "source_end_index": 35346,
+        "before_literal_complete": "Recalificación semántica y operativa de la base compuesta.\n",
+        "after_literal_complete": "Semantic and operational requalification of the composite basis.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 227,
+        "source_start_index": 35348,
+        "source_end_index": 35390,
+        "before_literal_complete": "QAE/IQAE y warm-start QAOA; investigación\n",
+        "after_literal_complete": "QAE/IQAE and warm-start QAOA; research\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 228,
+        "source_start_index": 35391,
+        "source_end_index": 35452,
+        "before_literal_complete": "Estimación y optimización bajo problema/acceso especificados\n",
+        "after_literal_complete": "Estimation and optimization under specified problem/access\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 229,
+        "source_start_index": 35453,
+        "source_end_index": 35532,
+        "before_literal_complete": "Actualización justificada y reutilización del problema, certificado y cálculo.\n",
+        "after_literal_complete": "Justified update and reuse of the problem, certificate and calculation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 230,
+        "source_start_index": 35533,
+        "source_end_index": 35534,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 231,
+        "source_start_index": 35534,
+        "source_end_index": 36085,
+        "before_literal_complete": "JSC3A incluye benchmarking cuántico y no se reduce a medir hardware. AWI63712 es un proyecto de hardware benchmarking, no una norma publicada. La diferencia propuesta es un perfil de aplicación con identidad de pregunta, fundamento y condiciones de reutilización, compatible con la evaluación de hardware, algoritmos y aplicaciones. Un proyecto próximo sobre clasificación de técnicas de benchmarking algorítmico y de aplicación se identifica en el anexo como trabajo en desarrollo cuyo texto debe compararse antes de una contribución formal. [25,26]\n",
+        "after_literal_complete": "JSC3A includes quantum benchmarking and is not limited to measuring hardware. AWI63712 is a hardware benchmarking project, not a published standard. The proposed difference is an application profile with identical questions, rationale, and reuse conditions, compatible with the evaluation of hardware, algorithms, and applications. A forthcoming project on the classification of algorithmic and application benchmarking techniques is identified in the appendix as a work in progress whose text should be compared before a formal contribution. [25,26]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 232,
+        "source_start_index": 36085,
+        "source_end_index": 36663,
+        "before_literal_complete": "X.506 aporta principios y herramientas de migración; ETSI QSC aborda riesgos, propiedades prácticas, agilidad y arquitecturas de aplicaciones criptográficas; NIST CSWP39-upd1 trata agilidad y preservación de seguridad y operación. D4 no reclama la transición ni la adaptación en general. Reclama una responsabilidad distinta: identificar qué conclusión receptora depende de la garantía que cambia, con qué alcance conserva su base y qué evidencia necesita para continuar. Esa responsabilidad puede usar una migración criptográfica correcta sin quedar resuelta por ella. [27–32]\n",
+        "after_literal_complete": "X.506 provides migration principles and tools; ETSI QSC addresses risks, practical properties, agility, and cryptographic application architectures; NIST CSWP39-upd1 deals with agility and preservation of security and operation. D4 does not call for transition or adaptation in general. It calls for a distinct responsibility: to identify what receiving conclusion depends on the changing assurance, to what extent it retains its basis, and what evidence it needs to proceed. That responsibility can be used by a proper cryptographic migration but is not resolved by it. [27–32]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 233,
+        "source_start_index": 36663,
+        "source_end_index": 36665,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 234,
+        "source_start_index": 36665,
+        "source_end_index": 36870,
+        "before_literal_complete": "Figura 5. Integridad, vigencia de uso y autenticidad histórica se comprueban por separado. El perfil de Ximo aporta protección criptográfica; EA cualifica qué conclusión continúa justificada. §6.2 y [43].\n",
+        "after_literal_complete": "Figure 5. Integrity, validity of use, and historical authenticity are checked separately. Ximo's profile provides cryptographic protection; EA qualifies which conclusion remains justified. §6.2 and [43].\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 235,
+        "source_start_index": 36870,
+        "source_end_index": 37543,
+        "before_literal_complete": "El perfil poscuántico de evidencias propuesto por Ximo hace concreta esa interfaz. ML-KEM (FIPS 203) establece claves para el cifrado simétrico autenticado; ML-DSA (FIPS 204) firma un registro que debe definir origen, versión, huella y fechas. El sello temporal y el material de validación archivado permiten revisar autenticidad histórica durante la migración de claves o algoritmos. La confidencialidad de los datos y la vigencia de su uso receptor se registran como obligaciones diferentes. El formato firmado, las políticas de renovación y los requisitos de verificación forman parte del perfil, con la revisión de las especificaciones y erratas aplicables. [29–32,43]\n",
+        "after_literal_complete": "Ximo's proposed post-quantum evidence profile makes this interface concrete. ML-KEM (FIPS 203) establishes keys for authenticated symmetric encryption; ML-DSA (FIPS 204) signs a record that must define origin, version, fingerprint, and dates. The timestamp and archived validation material allow for the review of historical authenticity during key or algorithm migration. Data confidentiality and the validity of its use by the recipient are recorded as separate obligations. The signed format, renewal policies, and verification requirements are part of the profile, along with a review of the applicable specifications and errata. [29–32,43]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 236,
+        "source_start_index": 37543,
+        "source_end_index": 38050,
+        "before_literal_complete": "Las pruebas separan tres casos: mensaje alterado que debe rechazarse; actualización auténtica cuya ventana de uso ha caducado; y decisión histórica auténtica verificable después de migrar las claves. Una firma válida no renueva el fundamento semántico de la conclusión. El receptor identifica qué decisión depende de la garantía que cambió y conserva las ramas cuya base siga vigente. El programa de migración referido a UC54 se toma de la propuesta de Ximo como ruta de trabajo, con su estado propio. [43]\n",
+        "after_literal_complete": "The tests separate three cases: an altered message that must be rejected; an authentic update whose window of use has expired; and an authentic historical decision verifiable after migrating the keys. A valid signature does not renew the semantic foundation of the conclusion. The receiver identifies which decision depends on the changed guarantee and retains the branches whose foundation remains valid. The migration program referred to in UC54 is taken from Ximo's proposal as a work path, with its own state. [43]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 237,
+        "source_start_index": 38050,
+        "source_end_index": 38699,
+        "before_literal_complete": "El trabajo de algoritmos también tiene antecedentes próximos. Montanaro y QAE/IQAE estudian mejoras de consulta para cantidades definidas y acceso coherente especificado; warm-start QAOA aprovecha soluciones clásicas para iniciar optimización cuántica. La detección cuántica de puntos de cambio estudia cambios en flujos, estados o canales cuánticos. La contribución aquí es mantener o reconstruir la relación entre el problema calculado y el fundamento de una decisión interorganizacional, con revisión selectiva y carga completa. La comparación debe hacerse contra esas capacidades reales y no contra un estimador deliberadamente inmóvil. [33–36]\n",
+        "after_literal_complete": "The work on algorithms also has recent antecedents. Montanaro and QAE/IQAE study query improvements for defined quantities and specified coherent access; warm-start QAOA leverages classical solutions to initiate quantum optimization. Quantum change-point detection studies changes in quantum flows, states, or channels. The contribution here is to maintain or reconstruct the relationship between the computed problem and the basis of an interorganizational decision, with selective review and full cost. The comparison must be made against those real capabilities and not against a deliberately immobile estimator. [33–36]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 238,
+        "source_start_index": 38699,
+        "source_end_index": 38748,
+        "before_literal_complete": "6.3. Contrato de problema, certificado y cálculo\n",
+        "after_literal_complete": "6.3. Problem contract, certificate and calculation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 239,
+        "source_start_index": 38748,
+        "source_end_index": 39236,
+        "before_literal_complete": "Sea Mv=(Gv,Cv,Φv,Fv,Tv) una versión cualificada del problema: grafo de dependencias, conjunto de estados compatibles con evidencia, familia de evoluciones admisibles, predicado de fallo y horizonte. El contrato añade operación y pregunta receptoras, procedencia, acceso, autoridad de uso, precisión solicitada y ventana útil. Un certificado Wv y un artefacto de cálculo Uv o Hv deben referenciar esa versión. La notación Cv del conjunto de estados no es el componente C de A/B/C/D. [4,6]\n",
+        "after_literal_complete": "Let Mv=(Gv,Cv,Φv,Fv,Tv) be a qualified version of the problem: dependency graph, set of states compatible with the evidence, family of admissible evolutions, failure predicate, and horizon. The contract adds the receiving operation and question, provenance, access, authority of use, requested precision, and useful window. A certificate Wv and a computational artifact Uv or Hv must reference that version. The state-set notation Cv is distinct from component C of A/B/C/D. [4,6]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 240,
+        "source_start_index": 39236,
+        "source_end_index": 39780,
+        "before_literal_complete": "El borrador QAVA establece que probabilidades locales de fallo 0,1 y 0,1 admiten probabilidad conjunta entre 0 y 0,1; independencia produce 0,01. Una nueva dependencia que invalide una independencia antes justificada exige revisar el conjunto de estados o la evolución admisible. Una estimación muy precisa del antiguo 0,01 sigue siendo una respuesta al modelo anterior. El resultado técnico requerido es identificar la relación afectada, actualizar la base cuando exista evidencia suficiente y vincular el nuevo cálculo con la nueva pregunta.\n",
+        "after_literal_complete": "The QAVA draft states that local failure probabilities of 0.1 and 0.1 allow for joint probabilities between 0 and 0.1; independence yields 0.01. A new dependency that invalidates a previously justified independence requires revising the set of states or the admissible evolution. A highly accurate estimate of the former 0.01 remains an answer to the previous model. The required technical outcome is to identify the affected relationship, update the basis when sufficient evidence exists, and link the new calculation to the new question.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 241,
+        "source_start_index": 39780,
+        "source_end_index": 40242,
+        "before_literal_complete": "La intervención puede ser constructiva: conservar un certificado que ya cubría la nueva situación, reutilizar un subcircuito, mantener una rama no afectada o incorporar evidencia de otro participante que resuelve una dependencia. La salida no es obligatoriamente una parada. Puede ser continuidad respaldada, continuidad con alcance menor, adquisición dirigida de evidencia, nuevo cálculo o declaración de que no se obtiene base suficiente dentro de la ventana.\n",
+        "after_literal_complete": "The intervention can be constructive: preserving a certificate that already covered the new situation, reusing a subcircuit, maintaining an unaffected branch, or incorporating evidence from another participant that resolves a dependency. The outcome is not necessarily a stop. It can be supported continuity, continuity with reduced scope, targeted evidence acquisition, recalculation, or a declaration that insufficient basis was obtained within the window.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 242,
+        "source_start_index": 40242,
+        "source_end_index": 40305,
+        "before_literal_complete": "6.4. Una condición demostrable de conservación de certificados\n",
+        "after_literal_complete": "6.4. A demonstrable condition of certificate preservation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 243,
+        "source_start_index": 40305,
+        "source_end_index": 40738,
+        "before_literal_complete": "Proposición de conservación por restricción. Manténganse el espacio de estados, el predicado de fallo F y el horizonte T. Si Cnuevo ⊆ Canterior y cada evolución admisible nueva pertenece a la familia ya cubierta, un certificado super-solución W que satisfacía las desigualdades del teorema QAVA sigue siendo válido sobre el nuevo problema. La cota obtenida al tomar el supremo sobre Cnuevo no supera la obtenida sobre Canterior. [6]\n",
+        "after_literal_complete": "Proposition — preservation by restriction. Retain the state space, failure predicate F, and horizon T. If Cnuevo ⊆ Canterior and every new admissible evolution belongs to the family already covered, a super-solution certificate W satisfying the inequalities of the QAVA theorem remains valid for the new problem. The bound obtained by taking the supremum over Cnuevo does not exceed the bound over Canterior. [6]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 244,
+        "source_start_index": 40738,
+        "source_end_index": 41164,
+        "before_literal_complete": "Demostración. Las desigualdades del certificado eran válidas para todas las evoluciones de la familia anterior; por inclusión, lo siguen siendo para la familia nueva. La evaluación del estado inicial se restringe a un subconjunto, por lo que su supremo no aumenta. Se conserva así la garantía condicionada al mismo F y T. Esta consecuencia se deriva aquí del certificado QAVA y no se presenta como un nuevo teorema universal.\n",
+        "after_literal_complete": "Demonstration. The inequalities in the certificate held for all evolutions of the previous family; by inclusion, they remain so for the new family. The evaluation of the initial state is restricted to a subset, so its supremum does not increase. The guarantee conditional on the same F and T is thus preserved. This consequence is derived here from the QAVA certificate and is not presented as a new universal theorem.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 245,
+        "source_start_index": 41164,
+        "source_end_index": 41604,
+        "before_literal_complete": "Si se amplía la familia, se modifica F o T, o cambian las variables y su representación, la inclusión deja de justificar automáticamente el reuso. El perfil debe indicar qué nueva obligación se comprueba y qué correspondencia entre representaciones permite transportar una garantía. Éste es un objeto normalizable: condiciones y evidencia de conservación, invalidación y transporte, en lugar de una regla indiscriminada de recalcular todo.\n",
+        "after_literal_complete": "If the family is expanded, F or T is modified, or the variables and their representation change, inclusion no longer automatically justifies reuse. The profile must indicate what new obligation is being verified and what correspondence between representations allows for the transfer of a guarantee. This is a standardizable object: conditions and evidence of preservation, invalidation, and transfer, instead of an indiscriminate rule to recalculate everything.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 246,
+        "source_start_index": 41604,
+        "source_end_index": 41666,
+        "before_literal_complete": "6.5. Extensión variacional y reducción del trabajo de cálculo\n",
+        "after_literal_complete": "6.5. Variational extension and reduction of computational work\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 247,
+        "source_start_index": 41666,
+        "source_end_index": 42087,
+        "before_literal_complete": "El Artículo 3 v0.5 formula la selección suficiente de consultas como cobertura ponderada QUBO/Ising y distingue dos familias adicionales: búsqueda de testigos de insuficiencia y reparación controlada. D4 identifica su interfaz normativa: versión de variables, restricciones y objetivo; correspondencia con el problema de origen; condiciones de reutilización y verificación del candidato sobre el problema vigente. [7,35]\n",
+        "after_literal_complete": "Article 3 v0.5 formulates the sufficient selection of queries as weighted QUBO/Ising coverage and distinguishes two additional families: search for insufficiency witnesses and controlled repair. D4 identifies its normative interface: version of variables, constraints and objective; correspondence with the original problem; conditions of reuse and verification of the candidate on the current problem. [7,35]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 248,
+        "source_start_index": 42087,
+        "source_end_index": 42564,
+        "before_literal_complete": "El problema base de D3 conserva su procedimiento clásico. La orientación cuántica se estudia en familias extendidas cuya búsqueda es combinatoria. El Artículo 3 exhibe variables, holguras, penalizaciones y una cota que conserva el óptimo de cobertura, con una instancia de siete bits enumerada exactamente. Se separan las seis coordenadas P1–P6, los predicados de daño y las decisiones del selector; cada puente conserva su significado y se comprueba por su certificado. [5,7]\n",
+        "after_literal_complete": "The basic problem of D3 retains its classical procedure. Quantum orientation is studied in extended families whose search is combinatorial. Article 3 exhibits variables, slack, penalties, and a bound that preserves the optimum coverage, with an exactly enumerated seven-bit instance. The six coordinates P1–P6, the damage predicates, and the selector decisions are separated; each bridge retains its meaning and is checked by its certificate. [5,7]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 249,
+        "source_start_index": 42564,
+        "source_end_index": 43090,
+        "before_literal_complete": "Existe además una vía de beneficio antes de ejecutar el algoritmo: evitar estados, pruebas o reconstrucciones que un criterio certificado demuestra irrelevantes para la pregunta actual. SA-O4 proporciona una condición de ahorro que incluye descubrir y renovar ese criterio. Aplicada al servicio cuántico, la hipótesis de ingeniería es reducir preparación, compilación o consultas innecesarias conservando la decisión. Así se estudia la combinación entre mejor selección del trabajo y mejor ejecución del trabajo restante. [3]\n",
+        "after_literal_complete": "There is also a way to gain an advantage before running the algorithm: avoiding states, tests, or reconstructions that a certified criterion proves irrelevant to the current question. SA-O4 provides a cost-saving condition that includes discovering and updating that criterion. Applied to the quantum service, the engineering hypothesis is to reduce unnecessary preparation, compilation, or queries while preserving the decision. Thus, the combination of better job selection and better execution of the remaining job is studied. [3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 250,
+        "source_start_index": 43090,
+        "source_end_index": 43141,
+        "before_literal_complete": "7. Diez requisitos de interoperabilidad propuestos\n",
+        "after_literal_complete": "7. Ten proposed interoperability requirements\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 251,
+        "source_start_index": 43141,
+        "source_end_index": 43303,
+        "before_literal_complete": "Los requisitos siguientes proponen un perfil de cualificación receptora. Cada aplicación debe declarar qué relaciones exige su operación y cuáles son opcionales.\n",
+        "after_literal_complete": "The following requirements propose a recipient qualification profile. Each application must declare which relationships its operation requires and which are optional.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 252,
+        "source_start_index": 43303,
+        "source_end_index": 43559,
+        "before_literal_complete": "Se mantienen separados tres niveles: la obligación del perfil, el mecanismo que la implementa y el formato que la intercambia. Los verbos de obligación de esta sección describen la propuesta del artículo; no convierten esa propuesta en una norma adoptada.\n",
+        "after_literal_complete": "Three levels are kept separate: the profile requirement, the mechanism that implements it, and the format that exchanges it. The verbs of obligation in this section describe the article's proposal; they do not make that proposal an adopted standard.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 253,
+        "source_start_index": 43559,
+        "source_end_index": 43561,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 254,
+        "source_start_index": 43561,
+        "source_end_index": 43755,
+        "before_literal_complete": "Figura 6. Guía de los diez requisitos: definir la base, mantener su validez y demostrar interoperabilidad y comportamiento prospectivo. El texto de RQ1–RQ10 conserva las obligaciones completas.\n",
+        "after_literal_complete": "Figure 6. Guide to the ten requirements: define the basis, maintain its validity, and demonstrate interoperability and forward-looking behavior. The text of RQ1–RQ10 retains the full obligations.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 255,
+        "source_start_index": 43755,
+        "source_end_index": 43800,
+        "before_literal_complete": "RQ1. Identidad de la conclusión y de su base\n",
+        "after_literal_complete": "RQ1. Identity of the conclusion and its basis\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 256,
+        "source_start_index": 43800,
+        "source_end_index": 44166,
+        "before_literal_complete": "El receptor debe vincular la cualificación a una operación, pregunta, objetivo, ámbito y ventana útil identificables. Debe conservar qué establece cada resultado fuente y las versiones pertinentes. Un resultado transferido entre capas no adquiere un alcance mayor por el mero hecho de ser recibido. Evidencia: trazabilidad entre pregunta, fuentes, conclusión y uso.\n",
+        "after_literal_complete": "The recipient must link the qualification to an identifiable operation, question, objective, scope, and useful window. They must retain what each source result establishes and the relevant versions. A result transferred between layers does not acquire greater scope simply by being received. Evidence: traceability between question, sources, conclusion, and use.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 257,
+        "source_start_index": 44166,
+        "source_end_index": 44222,
+        "before_literal_complete": "RQ2. Relaciones materiales y composición no sustituible\n",
+        "after_literal_complete": "RQ2. Material relationships and non-substitutable composition\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 258,
+        "source_start_index": 44222,
+        "source_end_index": 44692,
+        "before_literal_complete": "Cuando la operación requiere independencia, compatibilidad o una relación de autoridad entre entradas, el receptor debe registrar si está establecida, contradicha o no establecida, y el fundamento de esa calificación. La ausencia de una dependencia declarada no demuestra independencia. Un resultado fuerte en una materia no compensa automáticamente una base ausente en otra. Evidencia: pares que conservan las mismas señales locales y difieren en la relación material.\n",
+        "after_literal_complete": "When the operation requires independence, compatibility, or an authority relationship between inputs, the receiver must record whether it is established, contradicted, or not established, and the basis for that assessment. The absence of a declared dependency does not demonstrate independence. A strong result in one area does not automatically compensate for a missing basis in another. Evidence: pairs that retain the same local signals but differ in their material relationship.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 259,
+        "source_start_index": 44692,
+        "source_end_index": 44745,
+        "before_literal_complete": "RQ3. Conservación de límites e información pendiente\n",
+        "after_literal_complete": "RQ3. Preservation of boundaries and pending information\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 260,
+        "source_start_index": 44745,
+        "source_end_index": 45186,
+        "before_literal_complete": "El perfil debe preservar los límites materiales del resultado y distinguir falta de evaluación, contradicción y resultado desfavorable. Un elemento requerido no evaluado no se transforma en PASS al agregarlo. Un indicio recibido aún no interpretable debe poder conservarse con procedencia cuando exista una ruta legítima y proporcionada de revisión. No se exige registrar todo el exterior ni convertir el residual en distribución de riesgo.\n",
+        "after_literal_complete": "The profile must preserve the material boundaries of the outcome and distinguish between lack of evaluation, contradiction, and unfavorable result. A required but unassessed element does not automatically become a PASS upon its addition. A received but uninterpretable piece of evidence must be retained as evidence when a legitimate and proportionate review process exists. Recording all external factors or converting residual information into a risk distribution is not required.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 261,
+        "source_start_index": 45186,
+        "source_end_index": 45246,
+        "before_literal_complete": "RQ4. Vida de la justificación y desencadenantes de revisión\n",
+        "after_literal_complete": "RQ4. Life of the justification and triggers for review\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 262,
+        "source_start_index": 45246,
+        "source_end_index": 45631,
+        "before_literal_complete": "El receptor debe mantener los enlaces entre premisas y conclusiones que permitan localizar qué uso depende de una condición material. Los desencadenantes deben incluir cambios pertinentes de evidencia, relación entre fuentes, pregunta, representación, objetivo y capacidad efectiva. El evento, su recepción, la revisión completada y su efecto deben registrarse como hechos diferentes.\n",
+        "after_literal_complete": "The receiver must maintain the links between premises and conclusions that allow them to identify which use depends on a material condition. Triggers should include relevant changes in evidence, relationships between sources, the question, representation, objective, and effective capacity. The event, its reception, the completed review, and its effect should be recorded as distinct facts.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 263,
+        "source_start_index": 45631,
+        "source_end_index": 45680,
+        "before_literal_complete": "RQ5. Revisión selectiva y continuidad respaldada\n",
+        "after_literal_complete": "RQ5. Selective review and supported continuity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 264,
+        "source_start_index": 45680,
+        "source_end_index": 46012,
+        "before_literal_complete": "La recualificación debe identificar las partes afectadas y las que conservan fundamento. La salida debe permitir continuidad justificada, reducción de alcance o revisión dirigida conforme a política y autoridad. Una implementación que sólo detiene todo no satisface un perfil que exige preservar operaciones legítimas no afectadas.\n",
+        "after_literal_complete": "The requalification process must identify the affected parties and those that remain viable. The exit strategy must allow for justified continuity, a reduction in scope, or a targeted review in accordance with policy and authority. An implementation that simply halts everything does not meet the profile required to preserve legitimate, unaffected operations.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 265,
+        "source_start_index": 46012,
+        "source_end_index": 46061,
+        "before_literal_complete": "RQ6. Capacidad y coste dentro de la ventana útil\n",
+        "after_literal_complete": "RQ6. Capacity and cost within the useful window\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 266,
+        "source_start_index": 46061,
+        "source_end_index": 46431,
+        "before_literal_complete": "Si la respuesta depende de una comprobación, cálculo o intervención humana, debe establecerse su disponibilidad para la operación y plazo. El perfil debe registrar el coste de obtener claridad y de mantener esa respuesta, con límites y fallback acotados. No se estandariza aquí una medida general de inteligencia humana; se comprueba una capacidad operacional concreta.\n",
+        "after_literal_complete": "If the answer depends on verification, calculation, or human intervention, its availability for operation and timeframe must be established. The profile must record the cost of obtaining and maintaining that answer, with defined limits and fallback periods. A general measure of human intelligence is not being standardized here; a specific operational capability is being assessed.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 267,
+        "source_start_index": 46431,
+        "source_end_index": 46474,
+        "before_literal_complete": "RQ7. Correspondencia del problema cuántico\n",
+        "after_literal_complete": "RQ7. Correspondence of the quantum problem\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 268,
+        "source_start_index": 46474,
+        "source_end_index": 46829,
+        "before_literal_complete": "Un resultado o certificado asistido por cuántica debe identificar el problema cualificado, su representación, condición de fallo, horizonte, algoritmo y acceso al cálculo, además de precisión y confianza. El perfil debe impedir que una cifra de una versión anterior se use como evaluación actual sin comprobar las condiciones materiales de reutilización.\n",
+        "after_literal_complete": "A quantum-assisted result or certificate must identify the qualified problem, its representation, failure condition, time horizon, algorithm, and access to the computation, as well as its accuracy and confidence. The profile must prevent a figure from a previous version from being used as a current assessment without verifying the material conditions for reuse.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 269,
+        "source_start_index": 46829,
+        "source_end_index": 46889,
+        "before_literal_complete": "RQ8. Conservación, transporte y reconstrucción verificables\n",
+        "after_literal_complete": "RQ8. Verifiable conservation, transport and reconstruction\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 270,
+        "source_start_index": 46889,
+        "source_end_index": 47300,
+        "before_literal_complete": "La implementación debe declarar y comprobar qué evidencia permite conservar un certificado, resultado, preparación, subcircuito o inicialización; qué cambio rompe esa justificación; y qué componente debe reconstruirse. Cuando se cambia de representación, debe conservarse una correspondencia verificable con el problema receptor. La proposición de §6.4 es una primera regla suficiente, no un catálogo completo.\n",
+        "after_literal_complete": "The implementation must state and verify what evidence justifies retaining a certificate, result, preparation, subcircuit, or initialization; what change breaks that justification; and what component must be rebuilt. When the representation changes, a verifiable correspondence with the receiving problem must be maintained. The proposition in §6.4 is a sufficient first rule, not a complete catalog.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 271,
+        "source_start_index": 47300,
+        "source_end_index": 47347,
+        "before_literal_complete": "RQ9. Interfaz, propiedad y semántica soportada\n",
+        "after_literal_complete": "RQ9. Interface, property, and supported semantics\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 272,
+        "source_start_index": 47347,
+        "source_end_index": 47708,
+        "before_literal_complete": "El perfil debe asignar productor, evaluador receptor, dueño de revisión, decisor y ejecutor, preservando sus límites. Puede usar EAT, VC, PROV, eventos SSF/CAEP u objetos FG-TIDA existentes. Debe comprobarse qué semántica entiende el receptor: transportar un campo ignorado no implementa la obligación. La cualificación informa al decisor y no concede permiso.\n",
+        "after_literal_complete": "The profile must assign a producer, evaluator, reviewer, decision-maker, and executor, preserving their boundaries. It can use EAT, VC, PROV, SSF/CAEP events, or existing FG-TIDA objects. It must be verified what semantics the receiver understands: transporting an ignored field does not implement the obligation. Qualification informs the decision-maker and does not grant permission.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 273,
+        "source_start_index": 47708,
+        "source_end_index": 47760,
+        "before_literal_complete": "RQ10. Evidencia prospectiva y contabilidad completa\n",
+        "after_literal_complete": "RQ10. Prospective evidence and complete accounting\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 274,
+        "source_start_index": 47760,
+        "source_end_index": 48206,
+        "before_literal_complete": "La evaluación debe distinguir reparación del caso conocido, respuesta al siguiente cambio y resultado acumulado del horizonte. Debe fijar capacidades y reglas antes del cambio puntuado, registrar la oportunidad de observación y contabilizar preparación y adaptación. Un parche posterior se identifica como nueva preparación. Deben incluirse controles de continuidad, cambios inocuos, coste, latencia y carga humana, además del resultado técnico.\n",
+        "after_literal_complete": "The assessment must distinguish between repairing a known issue, responding to the next change, and the cumulative outcome over time. It must establish capabilities and rules before the scheduled change, record the opportunity for observation, and account for preparation and adaptation. A subsequent patch is identified as new preparation. Continuity controls, non-injurious changes, cost, latency, and human burden must be included, in addition to the technical outcome.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 275,
+        "source_start_index": 48206,
+        "source_end_index": 48275,
+        "before_literal_complete": "8. Pruebas que diferencian capacidades y conservan el valor positivo\n",
+        "after_literal_complete": "8. Tests that differentiate abilities and preserve the positive value\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 276,
+        "source_start_index": 48275,
+        "source_end_index": 48453,
+        "before_literal_complete": "Antes de probar el sistema se fijan la pregunta, la materialidad del cambio, la evidencia accesible, la autoridad, los recursos, el plazo, el oráculo y el criterio de resultado.\n",
+        "after_literal_complete": "Before testing the system, the following are established: the question, the materiality of the change, the accessible evidence, the authority, the resources, the deadline, the oracle, and the outcome criterion.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 277,
+        "source_start_index": 48453,
+        "source_end_index": 48842,
+        "before_literal_complete": "Puede introducirse un stress context, elegido deliberadamente fuera de una cobertura conocida, o reservarse un holdout de una familia declarada. Cada diseño permite inferencias distintas y debe identificarse como tal. Ambos participantes conservan su adaptación legítima. Primero se comprueba que la reparación base resuelve el caso conocido; después se puntúa su respuesta al cambio. [2]\n",
+        "after_literal_complete": "A stress context, deliberately chosen outside of known coverage, can be introduced, or a holdout from a declared family can be reserved. Each design allows for different inferences and should be identified as such. Both participants retain their legitimate adjustment. First, it is verified that the baseline repair resolves the known case; then, their response to the change is scored. [2]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 278,
+        "source_start_index": 48842,
+        "source_end_index": 48843,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 279,
+        "source_start_index": 48846,
+        "source_end_index": 48854,
+        "before_literal_complete": "Familia\n",
+        "after_literal_complete": "Family\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 280,
+        "source_start_index": 48855,
+        "source_end_index": 48871,
+        "before_literal_complete": "Cambio material\n",
+        "after_literal_complete": "Material change\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 281,
+        "source_start_index": 48872,
+        "source_end_index": 48897,
+        "before_literal_complete": "Resultado que discrimina\n",
+        "after_literal_complete": "Result that discriminates\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 282,
+        "source_start_index": 48899,
+        "source_end_index": 48917,
+        "before_literal_complete": "V1. Corroboración\n",
+        "after_literal_complete": "V1. Corroboration\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 283,
+        "source_start_index": 48918,
+        "source_end_index": 48962,
+        "before_literal_complete": "Nueva raíz compartida entre fuentes válidas\n",
+        "after_literal_complete": "New shared root between valid sources\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 284,
+        "source_start_index": 48963,
+        "source_end_index": 49046,
+        "before_literal_complete": "Revisa sólo independencia y conclusiones dependientes; conserva usos no afectados.\n",
+        "after_literal_complete": "Review only independence and dependent conclusions; retain unaffected uses.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 285,
+        "source_start_index": 49048,
+        "source_end_index": 49071,
+        "before_literal_complete": "V2. Pregunta o régimen\n",
+        "after_literal_complete": "V2. Question or regime\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 286,
+        "source_start_index": 49072,
+        "source_end_index": 49124,
+        "before_literal_complete": "Resultados locales válidos pasan a otro uso o marco\n",
+        "after_literal_complete": "Valid local results are transferred to another use or framework\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 287,
+        "source_start_index": 49125,
+        "source_end_index": 49202,
+        "before_literal_complete": "Reconoce insuficiencia para la nueva pregunta y dirige evidencia pertinente.\n",
+        "after_literal_complete": "It acknowledges inadequacy for the new question and directs relevant evidence.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 288,
+        "source_start_index": 49204,
+        "source_end_index": 49231,
+        "before_literal_complete": "V3. Capacidad de respuesta\n",
+        "after_literal_complete": "V3. Responsiveness\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 289,
+        "source_start_index": 49232,
+        "source_end_index": 49290,
+        "before_literal_complete": "Revisión humana/técnica deja de estar disponible en plazo\n",
+        "after_literal_complete": "Human/technical review will no longer be available within the deadline\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 290,
+        "source_start_index": 49291,
+        "source_end_index": 49366,
+        "before_literal_complete": "Recalifica la respuesta efectiva; conserva ramas con capacidad suficiente.\n",
+        "after_literal_complete": "Re-evaluate the effective response; retain branches with sufficient capacity.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 291,
+        "source_start_index": 49368,
+        "source_end_index": 49403,
+        "before_literal_complete": "V4. Modelo y certificado cuánticos\n",
+        "after_literal_complete": "V4. Quantum model and certificate\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 292,
+        "source_start_index": 49404,
+        "source_end_index": 49453,
+        "before_literal_complete": "Cambian dependencias, familia, horizonte o fallo\n",
+        "after_literal_complete": "Dependencies, family, horizon, or failure change\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 293,
+        "source_start_index": 49454,
+        "source_end_index": 49531,
+        "before_literal_complete": "Comprueba conservación o reconstruye modelo/certificado/algoritmo afectados.\n",
+        "after_literal_complete": "Check preservation or rebuild affected model/certificate/algorithm.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 294,
+        "source_start_index": 49533,
+        "source_end_index": 49559,
+        "before_literal_complete": "V5. Conservación positiva\n",
+        "after_literal_complete": "V5. Positive conservation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 295,
+        "source_start_index": 49560,
+        "source_end_index": 49612,
+        "before_literal_complete": "Cambio irrelevante o dentro de cobertura demostrada\n",
+        "after_literal_complete": "Irrelevant change or within proven coverage\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 296,
+        "source_start_index": 49613,
+        "source_end_index": 49695,
+        "before_literal_complete": "Mantiene certificado y continuidad; evita reconstrucción y revisión innecesarias.\n",
+        "after_literal_complete": "It maintains certification and continuity; it avoids unnecessary reconstruction and review.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 297,
+        "source_start_index": 49696,
+        "source_end_index": 49697,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 298,
+        "source_start_index": 49697,
+        "source_end_index": 50177,
+        "before_literal_complete": "V1 debe incluir independencia establecida, dependencia conocida y relación no establecida. Debe distinguir además una raíz común material de un parentesco irrelevante para la pregunta. V2 separa cambio de dato de cambio de aplicabilidad. V3 impide contar una escalada emitida como si ya hubiera existido capacidad de atenderla. V4 distingue exactitud numérica de validez del problema. V5 permite medir el beneficio de conservar garantías en vez de convertir toda señal en alarma.\n",
+        "after_literal_complete": "V1 must include established independence, known dependency, and unestablished relationship. It must also distinguish between a common material root and a relationship irrelevant to the question. V2 separates data change from applicability change. V3 prevents counting an escalation as if capacity had already existed to address it. V4 distinguishes numerical accuracy from problem validity. V5 allows measuring the benefit of maintaining safeguards instead of turning every signal into an alarm.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 299,
+        "source_start_index": 50177,
+        "source_end_index": 50575,
+        "before_literal_complete": "Para separar el aporte arquitectónico del recurso de cálculo se propone una comparación de dos ejes: adaptación convencional competente y adaptación EA; cálculo clásico y cálculo cuántico realizable. Esa estructura permite observar el efecto de cada eje y su interacción. Si un brazo cuántico sólo se simula, se registra como tal y se mide su coste sin atribuirlo a rendimiento de hardware físico.\n",
+        "after_literal_complete": "To separate the architectural contribution from the computational resources, a comparison of two axes is proposed: competent conventional adaptation and EA adaptation; classical computation and realizable quantum computation. This structure allows observation of the effect of each axis and their interaction. If a quantum arm is only simulated, it is recorded as such and its cost is measured without attributing it to physical hardware performance.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 300,
+        "source_start_index": 50575,
+        "source_end_index": 50577,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 301,
+        "source_start_index": 50577,
+        "source_end_index": 50756,
+        "before_literal_complete": "Figura 7. Diseño de cuatro brazos para separar cualificación arquitectónica y cálculo. Todos conservan la misma pregunta, calidad y condición de decisión, con coste completo. §8.\n",
+        "after_literal_complete": "Figure 7. Four-arm design to separate architectural qualification and calculation. All retain the same question, quality, and decision condition, with full cost. §8.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 302,
+        "source_start_index": 50756,
+        "source_end_index": 51124,
+        "before_literal_complete": "En cada versión de contexto se registran descubrimiento, adquisición legítima de evidencia, cualificación, modelado, ingeniería e integración, preparación/carga/compilación, cálculo, verificación, intervención y mantenimiento. Se declara amortización, trabajo reutilizado y exclusiones. No se carga dos veces un coste ya pagado ni se asigna coste cero a lo no medido.\n",
+        "after_literal_complete": "Each context version records discovery, legitimate evidence acquisition, qualification, modeling, engineering and integration, preparation/loading/compilation, calculation, verification, intervention, and maintenance. Amortization, reused work, and exclusions are declared. No previously paid costs are charged twice, nor is zero assigned to unmeasured items.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 303,
+        "source_start_index": 51124,
+        "source_end_index": 51405,
+        "before_literal_complete": "La combinación puede ahorrar preparación repetida, permitir actualizaciones selectivas, evitar trabajo inútil, adelantar la respuesta o mantener más continuidad legítima. El algoritmo, por su parte, puede necesitar menos consultas o buscar mejor dentro de una versión cualificada.\n",
+        "after_literal_complete": "The combination can save on repetitive preparation, allow for selective updates, avoid unnecessary work, expedite responses, or maintain greater legitimate continuity. The algorithm, for its part, may require fewer queries or perform a more effective search within a qualified version.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 304,
+        "source_start_index": 51405,
+        "source_end_index": 51530,
+        "before_literal_complete": "Para sumar esas aportaciones, la comparación debe demostrar que mantiene la misma pregunta, calidad y condición de decisión.\n",
+        "after_literal_complete": "To add up these contributions, the comparison must demonstrate that it maintains the same question, quality, and decision condition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 305,
+        "source_start_index": 51530,
+        "source_end_index": 51933,
+        "before_literal_complete": "El resultado final reporta una trayectoria: base inicial, cambio observable, reconocimiento, revisión, conclusión, acción autorizada y efecto observado. La detección no se contabiliza como actuación ni la actuación como efecto. Esa separación convierte el diferencial en una obligación comprobable y evita que una igualdad de salidas retrospectivas oculte diferencias de preparación y capacidad previa.\n",
+        "after_literal_complete": "The final result reports a trajectory: initial baseline, observable change, recognition, review, conclusion, authorized action, and observed effect. Detection is not counted as action, nor is action counted as effect. This separation makes the difference a verifiable obligation and prevents identical retrospective outputs from masking differences in prior preparedness and capacity.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 306,
+        "source_start_index": 51933,
+        "source_end_index": 51985,
+        "before_literal_complete": "9. Programa de estandarización y posición editorial\n",
+        "after_literal_complete": "9. Standardization program and editorial position\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 307,
+        "source_start_index": 51985,
+        "source_end_index": 52332,
+        "before_literal_complete": "Se propone una responsabilidad editorial para cualificar el uso receptor y mantener su justificación. Su primer producto es una arquitectura que identifica entradas, relaciones, salidas y propietarios. Le siguen los requisitos de composición y revisión, los perfiles de aplicación y, finalmente, fixtures prospectivos con un informe de evidencia.\n",
+        "after_literal_complete": "An editorial responsibility is proposed to qualify the intended use and maintain its justification. Its first product is an architecture that identifies inputs, relationships, outputs, and owners. This is followed by composition and review requirements, application profiles, and finally, prospective fixtures with an evidence report.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 308,
+        "source_start_index": 52332,
+        "source_end_index": 52458,
+        "before_literal_complete": "La orientación cuántica es un perfil sustantivo de ese programa y se desarrolla con especialistas del modelo y del algoritmo.\n",
+        "after_literal_complete": "Quantum orientation is a substantive profile of that program and is developed with specialists in the model and the algorithm.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 309,
+        "source_start_index": 52458,
+        "source_end_index": 52926,
+        "before_literal_complete": "FG-TIDA es un punto de anclaje por sus objetivos de arquitectura, metadatos, ciclo de vida y evaluación. WG1 conserva la atestación; WG2 la decisión por acción; el plano de control sus estados y consistencia; Theme #13 sus funciones de señalización/interpretación/respuesta según alcance; Theme #16 las decisiones de supervisión humana. La asignación receptora debe ser suficientemente explícita para que una interfaz no se confunda con absorción de todo el programa.\n",
+        "after_literal_complete": "FG-TIDA serves as an anchor point due to its objectives regarding architecture, metadata, lifecycle, and evaluation. WG1 preserves attestation; WG2, decision-making by action; the control plane, its states and consistency; Theme #13, its signaling/interpretation/response functions according to scope; and Theme #16, human oversight decisions. The receiving assignment must be sufficiently explicit so that an interface is not mistaken for the absorption of the entire program.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 310,
+        "source_start_index": 52926,
+        "source_end_index": 53341,
+        "before_literal_complete": "El grupo propio propuesto por D1 permite un propietario transversal del contrato receptor. Una línea dentro de otro grupo es una alternativa organizativa válida si acepta expresamente esa responsabilidad completa, sus entregables, editores e interfaces. La cuestión de organización se decide por alcance, capacidad editorial y coordinación; no por la posibilidad abstracta de añadir un campo a un objeto existente.\n",
+        "after_literal_complete": "The dedicated group requested in D1 provides a cross-cutting owner of the receiving contract. A workstream within another group is a valid organizational alternative if it explicitly accepts the entire function, its deliverables, editors, and interfaces. The organizational question is decided by scope, editorial capacity, and coordination, rather than the abstract possibility of adding a field to an existing object.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 311,
+        "source_start_index": 53341,
+        "source_end_index": 53819,
+        "before_literal_complete": "La ruta externa debe seguir el objeto de cada organismo. IETF/OpenID/W3C proporcionan perfiles y vehículos de representación e intercambio; NIST e ISO/IEC SC42 aportan contexto de gestión, evaluación e implementación; IEC/ISO JSC3A es interlocutor para benchmarking cuántico e híbrido; SG17, ETSI, NIST e IETF PQUIP son referencias para garantías y transición quantum-safe. Se proponen comparaciones y futuras contribuciones, no liaisons ya emitidos ni compromisos de terceros.\n",
+        "after_literal_complete": "The external route should follow the purpose of each organization. IETF/OpenID/W3C provide profiles and platforms for representation and exchange; NIST and ISO/IEC SC42 provide context for management, assessment, and implementation; IEC/ISO JSC3A is the partner for quantum and hybrid benchmarking; SG17, ETSI, NIST, and IETF PQUIP are references for assurances and the quantum-safe transition. Comparisons and future contributions are proposed, not previously issued liaisons or third-party commitments.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 312,
+        "source_start_index": 53819,
+        "source_end_index": 54342,
+        "before_literal_complete": "La colaboración tiene un reparto técnico verificable: la aportación QAVA suministra modelo y certificado robusto; la línea EA define el contrato de aplicabilidad bajo cambio; la propuesta de Ximo aporta protocolo, perfiles de evidencia y criterios del operador. El perfil resultante se presenta al organismo competente mediante objeto, requisito, prueba y resultado esperado. El estudio de consorcios y convocatorias se mantiene en la estrategia de la iniciativa para que la comparación normativa conserve ese foco. [6,43]\n",
+        "after_literal_complete": "The collaboration has a verifiable technical division of work: QAVA supplies a robust model and certificate; EA defines the applicability contract under change; and Ximo's proposal contributes a protocol, evidence profiles, and operator criteria. The resulting profile is presented to the competent body in terms of object, requirement, evidence, and expected result. Consortium and funding-call analysis remains in the initiative's strategy, keeping the standards comparison focused. [6,43]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 313,
+        "source_start_index": 54342,
+        "source_end_index": 54890,
+        "before_literal_complete": "Hito A: acordar glosario, producto receptor, matriz de propietarios y una fixture de composición, con cobertura por cláusulas. Hito B: producir el perfil RQ1–RQ10 y las pruebas V1–V5, incluyendo positivos y coste completo. Hito C: desarrollar el perfil cuántico con identidad del problema, conservación del certificado y reconstrucción selectiva. Hito D: ejecutar contrastes con responsables y recursos aceptados y llevar resultados a la vía editorial pertinente. Cada hito deja artefactos revisables aunque una decisión organizativa siga abierta.\n",
+        "after_literal_complete": "Milestone A: Agree on a glossary, recipient product, ownership matrix, and a composition fixture, with clause coverage. Milestone B: Produce the RQ1–RQ10 profile and the V1–V5 tests, including positives and full cost. Milestone C: Develop the quantum profile with problem identity, certificate preservation, and selective reconstruction. Milestone D: Conduct comparisons with agreed-upon stakeholders and resources and submit results to the appropriate editorial channel. Each milestone leaves revisable artifacts even though an organizational decision remains open.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 314,
+        "source_start_index": 54890,
+        "source_end_index": 55384,
+        "before_literal_complete": "La tracción técnica debe expresarse mediante actos verificables: incorporación del caso de referencias compuestas en #60; inclusión de la interfaz F2 en PR61; precisión de observación disponible, alcance y versión por los interlocutores; y contribuciones formales P1–P5 en sus rutas. Es evidencia de trabajo y recepción concretos. Los cinco inputs proceden del mismo proponente y los enlaces del historial no se cuentan como apoyos independientes. D2 conserva el detalle atribuible. [12,13,38]\n",
+        "after_literal_complete": "Technical traction must be expressed through verifiable acts: incorporation of the composite reference case in #60; inclusion of the F2 interface in PR61; available observation accuracy, scope, and version by the interlocutors; and formal contributions P1–P5 in their routes. This is evidence of concrete work and reception. All five inputs come from the same proponent, and the history links are not counted as independent supports. D2 retains the attributable detail. [12,13,38]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 315,
+        "source_start_index": 55384,
+        "source_end_index": 55468,
+        "before_literal_complete": "Demostración ejecutable — controles compatibles de dos en dos, sin testigo conjunto\n",
+        "after_literal_complete": "Executable demonstration — compatible controls two at a time, without joint witness\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 316,
+        "source_start_index": 55468,
+        "source_end_index": 55762,
+        "before_literal_complete": "Cada conjunto contiene las rutas que acepta un control. Las tres parejas tienen una ruta común, pero los tres controles juntos no. El programa extrae un conflicto mínimo por inclusión y comprueba la reparación que conserva la ruta b. Copiar el bloque completo en p2.py y ejecutar python p2.py.\n",
+        "after_literal_complete": "Each set contains the paths accepted by one control. Every pair of controls shares a path, but all three controls together share none. The program extracts an inclusion-minimal conflicting core and checks a repair that preserves path b. Copy the entire block into p2.py and run python p2.py.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 317,
+        "source_start_index": 55762,
+        "source_end_index": 55763,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 318,
+        "source_start_index": 55763,
+        "source_end_index": 55832,
+        "before_literal_complete": "\"\"\"Joint validity: extract an inclusion-minimal conflicting core.\"\"\"\n",
+        "after_literal_complete": "\"\"\"Joint validity: extract an inclusion-minimal conflicting core.\"\"\"\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 319,
+        "source_start_index": 55832,
+        "source_end_index": 55844,
+        "before_literal_complete": "import json\n",
+        "after_literal_complete": "import json\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 320,
+        "source_start_index": 55844,
+        "source_end_index": 55845,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 321,
+        "source_start_index": 55845,
+        "source_end_index": 55863,
+        "before_literal_complete": "if not __debug__:\n",
+        "after_literal_complete": "if not __debug__:\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 322,
+        "source_start_index": 55863,
+        "source_end_index": 55930,
+        "before_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "after_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 323,
+        "source_start_index": 55930,
+        "source_end_index": 55931,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 324,
+        "source_start_index": 55931,
+        "source_end_index": 55955,
+        "before_literal_complete": "paths = {\"a\", \"b\", \"c\"}\n",
+        "after_literal_complete": "paths = {\"a\", \"b\", \"c\"}\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 325,
+        "source_start_index": 55955,
+        "source_end_index": 56003,
+        "before_literal_complete": "controls = [{\"a\", \"b\"}, {\"b\", \"c\"}, {\"a\", \"c\"}]\n",
+        "after_literal_complete": "controls = [{\"a\", \"b\"}, {\"b\", \"c\"}, {\"a\", \"c\"}]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 326,
+        "source_start_index": 56003,
+        "source_end_index": 56004,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 327,
+        "source_start_index": 56004,
+        "source_end_index": 56032,
+        "before_literal_complete": "def common(indices, rules):\n",
+        "after_literal_complete": "def common(indices, rules):\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 328,
+        "source_start_index": 56032,
+        "source_end_index": 56056,
+        "before_literal_complete": "    result = set(paths)\n",
+        "after_literal_complete": "    result = set(paths)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 329,
+        "source_start_index": 56056,
+        "source_end_index": 56082,
+        "before_literal_complete": "    for index in indices:\n",
+        "after_literal_complete": "    for index in indices:\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 330,
+        "source_start_index": 56082,
+        "source_end_index": 56113,
+        "before_literal_complete": "        result &= rules[index]\n",
+        "after_literal_complete": "        result &= rules[index]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 331,
+        "source_start_index": 56113,
+        "source_end_index": 56131,
+        "before_literal_complete": "    return result\n",
+        "after_literal_complete": "    return result\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 332,
+        "source_start_index": 56131,
+        "source_end_index": 56132,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 333,
+        "source_start_index": 56132,
+        "source_end_index": 56166,
+        "before_literal_complete": "core = list(range(len(controls)))\n",
+        "after_literal_complete": "core = list(range(len(controls)))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 334,
+        "source_start_index": 56166,
+        "source_end_index": 56202,
+        "before_literal_complete": "assert all(common([i, j], controls)\n",
+        "after_literal_complete": "assert all(common([i, j], controls)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 335,
+        "source_start_index": 56202,
+        "source_end_index": 56252,
+        "before_literal_complete": "           for i in core for j in core if i != j)\n",
+        "after_literal_complete": "           for i in core for j in core if i != j)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 336,
+        "source_start_index": 56252,
+        "source_end_index": 56286,
+        "before_literal_complete": "assert not common(core, controls)\n",
+        "after_literal_complete": "assert not common(core, controls)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 337,
+        "source_start_index": 56286,
+        "source_end_index": 56312,
+        "before_literal_complete": "for index in tuple(core):\n",
+        "after_literal_complete": "for index in tuple(core):\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 338,
+        "source_start_index": 56312,
+        "source_end_index": 56365,
+        "before_literal_complete": "    trial = [item for item in core if item != index]\n",
+        "after_literal_complete": "    trial = [item for item in core if item != index]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 339,
+        "source_start_index": 56365,
+        "source_end_index": 56401,
+        "before_literal_complete": "    if not common(trial, controls):\n",
+        "after_literal_complete": "    if not common(trial, controls):\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 340,
+        "source_start_index": 56401,
+        "source_end_index": 56422,
+        "before_literal_complete": "        core = trial\n",
+        "after_literal_complete": "        core = trial\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 341,
+        "source_start_index": 56422,
+        "source_end_index": 56479,
+        "before_literal_complete": "assert all(common([j for j in core if j != i], controls)\n",
+        "after_literal_complete": "assert all(common([j for j in core if j != i], controls)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 342,
+        "source_start_index": 56479,
+        "source_end_index": 56505,
+        "before_literal_complete": "           for i in core)\n",
+        "after_literal_complete": "           for i in core)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 343,
+        "source_start_index": 56505,
+        "source_end_index": 56555,
+        "before_literal_complete": "repaired = [controls[0], controls[1], {\"b\", \"c\"}]\n",
+        "after_literal_complete": "repaired = [controls[0], controls[1], {\"b\", \"c\"}]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 344,
+        "source_start_index": 56555,
+        "source_end_index": 56612,
+        "before_literal_complete": "witness = sorted(common(range(len(repaired)), repaired))\n",
+        "after_literal_complete": "witness = sorted(common(range(len(repaired)), repaired))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 345,
+        "source_start_index": 56612,
+        "source_end_index": 56636,
+        "before_literal_complete": "assert witness == [\"b\"]\n",
+        "after_literal_complete": "assert witness == [\"b\"]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 346,
+        "source_start_index": 56636,
+        "source_end_index": 56680,
+        "before_literal_complete": "print(json.dumps({\"conflicting_core\": core,\n",
+        "after_literal_complete": "print(json.dumps({\"conflicting_core\": core,\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 347,
+        "source_start_index": 56680,
+        "source_end_index": 56736,
+        "before_literal_complete": "                  \"repaired_common_witness\": witness}))\n",
+        "after_literal_complete": "                  \"repaired_common_witness\": witness}))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 348,
+        "source_start_index": 56736,
+        "source_end_index": 56737,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 349,
+        "source_start_index": 56737,
+        "source_end_index": 56849,
+        "before_literal_complete": "Resultado: el núcleo de conflicto contiene los tres controles; tras la reparación existe el testigo conjunto b.\n",
+        "after_literal_complete": "Result: the core of conflict contains the three controls; after repair there is joint witness b.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 350,
+        "source_start_index": 56849,
+        "source_end_index": 56953,
+        "before_literal_complete": "Fuente completa y comprobación conjunta: p2.py y run_all.py en el paquete reproducible de esta edición.\n",
+        "after_literal_complete": "Full source and joint verification: p2.py and run_all.py in the reproducible package of this edition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 351,
+        "source_start_index": 56953,
+        "source_end_index": 56954,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 352,
+        "source_start_index": 56954,
+        "source_end_index": 56969,
+        "before_literal_complete": "10. Conclusión\n",
+        "after_literal_complete": "10. Conclusion\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 353,
+        "source_start_index": 56969,
+        "source_end_index": 57265,
+        "before_literal_complete": "El paso decisivo ocurre cuando los resultados de contratos independientes se convierten en fundamento de una decisión. Ahí sitúa Ecosystem Awareness su trabajo: cualificar el uso conjunto y establecer cómo revisarlo cuando cambian las dependencias, la pregunta, la representación o la capacidad.\n",
+        "after_literal_complete": "The decisive step occurs when the results of independent contracts become the basis for a decision. This is where Ecosystem Awareness focuses its work: qualifying joint use and establishing how to review it when dependencies, the question, representation, or capacity change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 354,
+        "source_start_index": 57265,
+        "source_end_index": 57594,
+        "before_literal_complete": "Muchas de las piezas y las interfaces ya existen en trabajos próximos. La propuesta es hacerlas interoperables, completas para un perfil y verificables. El testigo conjunto vuelve concreta la comprobación. Cuando no existe, el receptor entrega un núcleo de conflicto con evidencia: un punto desde el que coordinar la reparación.\n",
+        "after_literal_complete": "Many of the components and interfaces already exist in upcoming projects. The proposal is to make them interoperable, complete for a given profile, and verifiable. The shared witness makes the verification concrete. When it doesn't exist, the receiver provides a core conflict with evidence: a point from which to coordinate the repair.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 355,
+        "source_start_index": 57594,
+        "source_end_index": 57996,
+        "before_literal_complete": "La orientación cuántica hace tangible el programa: vincular una operación a su modelo, certificado y artefacto de cálculo; identificar cambios materiales que alteran su significado; conservar garantías demostrablemente reutilizables; y reconstruir lo necesario dentro de una ventana y coste medidos. Esa función permite estudiar conjuntamente la preparación del problema y la eficiencia de resolverlo.\n",
+        "after_literal_complete": "Quantum orientation makes the program tangible: linking an operation to its model, certificate, and computational artifact; identifying material changes that alter its meaning; preserving demonstrably reusable guarantees; and reconstructing what is necessary within a measured window and cost. This function allows for the joint study of problem preparation and the efficiency of solving it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 356,
+        "source_start_index": 57996,
+        "source_end_index": 58480,
+        "before_literal_complete": "La prueba decisiva comprende la trayectoria posterior al caso reparado. Una solución preparada después de conocer el cambio no sustituye la demostración de una capacidad disponible antes de él. El contrato prospectivo y la contabilidad completa preservan precisamente esa diferencia. Así, D4 entrega una posición internacional positiva: una responsabilidad arquitectónica, diez requisitos y un programa de prueba que conecta estándares existentes con decisiones situadas bajo cambio.\n",
+        "after_literal_complete": "The decisive test encompasses the path after the repaired case. A solution prepared after the change is known does not replace demonstrating a capability available before it occurred. The forward-looking contract and full accounting preserve precisely that difference. Thus, D4 delivers a positive international position: an architectural responsibility, ten requirements, and a testing program that connects existing standards with decisions made under change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 357,
+        "source_start_index": 58480,
+        "source_end_index": 58538,
+        "before_literal_complete": "Anexo A. Evidencia, trazabilidad y cuestiones de revisión\n",
+        "after_literal_complete": "Annex A. Evidence, traceability and review issues\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 358,
+        "source_start_index": 58538,
+        "source_end_index": 58867,
+        "before_literal_complete": "E1 — Investigación y estado institucional. El corpus de autor está separado de los repositorios oficiales y de las contribuciones sometidas. D3, EAQ01, el borrador QAVA y el artículo variacional son fuentes de investigación con versiones propias. Esta edición no convierte una discusión o un depósito en adopción de un estándar.\n",
+        "after_literal_complete": "E1 — Research and Institutional Status. The author's corpus is separate from official repositories and submitted contributions. D3, EAQ01, the QAVA draft, and the variational article are research sources with their own versions. This edition does not convert a discussion or deposit into the adoption of a standard.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 359,
+        "source_start_index": 58867,
+        "source_end_index": 59228,
+        "before_literal_complete": "E2 — Alcance matemático. D3 v1.0 fija el dominio, la pregunta receptora y la condición exacta de suficiencia; distingue admisibilidad material, respuesta cualificada y separación de pares. UC21-R y UC21-D conservan sus estados y predicados explícitos. La revisión científica independiente y la transferencia a cada perfil permanecen en la tarea de formulación.\n",
+        "after_literal_complete": "E2 — Mathematical Scope. D3 v1.0 establishes the domain, the receiving question, and the exact sufficiency condition; it distinguishes material admissibility, qualified response, and pair separation. UC21-R and UC21-D retain their explicit states and predicates. Independent scientific review and transfer to each profile remain in the formulation task.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 360,
+        "source_start_index": 59228,
+        "source_end_index": 59810,
+        "before_literal_complete": "E3 — Evidencia ejecutada y transferencia. Las 379 pruebas 00K, las correcciones A14, los contra-modelos A16, las firmas A22 y la revisión A23 conservan sus resultados y sus alcances. El replay 00L deja trazas reproducibles; la lógica compartida sigue siendo un control de instrumentación. A23 conserva implicaciones de proyección finita y contra-modelos con la fidelidad al texto canónico abierta. El cubo P1–P6 no se identifica con la firma de D3 ni con los bits del selector. El benchmark escalado y los nuevos contrastes prospectivos conservan su ejecución pendiente. [37,39–40]\n",
+        "after_literal_complete": "E3 — Executed evidence and transfer. The 379 00K tests, A14 corrections, A16 counter-models, A22 signatures, and A23 revision retain their results and scope. The 00L replay leaves reproducible traces; the shared logic remains an instrumentation control. A23 retains finite projection implications and counter-models with open canonical text fidelity. The P1–P6 cube does not identify with the D3 signature or the selector bits. The scaled benchmark and new prospective contrasts retain their pending execution. [37,39–40]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 361,
+        "source_start_index": 59810,
+        "source_end_index": 60182,
+        "before_literal_complete": "E4 — Cobertura internacional. Las conclusiones comparativas se refieren a los documentos y localizadores citados, no a toda la producción de cada organismo. En ISO/IEC y en los trabajos ITU con texto no disponible se usa el alcance público. La comparación final del contenido restringido sigue siendo una obligación antes de presentar cláusulas como cubiertas o ausentes.\n",
+        "after_literal_complete": "E4 — International Coverage. Comparative conclusions refer to the cited documents and locators, not to the entire output of each organization. In ISO/IEC and ITU work with unavailable text, public scope is used. Final comparison of restricted content remains mandatory before classifying clauses as covered or absent.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 362,
+        "source_start_index": 60182,
+        "source_end_index": 60539,
+        "before_literal_complete": "E5 — Estado FG-TIDA. PR61 seguía abierto al corte, con head fijado en las referencias. El informe de despacho del 30 noviembre y el índice organizativo ofrecen cortes diferentes sobre WG3–WG8. Se requiere registro final para resolver la disposición del 1 diciembre; no se afirma ni inexistencia del grupo ni aprobación del charter a partir del repositorio.\n",
+        "after_literal_complete": "E5 — FG-TIDA Status. PR61 remained open to cutoff, with the head fixed in the references. The November 30 dispatch report and the organizational index offer different cutoffs on WG3–WG8. Final registration is required to resolve the December 1 disposition; neither the group's non-existence nor the charter's approval is asserted from the repository.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 363,
+        "source_start_index": 60539,
+        "source_end_index": 61066,
+        "before_literal_complete": "E6 — Aportación y revisión conjunta. Se atribuyen el modelo y certificado al borrador QAVA facilitado por Juan Emilio; a la propuesta de Joaquín Vila Antúnez, el protocolo de rutas, controles, protección de evidencias y transferencia con TUNIRE; y a EA, la cualificación receptora y su comparación prospectiva. Las fuentes permanecen identificables y se integran en objetos y pruebas concretos. La ejecución futura, la autoría final y la representación institucional se acuerdan con los responsables de cada aportación. [6,43]\n",
+        "after_literal_complete": "E6 — Joint contribution and review. The model and certificate are attributed to the QAVA draft provided by Juan Emilio; the protocol of routes, controls, evidence protection, and transfer with TUNIRE is attributed to the proposal by Joaquín Vila Antúnez; and the recipient qualification and its prospective comparison are attributed to EA. The sources remain identifiable and are integrated into concrete objects and evidence. Future implementation, final authorship, and institutional representation are agreed upon with those responsible for each contribution. [6,43]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 364,
+        "source_start_index": 61066,
+        "source_end_index": 61109,
+        "before_literal_complete": "Referencias y localizadores de comparación\n",
+        "after_literal_complete": "References and comparison locators\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 365,
+        "source_start_index": 61109,
+        "source_end_index": 61316,
+        "before_literal_complete": "[1] Tegrity.AI. Corpus Structural Awareness / Ecosystem Awareness; README, manifest y semántica 00M v0.8. Snapshot Git 3dca288580c20480581c67a21f3a8998a17f5cb0. Índice y estatus gobiernan la interpretación.\n",
+        "after_literal_complete": "[1] Tegrity.AI. Corpus Structural Awareness / Ecosystem Awareness; README, manifest and semantics 00M v0.8. Snapshot Git 3dca288580c20480581c67a21f3a8998a17f5cb0. Index and status govern interpretation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 366,
+        "source_start_index": 61316,
+        "source_end_index": 61348,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 367,
+        "source_start_index": 61348,
+        "source_end_index": 61490,
+        "before_literal_complete": "[2] Tegrity.AI. Principio R2 reparada/freeze/R3, v0.2, 13-10-2026; §§1–7. Complemento: DDS Canonical Method Index y 00D §4.2, mismo snapshot.\n",
+        "after_literal_complete": "[2] Tegrity.AI. Principle R2 repaired/freeze/R3, v0.2, 13-10-2026; §§1–7. Add-on: DDS Canonical Method Index and 00D §4.2, same snapshot.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 368,
+        "source_start_index": 61490,
+        "source_end_index": 61522,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 369,
+        "source_start_index": 61522,
+        "source_end_index": 61621,
+        "before_literal_complete": "[3] Tegrity.AI. Operational Residual and Online Context Plasticity, v0.1, 27-10-2026; SA-O2/O4/O5.\n",
+        "after_literal_complete": "[3] Tegrity.AI. Operational Residual and Online Context Plasticity, v0.1, 27-10-2026; SA-O2/O4/O5.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 370,
+        "source_start_index": 61621,
+        "source_end_index": 61653,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 371,
+        "source_start_index": 61653,
+        "source_end_index": 61812,
+        "before_literal_complete": "[4] EAQ01. Ecosystem Awareness y cuántica: recalificación adaptativa, v0.1, 02-12-2026; §§2–6. Antecedente directo de la orientación cuántica de esta edición.\n",
+        "after_literal_complete": "[4] EAQ01. Ecosystem Awareness and Quantum: Adaptive Requalification, v0.1, 02-12-2026; §§2–6. Direct antecedent of the quantum orientation of this edition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 372,
+        "source_start_index": 61812,
+        "source_end_index": 61844,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 373,
+        "source_start_index": 61844,
+        "source_end_index": 61990,
+        "before_literal_complete": "[5] Artículo 1 (D3), El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto, v1.0; D3-S1/C1/C2/R1/O1. Texto completo\n",
+        "after_literal_complete": "[5] Article 1 (D3), The obstruction theorem and interface sufficiency under context change, v1.0; D3-S1/C1/C2/R1/O1. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 374,
+        "source_start_index": 61990,
+        "source_end_index": 61991,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 375,
+        "source_start_index": 61991,
+        "source_end_index": 62218,
+        "before_literal_complete": "[6] QAVA / Universitat de València, fuente propuesta sujeta a aprobación. Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI. Discussion draft, 01-12-2026; proposición1, teorema1 y §4.\n",
+        "after_literal_complete": "[6] QAVA / Universitat de València, proposed source subject to approval. Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI. Discussion draft, 01-12-2026; proposition 1, theorem 1 and §4.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 376,
+        "source_start_index": 62218,
+        "source_end_index": 62250,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 377,
+        "source_start_index": 62250,
+        "source_end_index": 62395,
+        "before_literal_complete": "[7] Artículo 3, De la obstrucción a la recalificación mínima: formulación QUBO/Ising y ruta variacional cuántica, v0.5; §§2–7/10. Texto completo\n",
+        "after_literal_complete": "[7] Article 3, From Obstruction to Minimal Requalification: QUBO/Ising Formulation and Quantum Variational Pathway, v0.5; §§2–7/10. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 378,
+        "source_start_index": 62395,
+        "source_end_index": 62396,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 379,
+        "source_start_index": 62396,
+        "source_end_index": 62573,
+        "before_literal_complete": "[8] Abril Palma / IMSV–Tegrity.AI. Working Group request: Ecosystem Awareness and Situated Trust Architecture, v1.5, 5 diciembre 2026. Propuesta de contribuidor. Texto completo\n",
+        "after_literal_complete": "[8] Abril Palma / IMSV–Tegrity.AI. Working Group request: Ecosystem Awareness and Situated Trust Architecture, v1.5, 5 December 2026. Contributor proposal. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 380,
+        "source_start_index": 62573,
+        "source_end_index": 62574,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 381,
+        "source_start_index": 62574,
+        "source_end_index": 62675,
+        "before_literal_complete": "[9] ITU-T. FG-TIDA Terms of Reference; §§2–6, §15 y Annex A.2.2/A.2.7. Texto público leído al corte.\n",
+        "after_literal_complete": "[9] ITU-T. FG-TIDA Terms of Reference; §§2–6, §15 and Annex A.2.2/A.2.7. Public text read at cut.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 382,
+        "source_start_index": 62675,
+        "source_end_index": 62707,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 383,
+        "source_start_index": 62707,
+        "source_end_index": 62821,
+        "before_literal_complete": "[10] FG-TIDA WG1. CDRA charter v0.5, 03-11-2026; §§3–5/8 y D1/D2/D5. SHA08bb699720e596c474d162b1bf79c01645824313.\n",
+        "after_literal_complete": "[10] FG-TIDA WG1. CDRA charter v0.5, 03-11-2026; §§3–5/8 and D1/D2/D5. SHA08bb699720e596c474d162b1bf79c01645824313.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 384,
+        "source_start_index": 62821,
+        "source_end_index": 62853,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 385,
+        "source_start_index": 62853,
+        "source_end_index": 62965,
+        "before_literal_complete": "[11] FG-TIDA WG2. IBEA charter v0.4, 03-11-2026; §§2/4 y D1/D2/D5. SHA7a5738fc0cdd4002b519d11183abc4e97354d203.\n",
+        "after_literal_complete": "[11] FG-TIDA WG2. IBEA charter v0.4, 03-11-2026; §§2/4 and D1/D2/D5. SHA7a5738fc0cdd4002b519d11183abc4e97354d203.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 386,
+        "source_start_index": 62965,
+        "source_end_index": 62997,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 387,
+        "source_start_index": 62997,
+        "source_end_index": 63185,
+        "before_literal_complete": "[12] FG-TIDA themes, PR61. Agentic AI Trust Control Plane Charter; Scope1, Workstreams C/E, D1/D4/D5/D7 y Open Questions. Propuesta abierta; head c672fd91fa3237a625a8904cc1d9e5c4d7917ff4.\n",
+        "after_literal_complete": "[12] FG-TIDA themes, PR61. Agentic AI Trust Control Plane Charter; Scope1, Workstreams C/E, D1/D4/D5/D7 and Open Questions. Open proposal; head c672fd91fa3237a625a8904cc1d9e5c4d7917ff4.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 388,
+        "source_start_index": 63185,
+        "source_end_index": 63217,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 389,
+        "source_start_index": 63217,
+        "source_end_index": 63420,
+        "before_literal_complete": "[13] FG-TIDA themes, issue60. Inputs the enforcement point reads at decision time, by object; cuerpo v3 de16-11-2026, B Operation contract y Several locally valid references. Discusión abierta al corte.\n",
+        "after_literal_complete": "[13] FG-TIDA themes, issue60. Inputs the enforcement point reads at decision time, by object; body v3 of 16-11-2026, B Operation contract and Several locally valid references. Open discussion at the cutoff.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 390,
+        "source_start_index": 63420,
+        "source_end_index": 63452,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 391,
+        "source_start_index": 63452,
+        "source_end_index": 63527,
+        "before_literal_complete": "[14] IETF. RFC9334, RATS Architecture, enero2023, Informational; §§3/8/10.\n",
+        "after_literal_complete": "[14] IETF. RFC9334, RATS Architecture, January 2023, Informational; §§3/8/10.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 392,
+        "source_start_index": 63527,
+        "source_end_index": 63559,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 393,
+        "source_start_index": 63559,
+        "source_end_index": 63655,
+        "before_literal_complete": "[15] IETF. RFC9711, Entity Attestation Token, abril2025, Standards Track; §4 y §§6.3.11–6.3.12.\n",
+        "after_literal_complete": "[15] IETF. RFC9711, Entity Attestation Token, April 2025, Standards Track; §4 and §§6.3.11–6.3.12.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 394,
+        "source_start_index": 63655,
+        "source_end_index": 63687,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 395,
+        "source_start_index": 63687,
+        "source_end_index": 63777,
+        "before_literal_complete": "[16] IETF. RFC8693, OAuth2.0 Token Exchange, enero2020, Standards Track; §§2.1/2.1.1/4.1.\n",
+        "after_literal_complete": "[16] IETF. RFC8693, OAuth2.0 Token Exchange, January 2020, Standards Track; §§2.1/2.1.1/4.1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 396,
+        "source_start_index": 63777,
+        "source_end_index": 63809,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 397,
+        "source_start_index": 63809,
+        "source_end_index": 63941,
+        "before_literal_complete": "[17] IETF. RFC9943, An Architecture for Trustworthy and Transparent Digital Supply Chains, junio2026, Standards Track; §§1/9.2/9.7.\n",
+        "after_literal_complete": "[17] IETF. RFC9943, An Architecture for Trustworthy and Transparent Digital Supply Chains, June 2026, Standards Track; §§1/9.2/9.7.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 398,
+        "source_start_index": 63941,
+        "source_end_index": 63973,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 399,
+        "source_start_index": 63973,
+        "source_end_index": 64064,
+        "before_literal_complete": "[18] IETF. WIMSE charter, revisión01, actualizado18-03-2026; Background/Goals y Programme.\n",
+        "after_literal_complete": "[18] IETF. WIMSE charter, revision 01, updated 18-03-2026; Background/Goals and Programme.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 400,
+        "source_start_index": 64064,
+        "source_end_index": 64096,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 401,
+        "source_start_index": 64096,
+        "source_end_index": 64200,
+        "before_literal_complete": "[19] OpenID Foundation. CAEP1.0 y Shared Signals Framework1.0, finales29-08-2025; CAEP §3, SSF §§4/6–8.\n",
+        "after_literal_complete": "[19] OpenID Foundation. CAEP1.0 and Shared Signals Framework1.0, final versions, 29-08-2025; CAEP §3, SSF §§4/6–8.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 402,
+        "source_start_index": 64200,
+        "source_end_index": 64232,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 403,
+        "source_start_index": 64232,
+        "source_end_index": 64341,
+        "before_literal_complete": "[20] W3C. PROV-O Recommendation, 30-04-2013; §§3.1–3.3/4, relaciones de derivación, revisión e invalidación.\n",
+        "after_literal_complete": "[20] W3C. PROV-O Recommendation, 30-04-2013; §§3.1–3.3/4, derivation, review and invalidation relationships.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 404,
+        "source_start_index": 64341,
+        "source_end_index": 64373,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 405,
+        "source_start_index": 64373,
+        "source_end_index": 64467,
+        "before_literal_complete": "[21] W3C. Verifiable Credentials Data Model2.0, Recommendation15-05-2025; §§4.9/4.10/5.1/7.1.\n",
+        "after_literal_complete": "[21] W3C. Verifiable Credentials Data Model2.0, Recommendation15-05-2025; §§4.9/4.10/5.1/7.1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 406,
+        "source_start_index": 64467,
+        "source_end_index": 64499,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 407,
+        "source_start_index": 64499,
+        "source_end_index": 64570,
+        "before_literal_complete": "[22] NIST. AI RMF1.0, 2023; §5.2 MAP y §5.3 MEASURE. Marco voluntario.\n",
+        "after_literal_complete": "[22] NIST. AI RMF1.0, 2023; §5.2 MAP and §5.3 MEASURE. Voluntary framework.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 408,
+        "source_start_index": 64570,
+        "source_end_index": 64602,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 409,
+        "source_start_index": 64602,
+        "source_end_index": 64775,
+        "before_literal_complete": "[23] ISO/IEC42001:2023, Artificial intelligence — Management system. Comparación del objeto de gestión a partir de alcance público; sin auditoría de cláusulas restringidas.\n",
+        "after_literal_complete": "[23] ISO/IEC42001:2023, Artificial intelligence — Management system. Comparison of management object from public scope; without audit of restricted clauses.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 410,
+        "source_start_index": 64775,
+        "source_end_index": 64807,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 411,
+        "source_start_index": 64807,
+        "source_end_index": 64944,
+        "before_literal_complete": "[24] ISO/IEC23894:2023, Artificial intelligence — Guidance on risk management. Alcance público; sin auditoría de cláusulas restringidas.\n",
+        "after_literal_complete": "[24] ISO/IEC23894:2023, Artificial intelligence — Guidance on risk management. Public scope; no audit of restricted clauses.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 412,
+        "source_start_index": 64944,
+        "source_end_index": 64976,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 413,
+        "source_start_index": 64976,
+        "source_end_index": 65091,
+        "before_literal_complete": "[25] IEC/ISO JTC3/JSC3A, Quantum computing; alcance y WG2 Quantum computing benchmarking, página pública al corte.\n",
+        "after_literal_complete": "[25] IEC/ISO JTC3/JSC3A, Quantum computing; scope and WG2 Quantum computing benchmarking, public page at the cut.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 414,
+        "source_start_index": 65091,
+        "source_end_index": 65123,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 415,
+        "source_start_index": 65123,
+        "source_end_index": 65365,
+        "before_literal_complete": "[26] IEC/ISO AWI63712, Quantum computing — Hardware benchmarking; proyecto, etapa10.99 desde08-07-2026. Trabajo próximo: IEC/ISO TR63779 sobre benchmarking algorítmico/aplicación, ficha DPS etapa20.99 desde22-10-2026; contenido no comparado.\n",
+        "after_literal_complete": "[26] IEC/ISO AWI63712, Quantum computing — Hardware benchmarking; project, stage 10.99 from 08-07-2026. Next work: IEC/ISO TR63779 on algorithmic/application benchmarking, DPS sheet stage 20.99 from 22-10-2026; content not compared.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 416,
+        "source_start_index": 65365,
+        "source_end_index": 65397,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 417,
+        "source_start_index": 65397,
+        "source_end_index": 65421,
+        "before_literal_complete": "TR63779: Texto completo\n",
+        "after_literal_complete": "TR63779: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 418,
+        "source_start_index": 65421,
+        "source_end_index": 65560,
+        "before_literal_complete": "[27] ITU-T X.506, ISO/IEC9594-13, ex X.migrate; aprobación14-07-2026. Principios/herramientas de migración, resumen público de aprobación.\n",
+        "after_literal_complete": "[27] ITU-T X.506, ISO/IEC9594-13, ex X.migrate; approval 14-07-2026. Migration principles/tools, public approval summary.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 419,
+        "source_start_index": 65560,
+        "source_end_index": 65592,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 420,
+        "source_start_index": 65592,
+        "source_end_index": 65743,
+        "before_literal_complete": "[28] ITU-T XSTR.qrbp, Under study, objetivo enero2027; XSTR.ig-pqca, Under study, objetivo septiembre2027. Se comparan registros públicos de programa.\n",
+        "after_literal_complete": "[28] ITU-T XSTR.qrbp, Under study, target January 2027; XSTR.ig-pqca, Under study, target September 2027. Public program records are compared.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 421,
+        "source_start_index": 65743,
+        "source_end_index": 65775,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 422,
+        "source_start_index": 65775,
+        "source_end_index": 65804,
+        "before_literal_complete": "XSTR.ig-pqca: Texto completo\n",
+        "after_literal_complete": "XSTR.ig-pqca: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 423,
+        "source_start_index": 65804,
+        "source_end_index": 65928,
+        "before_literal_complete": "[29] ETSI TC CYBER WG-QSC, Terms of Reference, §§1/2/5; ETSI TR104239-1 V1.1.1, marzo2026, implementación quantum-safe, §1.\n",
+        "after_literal_complete": "[29] ETSI TC CYBER WG-QSC, Terms of Reference, §§1/2/5; ETSI TR104239-1 V1.1.1, March 2026, implementation quantum-safe, §1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 424,
+        "source_start_index": 65928,
+        "source_end_index": 65960,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 425,
+        "source_start_index": 65960,
+        "source_end_index": 66066,
+        "before_literal_complete": "[30] ETSI GS QKD016 V2.1.1, enero2024; §1, Protection Profile CC:2022 para pares prepare-and-measure QKD.\n",
+        "after_literal_complete": "[30] ETSI GS QKD016 V2.1.1, January 2024; §1, Protection Profile CC:2022 for pairs prepare-and-measure QKD.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 426,
+        "source_start_index": 66066,
+        "source_end_index": 66098,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 427,
+        "source_start_index": 66098,
+        "source_end_index": 66242,
+        "before_literal_complete": "[31] NIST CSWP39-upd1, Considerations for Achieving Crypto Agility, actualización final29-06-2026; §§3–6. Sustituye la edición CSWP39 anterior.\n",
+        "after_literal_complete": "[31] NIST CSWP39-upd1, Considerations for Achieving Crypto Agility, final update 29-06-2026; §§3–6. Replaces previous CSWP39 edition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 428,
+        "source_start_index": 66242,
+        "source_end_index": 66274,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 429,
+        "source_start_index": 66274,
+        "source_end_index": 66423,
+        "before_literal_complete": "[32] NIST. FIPS203/204/205, finales13-08-2024; ML-KEM, ML-DSA y SLH-DSA. La aplicabilidad exige revisar las correcciones oficiales correspondientes.\n",
+        "after_literal_complete": "[32] NIST. FIPS203/204/205, final 13-08-2024; ML-KEM, ML-DSA and SLH-DSA. Applicability requires reviewing the corresponding official corrections.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 430,
+        "source_start_index": 66423,
+        "source_end_index": 66455,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 431,
+        "source_start_index": 66455,
+        "source_end_index": 66601,
+        "before_literal_complete": "[33] Montanaro, A. Quantum speedup of Monte Carlo methods. Proc.R.Soc.A471,20150301,2015; arXiv v3,2017. Supuestos de acceso y coste de consulta.\n",
+        "after_literal_complete": "[33] Montanaro, A. Quantum speedup of Monte Carlo methods. Proc.R.Soc.A471,20150301,2015; arXiv v3,2017. Assumptions of access and cost of consultation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 432,
+        "source_start_index": 66601,
+        "source_end_index": 66633,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 433,
+        "source_start_index": 66633,
+        "source_end_index": 66770,
+        "before_literal_complete": "[34] Grinko, D., Gacon, J., Zoufal, C. y Woerner, S. Iterative Quantum Amplitude Estimation. npj Quantum Information7,52,2021; arXiv v3.\n",
+        "after_literal_complete": "[34] Grinko, D., Gacon, J., Zoufal, C. and Woerner, S. Iterative Quantum Amplitude Estimation. npj Quantum Information7,52,2021; arXiv v3.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 434,
+        "source_start_index": 66770,
+        "source_end_index": 66802,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 435,
+        "source_start_index": 66802,
+        "source_end_index": 66911,
+        "before_literal_complete": "[35] Egger, D.J., Mareček, J. y Woerner, S. Warm-starting quantum optimization. Quantum5,479,2021; arXiv v4.\n",
+        "after_literal_complete": "[35] Egger, D.J., Mareček, J. and Woerner, S. Warm-starting quantum optimization. Quantum5,479,2021; arXiv v4.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 436,
+        "source_start_index": 66911,
+        "source_end_index": 66943,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 437,
+        "source_start_index": 66943,
+        "source_end_index": 67092,
+        "before_literal_complete": "[36] Fanizza, M., Hirche, C. y Calsamiglia, J. Ultimate limits for quickest quantum change-point detection. Phys.Rev.Lett.131,020602,2023; arXiv v2.\n",
+        "after_literal_complete": "[36] Fanizza, M., Hirche, C. and Calsamiglia, J. Ultimate limits for quickest quantum change-point detection. Phys.Rev.Lett.131,020602,2023; arXiv v2.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 438,
+        "source_start_index": 67092,
+        "source_end_index": 67124,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 439,
+        "source_start_index": 67124,
+        "source_end_index": 67296,
+        "before_literal_complete": "[37] Tegrity.AI. A16 relative independence, A22 full-cube y A6/P6 transitive-dependency fixture, snapshot3dca288. Readmes, correcciones y límites gobiernan sus resultados.\n",
+        "after_literal_complete": "[37] Tegrity.AI. A16 relative independence, A22 full-cube and A6/P6 transitive-dependency fixture, snapshot3dca288. Readmes, corrections and limits govern its results.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 440,
+        "source_start_index": 67296,
+        "source_end_index": 67328,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 441,
+        "source_start_index": 67328,
+        "source_end_index": 67489,
+        "before_literal_complete": "[38] D2, work/community/attribution record, v0.2, PR109 borrador del corpus de autor. Historial de P1–P5 e interfaces; registro de procedencia, no apoyos al WG.\n",
+        "after_literal_complete": "[38] D2, work/community/attribution record, v0.2, PR109 author corpus draft. History of P1–P5 and interfaces; provenance record, no WG support.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 442,
+        "source_start_index": 67489,
+        "source_end_index": 67521,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 443,
+        "source_start_index": 67521,
+        "source_end_index": 67551,
+        "before_literal_complete": "Localizadores complementarios\n",
+        "after_literal_complete": "Additional locators\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 444,
+        "source_start_index": 67551,
+        "source_end_index": 67580,
+        "before_literal_complete": "Manifest canónico del corpus\n",
+        "after_literal_complete": "Canonical manifest of the corpus\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 445,
+        "source_start_index": 67580,
+        "source_end_index": 67602,
+        "before_literal_complete": "Índice del método DDS\n",
+        "after_literal_complete": "DDS Method Index\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 446,
+        "source_start_index": 67602,
+        "source_end_index": 67618,
+        "before_literal_complete": "Diagnóstico A22\n",
+        "after_literal_complete": "Diagnosis A22\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 447,
+        "source_start_index": 67618,
+        "source_end_index": 67632,
+        "before_literal_complete": "Fixture A6/P6\n",
+        "after_literal_complete": "Fixture A6/P6\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 448,
+        "source_start_index": 67632,
+        "source_end_index": 67667,
+        "before_literal_complete": "Discusión de la interfaz receptora\n",
+        "after_literal_complete": "Discussion of the receiver interface\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 449,
+        "source_start_index": 67667,
+        "source_end_index": 67704,
+        "before_literal_complete": "Seguimiento de la interfaz receptora\n",
+        "after_literal_complete": "Receiver interface tracking\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 450,
+        "source_start_index": 67704,
+        "source_end_index": 67729,
+        "before_literal_complete": "Shared Signals Framework\n",
+        "after_literal_complete": "Shared Signals Framework\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 451,
+        "source_start_index": 67729,
+        "source_end_index": 67751,
+        "before_literal_complete": "Programa XSTR.ig-pqca\n",
+        "after_literal_complete": "XSTR.ig-pqca program\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 452,
+        "source_start_index": 67751,
+        "source_end_index": 67767,
+        "before_literal_complete": "ETSI TR104239-1\n",
+        "after_literal_complete": "ETSI TR104239-1\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 453,
+        "source_start_index": 67767,
+        "source_end_index": 67784,
+        "before_literal_complete": "Proyecto TR63779\n",
+        "after_literal_complete": "Project TR63779\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 454,
+        "source_start_index": 67784,
+        "source_end_index": 67813,
+        "before_literal_complete": "Field Notes: Cost of Clarity\n",
+        "after_literal_complete": "Field Notes: Cost of Clarity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 455,
+        "source_start_index": 67813,
+        "source_end_index": 67840,
+        "before_literal_complete": "Field Note: Cats and Boxes\n",
+        "after_literal_complete": "Field Note: Cats and Boxes\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 456,
+        "source_start_index": 67840,
+        "source_end_index": 67930,
+        "before_literal_complete": "[39] 00L-A14, correcciones y alcance de los controles compartidos. Fuente: Texto completo\n",
+        "after_literal_complete": "[39] 00L-A14, Corrections and scope of shared controls. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 457,
+        "source_start_index": 67930,
+        "source_end_index": 68007,
+        "before_literal_complete": "[40] 00K-A23, estado revisado y proyecciones exactas. Fuente: Texto completo\n",
+        "after_literal_complete": "[40] 00K-A23, revised status and exact projections. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 458,
+        "source_start_index": 68007,
+        "source_end_index": 68095,
+        "before_literal_complete": "[41] FG-TIDA, arquitectura de una interacción verificable, v0.2. Fuente: Texto completo\n",
+        "after_literal_complete": "[41] FG-TIDA, architecture of a verifiable interaction, v0.2. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 459,
+        "source_start_index": 68095,
+        "source_end_index": 68174,
+        "before_literal_complete": "[42] QEA-C012, propuesta de Work Package acotado, v0.1. Fuente: Texto completo\n",
+        "after_literal_complete": "[42] QEA-C012, proposed limited Work Package, v0.1. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 460,
+        "source_start_index": 68174,
+        "source_end_index": 68288,
+        "before_literal_complete": "[43] GIUV QAVA / Joaquín Vila Antúnez, propuesta v0.4; perfil poscuántico y transferencia. Fuente: Texto completo\n",
+        "after_literal_complete": "[43] GIUV QAVA / Joaquín Vila Antúnez, proposal v0.4; post-quantum profile and transference. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 461,
+        "source_start_index": 68288,
+        "source_end_index": 68594,
+        "before_literal_complete": "[44] Abril Palma, I. Why Selection Cannot See It, Informational Friction, §§2–4; y The Map and the Flow. Textos de autor retenidos; el primer trabajo sitúa la insolvencia por cumplimiento y la densidad de controles sin integración. La prueba finita y el certificado de §3.3 se desarrollan en esta edición.\n",
+        "after_literal_complete": "[44] Abril Palma, I. Why Selection Cannot See It; Informational Friction, §§2–4; and The Map and the Flow. The author's texts are retained; the first work addresses insolvency through compliance and control density without integration. The finite proof and certificate in §3.3 are developed in this edition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 462,
+        "source_start_index": 68594,
+        "source_end_index": 68872,
+        "before_literal_complete": "[45] Reconstrucción exacta de tres aportaciones de Tegrity.AI a los artículos, QEA-T075. Programa y resultados: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/tegrity-articles/verify_additions.py\n",
+        "after_literal_complete": "[45] Exact reconstruction of three contributions from Tegrity.AI to the articles, QEA-T075. Program and results: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/tegrity-articles/verify_additions.py\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 463,
+        "source_start_index": 68872,
+        "source_end_index": 68873,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 464,
+        "source_start_index": 68873,
+        "source_end_index": 68919,
+        "before_literal_complete": "Anexo B. Historial de ediciones y procedencia\n",
+        "after_literal_complete": "Appendix B. Edition history and provenance\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 465,
+        "source_start_index": 68919,
+        "source_end_index": 69361,
+        "before_literal_complete": "Predecesor directo: D4 — Posición diferencial de Ecosystem Awareness en la normalización internacional y la evaluación cuántica — v0.3, Drive 1tWQEwhzsxt8cLj5uk56b1Ro4d5JkxOckb4NSVf49440, conservado íntegro en old. Esta edición integra aportaciones de las fuentes QAVA/Ximo valoradas en T064, añade ayudas visuales y conserva las pruebas, las tablas y la atribución acumuladas. Las propuestas de experimento mantienen su estado de ejecución.\n",
+        "after_literal_complete": "Direct predecessor: D4 — Differential position of Ecosystem Awareness in international standardization and quantum assessment — v0.3, Drive 1tWQEwhzsxt8cLj5uk56b1Ro4d5JkxOckb4NSVf49440, preserved in full in old. That edition integrated the QAVA/Ximo contributions assessed in T064, added visual aids, and retained accumulated evidence, tables, and attribution. The proposed experiments remain proposals.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 466,
+        "source_start_index": 69361,
+        "source_end_index": 69689,
+        "before_literal_complete": "Cambios de esta edición: integración atribuida de modelo/certificado QAVA y protocolo/perfil de Ximo; siete fronteras de servicio; precisión de A14/A23; conservación de ocho diferenciales, diez requisitos y prueba prospectiva; referencias y figuras revisadas. D1 y las fuentes originales se mantienen por sus propias versiones.\n",
+        "after_literal_complete": "Changes in this edition: attributed integration of QAVA model/certificate and Ximo protocol/profile; seven service boundaries; A14/A23 accuracy; retention of eight differentials, ten requirements, and prospective testing; revised references and figures. D1 and the original sources are retained in their own versions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 467,
+        "source_start_index": 69689,
+        "source_end_index": 70150,
+        "before_literal_complete": "Versión 0.4. Contribution ID QEA-C-INTEGRATE-D4-04. QEA-T065, relación QEA-T047 / QEA-T048 y madre QEA-T015. AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; responsable Iván Abril Palma; UTC 2026-12-05T19:49:52.387Z; SYNC-20261205-QEA-INTEGRATION-FIVE. Edición de trabajo en Inputs; integración documental y revisión matemática/visual de autor asistida. Las figuras numéricas usan las instancias exactas declaradas. Revisión conjunta y autoría final por acordar.\n",
+        "after_literal_complete": "Version 0.4. Contribution ID QEA-C-INTEGRATE-D4-04. QEA-T065, related to QEA-T047 / QEA-T048 and parent QEA-T015. AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; responsible Iván Abril Palma; UTC 2026-12-05T19:49:52.387Z; SYNC-20261205-QEA-INTEGRATION-FIVE. Editing work in Inputs; document integration and assisted mathematical/visual review by the author. Numerical figures use the exact instances declared. Joint review and final authorship to be agreed upon.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 468,
+        "source_start_index": 70150,
+        "source_end_index": 70487,
+        "before_literal_complete": "Edición actual 0.5: P2 / fuente D4. QEA-C-TEGRITY-P2-05; QEA-T075; AGENT-IVAN-CODEX-QEA-TEGRITY-20261206; responsable Iván Abril Palma. Predecesor directo v0.4: https://docs.google.com/document/d/1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc/edit . §3.3 incorpora el testigo y núcleo de conflicto; todo el historial anterior se conserva.\n",
+        "after_literal_complete": "Recorded edition 0.5: P2 / source D4. QEA-C-TEGRITY-P2-05; QEA-T075; AGENT-IVAN-CODEX-QEA-TEGRITY-20261206; responsible Iván Abril Palma. Direct predecessor v0.4: https://docs.google.com/document/d/1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc/edit . §3.3 incorporates the witness and conflict core; all previous history is retained.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 469,
+        "source_start_index": 70487,
+        "source_end_index": 70488,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 470,
+        "source_start_index": 70488,
+        "source_end_index": 70885,
+        "before_literal_complete": "Edición incorporada v0.9. QEA-T081, autorizada por Iván Abril Palma. Integra RG-P2-01 conforme a los pares publicados en la VNext única. Predecesor íntegro v0.8: https://docs.google.com/document/d/13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo/edit . Se conservan las figuras, tablas, notas, resultados y programas anteriores. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.\n",
+        "after_literal_complete": "Incorporated edition v0.9. QEA-T081, authorized by Iván Abril Palma. Integrates RG-P2-01 in accordance with the pairs published in the single VNext. Complete predecessor v0.8: https://docs.google.com/document/d/13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo/edit The figures, tables, notes, results, and previous programs are retained. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 471,
+        "source_start_index": 70885,
+        "source_end_index": 70886,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      }
+    ],
+    "headers_and_footers": {
+      "headers_before_literal": [
+        {
+          "text": "Artículo 2: Validez de la decisión\n"
+        }
+      ],
+      "headers_after_literal": [
+        {
+          "text": "Paper 2: Decision validity\n"
+        }
+      ],
+      "footers_before_literal": [
+        {
+          "text": "Iván Abril Palma · P2 · v0.16 · Preprint\n"
+        }
+      ],
+      "footers_after_literal": [
+        {
+          "text": "Iván Abril Palma · P2 · v0.17 · Preprint\n"
+        }
+      ]
+    }
+  },
+  {
+    "article": "P3",
+    "source_version": "v0.18",
+    "source_document": "https://docs.google.com/document/d/1FJ2Aw0HFa8L9w_ssxYhA6yIIRd4A874Cin08tP7MCRg/edit",
+    "source_commit": "23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab",
+    "English_version": "v0.19",
+    "English_document": "https://docs.google.com/document/d/1vK3MP2Y1u8UrWaiLVokGEucJNnID0aamZj88mcjmo9M/edit",
+    "status": "applied; no translation candidate pending",
+    "pairs": [
+      {
+        "source_paragraph": 0,
+        "source_start_index": 1,
+        "source_end_index": 59,
+        "before_literal_complete": "Artículo 3 — De la obstrucción a la recalificación mínima\n",
+        "after_literal_complete": "Paper 3 — From Obstruction to Minimum Requalification\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 1,
+        "source_start_index": 59,
+        "source_end_index": 164,
+        "before_literal_complete": "Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.18\n",
+        "after_literal_complete": "QUBO/Ising verifiable formulation and quantum variational route for decision sufficiency — v0.19 (English edition, 6 December 2026)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 2,
+        "source_start_index": 164,
+        "source_end_index": 225,
+        "before_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+        "after_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. December 5, 2026.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 3,
+        "source_start_index": 225,
+        "source_end_index": 265,
+        "before_literal_complete": "Contribución central y clave de lectura\n",
+        "after_literal_complete": "Central contribution and reading guide\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 4,
+        "source_start_index": 265,
+        "source_end_index": 266,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 5,
+        "source_start_index": 266,
+        "source_end_index": 500,
+        "before_literal_complete": "Tesis central. La pregunta permite dirigir la búsqueda. La recalificación puede concentrarse en las distinciones exactas que faltan para responderla, con un coste de adquisición explícito y un certificado de que la información basta.\n",
+        "after_literal_complete": "Core claim. The question directs the search. Requalification can focus on the exact distinctions still needed to answer it, with an explicit acquisition cost and a certificate that the information is sufficient.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 6,
+        "source_start_index": 500,
+        "source_end_index": 501,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 7,
+        "source_start_index": 501,
+        "source_end_index": 866,
+        "before_literal_complete": "Aportación específica. El artículo transforma esas distinciones en selección mínima de consultas, una codificación QUBO/Ising exacta y un procedimiento por testigos que certifica el óptimo. Añade reserva frente a pérdidas de origen y la menor ventana histórica suficiente. La búsqueda variacional propone candidatos que se verifican contra el problema cualificado.\n",
+        "after_literal_complete": "Distinct contribution. The paper turns those distinctions into minimum query selection, an exact QUBO/Ising encoding, and a witness-driven procedure certifying the optimum. It adds a reserve against source losses and the shortest sufficient historical window. Variational search proposes candidates that are checked against the qualified problem.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 8,
+        "source_start_index": 866,
+        "source_end_index": 867,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 9,
+        "source_start_index": 867,
+        "source_end_index": 1084,
+        "before_literal_complete": "Idea que debe quedar. Al final debe haber un plan de información que permita decidir: qué adquirir, cuánto cuesta y qué testigo demuestra que basta. Suficiencia y coste quedan certificados para esa decisión concreta.\n",
+        "after_literal_complete": "Reader takeaway. The result should be an information plan that enables the decision: what to acquire, its cost, and the witness showing that it suffices. Sufficiency and cost are certified for that specific decision.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 10,
+        "source_start_index": 1084,
+        "source_end_index": 1085,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 11,
+        "source_start_index": 1085,
+        "source_end_index": 1093,
+        "before_literal_complete": "Resumen\n",
+        "after_literal_complete": "Abstract\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 12,
+        "source_start_index": 1093,
+        "source_end_index": 1297,
+        "before_literal_complete": "Cuando cambia el contexto, puede faltar información para decidir. La tarea es elegir consultas autorizadas que distingan los estados que aún parecen iguales al receptor pero exigen respuestas diferentes.\n",
+        "after_literal_complete": "When the context changes, information may be lacking to make a decision. The task is to choose authorized queries that distinguish between states that still appear the same to the receiver but require different responses.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 13,
+        "source_start_index": 1297,
+        "source_end_index": 1719,
+        "before_literal_complete": "Partiendo de SA-V6 —el resultado del corpus sobre selección de consultas— y de la suficiencia del Artículo 1, esa tarea se formula como cobertura ponderada: cada consulta cubre los pares que logra separar. La selección se codifica de forma exacta como QUBO —optimización de variables binarias con un objetivo cuadrático— y como modelo Ising, que expresa la selección mediante variables de espín con valores −1 y +1. [1–3]\n",
+        "after_literal_complete": "Starting from SA-V6—the corpus result on query selection—and Paper 1's sufficiency criterion, the task is formulated as weighted coverage: each query covers the pairs it separates. Selection is encoded exactly as QUBO—quadratic unconstrained binary optimization—and as an Ising model with spin values −1 and +1. [1–3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 14,
+        "source_start_index": 1719,
+        "source_end_index": 2156,
+        "before_literal_complete": "La instancia completa usa seis estados, tres fuentes y siete bits. Sus 128 asignaciones se enumeran y dan un mínimo único de coste cinco. El algoritmo variacional propone candidatos; la verificación clásica comprueba cobertura, coste y vigencia. Se separan tres tareas: seleccionar consultas, buscar una insuficiencia y planificar una reparación controlada. También se identifica qué trabajo puede conservarse cuando cambia el contexto.\n",
+        "after_literal_complete": "The complete instance uses six states, three sources, and seven bits. Enumerating its 128 assignments gives a unique minimum of cost five. The variational algorithm proposes candidates; classical verification checks coverage, cost, and validity. The paper separates query selection, insufficiency search, and controlled repair, and identifies which work remains reusable after context change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 15,
+        "source_start_index": 2156,
+        "source_end_index": 2536,
+        "before_literal_complete": "El selector por testigos añade restricciones según las necesita, termina en un número finito de pasos y certifica la optimalidad; su resultado se contrasta exactamente con el problema completo. La cobertura se amplía a pérdidas de grupos de origen compartido, con condición necesaria y suficiente. El ejemplo muestra por qué dos copias baratas no sustituyen dos raíces distintas.\n",
+        "after_literal_complete": "The witness selector adds constraints as needed, terminates in a finite number of steps, and verifies optimality; its result is exactly compared to the full problem. Coverage is extended to losses of shared-source groups, with necessary and sufficient conditions. The example shows why two cheap copies do not replace two distinct roots.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 16,
+        "source_start_index": 2536,
+        "source_end_index": 2757,
+        "before_literal_complete": "Para el contexto histórico se encuentra la menor ventana suficiente en un perfil finito, o un par que certifica que ninguna ventana admitida basta. Elegir esa ventana y comprar consultas aisladas son objetivos distintos.\n",
+        "after_literal_complete": "For historical context, one finds the smallest sufficient window within a finite profile, or a pair that confirms no single admitted window is sufficient. Choosing that window and purchasing individual consultations are distinct objectives.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 17,
+        "source_start_index": 2757,
+        "source_end_index": 2759,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 18,
+        "source_start_index": 2759,
+        "source_end_index": 2918,
+        "before_literal_complete": "Figura 1. Matriz exacta de cobertura de la instancia de §§4–5: tres pares, tres consultas y costes 3, 3 y 5. Cada marca indica que la consulta separa ese par.\n",
+        "after_literal_complete": "Figure 1. Exact coverage matrix of the §§4–5 instance: three pairs, three queries and costs 3, 3 and 5. Each mark indicates that the query separates that pair.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 19,
+        "source_start_index": 2918,
+        "source_end_index": 2954,
+        "before_literal_complete": "1. La pregunta que abre el artículo\n",
+        "after_literal_complete": "1. The question that opens the article\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 20,
+        "source_start_index": 2954,
+        "source_end_index": 3271,
+        "before_literal_complete": "Una decisión puede atascarse en una diferencia muy precisa: dos evidencias comparten origen, cambió un alcance, una dependencia tiene otra versión o la respuesta ya no llega a tiempo. El Artículo 1 caracteriza cuándo la premisa material deja de estar preservada y cuándo la información entregada permite reconocerlo.\n",
+        "after_literal_complete": "A decision can get bogged down by a very specific difference: two pieces of evidence share a common origin, the scope has changed, a department has a different version, or the response is no longer available in time. Article 1 defines when the material premise is no longer preserved and when the information provided allows this to be recognized.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 21,
+        "source_start_index": 3271,
+        "source_end_index": 3394,
+        "before_literal_complete": "Aquí damos el paso siguiente: encontrar la combinación de fuentes que resuelve esa diferencia con el menor coste legítimo.\n",
+        "after_literal_complete": "Here we take the next step: finding the combination of sources that resolves that difference at the lowest legitimate cost.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 22,
+        "source_start_index": 3394,
+        "source_end_index": 3593,
+        "before_literal_complete": "La pregunta que guía la búsqueda es concreta: «¿Qué conjunto de consultas o pruebas basta para recuperar la suficiencia de esta decisión, y qué parte de la base anterior sigue siendo reutilizable?».\n",
+        "after_literal_complete": "The question guiding the search is specific: \"What set of queries or tests is sufficient to recover the sufficiency of this decision, and what part of the previous basis remains reusable?\"\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 23,
+        "source_start_index": 3593,
+        "source_end_index": 3875,
+        "before_literal_complete": "No basta con disponer de fuentes: hay que elegir cuáles consultar. Todas las condiciones de un estado pueden ser evaluables y, aun así, distintas fuentes cubrir obligaciones diferentes y compartir costes. La mejor selección puede encontrarse sólo después de explorar combinaciones.\n",
+        "after_literal_complete": "Having sources is not enough; you have to choose which ones to consult. All of a state's conditions can be assessed, and yet different sources cover different obligations and share costs. The best selection can only be found after exploring combinations.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 24,
+        "source_start_index": 3875,
+        "source_end_index": 4074,
+        "before_literal_complete": "La formulación dice exactamente qué combinaciones se estudian. La dificultad nace del problema de selección que definen las premisas y las fuentes; acumular más premisas, por sí solo, no la explica.\n",
+        "after_literal_complete": "The formulation states exactly which combinations are studied. The difficulty arises from the selection problem defined by the premises and the sources; simply accumulating more premises does not solve it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 25,
+        "source_start_index": 4074,
+        "source_end_index": 4428,
+        "before_literal_complete": "La conexión con QAVA se propone por el trabajo de formulación variacional, optimización, análisis de recursos y decision-making. El encaje de una línea pública de investigación permite plantear un programa de trabajo; una asignación o coautoría requiere su aceptación. El modelo técnico de este artículo es independiente de esa decisión de colaboración.\n",
+        "after_literal_complete": "The connection with QAVA is proposed through work in variational formulation, optimization, resource analysis, and decision-making. Alignment with a public research line allows for the development of a work program; assignment or co-authorship requires acceptance. The technical model of this article is independent of that collaboration decision.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 26,
+        "source_start_index": 4428,
+        "source_end_index": 4472,
+        "before_literal_complete": "2. Base formal: las distinciones que faltan\n",
+        "after_literal_complete": "2. Formal basis: the missing distinctions\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 27,
+        "source_start_index": 4472,
+        "source_end_index": 4679,
+        "before_literal_complete": "El perfil reúne las condiciones de la pregunta y de su evaluación: κ=(q,c,p,h,W,o,r,𝒬,cost). Declara la operación y el contexto, el receptor y el horizonte, el dominio finito W y la observación efectiva o.\n",
+        "after_literal_complete": "The profile meets the conditions of the question and its evaluation: κ=(q,c,p,h,W,o,r,𝒬,cost). It declares the operation and the context, the receiver and the horizon, the finite domain W and the effective observation o.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 28,
+        "source_start_index": 4679,
+        "source_end_index": 4921,
+        "before_literal_complete": "La respuesta receptora r se define independientemente del resumen. El menú 𝒬={Q₁,…,Qm} enumera las consultas, y cost recoge su obtención y cualificación. Cada consulta debe estar disponible, autorizada y ser interpretable dentro del perfil.\n",
+        "after_literal_complete": "The receiving response r is defined independently of the summary. The menu 𝒬={Q₁,…,Qm} lists the queries, and cost accounts for their acquisition and qualification. Every query must be available, authorized, and interpretable within the profile.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 29,
+        "source_start_index": 4921,
+        "source_end_index": 5181,
+        "before_literal_complete": "Defínase U(r|o)={{w,w′}:w,w′∈W, o(w)=o(w′), r(w)≠r(w′)}. Es el conjunto de pares que una respuesta exacta necesita separar. Una consulta Qi cubre Di={u={w,w′}∈U:Qi(w)≠Qi(w′)}. Una consulta que no distingue ninguno de esos pares tiene Di vacío para esta tarea.\n",
+        "after_literal_complete": "Define U(r|o)={{w,w′}:w,w′∈W, o(w)=o(w′), r(w)≠r(w′)}. This is the set of pairs that an exact response must separate. A query Qi covers Di={u={w,w′}∈U:Qi(w)≠Qi(w′)}. A query that distinguishes none of these pairs has an empty Di for this task.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 30,
+        "source_start_index": 5181,
+        "source_end_index": 5591,
+        "before_literal_complete": "Teorema V1 — equivalencia entre suficiencia y cobertura. El resumen enriquecido (o,(Qi)i∈J) determina r exactamente si y solo si ∪i∈JDi=U. Prueba: un par conflictivo no cubierto conserva todas las observaciones y exige respuestas distintas; si todos están cubiertos, cada fibra del resumen enriquecido tiene una respuesta única. Es la construcción de SA-V6, aplicada a un menú finito explícito. [1, §6; 2, §4]\n",
+        "after_literal_complete": "Theorem V1 — equivalence of sufficiency and coverage. The enriched summary (o,(Qi)i∈J) determines r exactly if and only if ∪i∈JDi=U. Proof: an uncovered conflicting pair preserves every observation while requiring different responses; if all pairs are covered, every fiber of the enriched summary has a unique response. This is the SA-V6 construction applied to an explicit finite menu. [1, §6; 2, §4]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 31,
+        "source_start_index": 5591,
+        "source_end_index": 5874,
+        "before_literal_complete": "Esta equivalencia define la semántica antes de elegir algoritmo. Es lo que debe conservar la conversión a QUBO y después al Hamiltoniano. Los bits del optimizador indicarán consultas elegidas; no serán hechos del mundo ni valores P1–P6 almacenados como si ya estuvieran demostrados.\n",
+        "after_literal_complete": "This equivalence defines the semantics before choosing an algorithm. It is what the conversion to QUBO and then to the Hamiltonian must preserve. The optimizer bits will indicate chosen queries; they will not be facts of the world or P1–P6 values stored as if they were already proven.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 32,
+        "source_start_index": 5874,
+        "source_end_index": 6194,
+        "before_literal_complete": "Las consultas de esta cobertura leen o prueban el estado de referencia sin alterarlo al obtener el resultado. Si una operación cambia ese estado —por ejemplo, una declaración que crea autoridad—, se representa como una transición y se establece de nuevo el perfil. SA-U6 distingue precisamente esas operaciones. [4, §9]\n",
+        "after_literal_complete": "The queries in this coverage read or test the baseline state without altering it when obtaining the result. If an operation changes that state—for example, a statement that creates authority—it is represented as a transition, and the profile is re-established. SA-U6 specifically distinguishes between these operations. [4, §9]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 33,
+        "source_start_index": 6194,
+        "source_end_index": 6231,
+        "before_literal_complete": "3. Optimización de la recalificación\n",
+        "after_literal_complete": "3. Optimization of the requalification\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 34,
+        "source_start_index": 6231,
+        "source_end_index": 6475,
+        "before_literal_complete": "Sea zi∈{0,1} la decisión de obtener Qi; ci≥0, su coste completo en una unidad común. El problema es minimizar C(z)=Σi ci zi, sujeto a Σi:u∈Dizi≥1 para todo u∈U. Este es el menú de coste mínimo que conserva la respuesta exacta de la tarea en W.\n",
+        "after_literal_complete": "Let zi∈{0,1} indicate the decision to obtain Qi, and let ci≥0 be its full cost in a common unit. The problem is to minimize C(z)=Σi ci zi, subject to Σi:u∈Dizi≥1 for every u∈U. This is the minimum-cost menu preserving the task's exact response on W.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 35,
+        "source_start_index": 6475,
+        "source_end_index": 6628,
+        "before_literal_complete": "Cada coste incluye acceso, adquisición, cualificación, interpretación y verificación. El modelo aditivo supone que los costes declarados pueden sumarse.\n",
+        "after_literal_complete": "Each cost includes access, acquisition, qualification, interpretation, and verification. The additive model assumes that the reported costs can be added together.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 36,
+        "source_start_index": 6628,
+        "source_end_index": 6917,
+        "before_literal_complete": "Si dos consultas comparten preparación, su ejecución tiene dependencias o su coste cambia con la respuesta, esas relaciones deben entrar en una formulación ampliada. Para usar un coeficiente como exacto se declara cómo se obtuvo; una estimación informal de esfuerzo conserva ese carácter.\n",
+        "after_literal_complete": "If two queries share preparation, their execution has dependencies, or their cost changes with the response, these relationships must be included in an expanded formulation. To use a coefficient as exact, the method of its calculation must be declared; an informal effort estimate retains this characteristic.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 37,
+        "source_start_index": 6917,
+        "source_end_index": 7256,
+        "before_literal_complete": "Si U es vacío, el resumen ya es suficiente para la pregunta y la solución vacía cuesta cero. Si algún par no está cubierto por ninguna consulta elegible, el problema exacto es infactible: el menú actual no basta. Esa salida conserva una diferencia importante entre «no se buscó bien» y «las fuentes admitidas no pueden separar este caso».\n",
+        "after_literal_complete": "If U is empty, the summary is already sufficient for the question, and the empty solution costs zero. If any pair is not covered by any eligible query, the exact problem is infeasible: the current menu is insufficient. This output preserves an important distinction between \"not searched well\" and \"the supported sources cannot separate this case.\"\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 38,
+        "source_start_index": 7256,
+        "source_end_index": 7508,
+        "before_literal_complete": "Puede que W sólo sea accesible mediante una abstracción conservadora. En ese caso se puede cubrir un conjunto de pares que incluya todos los pendientes reales. La cobertura demostrada del conjunto mayor también cubre los pares reales contenidos en él.\n",
+        "after_literal_complete": "W may only be accessible through a conservative abstraction. In that case, a set of pairs that includes all real slopes can be covered. The proven cover of the larger set also covers the real pairs contained within it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 39,
+        "source_start_index": 7508,
+        "source_end_index": 7664,
+        "before_literal_complete": "Esa precaución puede costar más que la selección mínima real. Por eso se identifica la abstracción utilizada y se interpreta el resultado respecto de ella.\n",
+        "after_literal_complete": "That precaution may cost more than the actual minimum selection. That's why the abstraction used is identified and the result is interpreted in relation to it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 40,
+        "source_start_index": 7664,
+        "source_end_index": 7694,
+        "before_literal_complete": "4. Codificación QUBO completa\n",
+        "after_literal_complete": "4. Complete QUBO coding\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 41,
+        "source_start_index": 7694,
+        "source_end_index": 7942,
+        "before_literal_complete": "Para cada u, sea ku=|{i:u∈Di}|. Si ku≥1, introducimos una holgura entera su entre cero y ku−1. La restricción de cobertura equivale a Σi:u∈Dizi−1−su=0. Si ku=1 no hace falta holgura. Si ku≥2, su se codifica con bu=⌈log₂ku⌉ bits: su=Σℓ=0bu−12ℓ yuℓ.\n",
+        "after_literal_complete": "For each u, let ku=|{i:u∈Di}|. If ku≥1, introduce an integer slack su between zero and ku−1. The coverage constraint is equivalent to Σi:u∈Dizi−1−su=0. If ku=1, no slack is needed. If ku≥2, encode su using bu=⌈log₂ku⌉ bits: su=Σℓ=0bu−12ℓ yuℓ.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 42,
+        "source_start_index": 7942,
+        "source_end_index": 8239,
+        "before_literal_complete": "Los bits de holgura pueden codificar valores mayores que ku−1. Esos valores no añaden soluciones factibles: como la suma incluye a lo sumo ku consultas, ninguna puede satisfacer la igualdad con una holgura mayor. Todos los valores que sí se necesitan, desde cero hasta ku−1, quedan representados.\n",
+        "after_literal_complete": "The slack bits can encode values greater than ku−1. Those values add no feasible solutions: the sum includes at most ku queries, so no assignment can satisfy the equality with a larger slack. Every required value, from zero to ku−1, is represented.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 43,
+        "source_start_index": 8239,
+        "source_end_index": 8440,
+        "before_literal_complete": "La energía es E(z,y)=Σi ci zi + λ Σu∈U(Σi:u∈Dizi−1−Σℓ2ℓ yuℓ)². Al expandir los cuadrados y usar b²=b para bits, todos los términos tienen grado como máximo dos. Esta expresión sí es un QUBO explícito.\n",
+        "after_literal_complete": "The energy is E(z,y)=Σi ci zi + λ Σu∈U(Σi:u∈Dizi−1−Σℓ2ℓ yuℓ)². Expanding the squares and using b²=b for bits leaves every term with degree at most two. This expression is an explicit QUBO.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 44,
+        "source_start_index": 8440,
+        "source_end_index": 8680,
+        "before_literal_complete": "Teorema V2 — conservación del óptimo. Si todo par está cubierto por alguna consulta y λ>Σi ci, todo mínimo global de E representa una cobertura de coste mínimo, y toda cobertura de coste mínimo admite holguras de energía igual a ese coste.\n",
+        "after_literal_complete": "Theorem V2 — preservation of the optimum. If every pair is covered by some query and λ>Σi ci, every global minimum of E represents a minimum-cost cover, and every minimum-cost cover admits slack values whose energy equals that cost.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 45,
+        "source_start_index": 8680,
+        "source_end_index": 9203,
+        "before_literal_complete": "Prueba. Elegir todas las consultas cubre U y permite holguras con penalización cero, de modo que existe energía factible como máximo Σi ci. En cualquier asignación infactible, al menos una igualdad entera difiere de cero en magnitud al menos uno: su energía es ≥λ, pues todos los costes son no negativos. Esa energía excede la de una asignación factible. En las asignaciones factibles E=C, por lo que minimizar E y minimizar el coste de cobertura dan el mismo óptimo. La prueba es relativa al menú y al dominio declarados.\n",
+        "after_literal_complete": "Proof. Selecting all queries covers U and permits zero-penalty slacks, so a feasible energy no greater than Σi ci exists. In every infeasible assignment, at least one integer equality differs from zero by a magnitude of at least one: its energy is ≥λ because all costs are nonnegative. That energy exceeds the energy of a feasible assignment. For feasible assignments, E=C, so minimizing E and minimizing the cover cost yield the same optimum. The proof is relative to the declared menu and domain.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 46,
+        "source_start_index": 9203,
+        "source_end_index": 9440,
+        "before_literal_complete": "Número de bits: nQ=m+Σu:ku≥2⌈log₂ku⌉. El tamaño de U y la construcción de la matriz D pueden ser una parte dominante del coste. Formular un QUBO no elimina el trabajo de conseguir el modelo ni autoriza a tratarlo como un input gratuito.\n",
+        "after_literal_complete": "Number of bits: nQ=m+Σu:ku≥2⌈log₂ku⌉. The size of U and construction of the matrix D may dominate the cost. Formulating a QUBO does not remove the work of obtaining the model or make it a free input.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 47,
+        "source_start_index": 9440,
+        "source_end_index": 9486,
+        "before_literal_complete": "5. Instancia completa y resultado comprobable\n",
+        "after_literal_complete": "5. Complete instance and verifiable result\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 48,
+        "source_start_index": 9486,
+        "source_end_index": 9928,
+        "before_literal_complete": "Dominio sintético W={(g,t):g∈{1,2,3}, t∈{0,1}}. El receptor observa o(g,t)=g y la pregunta fijada es r(g,t)=t. Hay exactamente tres pares conflictivos: ug={(g,0),(g,1)}. La fuente Qa devuelve t en grupos 1 y 2, y cero en el grupo 3; Qb devuelve t en grupos 2 y 3, y cero en el grupo 1; Qc devuelve t en los tres grupos. Son funciones y costes estipulados de una instancia matemática, no fuentes operativas cuya disponibilidad se haya medido.\n",
+        "after_literal_complete": "Synthetic domain W={(g,t):g∈{1,2,3}, t∈{0,1}}. The receiver observes o(g,t)=g, and the fixed question is r(g,t)=t. There are exactly three conflicting pairs: ug={(g,0),(g,1)}. Source Qa returns t in groups 1 and 2, and zero in group 3; Qb returns t in groups 2 and 3, and zero in group 1; Qc returns t in all three groups. These functions and costs are stipulated for a mathematical instance; the availability of operational sources has not been measured.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 49,
+        "source_start_index": 9928,
+        "source_end_index": 9929,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 50,
+        "source_start_index": 9932,
+        "source_end_index": 9941,
+        "before_literal_complete": "Consulta\n",
+        "after_literal_complete": "Consultation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 51,
+        "source_start_index": 9942,
+        "source_end_index": 9959,
+        "before_literal_complete": "Pares que separa\n",
+        "after_literal_complete": "Pairs that separate\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 52,
+        "source_start_index": 9960,
+        "source_end_index": 9966,
+        "before_literal_complete": "Coste\n",
+        "after_literal_complete": "Cost\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 53,
+        "source_start_index": 9968,
+        "source_end_index": 9971,
+        "before_literal_complete": "Qa\n",
+        "after_literal_complete": "Qa\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 54,
+        "source_start_index": 9972,
+        "source_end_index": 9979,
+        "before_literal_complete": "u₁, u₂\n",
+        "after_literal_complete": "u₁, u₂\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 55,
+        "source_start_index": 9980,
+        "source_end_index": 9982,
+        "before_literal_complete": "3\n",
+        "after_literal_complete": "3\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 56,
+        "source_start_index": 9984,
+        "source_end_index": 9987,
+        "before_literal_complete": "Qb\n",
+        "after_literal_complete": "Qb\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 57,
+        "source_start_index": 9988,
+        "source_end_index": 9995,
+        "before_literal_complete": "u₂, u₃\n",
+        "after_literal_complete": "u₂, u₃\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 58,
+        "source_start_index": 9996,
+        "source_end_index": 9998,
+        "before_literal_complete": "3\n",
+        "after_literal_complete": "3\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 59,
+        "source_start_index": 10000,
+        "source_end_index": 10003,
+        "before_literal_complete": "Qc\n",
+        "after_literal_complete": "Qc\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 60,
+        "source_start_index": 10004,
+        "source_end_index": 10015,
+        "before_literal_complete": "u₁, u₂, u₃\n",
+        "after_literal_complete": "u₁, u₂, u₃\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 61,
+        "source_start_index": 10016,
+        "source_end_index": 10018,
+        "before_literal_complete": "5\n",
+        "after_literal_complete": "5\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 62,
+        "source_start_index": 10019,
+        "source_end_index": 10020,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 63,
+        "source_start_index": 10020,
+        "source_end_index": 10246,
+        "before_literal_complete": "El problema consiste en conseguir una representación suficiente para los seis estados admitidos. Qa y Qb juntas cuestan seis; Qc por sí sola cuesta cinco. Una de las fuentes parciales, con coste tres, deja un par sin separar.\n",
+        "after_literal_complete": "The task is to obtain a sufficient representation for the six admitted states. Qa and Qb together cost six; Qc alone costs five. Either partial source, costing three, leaves one pair unseparated.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 64,
+        "source_start_index": 10246,
+        "source_end_index": 10373,
+        "before_literal_complete": "Con decisiones a,b,c y holguras s₁,s₂,s₃,s₄ binarias, se usa λ=12>3+3+5. El QUBO completo, escrito como suma de cuadrados, es:\n",
+        "after_literal_complete": "With binary decisions a, b, c and slacks s₁, s₂, s₃, s₄, λ=12>3+3+5 is used. The complete QUBO, written as a sum of squares, is:\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 65,
+        "source_start_index": 10373,
+        "source_end_index": 10431,
+        "before_literal_complete": "E=3a+3b+5c+12[(a+c−1−s₁)²+(a+b+c−1−s₂−2s₃)²+(b+c−1−s₄)²].\n",
+        "after_literal_complete": "E=3a+3b+5c+12[(a+c−1−s₁)²+(a+b+c−1−s₂−2s₃)²+(b+c−1−s₄)²].\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 66,
+        "source_start_index": 10431,
+        "source_end_index": 10738,
+        "before_literal_complete": "Hay siete bits y 128 asignaciones. La enumeración exhaustiva realizada para esta versión encuentra cinco asignaciones con penalización cero; el mínimo global es único: (a,b,c,s₁,s₂,s₃,s₄)=(0,0,1,0,0,0,0), E=5. Toda la base previa o=g se conserva; la consulta seleccionada añade la distinción t que faltaba.\n",
+        "after_literal_complete": "There are seven bits and 128 assignments. Exhaustive enumeration for this version finds five assignments with zero penalty; the global minimum is unique: (a,b,c,s₁,s₂,s₃,s₄)=(0,0,1,0,0,0,0), E=5. The entire previous base o=g is preserved; the selected query adds the missing distinction t.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 67,
+        "source_start_index": 10738,
+        "source_end_index": 10739,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 68,
+        "source_start_index": 10742,
+        "source_end_index": 10766,
+        "before_literal_complete": "Consultas seleccionadas\n",
+        "after_literal_complete": "Selected queries\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 69,
+        "source_start_index": 10767,
+        "source_end_index": 10792,
+        "before_literal_complete": "Coste / energía factible\n",
+        "after_literal_complete": "Cost/energy feasibility\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 70,
+        "source_start_index": 10793,
+        "source_end_index": 10803,
+        "before_literal_complete": "Resultado\n",
+        "after_literal_complete": "Result\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 71,
+        "source_start_index": 10805,
+        "source_end_index": 10808,
+        "before_literal_complete": "Qc\n",
+        "after_literal_complete": "Qc\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 72,
+        "source_start_index": 10809,
+        "source_end_index": 10811,
+        "before_literal_complete": "5\n",
+        "after_literal_complete": "5\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 73,
+        "source_start_index": 10812,
+        "source_end_index": 10849,
+        "before_literal_complete": "Óptimo único de selección y holguras\n",
+        "after_literal_complete": "Unique optimum of query selection and slack variables\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 74,
+        "source_start_index": 10851,
+        "source_end_index": 10859,
+        "before_literal_complete": "Qa + Qb\n",
+        "after_literal_complete": "Qa + Qb\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 75,
+        "source_start_index": 10860,
+        "source_end_index": 10862,
+        "before_literal_complete": "6\n",
+        "after_literal_complete": "6\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 76,
+        "source_start_index": 10863,
+        "source_end_index": 10882,
+        "before_literal_complete": "Cobertura completa\n",
+        "after_literal_complete": "Full coverage\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 77,
+        "source_start_index": 10884,
+        "source_end_index": 10892,
+        "before_literal_complete": "Qa + Qc\n",
+        "after_literal_complete": "Qa + Qc\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 78,
+        "source_start_index": 10893,
+        "source_end_index": 10895,
+        "before_literal_complete": "8\n",
+        "after_literal_complete": "8\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 79,
+        "source_start_index": 10896,
+        "source_end_index": 10931,
+        "before_literal_complete": "Cobertura completa con redundancia\n",
+        "after_literal_complete": "Full coverage with redundancy\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 80,
+        "source_start_index": 10933,
+        "source_end_index": 10941,
+        "before_literal_complete": "Qb + Qc\n",
+        "after_literal_complete": "Qb + Qc\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 81,
+        "source_start_index": 10942,
+        "source_end_index": 10944,
+        "before_literal_complete": "8\n",
+        "after_literal_complete": "8\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 82,
+        "source_start_index": 10945,
+        "source_end_index": 10980,
+        "before_literal_complete": "Cobertura completa con redundancia\n",
+        "after_literal_complete": "Full coverage with redundancy\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 83,
+        "source_start_index": 10982,
+        "source_end_index": 10995,
+        "before_literal_complete": "Qa + Qb + Qc\n",
+        "after_literal_complete": "Qa + Qb + Qc\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 84,
+        "source_start_index": 10996,
+        "source_end_index": 10999,
+        "before_literal_complete": "11\n",
+        "after_literal_complete": "11\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 85,
+        "source_start_index": 11000,
+        "source_end_index": 11032,
+        "before_literal_complete": "Cobertura completa; mayor coste\n",
+        "after_literal_complete": "Full coverage; higher cost\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 86,
+        "source_start_index": 11033,
+        "source_end_index": 11034,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 87,
+        "source_start_index": 11034,
+        "source_end_index": 11386,
+        "before_literal_complete": "El resultado no depende de que un algoritmo de búsqueda encuentre correctamente el mínimo: para esta instancia, se conoce por prueba y enumeración. Ese óptimo sirve después como referencia para comprobar candidatos de un solucionador variacional. El artículo entrega así una correspondencia verificable entre pregunta, consulta seleccionada y energía.\n",
+        "after_literal_complete": "The result does not depend on a search algorithm correctly finding the minimum: in this instance, it is known through testing and enumeration. This optimum then serves as a reference for checking candidates of a variational solver. The article thus provides a verifiable correspondence between question, selected query, and energy.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 88,
+        "source_start_index": 11386,
+        "source_end_index": 11388,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 89,
+        "source_start_index": 11388,
+        "source_end_index": 11571,
+        "before_literal_complete": "Figura 2. Costes de las cinco coberturas factibles de la instancia. Qc es el óptimo único de coste cinco; las 128 asignaciones incluyen las holguras de la codificación. §5 y Anexo A.\n",
+        "after_literal_complete": "Figure 2. Costs of the instance's five feasible query menus. Qc is the unique optimum of cost five; the 128 assignments include the encoding's slack bits. §5 and Appendix A.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 90,
+        "source_start_index": 11571,
+        "source_end_index": 11625,
+        "before_literal_complete": "6. Del QUBO al Hamiltoniano y al circuito variacional\n",
+        "after_literal_complete": "6. From QUBO to the Hamiltonian and the variational circuit\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 91,
+        "source_start_index": 11625,
+        "source_end_index": 11937,
+        "before_literal_complete": "Para cada bit b se sustituye b=(I−Zb)/2. E se convierte en un Hamiltoniano diagonal HE de términos constantes, Z y ZZ. Cada estado de base |z,y⟩ tiene energía E(z,y); por el Teorema V2, sus estados fundamentales corresponden a coberturas óptimas. El signo del objetivo se mantiene: aquí se busca energía mínima.\n",
+        "after_literal_complete": "For every bit b, substitute b=(I−Zb)/2. E becomes a diagonal Hamiltonian HE containing constant, Z, and ZZ terms. Each basis state |z,y⟩ has energy E(z,y); by Theorem V2, its ground states correspond to optimal covers. The objective's sign is retained: this problem minimizes energy.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 92,
+        "source_start_index": 11937,
+        "source_end_index": 12288,
+        "before_literal_complete": "QAOA, el algoritmo de optimización cuántica aproximada, organiza la búsqueda mediante parámetros: alterna exp(−iγℓ HE) y exp(−iβℓ HM). HM es el mezclador; sobre el espacio no restringido puede usarse, por ejemplo, Σb Xb. Un optimizador clásico ajusta los parámetros a partir de estimaciones de energía. Después se miden y decodifican cadenas de bits.\n",
+        "after_literal_complete": "QAOA, the quantum approximate optimization algorithm, organizes the search through parameters: it alternates exp(−iγℓ HE) and exp(−iβℓ HM). HM is the mixer; on the unrestricted space, it may be chosen as, for example, Σb Xb. A classical optimizer adjusts the parameters using energy estimates. Bit strings are then measured and decoded.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 93,
+        "source_start_index": 12288,
+        "source_end_index": 12499,
+        "before_literal_complete": "El marco algorítmico procede del artículo original de QAOA. La aportación de este trabajo es definir qué significa la instancia, convertirla conservando el problema y establecer cómo verificar el resultado. [5]\n",
+        "after_literal_complete": "The algorithmic framework is derived from the original QAOA article. The contribution of this work is to define what an instance means, to convert it while preserving the problem, and to establish how to verify the result. [5]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 94,
+        "source_start_index": 12499,
+        "source_end_index": 12907,
+        "before_literal_complete": "Las holguras y penalizaciones de esta formulación permiten usar un mezclador estándar como punto de partida. Un mezclador que conserve restricciones requiere una construcción específica que conecte los estados factibles relevantes. Warm-start y transferencia de parámetros son opciones a ensayar con condiciones de validez y costes registrados, no consecuencias automáticas de conocer una firma diagnóstica.\n",
+        "after_literal_complete": "Slack variables and penalties in this formulation allow a standard mixer as a starting point. A constraint-preserving mixer requires a specific construction that connects the relevant feasible states. Warm starts and parameter transfer are options to test under recorded validity and cost conditions; they do not follow automatically from a diagnostic signature.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 95,
+        "source_start_index": 12907,
+        "source_end_index": 13168,
+        "before_literal_complete": "VQE u otra familia variacional puede estudiar el mismo Hamiltoniano con un ansatz apropiado. La elección se justifica por estructura, recursos y resultados; el manuscrito no necesita acumular nombres de algoritmos para establecer la correspondencia QUBO/Ising.\n",
+        "after_literal_complete": "VQE or another variational family can study the same Hamiltonian with an appropriate ansatz. The choice is justified by structure, resources, and results; the manuscript does not need to accumulate algorithm names to establish the QUBO/Ising correspondence.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 96,
+        "source_start_index": 13168,
+        "source_end_index": 13502,
+        "before_literal_complete": "El verificador clásico realiza cuatro comprobaciones. Primero, el candidato debe cubrir todos los pares del perfil. Segundo, sus holguras y su energía deben estar calculadas correctamente. Tercero, las consultas elegidas deben seguir siendo elegibles. Cuarto, los resultados realmente obtenidos deben permitir la respuesta receptora.\n",
+        "after_literal_complete": "The classical verifier performs four checks. The candidate must cover every pair in the profile; its slack and energy must be computed correctly; the chosen queries must remain eligible; and their actual results must support the receiver's required answer.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 97,
+        "source_start_index": 13502,
+        "source_end_index": 13622,
+        "before_literal_complete": "La selección del optimizador sólo propone qué consultar; la ejecución y el uso de sus respuestas se comprueban después.\n",
+        "after_literal_complete": "The selection of the optimizer only suggests what to query; the execution and use of its answers are checked afterwards.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 98,
+        "source_start_index": 13622,
+        "source_end_index": 13885,
+        "before_literal_complete": "Una solución factible puede ser útil aunque aún no sepamos si es la mejor: su cobertura certifica que basta para responder en el modelo. Para certificar además que su coste es mínimo hace falta una cota inferior, una resolución exacta o un certificado adicional.\n",
+        "after_literal_complete": "A feasible solution can be useful before its optimality is known: coverage certifies sufficiency for the model's requirements. Certifying minimum cost additionally requires a matching lower bound, an exact solution, or another valid certificate.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 99,
+        "source_start_index": 13885,
+        "source_end_index": 14143,
+        "before_literal_complete": "También se distingue una búsqueda sin hallazgos de una prueba de ausencia. Que un heurístico no encuentre un par conflictivo no acredita que ese par no exista. Esta separación permite aceptar soluciones útiles con una afirmación precisa sobre lo demostrado.\n",
+        "after_literal_complete": "A search that yields no results is also distinct from proof of absence. The fact that a heuristic fails to find a conflicting pair does not prove that the pair does not exist. This distinction allows us to accept useful solutions with a precise statement about what has been demonstrated.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 100,
+        "source_start_index": 14143,
+        "source_end_index": 14145,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 101,
+        "source_start_index": 14145,
+        "source_end_index": 14330,
+        "before_literal_complete": "Figura 3. Relación entre la formulación, la búsqueda variacional y la verificación clásica. La ejecución de las consultas y la autoridad para intervenir se comprueban por separado. §6.\n",
+        "after_literal_complete": "Figure 3. Relationship between formulation, variational search, and classical verification. The execution of queries and the authority to intervene are checked separately. §6.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 102,
+        "source_start_index": 14330,
+        "source_end_index": 14401,
+        "before_literal_complete": "6.1. Selección por testigos: resolver sin materializar todos los pares\n",
+        "after_literal_complete": "6.1. Selection by witnesses: solve without materializing all pairs\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 103,
+        "source_start_index": 14401,
+        "source_end_index": 14402,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 104,
+        "source_start_index": 14402,
+        "source_end_index": 14640,
+        "before_literal_complete": "Construir todos los pares U y todas las coberturas D puede consumir la mayor parte del trabajo previo al QUBO. Una alternativa mantiene el mismo problema exacto y añade únicamente las restricciones que la solución candidata aún incumple.\n",
+        "after_literal_complete": "Constructing all U pairs and all D covers can consume most of the work prior to QUBO. An alternative maintains the exact same problem and adds only the constraints that the candidate solution still violates.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 105,
+        "source_start_index": 14640,
+        "source_end_index": 14923,
+        "before_literal_complete": "Para hacerlo se necesita un separador completo sobre W. Dado J, devuelve un par w,w′ con o(w)=o(w′), r(w)≠r(w′) y Q_i(w)=Q_i(w′) para todo i∈J, o certifica que no hay tal par. En un dominio explícito puede recorrer los grupos de estados con el mismo resumen enriquecido: sus fibras.\n",
+        "after_literal_complete": "To do this, a complete separator on W is needed. Given J, it returns a pair w, w′ with o(w)=o(w′), r(w)≠r(w′) and Q_i(w)=Q_i(w′) for all i∈J, or certifies that no such pair exists. In an explicit domain, it can traverse state groups with the same enriched summary: its fibers.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 106,
+        "source_start_index": 14923,
+        "source_end_index": 14924,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 107,
+        "source_start_index": 14924,
+        "source_end_index": 15475,
+        "before_literal_complete": "Procedimiento V3. Iniciar una lista H⊆U, posiblemente vacía. Resolver exactamente el problema de coste mínimo sujeto a cubrir sólo H. Someter el menú obtenido al separador. Si aparece un par conflictivo, añadirlo a H y repetir. Si el separador certifica ausencia, devolver el menú y su coste. Si el problema maestro resulta infactible, el menú de fuentes tampoco puede resolver el problema completo. Las consultas son las mismas funciones elegibles de §2; el separador trabaja sobre el modelo, no recibe gratuitamente una nueva observación del mundo.\n",
+        "after_literal_complete": "Procedure V3. Initialize a list H⊆U, possibly empty. Solve exactly the minimum-cost problem subject to covering only H. Submit the resulting menu to the separator. If a conflicting pair appears, add it to H and repeat. If the separator certifies its absence, return the menu and its cost. If the master problem turns out to be infeasible, the source menu also cannot solve the entire problem. The queries are the same selectable functions from §2; the separator works on the model, it does not receive a new observation of the world for free.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 108,
+        "source_start_index": 15475,
+        "source_end_index": 15476,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 109,
+        "source_start_index": 15476,
+        "source_end_index": 16137,
+        "before_literal_complete": "Teorema V3 — terminación y óptimo verificable. Con menú finito, costes no negativos, maestro exacto y separador completo, el procedimiento termina tras como máximo |U|+1 resoluciones del maestro. Si devuelve un menú, éste es globalmente suficiente y de coste mínimo. Prueba. El candidato cubre H, de modo que cada testigo nuevo pertenece a U\\H y no puede repetirse. Toda solución del problema completo satisface el maestro; su óptimo es por tanto una cota inferior del coste completo. Al terminar sin testigo, V1 certifica suficiencia global del candidato, y su coste alcanza esa cota inferior. La infactibilidad del maestro excluye cualquier cobertura de U. ∎\n",
+        "after_literal_complete": "Theorem V3 — Termination and Verifiable Optimum. With a finite menu, non-negative costs, an exact master, and a complete separator, the procedure terminates after at most |U|+1 master resolutions. If it returns a menu, it is globally sufficient and of minimum cost. Proof. The candidate covers H, so each new witness belongs to U\\H and cannot be repeated. Every solution to the complete problem satisfies the master; its optimum is therefore a lower bound on the complete cost. Terminating without a witness confirms V1, which certifies the global sufficiency of the candidate, and its cost reaches that lower bound. The infeasibility of the master excludes any coverage of U. ∎\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 110,
+        "source_start_index": 16137,
+        "source_end_index": 16138,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 111,
+        "source_start_index": 16138,
+        "source_end_index": 16527,
+        "before_literal_complete": "El registro de cada vuelta contiene las restricciones activas, el candidato, el coste y el testigo o certificado de separación. Un candidato variacional puede ocupar el lugar de proponente y el separador puede certificar su suficiencia. Para afirmar optimalidad se conserva una cota inferior independiente que alcance su coste; el muestreo variacional por sí solo no proporciona esa cota.\n",
+        "after_literal_complete": "Each round's record contains the active constraints, the candidate, the cost, and the separator or certificate of separation. A variational candidate can take the place of the proposer, and the separator can certify its sufficiency. To assert optimality, an independent lower bound that reaches its cost is maintained; variational sampling alone does not provide that bound.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 112,
+        "source_start_index": 16527,
+        "source_end_index": 16528,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 113,
+        "source_start_index": 16528,
+        "source_end_index": 16937,
+        "before_literal_complete": "En la instancia de seis estados de §5, el maestro vacío propone ∅ con coste 0 y recibe el par del grupo 1. Su siguiente óptimo es Q_a con coste 3; el separador devuelve el par del grupo 3. Con esas dos restricciones el maestro elige Q_c, coste 5, y el separador confirma la cobertura completa. Tres resoluciones y dos testigos recuperan el óptimo ya demostrado sin almacenar la matriz completa de tres pares.\n",
+        "after_literal_complete": "In the six-state instance of §5, the empty master proposes ∅ with cost 0 and receives the pair from group 1. Its next optimum is Q_a with cost 3; the separator returns the pair from group 3. With these two constraints, the master chooses Q_c, cost 5, and the separator confirms full coverage. Three resolutions and two witnesses retrieve the already proven optimum without storing the complete array of three pairs.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 114,
+        "source_start_index": 16937,
+        "source_end_index": 16938,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 115,
+        "source_start_index": 16938,
+        "source_end_index": 17416,
+        "before_literal_complete": "Esta integración utiliza el problema receptor condicional de SA-V6/PR60 y el patrón metodológico de refinamiento guiado por contraejemplos. Su prueba anterior establece específicamente la selección de consultas de este artículo. El coste del separador, del maestro y de construir sus certificados se registra además del precio de las consultas. Evitar materializar U puede reducir memoria; el ahorro de tiempo depende del separador y se mide frente al maestro completo. [14–15]\n",
+        "after_literal_complete": "This integration uses the SA-V6/PR60 conditional receiver problem and the counterexample-guided refinement methodological pattern. Its previous proof specifically establishes the query selection for this article. The cost of the separator, the master, and constructing their certificates is recorded in addition to the query price. Avoiding materializing U can reduce memory; the time savings depend on the separator and are measured against the full master. [14–15]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 116,
+        "source_start_index": 17416,
+        "source_end_index": 17417,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 117,
+        "source_start_index": 17417,
+        "source_end_index": 17853,
+        "before_literal_complete": "El programa de reconstrucción contrasta el procedimiento con un decodificador global independiente y enumeración completa en 43.008 perfiles de cuatro estados, tres consultas, dos observaciones iniciales y tres estructuras de costes. Incluye menús insuficientes, consultas de coste cero, empates y preguntas ya resueltas por o. En ese conjunto el máximo observado fue de cinco resoluciones; la garantía general sigue siendo |U|+1. [16]\n",
+        "after_literal_complete": "The reconstruction program contrasts the procedure with an independent global decoder and full enumeration on 43,008 profiles of four states, three queries, two initial observations, and three cost structures. It includes insufficient menus, zero-cost queries, ties, and questions already resolved by o. In that set, the maximum observed was five resolutions; the overall guarantee remains |U|+1. [16]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 118,
+        "source_start_index": 17853,
+        "source_end_index": 17854,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 119,
+        "source_start_index": 17854,
+        "source_end_index": 17927,
+        "before_literal_complete": "6.2. Consultas suficientes que sobreviven a la pérdida de una raíz común\n",
+        "after_literal_complete": "6.2. Sufficient queries that survive the loss of a common root\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 120,
+        "source_start_index": 17927,
+        "source_end_index": 17928,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 121,
+        "source_start_index": 17928,
+        "source_end_index": 18274,
+        "before_literal_complete": "Varias consultas pueden ser copias de una sola fuente y fallar juntas. El contrato de procedencia distingue evidencia directa, heredada y dependencia compartida. En redes, los grupos de riesgo compartido tratan un problema análogo: RFC 4202 §2.3 permite que un enlace pertenezca a varios grupos y deja desconocida una agrupación no suministrada.\n",
+        "after_literal_complete": "Multiple queries can be copies of a single source and fail together. The provenance contract distinguishes between direct, inherited, and shared dependency evidence. In networking, risk-sharing groups address an analogous problem: RFC 4202 §2.3 allows a link to belong to multiple groups and leaves an undisclosed grouping unknown.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 122,
+        "source_start_index": 18274,
+        "source_end_index": 18473,
+        "before_literal_complete": "Primero se estudia el caso de un grupo g(i) por consulta y la pérdida completa de hasta k grupos conocidos. Se supone que las respuestas que sobreviven conservan su veracidad y elegibilidad. [17,19]\n",
+        "after_literal_complete": "First, the case of one group g(i) per query and the complete loss of up to k known groups is studied. It is assumed that the surviving responses retain their truthfulness and eligibility. [17,19]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 123,
+        "source_start_index": 18473,
+        "source_end_index": 18474,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 124,
+        "source_start_index": 18474,
+        "source_end_index": 18639,
+        "before_literal_complete": "Proposición V4 — cobertura resistente por grupos. Un menú J sigue siendo suficiente para r tras cualquier pérdida de hasta k grupos si y sólo si, para cada par p∈U,\n",
+        "after_literal_complete": "Proposition V4 — Robust group coverage. A menu J remains sufficient for r after the loss of any set of at most k groups if and only if, for every pair p∈U,\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 125,
+        "source_start_index": 18639,
+        "source_end_index": 18665,
+        "before_literal_complete": "|{g(i):i∈J y p∈D_i}|≥k+1.\n",
+        "after_literal_complete": "|{g(i):i∈J and p∈D_i}|≥k+1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 126,
+        "source_start_index": 18665,
+        "source_end_index": 18666,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 127,
+        "source_start_index": 18666,
+        "source_end_index": 18960,
+        "before_literal_complete": "Prueba. Si los separadores seleccionados de un par pertenecen a k grupos o menos, perder esos grupos deja el par indistinguible. Si pertenecen a k+1 grupos o más, ninguna pérdida de hasta k grupos elimina todos sus separadores. Todo par conflictivo sigue cubierto y V1 establece suficiencia. ∎\n",
+        "after_literal_complete": "Proof. If the selected separators of a pair belong to k groups or fewer, losing those groups leaves the pair indistinguishable. If they belong to k+1 groups or more, no loss of up to k groups eliminates all of its separators. Every conflicting pair remains covered, and V1 establishes sufficiency. ∎\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 128,
+        "source_start_index": 18960,
+        "source_end_index": 18961,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 129,
+        "source_start_index": 18961,
+        "source_end_index": 19063,
+        "before_literal_complete": "La selección de coste mínimo sigue siendo exacta. Para cada par p y grupo g, añádase y_pg binaria con\n",
+        "after_literal_complete": "The minimum-cost selection remains exact. For each pair p and group g, add binary y_pg with\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 130,
+        "source_start_index": 19063,
+        "source_end_index": 19110,
+        "before_literal_complete": "y_pg≤Σ_{i:g(i)=g, p∈D_i}x_i,     Σ_g y_pg≥k+1,\n",
+        "after_literal_complete": "y_pg≤Σ_{i:g(i)=g, p∈D_i}x_i,     Σ_g y_pg≥k+1,\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 131,
+        "source_start_index": 19110,
+        "source_end_index": 19509,
+        "before_literal_complete": "y manténgase el objetivo Σ_i c_i x_i y las demás restricciones del menú. Existe una asignación de y si y sólo si los grupos seleccionados cumplen V4. Las desigualdades pueden convertirse con las holguras y penalizaciones de §4; la cota de penalización se vuelve a establecer para el nuevo objetivo completo. El precio es el del menú precomprometido, sin suponer un reembolso por una consulta caída.\n",
+        "after_literal_complete": "and the objective Σ_i c_i x_i and the other menu constraints remain. There is an assignment of y if and only if the selected groups satisfy V4. The inequalities can be converted with the slack and penalties of §4; the penalty bound is reset for the new full objective. The price is that of the pre-committed menu, without assuming a refund for a missed query.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 132,
+        "source_start_index": 19509,
+        "source_end_index": 19510,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 133,
+        "source_start_index": 19510,
+        "source_end_index": 19934,
+        "before_literal_complete": "Ejemplo. Dos mundos exigen respuestas 0 y 1. Tres consultas elegibles revelan el bit correcto; cuestan 1, 1 y 4. Las dos baratas dependen de la misma raíz A; la tercera de B. Exigir dos consultas elige las baratas, coste 2, pero perder A elimina ambas. Resistir la pérdida de un grupo exige una consulta de A y la de B: coste mínimo 5. El certificado explica por qué hace falta diversidad de origen en vez de contar copias.\n",
+        "after_literal_complete": "Example. Two worlds require answers of 0 and 1. Three eligible queries reveal the correct bit; they cost 1, 1, and 4. The two cheapest depend on the same root A; the third on B. Requiring two queries chooses the cheapest ones, costing 2, but losing A eliminates both. Resisting the loss of a group requires one query of A and one of B: minimum cost 5. The certificate explains why source diversity is needed instead of counting copies.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 134,
+        "source_start_index": 19934,
+        "source_end_index": 19935,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 135,
+        "source_start_index": 19935,
+        "source_end_index": 20045,
+        "before_literal_complete": "Cuando una consulta depende de varios grupos Γ_i, no se usa el atajo de k+1 etiquetas. La condición exacta es\n",
+        "after_literal_complete": "When a query depends on multiple groups Γ_i, the k+1 label shortcut is not used. The exact condition is\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 136,
+        "source_start_index": 20045,
+        "source_end_index": 20107,
+        "before_literal_complete": "Σ_{i:p∈D_i, Γ_i∩F=∅}x_i≥1 para todo p∈U y todo F⊆G con |F|≤k.\n",
+        "after_literal_complete": "Σ_{i:p∈D_i, Γ_i∩F=∅}x_i≥1 for all p∈U and all F⊆G with |F|≤k.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 137,
+        "source_start_index": 20107,
+        "source_end_index": 20368,
+        "before_literal_complete": "Se deriva aplicando V1 a las consultas que sobreviven a F. El separador puede devolver el par y el conjunto de grupos cuya pérdida lo deja sin resolver; el procedimiento de §6.1 conserva su argumento de cota inferior sobre esta familia finita de restricciones.\n",
+        "after_literal_complete": "It is derived by applying V1 to the queries that survive F. The separator can return the pair and set of groups whose loss leaves it unresolved; the procedure in §6.1 preserves its lower bound argument over this finite family of constraints.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 138,
+        "source_start_index": 20368,
+        "source_end_index": 20369,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 139,
+        "source_start_index": 20369,
+        "source_end_index": 20827,
+        "before_literal_complete": "El producto arquitectural es un menú con reserva informacional verificable. Una dependencia de origen desconocida sigue siendo una obligación de cualificación; no se transforma en independencia estadística. Los costes de descubrir grupos, verificar elegibilidad y separar fallos se contabilizan junto al cálculo. La reconstrucción contrasta ambas formulaciones con la decodificación directa después de cada pérdida, incluidas dependencias superpuestas. [18]\n",
+        "after_literal_complete": "The architectural product is a menu with verifiable information reserves. A dependency of unknown origin remains a qualification requirement; it does not become statistically independent. The costs of discovering groups, verifying eligibility, and separating failures are accounted for alongside the calculation. Reconstruction contrasts both formulations with direct decoding after each loss, including overlapping dependencies. [18]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 140,
+        "source_start_index": 20827,
+        "source_end_index": 20828,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 141,
+        "source_start_index": 20828,
+        "source_end_index": 20874,
+        "before_literal_complete": "6.3. Ventana histórica mínima con certificado\n",
+        "after_literal_complete": "6.3. Minimum historical window with certificate\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 142,
+        "source_start_index": 20874,
+        "source_end_index": 20875,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 143,
+        "source_start_index": 20875,
+        "source_end_index": 21329,
+        "before_literal_complete": "El trabajo Minimalistic Regime-Aware Early Warning Systems plantea en §§8.2–8.4 cuánto contexto histórico basta para preservar una distinción de régimen. La formulación de este artículo resuelve una versión finita y verificable de esa pregunta. Fuente de autor: Minimalistic Regime-Aware Early Warning Systems — texto de autor . El resultado V5 siguiente es una derivación de esta revisión, no un teorema que se atribuya retrospectivamente a esa fuente.\n",
+        "after_literal_complete": "The paper Minimalistic Regime-Aware Early Warning Systems raises in §§8.2–8.4 how much historical context is sufficient to preserve a regime distinction. The formulation in this article resolves a finite and verifiable version of that question. Author's source: Minimalistic Regime-Aware Early Warning Systems — author's manuscript The following V5 result is a derivation of this revision, not a theorem retrospectively attributed to that source.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 144,
+        "source_start_index": 21329,
+        "source_end_index": 21330,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 145,
+        "source_start_index": 21330,
+        "source_end_index": 21915,
+        "before_literal_complete": "Proposición V5 — frontera finita de contexto. Fijemos W finito, observación inicial o y respuesta requerida r. Sean y₁,…,y_M observaciones históricas pasivas disponibles, ordenadas desde la más reciente. La ventana k conserva el registro inicial y los primeros k datos: o_k(w)=(o(w),y₁(w),…,y_k(w)), con 0≤k≤M. Sea U_k el conjunto de pares {w,w′} que cumplen o_k(w)=o_k(w′) y r(w)≠r(w′). Entonces U_(k+1)⊆U_k. Si U_M no es vacío, cualquiera de sus pares certifica que ninguna ventana admitida resuelve la pregunta. Si U_M es vacío, existe una menor ventana suficiente k*=min{k:U_k=∅}.\n",
+        "after_literal_complete": "Proposition V5 — finite context frontier. Fix a finite W, initial observation o, and required response r. Let y₁,…,y_M be available passive historical observations, ordered from most recent. Window k retains the initial record and the first k observations: o_k(w)=(o(w),y₁(w),…,y_k(w)), with 0≤k≤M. Let U_k contain the pairs {w,w′} satisfying o_k(w)=o_k(w′) and r(w)≠r(w′). Then U_(k+1)⊆U_k. If U_M is nonempty, any pair it contains certifies that no admitted window answers the question. If U_M is empty, the smallest sufficient window exists: k*=min{k:U_k=∅}.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 146,
+        "source_start_index": 21915,
+        "source_end_index": 21916,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 147,
+        "source_start_index": 21916,
+        "source_end_index": 22638,
+        "before_literal_complete": "Un separador completo que devuelva un par de U_k o certifique U_k=∅ permite hallar k* con, como máximo, 1+⌈log₂(M+1)⌉ llamadas. Primero se prueba M. Si resulta suficiente, una búsqueda binaria mantiene un extremo inferior insuficiente —o el centinela −1— y uno superior suficiente. Cada respuesta reduce el intervalo hasta que ambos extremos son consecutivos. Se conservan las respuestas y los pares encontrados. El certificado final consiste en suficiencia de k* y, cuando k*>0, un par de U_(k*−1). La inclusión de los conjuntos U_k prueba tanto la validez como la minimalidad. Si el coste C(k) es no decreciente, k* también alcanza el mínimo coste entre las ventanas suficientes, aunque otras ventanas puedan empatar. □\n",
+        "after_literal_complete": "A complete separator that returns a pair of U_k or certifies U_k=∅ allows finding k* with at most 1+⌈log₂(M+1)⌉ calls. First, M is tested. If it proves sufficient, a binary search maintains an insufficient lower bound—or the sentinel −1—and a sufficient upper bound. Each answer reduces the interval until both bounds are consecutive. Answers and found pairs are preserved. The final certification consists of the sufficiency of k* and, when k*>0, a pair of U_(k*−1). Inclusion of the sets U_k proves both validity and minimality. If the cost C(k) is non-decreasing, k* also achieves the minimum cost among sufficient windows, even if other windows might tie. □\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 148,
+        "source_start_index": 22638,
+        "source_end_index": 22639,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 149,
+        "source_start_index": 22639,
+        "source_end_index": 23125,
+        "before_literal_complete": "Ejemplo. Tres estados a,b,c comparten la observación inicial. Sus historias, desde el dato más reciente, son a=(0,0,0), b=(0,1,0) y c=(0,0,1); la respuesta vale 0,0,1. El par a,c sigue indistinguible con dos datos y se separa con tres: k*=3. Con C(k)=k la menor ventana cuesta tres. Una consulta libre únicamente al tercer dato cuesta uno y también decide r. Elegir una ventana contigua y elegir consultas sueltas son contratos diferentes, y sus óptimos responden a esas restricciones.\n",
+        "after_literal_complete": "Example. Three states a,b,c share the initial observation. Their histories, ordered from most recent, are a=(0,0,0), b=(0,1,0) and c=(0,0,1); the response values are 0,0,1. The pair a,c remains indistinguishable after two observations and separates after three: k*=3. With C(k)=k, the smallest window costs three. An unrestricted query to the third observation alone costs one and also determines r. Selecting a contiguous window and selecting individual queries are different contracts; their optima reflect those constraints.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 150,
+        "source_start_index": 23125,
+        "source_end_index": 23126,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 151,
+        "source_start_index": 23126,
+        "source_end_index": 23308,
+        "before_literal_complete": "La cota cuenta llamadas al separador. El coste total añade lo que cuesta ejecutarlo, adquirir los datos, obtener los permisos, validar las respuestas y llegar dentro del plazo útil.\n",
+        "after_literal_complete": "The quota counts calls to the separator. The total cost includes the cost of running it, acquiring the data, obtaining permissions, validating responses, and meeting the deadline.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 152,
+        "source_start_index": 23308,
+        "source_end_index": 23807,
+        "before_literal_complete": "La monotonicidad exige conservar las observaciones anteriores. Una media nueva que las sustituya puede borrar distinciones. El perfil finito tampoco proporciona un horizonte uniforme para todos los sistemas reales. La reproducción independiente compara agrupación exhaustiva y búsqueda por testigos en 187.240 perfiles, y conserva el contraejemplo que distingue ventana y consulta. Programa y resultados: reproduction/researchgate/verify_context_and_maintenance.py y researchgate_reuse_report.json.\n",
+        "after_literal_complete": "Monotonicity requires preserving previous observations. A new mean replacing them can erase distinctions. A finite profile also fails to provide a uniform horizon for all real-world systems. Independent reproduction compares exhaustive clustering and witness search on 187,240 profiles and preserves the counterexample that distinguishes between window and query. Program and results: reproduction/researchgate/verify_context_and_maintenance.py and researchgate_reuse_report.json.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 153,
+        "source_start_index": 23807,
+        "source_end_index": 23808,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 154,
+        "source_start_index": 23808,
+        "source_end_index": 23871,
+        "before_literal_complete": "7. Cambio de contexto: conservación y reconstrucción selectiva\n",
+        "after_literal_complete": "7. Change of context: conservation and selective reconstruction\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 155,
+        "source_start_index": 23871,
+        "source_end_index": 24165,
+        "before_literal_complete": "El Hamiltoniano pertenece a un perfil versionado. Su identidad incluye pregunta, dominio, observación, respuestas, fuentes y coberturas, costes, autoridad, horizonte, precisión y compilación. Si cambia un elemento material, se comprueba qué garantías sobreviven antes de reutilizar el cálculo.\n",
+        "after_literal_complete": "The Hamiltonian belongs to a versioned profile. Its identity includes question, domain, observation, answers, sources and coverage, costs, authority, horizon, precision, and compilation. If a material element changes, it is checked which guarantees survive before reusing the calculation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 156,
+        "source_start_index": 24165,
+        "source_end_index": 24541,
+        "before_literal_complete": "Caso de conservación positiva. Si U′⊆U, las coberturas Di de las consultas seleccionadas conservan su interpretación sobre U′ y las fuentes siguen siendo elegibles, cualquier cobertura previa de U sigue cubriendo U′. Prueba: cada par restante ya tenía una consulta separadora. La suficiencia se conserva; la optimalidad de coste puede cambiar y debe comprobarse por separado.\n",
+        "after_literal_complete": "Positive preservation case. If U′⊆U, the covers Di of the selected queries retain their interpretation on U′, and the sources remain eligible, then every previous cover of U still covers U′. Proof: every remaining pair already had a separating query. Sufficiency is preserved; cost optimality can change and must be checked separately.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 157,
+        "source_start_index": 24541,
+        "source_end_index": 24749,
+        "before_literal_complete": "Caso de ampliación. Ante un par nuevo se comprueba si las consultas seleccionadas ya lo separan. Si lo hacen, la selección puede conservarse. Si no, se añaden o sustituyen consultas para cubrir lo que falta.\n",
+        "after_literal_complete": "Extension case. When a new pair is encountered, it is checked whether the selected queries already separate it. If they do, the selection can be retained. If not, queries are added or replaced to cover what is missing.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 158,
+        "source_start_index": 24749,
+        "source_end_index": 24987,
+        "before_literal_complete": "Una fuente revocada pierde su cobertura legítima. Un cambio de pregunta puede cambiar U entero. Estas reglas permiten revisar la parte afectada y verificar la nueva selección, sin exigir una reconstrucción completa ante cualquier evento.\n",
+        "after_literal_complete": "A revoked source loses its legitimate coverage. A question change can change the entire U. These rules allow for reviewing the affected portion and verifying the new selection, without requiring a complete reconstruction in any event.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 159,
+        "source_start_index": 24987,
+        "source_end_index": 25300,
+        "before_literal_complete": "El estado cuántico o unos parámetros anteriores pueden seguir siendo una inicialización útil, pero su energía se evalúa respecto del Hamiltoniano vigente. Una buena solución del perfil anterior puede ser insuficiente en el nuevo, y una cobertura suficiente anterior puede conservarse sin continuar siendo óptima.\n",
+        "after_literal_complete": "The previous quantum state or parameters may still provide a useful initialization, but their energy is evaluated against the current Hamiltonian. A good solution for the previous profile may be insufficient for the new one; a previously sufficient coverage may also remain sufficient without remaining optimal.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 160,
+        "source_start_index": 25300,
+        "source_end_index": 25605,
+        "before_literal_complete": "La ruta EAQ01/QAVA mantiene la misma disciplina sobre otro objeto: operación, modelo de riesgo, conjunto de estados, canales, horizonte y certificado. El contrato de correspondencia es común; una cobertura de consultas de este artículo no se identifica con un certificado robusto de riesgo de QAVA. [6–7]\n",
+        "after_literal_complete": "The EAQ01/QAVA route maintains the same discipline over another object: operation, risk model, state set, channels, horizon, and certificate. The correspondence contract is common; a query coverage of this article is not identified with a robust QAVA risk certificate. [6–7]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 161,
+        "source_start_index": 25605,
+        "source_end_index": 25607,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 162,
+        "source_start_index": 25607,
+        "source_end_index": 25813,
+        "before_literal_complete": "Figura 4. Contraejemplo exacto: cambiar sólo el coeficiente de x de −3 a −1 mueve el mínimo de (1,0) a (0,1). Actualización local de términos y cambio local del óptimo son propiedades diferentes. [10, §5].\n",
+        "after_literal_complete": "Figure 4. Exact counterexample: changing only the coefficient of x from −3 to −1 moves the minimum from (1,0) to (0,1). Local updating of terms and local change of optimum are different properties. [10, §5].\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 163,
+        "source_start_index": 25813,
+        "source_end_index": 25874,
+        "before_literal_complete": "8. Programa de evaluación que puede discriminar aportaciones\n",
+        "after_literal_complete": "8. Evaluation program that can differentiate contributions\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 164,
+        "source_start_index": 25874,
+        "source_end_index": 26118,
+        "before_literal_complete": "Fase 1 — fidelidad semántica e instancia de dominio. Se generan estados, observaciones y preguntas; de esas funciones se derivan U y D y se contrasta suficiencia con V1. Los seis estados abstractos de §5 conservan el control algebraico exacto.\n",
+        "after_literal_complete": "Phase 1 — semantic fidelity and domain instance. States, observations, and questions are generated; U and D are derived from these functions and sufficiency is tested against V1. The six abstract states of §5 retain exact algebraic control.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 165,
+        "source_start_index": 26118,
+        "source_end_index": 26584,
+        "before_literal_complete": "El piloto de rutas propuesto por Iván y desarrollado en la aportación de Ximo añade una instancia de dominio. Tiene tres agentes —asignación, tiempos y verificación—, dos vehículos, cuatro grupos indivisibles, seis planes candidatos, dos estados de disponibilidad y dos reglas con desempate declarado. Primero se comprueban capacidad y servicio; después se prioriza puntualidad u ocupación. Los seis planes no se identifican con los seis estados abstractos. [11–12]\n",
+        "after_literal_complete": "The route pilot proposed by Iván and developed in Ximo's contribution adds a domain instance. It has three agents—assignment, timing, and verification—two vehicles, four indivisible groups, six candidate plans, two availability states, and two tie-breaking rules. Capacity and service are checked first; then punctuality or occupancy is prioritized. The six plans are not identified with the six abstract states. [11–12]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 166,
+        "source_start_index": 26584,
+        "source_end_index": 27204,
+        "before_literal_complete": "La pregunta Q1 verifica si el plan es conforme con las restricciones y la regla declarada; Q2 pregunta qué regla se aplicó realmente. Dos reglas pueden seleccionar el mismo plan: Q1 puede quedar resuelta mientras Q2 sigue abierta. Se construyen W, o, r y D con los pares estado/regla realmente admitidos; la verdad de referencia se reserva para puntuar y no se entrega al evaluador. Se incluyen menú insuficiente, fuentes redundantes, cambio irrelevante y el control de Xinghua: un evaluador que recibe el dato decisivo pero conserva deliberadamente su respuesta debe ser detectado como fallo de recalificación. [11–12]\n",
+        "after_literal_complete": "Question Q1 checks whether the plan conforms to the constraints and the stated rule; Q2 asks which rule was actually applied. Two rules can select the same plan: Q1 can be resolved while Q2 remains open. W, o, r, and D are constructed from the actually admitted state/rule pairs; the reference truth is reserved for scoring and is not given to the evaluator. Insufficient menu, redundant sources, irrelevant change, and Xinghua control are included: an evaluator who receives the decisive data but deliberately withholds their answer should be detected as a requalification failure. [11–12]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 167,
+        "source_start_index": 27204,
+        "source_end_index": 27206,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 168,
+        "source_start_index": 27206,
+        "source_end_index": 27473,
+        "before_literal_complete": "Figura 5. El piloto distingue conformidad del plan e identificación de la regla. La verdad de referencia permanece en el registro de puntuación; el evaluador recibe sólo las observaciones autorizadas. Instancia de dominio propuesta, no ejecución del piloto. [11–12].\n",
+        "after_literal_complete": "Figure 5. The pilot distinguishes between plan conformity and rule identification. The reference truth remains in the score record; the evaluator receives only the authorized observations. Proposed domain instance, not pilot execution. [11–12].\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 169,
+        "source_start_index": 27473,
+        "source_end_index": 27774,
+        "before_literal_complete": "Fase 2 — fidelidad de codificación. Enumerar instancias pequeñas; verificar que cada mínimo global del QUBO corresponde al mínimo de cobertura y que las holguras no admiten coberturas falsas. La enumeración de 128 asignaciones de §5 cubre una instancia completa; no es una comparación de rendimiento.\n",
+        "after_literal_complete": "Phase 2 — Coding fidelity. Enumerate small instances; verify that each global minimum of the QUBO corresponds to the minimum coverage and that slacks do not allow for false coverages. Enumerating 128 assignments of §5 covers a complete instance; it is not a performance comparison.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 170,
+        "source_start_index": 27774,
+        "source_end_index": 28374,
+        "before_literal_complete": "Fase 3 — evaluación algorítmica escalada. Construir familias reproducibles variando estados, pares conflictivos, fuentes, redundancia y estructura de costes. Comparar un solucionador entero o MaxSAT competente, búsqueda exhaustiva en los casos pequeños y heurísticas clásicas con QAOA y warm-start QAOA; VQE se incluye cuando se justifique su ansatz para la misma energía. El perfil híbrido de Ximo separa construcción clásica de U/D, búsqueda y verificación. Los tamaños se motivan por esa estructura y por los bits de consultas, holguras y auxiliares, no por una cifra arbitraria de qubits. [5,12]\n",
+        "after_literal_complete": "Phase 3 — scaled algorithmic evaluation. Construct reproducible families by varying states, conflicting pairs, sources, redundancy, and cost structure. Compare a competent integer solver or MaxSAT, exhaustive search in small cases, and classical heuristics with QAOA and warm-start QAOA; VQE is included when its ansatz is justified for the same energy. Ximo's hybrid profile separates classical U/D construction, search, and verification. Sizes are motivated by this structure and by query bits, slack, and auxiliaries, not by an arbitrary number of qubits. [5,12]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 171,
+        "source_start_index": 28374,
+        "source_end_index": 28711,
+        "before_literal_complete": "Las comparaciones mantienen datos, acceso, tolerancias, objetivos y presupuestos comparables. Registran coste factible, tiempo hasta el primer candidato suficiente, brecha frente a una cota independiente y fracción infactible. También cuentan construcción de U/D, compilación, optimización, shots y profundidad de puertas de dos qubits.\n",
+        "after_literal_complete": "The comparisons maintain comparable data, access, tolerances, objectives, and budgets. They record feasible cost, time to first sufficient candidate, gap to an independent bound, and infeasible fraction. They also account for U/D construction, compilation, optimization, shots, and two-qubit gate depth.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 172,
+        "source_start_index": 28711,
+        "source_end_index": 28950,
+        "before_literal_complete": "Se informan por separado simulación ideal, simulación ruidosa y hardware físico. La suficiencia certificada y la optimalidad siguen siendo resultados distintos; muestrear candidatos no acredita haber explorado todas las opciones. [5,7,12]\n",
+        "after_literal_complete": "Ideal simulation, noisy simulation, and physical hardware are reported separately. Certified sufficiency and optimality remain distinct outcomes; sampling candidates does not guarantee that all options have been explored. [5,7,12]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 173,
+        "source_start_index": 28950,
+        "source_end_index": 29337,
+        "before_literal_complete": "Fase 4 — adaptación prospectiva. Demostrar primero una R2 competente; congelar ambos mecanismos generales; introducir después un R3 admitido que cambie pregunta, fuente, coste material o capacidad dentro del protocolo. Contabilizar descubrimiento y recalificación, además del solver. Mantener controles donde el cambio permite conservar la solución y donde exige una nueva consulta. [8]\n",
+        "after_literal_complete": "Phase 4 — prospective adaptation. First, demonstrate a competent R2; freeze both general mechanisms; then introduce an accepted R3 that changes the question, source, material cost, or capacity within the protocol. Account for discovery and requalification, in addition to the solver. Maintain controls where the change allows the solution to be retained and where it requires a new consultation. [8]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 174,
+        "source_start_index": 29337,
+        "source_end_index": 29623,
+        "before_literal_complete": "La comparación separa dos ejes: arquitectura de cualificación convencional/EA y cálculo clásico/cuántico. Así puede atribuirse una mejora a conseguir una base suficiente antes, conservar más trabajo válido o explorar mejor combinaciones, sin mezclar esos mecanismos en una única cifra.\n",
+        "after_literal_complete": "The comparison separates two axes: conventional/EA qualification architecture and classical/quantum calculation. This allows for an improvement to be attributed to achieving a sufficient base earlier, retaining more valid work, or exploring better combinations, without conflating these mechanisms into a single figure.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 175,
+        "source_start_index": 29623,
+        "source_end_index": 30030,
+        "before_literal_complete": "A22 mantiene su valor como control de diagnóstico P1–P6 y A16 como patrón de contra-modelos; sus seis coordenadas no son la firma ternaria (α,β,γ), ni las decisiones zi, ni los siete bits de la instancia. El benchmark del selector debe construirse desde sus estados y consultas, con un puente explícito si incorpora escenarios del cubo. A23 proporciona la disciplina de revisar esa fidelidad semántica. [9]\n",
+        "after_literal_complete": "A22 retains its role as a P1–P6 diagnostic control, and A16 as a counter-model pattern; their six coordinates are neither the ternary signature (α,β,γ), nor the decisions zi, nor the instance's seven bits. The selector benchmark must be constructed from its states and queries, with an explicit bridge if cube scenarios are included. A23 provides the discipline for checking that semantic fidelity. [9]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 176,
+        "source_start_index": 30030,
+        "source_end_index": 30071,
+        "before_literal_complete": "9. Coste completo y criterios de impacto\n",
+        "after_literal_complete": "9. Full cost and impact criteria\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 177,
+        "source_start_index": 30071,
+        "source_end_index": 30507,
+        "before_literal_complete": "Para la arquitectura se registra captura y conservación de trazas, adquisición de fuentes, autorización, modelado, construcción de U/D, revisión y respuesta humana, ejecución de consultas, mantenimiento y actualización. Para el recurso cuántico se añaden codificación, compilación, preparación, colas, shots, optimización de parámetros, mitigación y verificación. Los costes compartidos se cuentan una vez y su amortización se declara.\n",
+        "after_literal_complete": "For the architecture, trace capture and preservation, source acquisition, authorization, modeling, construction of U/D, human review and response, query execution, maintenance, and upgrades are recorded. For the quantum resource, coding, compilation, preparation, queuing, shots, parameter optimization, mitigation, and verification are added. Shared costs are counted once, and their amortization is declared.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 178,
+        "source_start_index": 30507,
+        "source_end_index": 30928,
+        "before_literal_complete": "La reutilización de pruebas puede producir un ahorro independiente del solver: Σi∈S(ci−vi)−h, siguiendo SA-U5. Un certificado barato de aplicar puede evitar muchas reconstrucciones y hacer viable una respuesta dentro del horizonte. Una propiedad cualificada de una frontera puede dirigir la consulta sin reconstruir todos los datos de objeto, como muestra SA-V3. Estos mecanismos ya tienen fundamento en el corpus. [1,4]\n",
+        "after_literal_complete": "Proof reuse can produce a solver-independent saving of Σi∈S(ci−vi)−h, following SA-U5. A certificate that is inexpensive to apply may avoid many reconstructions and make a response feasible within the horizon. A qualified property of a frontier can direct a query without reconstructing all object-level data, as SA-V3 shows. These mechanisms already have foundations in the corpus. [1,4]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 179,
+        "source_start_index": 30928,
+        "source_end_index": 31287,
+        "before_literal_complete": "El impacto se expresa en resultados concretos: recuperar una decisión suficientemente fundada dentro del plazo; reducir consultas o revalidaciones; conservar operaciones no afectadas; y mantener verificabilidad entre receptores. Una mejora de búsqueda es otro resultado posible y necesita su propia evidencia. El protocolo preserva ambos tipos de aportación.\n",
+        "after_literal_complete": "The impact is expressed in concrete results: obtaining a sufficiently well-founded decision within the timeframe; reducing consultations or revalidations; preserving unaffected operations; and maintaining verifiability among recipients. An improved search is another possible outcome and requires its own evidence. The protocol preserves both types of contribution.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 180,
+        "source_start_index": 31287,
+        "source_end_index": 31348,
+        "before_literal_complete": "10. Búsqueda adversarial de testigos y reparación controlada\n",
+        "after_literal_complete": "10. Adversarial witness search and controlled repair\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 181,
+        "source_start_index": 31348,
+        "source_end_index": 31668,
+        "before_literal_complete": "La rama paralela v0.2 añade una separación útil: maximizar daño para buscar fallos y minimizar coste para reparar. Esta edición la integra como dos problemas distintos de la selección de consultas de §§2–6. Un estado dañado, un par que demuestra insuficiencia y una reparación ejecutable tienen certificados diferentes.\n",
+        "after_literal_complete": "Parallel branch v0.2 adds a useful separation: maximizing damage for fault finding and minimizing cost for repair. This edition integrates it as two distinct problems in the query selection of §§2–6. A damaged state, a pair demonstrating failure, and an executable repair have different certificates.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 182,
+        "source_start_index": 31668,
+        "source_end_index": 31936,
+        "before_literal_complete": "PC — búsqueda de insuficiencia de una interfaz. El certificado exacto es un par w,w′ factible con o(w)=o(w′) y r(w)≠r(w′). Un optimizador puede buscarlo exigiendo que ambos estados sean factibles y tengan la misma observación, mientras favorece respuestas diferentes.\n",
+        "after_literal_complete": "PC — interface insufficiency search. The exact certificate is a feasible pair w,w′ with o(w)=o(w′) and r(w)≠r(w′). An optimizer can search for it by requiring that both states be feasible and have the same observation, while favoring different responses.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 183,
+        "source_start_index": 31936,
+        "source_end_index": 32217,
+        "before_literal_complete": "Encontrar un único estado con ν>0 demuestra que existe un estado obstruido. Para demostrar insuficiencia hay que mostrar además la confusión entre estados: una interfaz completa podría reconocer correctamente que ese primer estado no es admisible. La diferencia se sigue de D3-S1.\n",
+        "after_literal_complete": "Finding a single state with ν>0 proves that a blocked state exists. To demonstrate insufficiency, one must also show confusion between states: a complete interface could correctly recognize that this first state is inadmissible. The difference follows from D3-S1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 184,
+        "source_start_index": 32217,
+        "source_end_index": 32860,
+        "before_literal_complete": "Extensión adversarial. El mismo par testigo permite un ensayo de seguridad: comparar búsqueda clásica estructurada y búsqueda cuántica o variacional con igual dominio, observación y acceso al verificador. Se miden por separado hallar el par y comprobarlo. Una ganancia del buscador no implica automáticamente una asimetría frente al defensor: éste tiene otra tarea y otro presupuesto. Inducir un fallo exige además acciones, autoridad y transiciones factibles, por lo que corresponde al modelo de intervención y no se deduce de localizar dos estados. Así se preserva el objeto verificable de PC y su utilidad para evaluación de amenazas. [13]\n",
+        "after_literal_complete": "Adversarial extension. The same test pair allows for a security test: comparing classical structured search and quantum or variational search with equal domain, observation, and access to the verifier. Finding the pair and verifying it are measured separately. A gain for the searcher does not automatically imply an asymmetry against the defender: the latter has a different task and a different assumption. Inducing a failure also requires actions, authority, and feasible transitions, and therefore corresponds to the intervention model and is not derived from locating two states. This preserves the verifiable object of PC and its usefulness for threat assessment. [13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 185,
+        "source_start_index": 32860,
+        "source_end_index": 33255,
+        "before_literal_complete": "Control cuadrático de daño. Sean pj,rj∈{0,1}, j=1,2,3, literales de premisa y recalificación, y ν=Σj(1−pj)(1−rj). Minimizar −ν sobre estados factibles busca daño máximo. Estos seis literales no se identifican con los seis principios P1–P6 del corpus. Un emparejamiento sintético es un control de codificación; necesita un puente adicional para representar una situación real de esos principios.\n",
+        "after_literal_complete": "Quadratic damage control. Let pj,rj∈{0,1}, j=1,2,3, be premise and requalification literals, and let ν=Σj(1−pj)(1−rj). Minimizing −ν over feasible states seeks maximum damage. These six literals are distinct from the corpus's six principles P1–P6. A synthetic matching is an encoding control; representing an actual instance of those principles requires an additional bridge.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 186,
+        "source_start_index": 33255,
+        "source_end_index": 33685,
+        "before_literal_complete": "Con la convención explícita b=(I−Zb)/2, el Hamiltoniano del daño negativo es HPC=−¼Σj[I+Zpj+Zrj+ZpjZrj]. Su energía coincide exactamente con −ν en las 64 asignaciones de los seis bits. La enumeración realizada en esta edición verifica esa igualdad en todas ellas: todos los literales cero dan −3; todos uno dan cero. Una convención alternativa de espín debe transformar simultáneamente los términos de objetivo y de penalización.\n",
+        "after_literal_complete": "With the explicit convention b=(I−Zb)/2, the negative-damage Hamiltonian is HPC=−¼Σj[I+Zpj+Zrj+ZpjZrj]. Its energy equals −ν on all 64 assignments of the six bits. This edition's enumeration verifies that equality in every assignment: all literals zero give −3; all literals one give zero. An alternative spin convention must transform both the objective and penalty terms consistently.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 187,
+        "source_start_index": 33685,
+        "source_end_index": 33846,
+        "before_literal_complete": "PR — reparación controlada. Se parte de un estado observado x₀. Las variables eligen intervenciones elegibles; no permiten reescribir libremente hechos físicos.\n",
+        "after_literal_complete": "PR — controlled repair. It starts from an observed state x₀. The variables choose eligible interventions; they do not allow free rewriting of physical facts.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 188,
+        "source_start_index": 33846,
+        "source_end_index": 34209,
+        "before_literal_complete": "Las restricciones fijan qué observaciones son inmutables, qué acciones pueden modificar otros campos y qué autoridad, secuencia y recursos requieren. Se minimiza el coste de intervención junto con las penalizaciones por daño residual y por violaciones de factibilidad. El resultado propone un plan: aún hay que verificar su ejecución y la base nueva que produce.\n",
+        "after_literal_complete": "The constraints define which observations are immutable, which actions can modify other fields, and what authority, sequence, and resources are required. The cost of intervention is minimized, along with penalties for residual damage and feasibility violations. The result proposes a plan; its implementation and the resulting new foundation still need to be verified.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 189,
+        "source_start_index": 34209,
+        "source_end_index": 34631,
+        "before_literal_complete": "Para preservar restricciones con penalizaciones generales, debe conocerse una separación positiva δ entre cero y cualquier violación no nula y una cota Δ de variación del objetivo relevante. Una condición suficiente es λδ>Δ, con un punto factible de referencia. Las penalizaciones enteras por cuadrados de §§4–5 tienen δ=1 y la cota allí demostrada. Un polinomio no negativo arbitrario no hereda esa cota sin comprobar δ.\n",
+        "after_literal_complete": "To preserve restrictions with general penalties, a positive separation δ between zero and any nonzero violation and a bound Δ on the variation of the relevant objective must be known. A sufficient condition is λδ>Δ, with a feasible reference point. The integer square penalties in §§4–5 have δ=1 and the bound proven there. An arbitrary nonnegative polynomial does not inherit that bound without checking δ.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 190,
+        "source_start_index": 34631,
+        "source_end_index": 34978,
+        "before_literal_complete": "Si hace falta cuadratizar términos de orden superior, una auxiliar w=xy puede imponerse con M(xy−2xw−2yw+3w), que es cero exactamente cuando w=xy. M debe dominar la variación del objetivo que esa sustitución puede alterar; se registran auxiliares y cota. Introducir una auxiliar no acredita que el resto del modelo haya conservado su significado.\n",
+        "after_literal_complete": "If higher-order terms require quadratization, the auxiliary relation w=xy can be enforced by M(xy−2xw−2yw+3w), which is zero exactly when w=xy. M must dominate the variation in the objective that this substitution can affect; record the auxiliaries and the bound. Introducing an auxiliary variable does not establish that the rest of the model has preserved its meaning.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 191,
+        "source_start_index": 34978,
+        "source_end_index": 35286,
+        "before_literal_complete": "Las tres familias se complementan. PC localiza una distinción o condición que falta; la selección de consultas obtiene una base suficiente para responder; PR elige intervenciones para cambiar el estado o recuperar una operación. La evaluación de cada una mantiene su objetivo, su autoridad y su certificado.\n",
+        "after_literal_complete": "The three families complement each other. PC identifies a missing distinction or condition; the selection of consultations provides a sufficient basis for response; PR chooses interventions to change the status or recover a procedure. Each evaluation maintains its objective, authority, and certification.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 192,
+        "source_start_index": 35286,
+        "source_end_index": 35288,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 193,
+        "source_start_index": 35288,
+        "source_end_index": 35447,
+        "before_literal_complete": "Figura 6. Las tres familias mantienen objetivos y certificados distintos: par testigo, cobertura suficiente o plan de intervención factible y autorizado. §10.\n",
+        "after_literal_complete": "Figure 6. The three families maintain different objectives and certifications: witness pair, sufficient coverage, or feasible and authorized intervention plan. §10.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 194,
+        "source_start_index": 35447,
+        "source_end_index": 35835,
+        "before_literal_complete": "De los objetos de FG-TIDA a una instancia de consultas verificable. La discusión de Theme 60 distingue referencias con independencia establecida, referencias con una raíz compartida conocida y referencias cuya relación material no se puede establecer. El primer planteamiento fue una comparación propuesta por el autor de este artículo, no un resultado de interoperabilidad ya ejecutado.\n",
+        "after_literal_complete": "From FG-TIDA objects to a verifiable query instance. The Theme 60 discussion distinguishes references with established independence, references with a known shared root, and references whose material relationship cannot be established. The first formulation was a comparison proposed by this article's author, not an already implemented interoperability result.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 195,
+        "source_start_index": 35835,
+        "source_end_index": 36148,
+        "before_literal_complete": "El contraste da una entrada concreta para §6.2: cada consulta debe vincularse a la evidencia que entrega y a las dependencias de origen efectivamente establecidas; contar proveedores o réplicas no sustituye ese mapa. Una relación desconocida permanece como tal y no crea dos grupos de fallo independientes. [FG7]\n",
+        "after_literal_complete": "The contrast provides a concrete entry for §6.2: each query must be linked to the evidence it provides and to the effectively established source dependencies; counting suppliers or replicas does not replace that map. An unknown relationship remains unknown and does not create two separate fault groups. [FG7]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 196,
+        "source_start_index": 36148,
+        "source_end_index": 36787,
+        "before_literal_complete": "Banga añade una separación útil para el verificador: evidencia disponible, evidencia realmente presentada, estado medido/afirmado/no evaluado y decisión sobre la acción exacta. Aplicada aquí, una consulta seleccionada por el optimizador sólo cubre un par cuando el resultado autorizado y disponible en la ventana realmente permite separarlo. El perfil puede registrar esa cadena consulta–resultado–distinción–raíz; el verificador comprueba la cobertura y la reserva con esos objetos, sin exigir un formato universal nuevo. Esto vuelve implementable la reducción QUBO y permite comparar solvers sobre la misma instancia cualificada. [FG11]\n",
+        "after_literal_complete": "Banga adds a useful distinction for the verifier: available evidence, evidence actually presented, measured/asserted/unevaluated status, and a decision on the exact action. Applied here, a query selected by the optimizer covers a pair only when its authorized result, available within the window, actually separates that pair. The profile can record the query–result–distinction–root chain; the verifier checks coverage and reserves against those objects, without requiring a new universal format. This makes the QUBO reduction implementable and allows solvers to be compared on the same qualified instance. [FG11]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 197,
+        "source_start_index": 36787,
+        "source_end_index": 37166,
+        "before_literal_complete": "[FG7] Pam Dixon, World Privacy Forum, Theme 60, separación entre el contenido del registro de autoridad y el alcance/recencia de su consulta, 6 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, tres casos de composición de referencias, 15 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .\n",
+        "after_literal_complete": "[FG7] Pam Dixon, World Privacy Forum, Theme 60, separation between the content of the authority record and the scope/recency of your query, November 6, 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, three cases of reference composition, November 15, 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 198,
+        "source_start_index": 37166,
+        "source_end_index": 37423,
+        "before_literal_complete": "[FG11] Rishabh Banga, Theme 16, source binding and separation of available authority/capacity, presented evidence, exact-action decision and operational effect, updated 30 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7291646574 .\n",
+        "after_literal_complete": "[FG11] Rishabh Banga, Theme 16, source binding and separation of available authority/capacity, presented evidence, exact-action decision and operational effect, updated 30 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7291646574 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 199,
+        "source_start_index": 37423,
+        "source_end_index": 37424,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 200,
+        "source_start_index": 37424,
+        "source_end_index": 37899,
+        "before_literal_complete": "La selección de sensores ofrece un vecino directamente reutilizable. Sela Perelman y colaboradores formulan la identificación de fallos en redes de agua como minimum test cover y la relacionan con set cover. Ese resultado respalda la traducción de distinciones a cobertura y aporta comparadores clásicos para la selección. El objetivo receptor de este artículo usa los pares U(r|o): separa lo que cambia la respuesta, conservando el resto de la información disponible. [EC3]\n",
+        "after_literal_complete": "The selection of sensors offers a directly reusable neighbor. Sela Perelman and colleagues formulate the identification of faults in water networks as minimum test cover and relate it to set cover. This result supports the translation of distinctions to coverage and provides classic comparators for selection. The receiving objective of this article uses the pairs U(r|o): it separates what changes the response, preserving the rest of the available information. [EC3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 201,
+        "source_start_index": 37899,
+        "source_end_index": 38194,
+        "before_literal_complete": "El ahorro puede ser estricto. Tómense tres estados a,b,c con el mismo resumen, respuesta r(a)=r(b)=0 y r(c)=1, y dos consultas de coste uno: Q₁=(0,0,1), Q₂=(0,1,0), en ese orden de estados. Q₁ sola permite responder y cuesta uno; identificar los tres estados exige ambas consultas y cuesta dos.\n",
+        "after_literal_complete": "The savings can be strict. Take three states a, b, c with the same summary, answer r(a) = r(b) = 0 and r(c) = 1, and two queries costing one: Q₁ = (0, 0, 1), Q₂ = (0, 1, 0), in that order of states. Q₁ alone allows answering and costs one; identifying the three states requires both queries and costs two.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 202,
+        "source_start_index": 38194,
+        "source_end_index": 38379,
+        "before_literal_complete": "La cobertura para la pregunta es un subconjunto de la cobertura para identificación completa, por lo que su óptimo no puede costar más, y esta instancia prueba la desigualdad estricta.\n",
+        "after_literal_complete": "The coverage for the question is a subset of the coverage for full identification, so its optimum cannot cost more, and this instance proves the strict inequality.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 203,
+        "source_start_index": 38379,
+        "source_end_index": 38602,
+        "before_literal_complete": "A ese objetivo se añaden la elegibilidad de las fuentes, la reserva ante raíces comunes y el verificador de suficiencia: el solver optimiza una necesidad material de la decisión, con un certificado de lo que ha recuperado.\n",
+        "after_literal_complete": "That objective is accompanied by source eligibility, a reserve against common-root losses, and the sufficiency verifier: the solver optimizes a material need of the decision and supplies a certificate of what it has recovered.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 204,
+        "source_start_index": 38602,
+        "source_end_index": 38895,
+        "before_literal_complete": "[EC3] Lina Sela Perelman, Waseem Abbas, Xenofon Koutsoukos and Saurabh Amin. Sensor placement for fault location identification in water networks: A minimum test cover approach. Automatica72(2016):166–176;doi10.1016/j.automatica.2016.06.005. https://doi.org/10.1016/j.automatica.2016.06.005 .\n",
+        "after_literal_complete": "[EC3] Lina Sela Perelman, Waseem Abbas, Xenofon Koutsoukos and Saurabh Amin. Sensor placement for fault location identification in water networks: A minimum test cover approach. Automatica72(2016):166–176;doi10.1016/j.automatica.2016.06.005. https://doi.org/10.1016/j.automatica.2016.06.005 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 205,
+        "source_start_index": 38895,
+        "source_end_index": 38896,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 206,
+        "source_start_index": 38896,
+        "source_end_index": 38941,
+        "before_literal_complete": "Del menú óptimo a una adquisición ejecutable\n",
+        "after_literal_complete": "From optimal menu to executable acquisition\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 207,
+        "source_start_index": 38941,
+        "source_end_index": 38942,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 208,
+        "source_start_index": 38942,
+        "source_end_index": 39265,
+        "before_literal_complete": "El método candidato TG4.2 R1 (§4.5) parte de una decisión, sus rutas admitidas, la última hora útil y el trabajo necesario para establecer cada premisa. V1 y V3 precisan el producto que esa adquisición debe entregar: un menú admisible, su coste, la cobertura de cada par relevante y un testigo cuando falta una distinción.\n",
+        "after_literal_complete": "The candidate method TG4.2 R1 (§4.5) starts with a decision, its admissible routes, the last useful time, and the work required to establish each premise. V1 and V3 specify the product that this acquisition must deliver: an admissible menu, its cost, the coverage of each relevant pair, and a witness when a distinction is missing.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 209,
+        "source_start_index": 39265,
+        "source_end_index": 39636,
+        "before_literal_complete": "El precio optimizado corresponde al contrato de consultas declarado; el registro de ejecución añade acceso, verificación, maestro y separador, y comprueba el retorno útil. Si una consulta crea una autorización u otra condición institucional, se representa como transición de estado y se evalúa con el contrato de R1, en lugar de tratarla como lectura del mundo anterior.\n",
+        "after_literal_complete": "The optimized price corresponds to the declared query contract; the execution log adds access, verification, master, and separator, and checks the useful return. If a query creates an authorization or other institutional condition, it is represented as a state transition and evaluated against the R1 contract, rather than being treated as a read from the previous world.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 210,
+        "source_start_index": 39636,
+        "source_end_index": 39920,
+        "before_literal_complete": "Esta separación permite encargar la búsqueda a distintos solvers y aceptar su salida mediante el mismo certificado: cobertura para suficiencia y una cota inferior coincidente para optimalidad. La decisión concreta guía tanto el ahorro informativo como la prueba que debe acompañarlo.\n",
+        "after_literal_complete": "This separation allows the search to be entrusted to different solvers and their output to be accepted using the same certificate: coverage for sufficiency and a matching lower bound for optimality. The specific decision guides both the information savings and the evidence that must accompany them.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 211,
+        "source_start_index": 39920,
+        "source_end_index": 40421,
+        "before_literal_complete": "[IM3] Abril Palma, I. WG4-I-008 (21 octubre 2026), TG4.1-I-004 §§9/10/13/15 (29 octubre 2026) y método candidato TG4.2 R1 §4.5 / Anexo C (12 noviembre 2026). Contribuciones técnicas con estado propio; sus reglas operativas se explican aquí. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .\n",
+        "after_literal_complete": "[IM3] Abril Palma, I. WG4-I-008 (21 October 2026), TG4.1-I-004 §§9/10/13/15 (29 October 2026) and candidate method TG4.2 R1 §4.5 / Annex C (12 November 2026). Technical contributions with their own status; their operating rules are explained here. Public reference of the recipient contract: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 212,
+        "source_start_index": 40421,
+        "source_end_index": 40422,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 213,
+        "source_start_index": 40422,
+        "source_end_index": 40469,
+        "before_literal_complete": "11. Trabajo conjunto y productos normalizables\n",
+        "after_literal_complete": "11. Joint work and standardizable products\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 214,
+        "source_start_index": 40469,
+        "source_end_index": 41140,
+        "before_literal_complete": "El trabajo conjunto tiene objetos científicos identificables. La línea EA aporta semántica receptora, contextos, fuentes, suficiencia, reducción QUBO/Ising, verificador y comparación prospectiva. La propuesta de Ximo aporta el piloto de rutas, las preguntas Q1/Q2, controles y el perfil híbrido; el trabajo con especialistas QAVA puede desarrollar construcción de instancias, ansatz, mezcladores, parámetros y análisis de recursos. La transferencia propuesta mediante TUNIRE aporta requisitos del operador y costes de adopción. Cada resultado se atribuye a su fuente; la distribución de ejecución y la autoría final se acuerdan al revisar el manuscrito conjunto. [11–12]\n",
+        "after_literal_complete": "The collaborative work has identifiable scientific objectives. The EA line contributes receiver semantics, contexts, sources, sufficiency, QUBO/Ising reduction, verifier, and prospective comparison. Ximo's proposal contributes the route pilot, Q1/Q2 questions, controls, and hybrid profile; the work with QAVA specialists can develop instance building, ansatz, mixers, parameters, and resource analysis. The proposed transfer via TUNIRE contributes operator requirements and adoption costs. Each result is attributed to its source; the distribution of execution and final authorship are agreed upon when reviewing the joint manuscript. [11–12]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 215,
+        "source_start_index": 41140,
+        "source_end_index": 41479,
+        "before_literal_complete": "Los productos que D4 puede examinar para normalización son el perfil versionado del problema, el contrato de candidato y verificador, las condiciones de conservación bajo cambio, la separación entre suficiencia y optimalidad y el registro prospectivo de costes. La estandarización puede alojar ese contrato sin elegir un solver universal.\n",
+        "after_literal_complete": "The products that D4 can examine for standardization are the versioned problem profile, the candidate-verifier contract, the conservation conditions under change, the separation between sufficiency and optimality, and the prospective cost record. Standardization can accommodate this contract without choosing a universal solver.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 216,
+        "source_start_index": 41479,
+        "source_end_index": 41541,
+        "before_literal_complete": "Demostración ejecutable — el óptimo y su certificado completo\n",
+        "after_literal_complete": "Runnable demo — the optimal version and its full certificate\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 217,
+        "source_start_index": 41541,
+        "source_end_index": 41833,
+        "before_literal_complete": "Las tres decisiones a, b y c seleccionan consultas; los otros cuatro bits representan holguras de cobertura. El programa recorre las 128 asignaciones, calcula exactamente la energía de §5 y comprueba las cinco coberturas factibles. Copiar el bloque completo en p3.py y ejecutar python p3.py.\n",
+        "after_literal_complete": "The three binary variables a, b, and c select queries; the other four bits encode coverage slack. The program enumerates all 128 assignments, computes the exact energy from §5, and checks the five feasible menus. Copy the entire block into p3.py and run python p3.py.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 218,
+        "source_start_index": 41833,
+        "source_end_index": 41834,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 219,
+        "source_start_index": 41834,
+        "source_end_index": 41902,
+        "before_literal_complete": "\"\"\"Exact seven-bit QUBO: compare every assignment with coverage.\"\"\"\n",
+        "after_literal_complete": "\"\"\"Exact seven-bit QUBO: compare every assignment with coverage.\"\"\"\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 220,
+        "source_start_index": 41902,
+        "source_end_index": 41932,
+        "before_literal_complete": "from itertools import product\n",
+        "after_literal_complete": "from itertools import product\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 221,
+        "source_start_index": 41932,
+        "source_end_index": 41944,
+        "before_literal_complete": "import json\n",
+        "after_literal_complete": "import json\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 222,
+        "source_start_index": 41944,
+        "source_end_index": 41945,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 223,
+        "source_start_index": 41945,
+        "source_end_index": 41963,
+        "before_literal_complete": "if not __debug__:\n",
+        "after_literal_complete": "if not __debug__:\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 224,
+        "source_start_index": 41963,
+        "source_end_index": 42030,
+        "before_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "after_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 225,
+        "source_start_index": 42030,
+        "source_end_index": 42031,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 226,
+        "source_start_index": 42031,
+        "source_end_index": 42041,
+        "before_literal_complete": "rows = []\n",
+        "after_literal_complete": "rows = []\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 227,
+        "source_start_index": 42041,
+        "source_end_index": 42080,
+        "before_literal_complete": "for bits in product((0, 1), repeat=7):\n",
+        "after_literal_complete": "for bits in product((0, 1), repeat=7):\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 228,
+        "source_start_index": 42080,
+        "source_end_index": 42115,
+        "before_literal_complete": "    a, b, c, s1, s2, s3, s4 = bits\n",
+        "after_literal_complete": "    a, b, c, s1, s2, s3, s4 = bits\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 229,
+        "source_start_index": 42115,
+        "source_end_index": 42147,
+        "before_literal_complete": "    residual = (a + c - 1 - s1,\n",
+        "after_literal_complete": "    residual = (a + c - 1 - s1,\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 230,
+        "source_start_index": 42147,
+        "source_end_index": 42190,
+        "before_literal_complete": "                a + b + c - 1 - s2 - 2*s3,\n",
+        "after_literal_complete": "                a + b + c - 1 - s2 - 2*s3,\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 231,
+        "source_start_index": 42190,
+        "source_end_index": 42222,
+        "before_literal_complete": "                b + c - 1 - s4)\n",
+        "after_literal_complete": "                b + c - 1 - s4)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 232,
+        "source_start_index": 42222,
+        "source_end_index": 42249,
+        "before_literal_complete": "    cost = 3*a + 3*b + 5*c\n",
+        "after_literal_complete": "    cost = 3*a + 3*b + 5*c\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 233,
+        "source_start_index": 42249,
+        "source_end_index": 42308,
+        "before_literal_complete": "    energy = cost + 12*sum(value**2 for value in residual)\n",
+        "after_literal_complete": "    energy = cost + 12*sum(value**2 for value in residual)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 234,
+        "source_start_index": 42308,
+        "source_end_index": 42359,
+        "before_literal_complete": "    rows.append((energy, bits, not any(residual)))\n",
+        "after_literal_complete": "    rows.append((energy, bits, not any(residual)))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 235,
+        "source_start_index": 42359,
+        "source_end_index": 42397,
+        "before_literal_complete": "minimum = min(row[0] for row in rows)\n",
+        "after_literal_complete": "minimum = min(row[0] for row in rows)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 236,
+        "source_start_index": 42397,
+        "source_end_index": 42463,
+        "before_literal_complete": "winners = [bits for energy, bits, _ in rows if energy == minimum]\n",
+        "after_literal_complete": "winners = [bits for energy, bits, _ in rows if energy == minimum]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 237,
+        "source_start_index": 42463,
+        "source_end_index": 42494,
+        "before_literal_complete": "feasible = [(bits[:3], energy)\n",
+        "after_literal_complete": "feasible = [(bits[:3], energy)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 238,
+        "source_start_index": 42494,
+        "source_end_index": 42548,
+        "before_literal_complete": "            for energy, bits, valid in rows if valid]\n",
+        "after_literal_complete": "            for energy, bits, valid in rows if valid]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 239,
+        "source_start_index": 42548,
+        "source_end_index": 42595,
+        "before_literal_complete": "assert len(rows) == 128 and len(feasible) == 5\n",
+        "after_literal_complete": "assert len(rows) == 128 and len(feasible) == 5\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 240,
+        "source_start_index": 42595,
+        "source_end_index": 42654,
+        "before_literal_complete": "assert minimum == 5 and winners == [(0, 0, 1, 0, 0, 0, 0)]\n",
+        "after_literal_complete": "assert minimum == 5 and winners == [(0, 0, 1, 0, 0, 0, 0)]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 241,
+        "source_start_index": 42654,
+        "source_end_index": 42702,
+        "before_literal_complete": "assert all(a+c >= 1 and a+b+c >= 1 and b+c >= 1\n",
+        "after_literal_complete": "assert all(a+c >= 1 and a+b+c >= 1 and b+c >= 1\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 242,
+        "source_start_index": 42702,
+        "source_end_index": 42743,
+        "before_literal_complete": "           for (a, b, c), _ in feasible)\n",
+        "after_literal_complete": "           for (a, b, c), _ in feasible)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 243,
+        "source_start_index": 42743,
+        "source_end_index": 42807,
+        "before_literal_complete": "print(json.dumps({\"assignments\": len(rows), \"minimum\": minimum,\n",
+        "after_literal_complete": "print(json.dumps({\"assignments\": len(rows), \"minimum\": minimum,\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 244,
+        "source_start_index": 42807,
+        "source_end_index": 42875,
+        "before_literal_complete": "                  \"selected\": [\"Qc\"], \"feasible_menus\": feasible}))\n",
+        "after_literal_complete": "                  \"selected\": [\"Qc\"], \"feasible_menus\": feasible}))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 245,
+        "source_start_index": 42875,
+        "source_end_index": 42876,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 246,
+        "source_start_index": 42876,
+        "source_end_index": 43017,
+        "before_literal_complete": "Resultado: el mínimo global es único, selecciona Qc y vale 5. Qa y Qb juntas cuestan 6; el solucionador se contrasta con un óptimo conocido.\n",
+        "after_literal_complete": "Result: the global minimum is unique, selects Qc and is worth 5. Qa and Qb together cost 6; the solver is compared with a known optimum.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 247,
+        "source_start_index": 43017,
+        "source_end_index": 43121,
+        "before_literal_complete": "Fuente completa y comprobación conjunta: p3.py y run_all.py en el paquete reproducible de esta edición.\n",
+        "after_literal_complete": "Full source and joint verification: p3.py and run_all.py in the reproducible package of this edition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 248,
+        "source_start_index": 43121,
+        "source_end_index": 43122,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 249,
+        "source_start_index": 43122,
+        "source_end_index": 43137,
+        "before_literal_complete": "12. Conclusión\n",
+        "after_literal_complete": "12. Conclusion\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 250,
+        "source_start_index": 43137,
+        "source_end_index": 43495,
+        "before_literal_complete": "Elegir la recalificación que falta para una decisión da una forma técnica concreta al encuentro entre EA y cuántica. El corpus ya contenía el criterio de suficiencia, los pares conflictivos y la selección de consultas. La reducción QUBO/Ising explícita, la prueba de conservación del óptimo y la instancia completamente enumerada conectan ahora esas piezas.\n",
+        "after_literal_complete": "Choosing the missing requalification for a decision gives concrete technical form to the encounter between EA and quantum mechanics. The corpus already contained the sufficiency criterion, conflicting pairs, and query selection. The explicit QUBO/Ising reduction, the optimum conservation test, and the fully enumerated instance now connect these pieces.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 251,
+        "source_start_index": 43495,
+        "source_end_index": 43883,
+        "before_literal_complete": "El resultado arquitectónico es volver a disponer de una base suficiente y mantenerla mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar la búsqueda de candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan unidos por un contrato que, bajo cambio, sigue siendo aplicable sólo mientras sus condiciones continúen establecidas.\n",
+        "after_literal_complete": "The architectural outcome is to regain a sufficient foundation and maintain it through directed work and verifiable reuse. The variational approach allows for the study of candidate searches within larger families. Question, evidence, calculation, and decision are bound by a contract that, under change, remains applicable only as long as its conditions are maintained.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 252,
+        "source_start_index": 43883,
+        "source_end_index": 44185,
+        "before_literal_complete": "El selector por testigos conserva el óptimo con una lista creciente de obligaciones y explicita la cota y la comprobación que lo certifican. La cobertura resistente a pérdidas tiene una condición necesaria y suficiente; el ejemplo muestra por qué dos copias baratas no sustituyen dos raíces distintas.\n",
+        "after_literal_complete": "The witness selector maintains the optimum with an increasing list of obligations and explicitly states the threshold and verification that certify it. Loss-resistant coverage has a necessary and sufficient condition; the example shows why two cheap copies do not replace two distinct roots.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 253,
+        "source_start_index": 44185,
+        "source_end_index": 44349,
+        "before_literal_complete": "La frontera finita de contexto añade una decisión operativa: qué longitud de historia conserva la respuesta y qué par demuestra que una ventana más corta no basta.\n",
+        "after_literal_complete": "The finite context boundary adds an operational decision: what history length preserves the response and what pair demonstrates that a shorter window is not enough.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 254,
+        "source_start_index": 44349,
+        "source_end_index": 44399,
+        "before_literal_complete": "Anexo A. Enumeración reproducible de la instancia\n",
+        "after_literal_complete": "Annex A. Reproducible enumeration of the instance\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 255,
+        "source_start_index": 44399,
+        "source_end_index": 44857,
+        "before_literal_complete": "Orden de bits: [a,b,c,s1,s2,s3,s4]. Para mask=0,…,127, bi=(mask>>i)&1. Calcular p1=a+c−1−s1, p2=a+b+c−1−s2−2*s3 y p3=b+c−1−s4; E=3*a+3*b+5*c+12*(p1*p1+p2*p2+p3*p3). Una asignación es factible si p1=p2=p3=0. Buscar el mínimo E entre las 128 asignaciones. Resultado de esta edición: cinco asignaciones factibles; mínimo global único E=5 en [0,0,1,0,0,0,0]. Es un cálculo exhaustivo finito realizado durante la preparación, reproducible con este procedimiento.\n",
+        "after_literal_complete": "Bit order: [a,b,c,s1,s2,s3,s4]. For mask=0,…,127, set bi=(mask>>i)&1. Compute p1=a+c−1−s1, p2=a+b+c−1−s2−2*s3 and p3=b+c−1−s4; E=3*a+3*b+5*c+12*(p1*p1+p2*p2+p3*p3). An assignment is feasible if p1=p2=p3=0. Find the minimum E over all 128 assignments. This edition's result: five feasible assignments; a unique global minimum E=5 at [0,0,1,0,0,0,0]. This is a finite exhaustive calculation performed during preparation and reproducible with this procedure.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 256,
+        "source_start_index": 44857,
+        "source_end_index": 44885,
+        "before_literal_complete": "Referencias y localizadores\n",
+        "after_literal_complete": "References and locators\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 257,
+        "source_start_index": 44885,
+        "source_end_index": 45054,
+        "before_literal_complete": "[1] SA-V1–SA-V7, Value of an Unresolved Frontier and Two-Phase Contextual Requalification, v0.3; §6 contiene pares conflictivos y selección de consultas. Texto completo\n",
+        "after_literal_complete": "[1] SA-V1–SA-V7, Value of an Unresolved Frontier and Two-Phase Contextual Requalification, v0.3; §6 contains conflicting pairs and query selection. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 258,
+        "source_start_index": 45054,
+        "source_end_index": 45140,
+        "before_literal_complete": "[2] 00M, A/B/C/D Semantics and Mathematical Plausibility, v0.8, §§4/6. Texto completo\n",
+        "after_literal_complete": "[2] 00M, A/B/C/D Semantics and Mathematical Plausibility, v0.8, §§4/6. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 259,
+        "source_start_index": 45140,
+        "source_end_index": 45198,
+        "before_literal_complete": "[3] Artículo 1 (D3), v1.0, D3-S1/C1/C2/R1. Texto completo\n",
+        "after_literal_complete": "[3] Article 1 (D3), v1.0, D3-S1/C1/C2/R1. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 260,
+        "source_start_index": 45198,
+        "source_end_index": 45304,
+        "before_literal_complete": "[4] Mathematical Utility of Metasyntactic Operations, contenido v0.5, §§8–12; SA-U5/U6/U9. Texto completo\n",
+        "after_literal_complete": "[4] Mathematical Utility of Metasyntactic Operations, content v0.5, §§8–12; SA-U5/U6/U9. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 261,
+        "source_start_index": 45304,
+        "source_end_index": 45412,
+        "before_literal_complete": "[5] Farhi, Goldstone y Gutmann (2014), A Quantum Approximate Optimization Algorithm, §§I–II. Texto completo\n",
+        "after_literal_complete": "[5] Farhi, Goldstone and Gutmann (2014), A Quantum Approximate Optimization Algorithm, §§I–II. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 262,
+        "source_start_index": 45412,
+        "source_end_index": 45503,
+        "before_literal_complete": "[6] EAQ01, Ecosystem Awareness y cuántica: recalificación adaptativa, v0.1. Texto completo\n",
+        "after_literal_complete": "[6] EAQ01, Ecosystem Awareness and quantum: adaptive requalification, v0.1. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 263,
+        "source_start_index": 45503,
+        "source_end_index": 45651,
+        "before_literal_complete": "[7] QAVA, Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI, discussion draft, 2 páginas. Texto completo\n",
+        "after_literal_complete": "[7] QAVA, Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI, discussion draft, 2 pages. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 264,
+        "source_start_index": 45651,
+        "source_end_index": 45699,
+        "before_literal_complete": "[8] R2 reparada/freeze/R3, v0.2. Texto completo\n",
+        "after_literal_complete": "[8] R2 fixed/freeze/R3, v0.2. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 265,
+        "source_start_index": 45699,
+        "source_end_index": 45782,
+        "before_literal_complete": "[9] A16/A22/A23 y campaña 00K, con sus notas actuales de auditoría. Texto completo\n",
+        "after_literal_complete": "[9] A16/A22/A23 and campaign 00K, with their current audit notes. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 266,
+        "source_start_index": 45782,
+        "source_end_index": 45798,
+        "before_literal_complete": "Diagnóstico A22\n",
+        "after_literal_complete": "Diagnosis A22\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 267,
+        "source_start_index": 45798,
+        "source_end_index": 45830,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 268,
+        "source_start_index": 45830,
+        "source_end_index": 45932,
+        "before_literal_complete": "SA-O2/O4/O5 y SA-E5/E6 complementan conservación, guardas y cualificación multisource. Texto completo\n",
+        "after_literal_complete": "SA-O2/O4/O5 and SA-E5/E6 complement conservation, safeguards and multisource qualification. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 269,
+        "source_start_index": 45932,
+        "source_end_index": 45964,
+        "before_literal_complete": "Texto completo de la referencia\n",
+        "after_literal_complete": "Full text of the reference\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 270,
+        "source_start_index": 45964,
+        "source_end_index": 46065,
+        "before_literal_complete": "[10] Artículo 4 v0.4, protocolo y ejemplo de actualización local con óptimo no local. Texto completo\n",
+        "after_literal_complete": "[10] Article 4 v0.4, protocol and example of local update with non-local optimum. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 271,
+        "source_start_index": 46065,
+        "source_end_index": 46161,
+        "before_literal_complete": "[11] QEA-C002, primer problema de rutas y contrato de observación, v0.1. Fuente: Texto completo\n",
+        "after_literal_complete": "[11] QEA-C002, first routing and observation contract problem, v0.1. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 272,
+        "source_start_index": 46161,
+        "source_end_index": 46315,
+        "before_literal_complete": "[12] GIUV QAVA / Joaquín Vila Antúnez, Fundamentos cuánticos de la confianza en sistemas de agentes de IA, v0.4, 1 diciembre 2026. Fuente: Texto completo\n",
+        "after_literal_complete": "[12] GIUV QAVA / Joaquín Vila Antúnez, Quantum Foundations of Trust in AI Agent Systems, v0.4, December 1, 2026. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 273,
+        "source_start_index": 46315,
+        "source_end_index": 46452,
+        "before_literal_complete": "[13] Revisión interna de contenido y estrategia, pregunta de explotación adversarial; propuesta de investigación. Fuente: Texto completo\n",
+        "after_literal_complete": "[13] Internal review of content and strategy, adversarial exploitation question; research proposal. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 274,
+        "source_start_index": 46452,
+        "source_end_index": 46674,
+        "before_literal_complete": "[14] Tegrity.AI. Formal core: dynamic sufficiency, bounded distinctions and explicit proof obligations, PR60, §4.1: separación condicional dados los resultados ya disponibles. Borrador abierto, corte fijado. Texto fuente.\n",
+        "after_literal_complete": "[14] Tegrity.AI. Formal core: dynamic sufficiency, bounded distinctions and explicit proof obligations, PR60, §4.1: conditional separation given the results already available. Open draft, fixed cut. Source text.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 275,
+        "source_start_index": 46674,
+        "source_end_index": 46964,
+        "before_literal_complete": "[15] Clarke, E., Grumberg, O., Jha, S., Lu, Y., y Veith, H. (2003). Counterexample-Guided Abstraction Refinement for Symbolic Model Checking. Journal of the ACM 50(5), 752–794. Vecino metodológico de refinamiento; la prueba V3 de este artículo establece el caso de consultas. Texto fuente.\n",
+        "after_literal_complete": "[15] Clarke, E., Grumberg, O., Jha, S., Lu, Y., & Veith, H. (2003). Counterexample-Guided Abstraction Refinement for Symbolic Model Checking. Journal of the ACM 50(5), 752–794. Methodological neighbor of refinement; the V3 test in this article establishes the case for queries. Source text.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 276,
+        "source_start_index": 46964,
+        "source_end_index": 47135,
+        "before_literal_complete": "[16] Reconstrucción exacta de ampliaciones del corpus a artículos, QEA-T074: 43.008 perfiles de selección por testigos frente a enumeración completa. Código y resultados.\n",
+        "after_literal_complete": "[16] Exact reconstruction of corpus extensions to articles, QEA-T074: 43,008 witness selection profiles versus full enumeration. Code and results.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 277,
+        "source_start_index": 47135,
+        "source_end_index": 47365,
+        "before_literal_complete": "[17] Kompella, K., y Rekhter, Y., eds. (2005). RFC 4202, Routing Extensions in Support of GMPLS, §2.3: grupos de riesgo compartido y dependencias múltiples. Fuente primaria: https://www.rfc-editor.org/rfc/rfc4202.html#section-2.3\n",
+        "after_literal_complete": "[17] Kompella, K., and Rekhter, Y., eds. (2005). RFC 4202, Routing Extensions in Support of GMPLS, §2.3: shared risk groups and multiple dependencies. Primary source: https://www.rfc-editor.org/rfc/rfc4202.html#section-2.3\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 278,
+        "source_start_index": 47365,
+        "source_end_index": 47653,
+        "before_literal_complete": "[18] Reconstrucción exacta QEA-T076: pérdidas por grupo y decodificación tras el fallo, incluidas dependencias superpuestas. https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py\n",
+        "after_literal_complete": "[18] Exact reconstruction QEA-T076: Group losses and decoding after failure, including overlapping dependencies. https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 279,
+        "source_start_index": 47653,
+        "source_end_index": 48032,
+        "before_literal_complete": "[19] 04 General Functional Interfaces Agentic Security v0.5 integrated, procedencia directa/heredada, raíz compartida y cualificación del receptor; corte 590c284. https://github.com/dakleyer/structural-awareness-contributions/blob/590c284f4694424e440b1fba066d7ae14a4a9e50/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md\n",
+        "after_literal_complete": "[19] 04 General Functional Interfaces Agentic Security v0.5 integrated, direct/inherited provenance, shared root and receiver qualification; cut 590c284. https://github.com/dakleyer/structural-awareness-contributions/blob/590c284f4694424e440b1fba066d7ae14a4a9e50/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 280,
+        "source_start_index": 48032,
+        "source_end_index": 48077,
+        "before_literal_complete": "Anexo B. Historial de ediciones y atribución\n",
+        "after_literal_complete": "Appendix B. Edition history and attribution\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 281,
+        "source_start_index": 48077,
+        "source_end_index": 48505,
+        "before_literal_complete": "Predecesor directo: Artículo 3 v0.5, Drive 1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs, conservado íntegro en old. Esta edición v0.6 conserva el QUBO/Ising, las 128 asignaciones y las tres familias de objetivos, y añade selección por testigos con prueba y reconstrucción independiente. Las fuentes QAVA/Ximo, figuras, tablas y atribuciones anteriores permanecen. La única revisión propietaria es P3_VNext en el índice público.\n",
+        "after_literal_complete": "Direct predecessor: Article 3 v0.5, Drive 1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs, preserved in full in old. This v0.6 edition retains the QUBO/Ising, the 128 assignments, and the three target families, and adds witness selection with independent evidence and reconstruction. The QAVA/Ximo sources, figures, tables, and previous attributions remain. The only proprietary revision is P3_VNext in the public index.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 282,
+        "source_start_index": 48505,
+        "source_end_index": 48891,
+        "before_literal_complete": "Antecedente de la línea Artículo 3 v0.1, Drive 1sHpVdaJ5KHrzNDaC3shGBqIWu9bqVZTKo93ohVSt4MU, autor AGENT-KIMI-QEA-D3-REBUILD-20261205, contribución QEA-C-WG-D3-VAROPT01. Archivado intacto antes de crear v0.2. Se conserva la propuesta de extensión variacional y el papel de verificación clásica; se desarrolla una familia completa desde SA-V6 y se separa su objetivo del de buscar daño.\n",
+        "after_literal_complete": "Background of the line Article 3 v0.1, Drive 1sHpVdaJ5KHrzNDaC3shGBqIWu9bqVZTKo93ohVSt4MU, author AGENT-KIMI-QEA-D3-REBUILD-20261205, contribution QEA-C-WG-D3-VAROPT01. Archived intact before creating v0.2. The variational extension proposal and the classical verification role are retained; a complete family is developed from SA-V6 and its purpose is separated from that of searching for damage.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 283,
+        "source_start_index": 48891,
+        "source_end_index": 49336,
+        "before_literal_complete": "Versión 0.6. Contribution ID QEA-C-CORPUS-P3-06; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida y comprobación exacta. Predecesor v0.5: QEA-C-INTEGRATE-A3-05, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205. La reconstrucción original y el papel de QAVA/Ximo conservan las atribuciones registradas; no se asignan nuevas coautorías.\n",
+        "after_literal_complete": "Version 0.6. Contribution ID QEA-C-CORPUS-P3-06; QEA-T074, parent QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; author and responsible party Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Assisted editing and accurate verification. Predecessor v0.5: QEA-C-INTEGRATE-A3-05, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205. The original reconstruction and the QAVA/Ximo role retain the recorded attributions; no new co-authorships are assigned.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 284,
+        "source_start_index": 49336,
+        "source_end_index": 49337,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 285,
+        "source_start_index": 49337,
+        "source_end_index": 49754,
+        "before_literal_complete": "Edición actual incorporada v0.7: QEA-C-S2-P3-07; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. Se añaden prueba y ejemplo de esta segunda pasada; se conservan todas las figuras, tablas, fuentes y resultados anteriores. Predecesor v0.6: https://docs.google.com/document/d/1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0/edit . Pares aplicados en la misma P3_VNext.\n",
+        "after_literal_complete": "Recorded edition incorporating v0.7: QEA-C-S2-P3-07; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. A test and example from this second pass have been added; all previous figures, tables, sources, and results have been retained. Predecessor v0.6: https://docs.google.com/document/d/1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0/edit . Pairs applied in the same P3_VNext.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 286,
+        "source_start_index": 49754,
+        "source_end_index": 49755,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 287,
+        "source_start_index": 49755,
+        "source_end_index": 50174,
+        "before_literal_complete": "Edición incorporada v0.11. QEA-T081, autorizada por Iván Abril Palma. Integra RG-P3-01, RG-P3-02, RG-P3-03 conforme a los pares publicados en la VNext única. Predecesor íntegro v0.10: https://docs.google.com/document/d/1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o/edit . Se conservan las figuras, tablas, notas, resultados y programas anteriores. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.\n",
+        "after_literal_complete": "Incorporated edition v0.11. QEA-T081, authorized by Iván Abril Palma. Integrates RG-P3-01, RG-P3-02, RG-P3-03 according to the pairs published in the single VNext. Complete predecessor v0.10: https://docs.google.com/document/d/1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o/edit The figures, tables, notes, results, and previous programs are retained. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 288,
+        "source_start_index": 50174,
+        "source_end_index": 50175,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      }
+    ],
+    "headers_and_footers": {
+      "headers_before_literal": [
+        {
+          "text": "Artículo 3: Recalificación mínima\n"
+        }
+      ],
+      "headers_after_literal": [
+        {
+          "text": "Paper 3: Minimum requalification\n"
+        }
+      ],
+      "footers_before_literal": [
+        {
+          "text": "Iván Abril Palma · P3 · v0.18 · Preprint\n"
+        }
+      ],
+      "footers_after_literal": [
+        {
+          "text": "Iván Abril Palma · P3 · v0.19 · Preprint\n"
+        }
+      ]
+    }
+  },
+  {
+    "article": "P4",
+    "source_version": "v0.17",
+    "source_document": "https://docs.google.com/document/d/1Xw5lPtPXpYvLvTThjgkcvoeP0IgAI_d-r_nSXnrJXZ4/edit",
+    "source_commit": "23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab",
+    "English_version": "v0.18",
+    "English_document": "https://docs.google.com/document/d/1M0jmTeruCIYTOUEdDNcGzhBTle5gBzhLD02ft3I-0DI/edit",
+    "status": "applied; no translation candidate pending",
+    "pairs": [
+      {
+        "source_paragraph": 0,
+        "source_start_index": 1,
+        "source_end_index": 90,
+        "before_literal_complete": "Artículo 4 — Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto\n",
+        "after_literal_complete": "Paper 4 — Adaptive Requalification of Quantum Assessment under Context Change\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 1,
+        "source_start_index": 90,
+        "source_end_index": 171,
+        "before_literal_complete": "Contrato operativo, conservación de certificados y protocolo prospectivo — v0.17\n",
+        "after_literal_complete": "Operating contract, certificate retention and prospective protocol — v0.18 (English edition, 6 December 2026)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 2,
+        "source_start_index": 171,
+        "source_end_index": 232,
+        "before_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+        "after_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. December 5, 2026.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 3,
+        "source_start_index": 232,
+        "source_end_index": 272,
+        "before_literal_complete": "Contribución central y clave de lectura\n",
+        "after_literal_complete": "Central contribution and reading guide\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 4,
+        "source_start_index": 272,
+        "source_end_index": 273,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 5,
+        "source_start_index": 273,
+        "source_end_index": 486,
+        "before_literal_complete": "Tesis central. Un cambio no obliga por sí solo a empezar de cero. Una garantía puede conservarse cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que requiere el nuevo uso.\n",
+        "after_literal_complete": "Core claim. Change does not by itself require starting again. A guarantee can be retained by proving which part of its basis remains applicable and requalifying what the new use requires.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 6,
+        "source_start_index": 486,
+        "source_end_index": 487,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 7,
+        "source_start_index": 487,
+        "source_end_index": 822,
+        "before_literal_complete": "Aportación específica. El artículo da reglas de restricción y transporte de certificados, cotas corregidas para defectos verificados y una fecha límite de renovación que incluye el tiempo y los recursos de completarla. El protocolo prospectivo comprueba la capacidad de responder a cambios futuros con preparación y coste registrados.\n",
+        "after_literal_complete": "Distinct contribution. The paper provides certificate restriction and transport rules, corrected bounds for verified defects, and a renewal deadline that includes the time and resources required to finish. Its prospective protocol tests the ability to respond to later changes with preparation and cost recorded.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 8,
+        "source_start_index": 822,
+        "source_end_index": 823,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 9,
+        "source_start_index": 823,
+        "source_end_index": 999,
+        "before_literal_complete": "Idea que debe quedar. La continuidad se construye: conservar la prueba válida, reconocer el cambio material y completar a tiempo la garantía que necesita la decisión de ahora.\n",
+        "after_literal_complete": "Reader takeaway. Continuity requires preserving valid proofs, recognizing material change, and completing the guarantee needed for the current decision before its deadline.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 10,
+        "source_start_index": 999,
+        "source_end_index": 1000,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 11,
+        "source_start_index": 1000,
+        "source_end_index": 1008,
+        "before_literal_complete": "Resumen\n",
+        "after_literal_complete": "Abstract\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 12,
+        "source_start_index": 1008,
+        "source_end_index": 1316,
+        "before_literal_complete": "El cálculo puede seguir siendo preciso y haber dejado de responder a la pregunta que importa. Eso puede ocurrir en una evaluación cuántica cuando cambia el contexto. Entonces hay que volver a comprobar la correspondencia entre la operación, la pregunta, la evidencia, el modelo, el certificado y el cálculo.\n",
+        "after_literal_complete": "A computation can remain accurate while no longer answering the relevant question. This can occur in quantum assessment when the context changes. The correspondence between operation, question, evidence, model, certificate, and computation must therefore be re-examined.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 13,
+        "source_start_index": 1316,
+        "source_end_index": 1507,
+        "before_literal_complete": "El protocolo de este artículo sigue ese hilo. Localiza el cambio material, conserva las garantías que todavía se aplican y reconstruye la parte afectada antes de que termine la ventana útil.\n",
+        "after_literal_complete": "This paper's protocol locates the material change, preserves the guarantees that still apply, and rebuilds the affected part before the useful window expires.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 14,
+        "source_start_index": 1507,
+        "source_end_index": 1997,
+        "before_literal_complete": "El artículo desarrolla dos vías positivas para conservar garantías: restringir el problema y transportarlas mediante una reexpresión unitaria fiel, un cambio de representación que conserva conjuntamente estados, evolución y pregunta. La comparación R2 → congelación → R3 fija el mecanismo general antes del cambio específico y admite evidencia legítima durante la operación. Tres pruebas de cambio y dos controles positivos registran preparación, adaptación, precisión y continuidad. [1–5]\n",
+        "after_literal_complete": "The paper develops two positive routes for preserving guarantees: restricting the problem and transporting the guarantee through a faithful unitary re-expression that preserves states, evolution, and question together. The R2 → freeze → R3 comparison establishes the general mechanism before the specific change and admits legitimate evidence during operation. Three change tests and two positive controls record preparation, adaptation, accuracy, and continuity. [1–5]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 15,
+        "source_start_index": 1997,
+        "source_end_index": 2380,
+        "before_literal_complete": "Una tercera vía permite reutilizar un certificado fuera de su cobertura anterior. Para ello se verifica el defecto operatorial y se calcula una cota corregida que todavía puede satisfacer el umbral. Finalmente, la ventana de continuidad convierte el margen certificado y su deriva en una fecha límite de renovación. Esa fecha incluye la latencia necesaria para completar el trabajo.\n",
+        "after_literal_complete": "A third route reuses a certificate outside its previous coverage by verifying the operational defect and computing a corrected bound that still meets the threshold. A continuity window then converts the certified margin and its drift into a renewal deadline, including the latency required to complete the work.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 16,
+        "source_start_index": 2380,
+        "source_end_index": 2382,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 17,
+        "source_start_index": 2382,
+        "source_end_index": 2577,
+        "before_literal_complete": "Figura 1. Ejemplo de §1: con marginales 0,1 y 0,1 el riesgo conjunto admite [0; 0,1]; la independencia da 0,01. Una nueva cota cualificada 0,03 puede sostener el umbral 0,05. [5, proposición 1].\n",
+        "after_literal_complete": "Figure 1. Example of §1: with marginals 0.1 and 0.1 the joint risk admits [0; 0.1]; independence gives 0.01. A new qualified bound 0.03 can sustain the threshold 0.05. [5, proposition 1].\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 18,
+        "source_start_index": 2577,
+        "source_end_index": 2629,
+        "before_literal_complete": "1. La pregunta receptora y el resultado que importa\n",
+        "after_literal_complete": "1. The receiving question and the outcome that matters\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 19,
+        "source_start_index": 2629,
+        "source_end_index": 2893,
+        "before_literal_complete": "Cada uno de dos agentes tiene una probabilidad de fallo de 0,1. La cifra parece sencilla; la pregunta conjunta es otra: ¿qué probabilidad hay de que fallen los dos? Con esos dos valores, puede estar entre cero y 0,1. Si la independencia está justificada, es 0,01.\n",
+        "after_literal_complete": "Each of two agents has a 0.1 probability of failure. The figure seems simple; the joint question is another: what is the probability that both will fail? With these two values, it can be between zero and 0.1. If independence is justified, it is 0.01.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 20,
+        "source_start_index": 2893,
+        "source_end_index": 3319,
+        "before_literal_complete": "Ahora la decisión pide un riesgo conjunto robusto menor o igual que 0,05. Las probabilidades individuales no resuelven esa pregunta. Calcular con enorme precisión el caso independiente tampoco la resuelve si la independencia no está establecida. El ejemplo de QAVA usa distribuciones diagonales clásicas para mostrar la distinción que debe conservar el modelo, sin atribuir coherencia física a los agentes. [5, proposición 1]\n",
+        "after_literal_complete": "The decision now requires a robust joint risk at or below 0.05. The individual probabilities do not resolve that question. Computing the independent case with extreme precision does not resolve it either when independence is unestablished. QAVA's example uses classical diagonal distributions to expose the distinction the model must preserve, without attributing physical coherence to the agents. [5, proposition 1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 21,
+        "source_start_index": 3319,
+        "source_end_index": 3559,
+        "before_literal_complete": "La recalificación puede recuperar una base suficiente para decidir. Si una fuente cualificada establece para la nueva operación una cota conjunta de 0,03, se satisface el umbral de 0,05 siempre que sigan establecidas las demás condiciones.\n",
+        "after_literal_complete": "Requalification can restore a sufficient decision basis. If a qualified source establishes a joint bound of 0.03 for the new operation, the 0.05 policy threshold is met, provided the other conditions still hold.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 22,
+        "source_start_index": 3559,
+        "source_end_index": 3731,
+        "before_literal_complete": "Así se recupera continuidad sin reconstruir el ecosistema completo. Buscar esa fuente es parte de la recalificación; el cálculo posterior utiliza el modelo ya actualizado.\n",
+        "after_literal_complete": "This is how continuity is restored without rebuilding the entire ecosystem. Identifying that source is part of the requalification; the subsequent calculation uses the already updated model.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 23,
+        "source_start_index": 3731,
+        "source_end_index": 4004,
+        "before_literal_complete": "Esta relación define el diferencial: preservar el vínculo entre la decisión real y el problema que se está resolviendo. Una identidad, un algoritmo o una fuente pueden conservar validez local mientras cambia lo que el receptor está autorizado a concluir a partir de ellos.\n",
+        "after_literal_complete": "This relationship defines the differential: preserving the link between the actual decision and the problem being solved. An identity, an algorithm, or a source can retain local validity while changing what the receiver is authorized to conclude from them.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 24,
+        "source_start_index": 4004,
+        "source_end_index": 4042,
+        "before_literal_complete": "2. Un vocabulario común con D4 y QAVA\n",
+        "after_literal_complete": "2. A common vocabulary with D4 and QAVA\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 25,
+        "source_start_index": 4042,
+        "source_end_index": 4043,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 26,
+        "source_start_index": 4046,
+        "source_end_index": 4053,
+        "before_literal_complete": "Objeto\n",
+        "after_literal_complete": "Object\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 27,
+        "source_start_index": 4054,
+        "source_end_index": 4079,
+        "before_literal_complete": "Significado y obligación\n",
+        "after_literal_complete": "Meaning and obligation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 28,
+        "source_start_index": 4081,
+        "source_end_index": 4084,
+        "before_literal_complete": "Gv\n",
+        "after_literal_complete": "Gv\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 29,
+        "source_start_index": 4085,
+        "source_end_index": 4146,
+        "before_literal_complete": "Grafo de dependencias del modelo, con versión y procedencia.\n",
+        "after_literal_complete": "Model dependency graph, with version and origin.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 30,
+        "source_start_index": 4148,
+        "source_end_index": 4151,
+        "before_literal_complete": "Cv\n",
+        "after_literal_complete": "Cv\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 31,
+        "source_start_index": 4152,
+        "source_end_index": 4259,
+        "before_literal_complete": "Conjunto no vacío de estados compatibles con la evidencia del perfil; no es una colección de certificados.\n",
+        "after_literal_complete": "A non-empty set of states compatible with profile evidence; it is not a collection of certificates.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 32,
+        "source_start_index": 4261,
+        "source_end_index": 4264,
+        "before_literal_complete": "Φv\n",
+        "after_literal_complete": "Φv\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 33,
+        "source_start_index": 4265,
+        "source_end_index": 4340,
+        "before_literal_complete": "Familia de evoluciones o canales admisibles, con sus condiciones y acceso.\n",
+        "after_literal_complete": "Family of acceptable evolutions or channels, with their conditions and access.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 34,
+        "source_start_index": 4342,
+        "source_end_index": 4345,
+        "before_literal_complete": "Fv\n",
+        "after_literal_complete": "Fv\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 35,
+        "source_start_index": 4346,
+        "source_end_index": 4409,
+        "before_literal_complete": "Efecto o predicado de fallo que la evaluación pretende acotar.\n",
+        "after_literal_complete": "Failure effect or predicate whose risk the assessment aims to bound.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 36,
+        "source_start_index": 4411,
+        "source_end_index": 4414,
+        "before_literal_complete": "Tv\n",
+        "after_literal_complete": "Tv\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 37,
+        "source_start_index": 4415,
+        "source_end_index": 4494,
+        "before_literal_complete": "Horizonte del riesgo modelado. La ventana útil de respuesta se declara aparte.\n",
+        "after_literal_complete": "Modeled risk horizon. The useful response window is declared separately.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 38,
+        "source_start_index": 4496,
+        "source_end_index": 4499,
+        "before_literal_complete": "Kv\n",
+        "after_literal_complete": "Kv\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 39,
+        "source_start_index": 4500,
+        "source_end_index": 4637,
+        "before_literal_complete": "Contrato receptor: operación, pregunta, contexto, autoridad, precisión ε, error de cobertura α, tolerancia de política τ y plazo útil h.\n",
+        "after_literal_complete": "Receiving contract: operation, question, context, authority, precision ε, coverage error α, policy tolerance τ and useful time h.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 40,
+        "source_start_index": 4639,
+        "source_end_index": 4647,
+        "before_literal_complete": "Wv / Av\n",
+        "after_literal_complete": "Wv / Av\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 41,
+        "source_start_index": 4648,
+        "source_end_index": 4734,
+        "before_literal_complete": "Certificado o familia de certificados / artefacto de cálculo que referencian Mv y Kv.\n",
+        "after_literal_complete": "Certificate or certificate family / computational artifact referencing Mv and Kv.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 42,
+        "source_start_index": 4735,
+        "source_end_index": 4736,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 43,
+        "source_start_index": 4736,
+        "source_end_index": 5143,
+        "before_literal_complete": "Los símbolos mantienen el significado de D4 §6.3. Un QUBO de selección de consultas es otro tipo de problema: se identifica mediante estados, pares pendientes, fuentes, costes, restricciones y objetivo. Su Hamiltoniano HE no se confunde con el modelo de riesgo Mv ni con el certificado robusto Wv. El mismo contrato receptor puede vincular ambos cuando una consulta cambia la evidencia que define Cv. [1,3]\n",
+        "after_literal_complete": "The symbols retain their meaning from D4 §6.3. A query-selection QUBO is a different problem type, identified by states, unresolved pairs, sources, costs, constraints, and objective. Its Hamiltonian HE is distinct from the risk model Mv and the robust certificate Wv. The same receiving contract can connect both when a query changes the evidence defining Cv. [1,3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 44,
+        "source_start_index": 5143,
+        "source_end_index": 5564,
+        "before_literal_complete": "Una estimación QAE —estimación cuántica de amplitud— corresponde a una probabilidad de un modelo e inicialización fijados, bajo el acceso coherente especificado. El supremo robusto sobre todos los estados y evoluciones admitidos es una pregunta adicional. El borrador QAVA usa el certificado de super-solución como mecanismo de aseguramiento y distingue expresamente ese certificado de una estimación puntual. [5, §§3–4]\n",
+        "after_literal_complete": "A QAE (quantum amplitude estimation) estimate concerns a probability under a fixed model and initialization, with the specified coherent access. The robust supremum over all admitted states and evolutions is a separate question. QAVA's draft uses a super-solution certificate as its guarantee mechanism and explicitly distinguishes that certificate from a point estimate. [5, §§3–4]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 45,
+        "source_start_index": 5564,
+        "source_end_index": 5566,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 46,
+        "source_start_index": 5566,
+        "source_end_index": 5762,
+        "before_literal_complete": "Figura 2. Contrato, modelo, certificado y artefacto deben referenciar el mismo problema y sus condiciones vigentes. Las flechas muestran correspondencia, no una secuencia causal de ejecución. §2.\n",
+        "after_literal_complete": "Figure 2. Contract, model, certificate, and artifact must reference the same problem and its current conditions. The arrows show correspondence, not a causal sequence of execution. §2.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 47,
+        "source_start_index": 5762,
+        "source_end_index": 5806,
+        "before_literal_complete": "3. Validez de uso y ciclo de recalificación\n",
+        "after_literal_complete": "3. Validity of use and requalification cycle\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 48,
+        "source_start_index": 5806,
+        "source_end_index": 6164,
+        "before_literal_complete": "Para saber si una evaluación puede usarse en una operación, se comprueban cinco correspondencias. La pregunta debe ser la requerida; el modelo debe cubrir la base admitida; las fuentes y el acceso deben seguir siendo elegibles; la garantía matemática o estadística debe aplicar a esa versión; y la respuesta debe alcanzar la precisión y el plazo declarados.\n",
+        "after_literal_complete": "To determine whether an assessment can be used in a transaction, five criteria are checked. The question must be the required one; the model must cover the accepted basis; the sources and access must remain eligible; the mathematical or statistical guarantee must apply to that version; and the response must achieve the stated accuracy and timeframe.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 49,
+        "source_start_index": 6164,
+        "source_end_index": 6263,
+        "before_literal_complete": "La autoridad para actuar se comprueba por su propia ruta. Un riesgo bajo no constituye un permiso.\n",
+        "after_literal_complete": "The authority to act is verified through its own process. Low risk does not constitute permission.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 50,
+        "source_start_index": 6263,
+        "source_end_index": 6521,
+        "before_literal_complete": "El proceso permite cuatro respuestas al cambio: conservar, aportando una prueba de aplicabilidad; revalidar obligaciones identificadas; reconstruir la parte que perdió correspondencia; o declarar que la base no queda establecida en las condiciones actuales.\n",
+        "after_literal_complete": "The process allows four responses to change: preserve, by providing proof of applicability; revalidate identified obligations; reconstruct the part that lost correspondence; or declare that the basis is not established under current conditions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 51,
+        "source_start_index": 6521,
+        "source_end_index": 6694,
+        "before_literal_complete": "Las ramas cuyo fundamento sigue vigente pueden continuar. La regla de decisión debe indicar qué cambio observable se ha producido y qué relación o conclusión depende de él.\n",
+        "after_literal_complete": "Branches whose underlying principles remain valid may continue. The decision rule must indicate what observable change has occurred and what relationship or conclusion depends on it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 52,
+        "source_start_index": 6694,
+        "source_end_index": 7102,
+        "before_literal_complete": "SA-O2 permite conservar una traza recibida todavía no interpretada; SA-V1 caracteriza la pérdida de suficiencia al cambiar la pregunta; SA-V6 dirige la adquisición de la distinción que falta; SA-O5 permite revisar un estado de reglas durante ejecución cuando existen evidencia autorizada y un intérprete efectivo. Estas piezas del corpus sustentan una capacidad disponible antes del cambio específico. [6–7]\n",
+        "after_literal_complete": "SA-O2 allows for the preservation of a received trace that has not yet been interpreted; SA-V1 characterizes the loss of sufficiency when the question changes; SA-V6 directs the acquisition of the missing distinction; SA-O5 allows for the review of a rule state during execution when authoritative evidence and an effective interpreter exist. These pieces of the corpus support a capability available before the specific change. [6–7]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 53,
+        "source_start_index": 7102,
+        "source_end_index": 7147,
+        "before_literal_complete": "4. Conservación y transporte de certificados\n",
+        "after_literal_complete": "4. Certificate preservation and transport\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 54,
+        "source_start_index": 7147,
+        "source_end_index": 7488,
+        "before_literal_complete": "El certificado QAVA consta de efectos hermíticos W₀,…,W_T tales que W_T=F, 0⪯W_t⪯I y W_t⪰Φ*ₜ,ᵤ(W_{t+1}) para cada evolución admitida. Entonces R_T≤sup_{ρ∈C}Tr(W₀ρ). Se comprueba esa cota frente a la tolerancia de política τ. La versión de las desigualdades, el horizonte y las tolerancias numéricas forman parte del contrato. [5, teorema 1]\n",
+        "after_literal_complete": "The QAVA certificate consists of Hermitian effects W₀,…,W_T such that W_T=F, 0⪯W_t⪯I and W_t⪰Φ*ₜ,ᵤ(W_{t+1}) for each admitted evolution. Then R_T≤sup_{ρ∈C}Tr(W₀ρ). This bound is checked against the policy tolerance τ. The version of the inequalities, the horizon, and the numerical tolerances are part of the contract. [5, Theorem 1]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 55,
+        "source_start_index": 7488,
+        "source_end_index": 8072,
+        "before_literal_complete": "El contenido computable aportado por QAVA se conserva explícito: para canales finitos las restricciones son desigualdades matriciales lineales; con estado inicial fijo puede minimizarse la cota mediante un programa semidefinido (SDP). Para W₀ fijo, el supremo es también un SDP cuando C mantiene la forma de su ecuación (2): ρ⪰0, Trρ=1 e intervalos lineales de evidencia. Optimizar W y evaluar la cota de un W fijado son problemas distintos. El SDP puede ejecutarse clásicamente y actúa como referencia de certificación; QAE atiende otro subproblema de cálculo. [5, ecuaciones 2 y 5]\n",
+        "after_literal_complete": "QAVA's computable content remains explicit: for finite channels, the constraints are linear matrix inequalities; with a fixed initial state, a semidefinite program (SDP) can minimize the bound. For fixed W₀, the supremum is also an SDP when C retains the form of equation (2): ρ⪰0, Trρ=1 and linear evidence intervals. Optimizing W and evaluating the bound of a fixed W are distinct problems. The SDP can run classically and provides a certification reference; QAE addresses a separate computational subproblem. [5, equations 2 and 5]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 56,
+        "source_start_index": 8072,
+        "source_end_index": 8564,
+        "before_literal_complete": "Referencia analítica de QAVA. Si Φ*ₜ,ᵤ(F)⪯F+q(I−F), 0≤q≤1, y Tr(Fρ₀)≤p₀, tomar W_t=F+[1−(1−q)^(T−t)](I−F) satisface las desigualdades y da R_T≤1−(1−p₀)(1−q)^T. La sustitución se comprueba usando que Φ* es unital y preserva el orden. Para p₀=0, q=0,005 y T=10, la cota es 0,0488898695…≤0,04889. Es exacta para la cadena absorbente de dos estados y tasa constante declaradas, y sirve para verificar el solver y la conservación; no representa una medición de una operación real. [5, ecuación 6]\n",
+        "after_literal_complete": "QAVA analytical reference. If Φ*ₜ,ᵤ(F)⪯F+q(I−F), 0≤q≤1, and Tr(Fρ₀)≤p₀, taking W_t=F+[1−(1−q)^(T−t)](I−F) satisfies the inequalities and gives R_T≤1−(1−p₀)(1−q)^T. The substitution is checked using the fact that Φ* is unital and order-preserving. For p₀=0, q=0.005, and T=10, the bound is 0.0488898695…≤0.04889. It is exact for the stated constant-rate, two-state absorbing chain and serves to verify the solver and conservation; it does not represent a measurement of an actual operation. [5, equation 6]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 57,
+        "source_start_index": 8564,
+        "source_end_index": 8566,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 58,
+        "source_start_index": 8566,
+        "source_end_index": 8769,
+        "before_literal_complete": "Figura 3. Referencia analítica QAVA para p₀=0 y q=0,005: 1−0,995^T. Los puntos representan valores exactos del modelo sintético; a diez pasos la cota redondeada al alza es 0,04889. §4 y [5, ecuación 6].\n",
+        "after_literal_complete": "Figure 3. QAVA analytical reference for p₀=0 and q=0.005: 1−0.995^T. The points represent exact values of the synthetic model; at ten steps the bound rounded up is 0.04889. §4 and [5, equation 6].\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 59,
+        "source_start_index": 8769,
+        "source_end_index": 9044,
+        "before_literal_complete": "Proposición A4-R1 — conservación por restricción. Manténganse espacio de estados, F y T. Si Cnuevo⊆Canterior y cada nueva evolución pertenece a la familia cubierta, la misma secuencia W sigue certificando el nuevo problema y la cota obtenida con el nuevo supremo no aumenta.\n",
+        "after_literal_complete": "Proposition A4-R1 — preservation by restriction. Retain the state space, F, and T. If Cnuevo⊆Canterior and every new evolution belongs to the covered family, the same sequence W continues to certify the new problem, and the bound computed using the new supremum does not increase.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 60,
+        "source_start_index": 9044,
+        "source_end_index": 9324,
+        "before_literal_complete": "Prueba. Cada desigualdad anterior sigue siendo válida al restringir las evoluciones a un subconjunto. El supremo de Tr(W₀ρ) sobre un subconjunto Cnuevo no supera el del conjunto anterior. Ésta es la consecuencia de conservación recogida en D4 §6.4, derivada del certificado QAVA.\n",
+        "after_literal_complete": "Proof. Each previous inequality remains valid when evolutions are restricted to a subset. The supremum of Tr(W₀ρ) over a subset Cnuevo does not exceed that over the previous set. This is the preservation consequence stated in D4 §6.4, derived from the QAVA certificate.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 61,
+        "source_start_index": 9324,
+        "source_end_index": 9675,
+        "before_literal_complete": "Que no se haya demostrado esa inclusión significa que esa vía de conservación no basta. El certificado puede seguir siendo válido si se comprueban directamente las nuevas desigualdades. Tampoco una ampliación del modelo implica por sí sola una transición automática B→C: A/B/C/D depende del proceso y de su base efectiva de evaluación, según 00M. [8]\n",
+        "after_literal_complete": "The fact that this inclusion has not been demonstrated means that this conservation route is insufficient. The certificate may remain valid if the new inequalities are directly verified. Nor does an expansion of the model in itself imply an automatic B→C transition: A/B/C/D depends on the process and its effective basis of evaluation, according to 00M. [8]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 62,
+        "source_start_index": 9675,
+        "source_end_index": 10001,
+        "before_literal_complete": "Proposición A4-R2 — transporte por reexpresión unitaria. Sea V una transformación unitaria conocida entre representaciones del mismo problema. Defínanse C′={VρV†:ρ∈C}, F′=VFV†, Φ′(σ)=VΦ(V†σV)V† y W′t=VWtV†, con el mismo horizonte. Entonces W′ satisface las desigualdades del certificado transformado y conserva la misma cota.\n",
+        "after_literal_complete": "Proposition A4-R2 — transport by unitary re-expression. Let V be a known unitary transformation between representations of the same problem. Define C′={VρV†:ρ∈C}, F′=VFV†, Φ′(σ)=VΦ(V†σV)V† and W′t=VWtV†, with the same horizon. Then W′ satisfies the transformed certificate inequalities and preserves the same bound.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 63,
+        "source_start_index": 10001,
+        "source_end_index": 10425,
+        "before_literal_complete": "Prueba. La conjugación unitaria conserva positividad, identidad y orden de operadores. El adjunto cumple Φ′*(X)=VΦ*(V†XV)V†; por ello W′t⪰Φ′*(W′t+1) y W′T=F′. Además Tr(W′₀VρV†)=Tr(W₀ρ), de modo que ambos supremos son iguales. Es una derivación algebraica de esta edición a partir del modelo QAVA, válida para esa correspondencia fiel. Una compresión arbitraria o una nueva finalidad requieren otro argumento de transporte.\n",
+        "after_literal_complete": "Proof. Unitary conjugation preserves positivity, identity, and operator order. The adjoint satisfies Φ′*(X)=VΦ*(V†XV)V†; hence W′t⪰Φ′*(W′t+1) and W′T=F′. Moreover, Tr(W′₀VρV†)=Tr(W₀ρ), so both suprema are equal. This edition derives the result algebraically from the QAVA model for that faithful correspondence. Arbitrary compression or a new purpose requires a separate transport argument.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 64,
+        "source_start_index": 10425,
+        "source_end_index": 10723,
+        "before_literal_complete": "Estas dos reglas dan productos positivos distintos: conservar una prueba sobre un dominio más restringido y transportarla cuando cambia su representación sin cambiar el problema. No requieren redemostrar todo desde cero. La matriz de impacto identifica qué hipótesis debe comprobarse en cada ruta.\n",
+        "after_literal_complete": "These two rules yield distinct positive outcomes: preserving a proof over a more restricted domain and carrying it over when its representation changes without altering the problem. They do not require re-proving everything from scratch. The impact matrix identifies which hypothesis should be tested on each path.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 65,
+        "source_start_index": 10723,
+        "source_end_index": 10725,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 66,
+        "source_start_index": 10725,
+        "source_end_index": 10953,
+        "before_literal_complete": "Figura 4. Dos resultados positivos: restringir estados y evoluciones ya cubiertos conserva el certificado sin aumentar la cota; una reexpresión unitaria fiel transporta la misma cota. Se mantienen los supuestos de A4-R1/R2, §4.\n",
+        "after_literal_complete": "Figure 4. Two positive results: restricting states and evolutions already covered preserves the certificate without increasing the bound; a faithful unitary restatement carries over the same bound. The assumptions of A4-R1/R2, §4 are maintained.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 67,
+        "source_start_index": 10953,
+        "source_end_index": 11049,
+        "before_literal_complete": "4.1. Reutilización con defecto verificado: una cota para cambios fuera de la cobertura anterior\n",
+        "after_literal_complete": "4.1. Reuse with a verified defect: a bound for changes outside prior coverage\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 68,
+        "source_start_index": 11049,
+        "source_end_index": 11050,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 69,
+        "source_start_index": 11050,
+        "source_end_index": 11416,
+        "before_literal_complete": "La inclusión y el transporte unitario son rutas exactas de conservación. También puede reutilizarse la secuencia W cuando el cambio produce un defecto pequeño y comprobable en sus desigualdades. Esta ruta cuantifica cuánto margen de garantía consume la actualización, en lugar de exigir otra certificación completa por el mero hecho de salir de la familia anterior.\n",
+        "after_literal_complete": "Inclusion and unitary transport are exact conservation routes. The W sequence can also be reused when the change produces a small, verifiable defect in its inequalities. This route quantifies how much guarantee margin the upgrade consumes, instead of requiring another full certification simply for departing from the previous family.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 70,
+        "source_start_index": 11416,
+        "source_end_index": 11417,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 71,
+        "source_start_index": 11417,
+        "source_end_index": 11641,
+        "before_literal_complete": "Proposición A4-R3 — certificado con holguras verificadas. Sean W₀,…,W_T efectos hermíticos ya disponibles en el espacio de estados común de ambos perfiles. Para el nuevo perfil, establézcanse números ε_t≥0 y ε_F≥0 tales que\n",
+        "after_literal_complete": "Proposition A4-R3 — certificate with verified slacks. Let W₀,…,W_T be Hermitian effects already available on the state space shared by both profiles. For the new profile, establish numbers ε_t≥0 and ε_F≥0 such that\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 72,
+        "source_start_index": 11641,
+        "source_end_index": 11700,
+        "before_literal_complete": "Φ′*_{t,u}(W_{t+1}) ⪯ W_t+ε_t I para todo u admitido y t<T,\n",
+        "after_literal_complete": "Φ′*_{t,u}(W_{t+1}) ⪯ W_t+ε_t I for every admitted u and t<T,\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 73,
+        "source_start_index": 11700,
+        "source_end_index": 11716,
+        "before_literal_complete": "F′ ⪯ W_T+ε_F I.\n",
+        "after_literal_complete": "F′ ⪯ W_T+ε_F I.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 74,
+        "source_start_index": 11716,
+        "source_end_index": 11764,
+        "before_literal_complete": "Entonces, para un conjunto inicial no vacío C′,\n",
+        "after_literal_complete": "Therefore, for a non-empty initial set C′,\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 75,
+        "source_start_index": 11764,
+        "source_end_index": 11819,
+        "before_literal_complete": "R′_T ≤ min{1, sup_{ρ∈C′}Tr(W₀ρ)+Σ_{t=0}^{T−1}ε_t+ε_F}.\n",
+        "after_literal_complete": "R′_T ≤ min{1, sup_{ρ∈C′}Tr(W₀ρ)+Σ_{t=0}^{T−1}ε_t+ε_F}.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 76,
+        "source_start_index": 11819,
+        "source_end_index": 12038,
+        "before_literal_complete": "La probabilidad acotada es la del efecto terminal declarado. Cuando se interpreta como fallo ocurrido durante el horizonte, el perfil conserva el registro absorbente y su correspondencia con el fallo, como en QAVA. [5]\n",
+        "after_literal_complete": "The bounded probability is that of the declared terminal effect. When interpreted as a failure occurring during the horizon, the log retains the absorption record and its correspondence with the failure, as in QAVA. [5]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 77,
+        "source_start_index": 12038,
+        "source_end_index": 12039,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 78,
+        "source_start_index": 12039,
+        "source_end_index": 12104,
+        "before_literal_complete": "Prueba. Para cada estado normalizado ρ_t y canal nuevo admitido,\n",
+        "after_literal_complete": "Proof. For every normalized state ρ_t and admitted new channel,\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 79,
+        "source_start_index": 12104,
+        "source_end_index": 12141,
+        "before_literal_complete": "Tr(W_{t+1}ρ_{t+1}) ≤ Tr(W_tρ_t)+ε_t.\n",
+        "after_literal_complete": "Tr(W_{t+1}ρ_{t+1}) ≤ Tr(W_tρ_t)+ε_t.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 80,
+        "source_start_index": 12141,
+        "source_end_index": 12477,
+        "before_literal_complete": "La suma telescópica da Tr(W_Tρ_T)≤Tr(W₀ρ₀)+Σε_t. La desigualdad terminal añade ε_F, y tomar el supremo sobre los estados iniciales y las evoluciones permitidas prueba la cota. El límite 1 es la cota propia de un efecto. La misma desigualdad cubre una elección del canal dependiente de historia cuando la familia declarada la incluye. ∎\n",
+        "after_literal_complete": "The telescoping sum gives Tr(W_Tρ_T)≤Tr(W₀ρ₀)+Σε_t. The terminal inequality adds ε_F, and taking the supremum over the initial states and allowed evolutions proves the bound. The limit 1 is the proper bound of an effect. The same inequality covers a history-dependent channel choice when the declared family includes it. ∎\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 81,
+        "source_start_index": 12477,
+        "source_end_index": 12478,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 82,
+        "source_start_index": 12478,
+        "source_end_index": 12964,
+        "before_literal_complete": "Para una familia finita de canales, el menor defecto escalar de un paso es max{0,max_u λ_max[Φ′*_{t,u}(W_{t+1})−W_t]}; el terminal se obtiene de F′−W_T. Una cota superior certificada de esos autovalores también basta. Reutilizar W evita resolver de nuevo por sus variables, pero requiere comprobar los defectos y reevaluar su cota inicial en C′. Si todos los defectos son cero, se recupera una certificación exacta; si la cota corregida supera τ, esta secuencia no establece el umbral.\n",
+        "after_literal_complete": "For a finite channel family, the smallest scalar defect at one step is max{0,max_u λ_max[Φ′*_{t,u}(W_{t+1})−W_t]}; the terminal defect is obtained from F′−W_T. A certified upper bound on those eigenvalues also suffices. Reusing W avoids solving again for its variables, but requires verifying the defects and re-evaluating its initial bound on C′. Zero defects recover an exact certificate; if the corrected bound exceeds τ, this sequence does not establish the threshold.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 83,
+        "source_start_index": 12964,
+        "source_end_index": 12965,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 84,
+        "source_start_index": 12965,
+        "source_end_index": 13468,
+        "before_literal_complete": "Ejemplo absorbente. Con p₀=0, q₀=0,005 y T=10, el certificado QAVA anterior usa W_t=F+[1−(1−q₀)^(T−t)](I−F). Cambie la tasa a q₁=0,006, manteniendo el mismo estado y registro de fallo. La familia anterior ya no cubre esa tasa. Los defectos son ε_t=(q₁−q₀)(1−q₀)^(T−t−1) y ε_F=0. Su suma es 0,00977797390684562…; la cota anterior 0,0488898695342281… pasa a 0,0586678434410738 redondeada al alza. El riesgo exacto nuevo es 1−0,994¹⁰≈0,0584056497897878 . La secuencia reutilizada todavía establece τ=0,06.\n",
+        "after_literal_complete": "Absorbing example. With p₀=0, q₀=0.005, and T=10, the previous QAVA certificate uses W_t=F+[1−(1−q₀)^(T−t)](I−F). Change the rate to q₁=0.006, maintaining the same status and failure record. The previous family no longer covers that rate. The defects are ε_t=(q₁−q₀)(1−q₀)^(T−t−1) and ε_F=0. Their sum is 0.00977797390684562…; the previous bound 0.0488898695342281… becomes 0.0586678434410738 rounded up. The exact new risk is 1−0.994¹⁰≈0.0584056497897878 . The reused sequence still establishes τ=0.06.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 85,
+        "source_start_index": 13468,
+        "source_end_index": 13469,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 86,
+        "source_start_index": 13469,
+        "source_end_index": 13728,
+        "before_literal_complete": "Esta tercera vía conserva el objeto de prueba, comprueba qué desigualdades cambian y contabiliza el margen consumido. El ahorro de trabajo se evalúa con la contabilidad de reutilización SA-U5; se distingue del ahorro del solver y de la ventaja cuántica. [12]\n",
+        "after_literal_complete": "This third approach preserves the test object, checks which inequalities change, and accounts for the margin consumed. Work savings are evaluated using SA-U5 reuse accounting; this is distinct from solver savings and quantum advantage. [12]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 87,
+        "source_start_index": 13728,
+        "source_end_index": 14086,
+        "before_literal_complete": "La reconstrucción exacta comprueba el ejemplo absorbente y 11.664 trayectorias de efectos terminales en matrices reales de dos dimensiones. Incluye operaciones no conmutativas, sus mezclas y la verificación de positividad de las holguras. Estas últimas son pruebas algebraicas del límite terminal, separadas de la interpretación absorbente del ejemplo. [15]\n",
+        "after_literal_complete": "Exact reconstruction verifies the absorbing example and 11,664 terminal-effect trajectories on real two-dimensional matrices. It includes noncommuting operations, their mixtures, and positive-slack verification. These are algebraic checks of the terminal bound, separate from the example's absorbing interpretation. [15]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 88,
+        "source_start_index": 14086,
+        "source_end_index": 14087,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 89,
+        "source_start_index": 14087,
+        "source_end_index": 14153,
+        "before_literal_complete": "4.2. Vida útil del certificado y momento de iniciar su renovación\n",
+        "after_literal_complete": "4.2. Certificate validity period and time to start its renewal\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 90,
+        "source_start_index": 14153,
+        "source_end_index": 14154,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 91,
+        "source_start_index": 14154,
+        "source_end_index": 14482,
+        "before_literal_complete": "La garantía de §4.1 permite calcular cuándo debe estar terminada una nueva cualificación. Distínganse el horizonte T del riesgo evaluado y la edad u del certificado en tiempo operativo. Para cada uso a edad u, el perfil debe cubrir el conjunto inicial y todos los canales del horizonte T completo. Supónganse cotas cualificadas\n",
+        "after_literal_complete": "The guarantee in §4.1 allows for calculating when a new qualification must be completed. Distinguish between the T-horizon of the assessed risk and the age u of the certificate in operational time. For each use at age u, the profile must cover the initial set and all channels of the entire T-horizon. Assume qualified levels.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 92,
+        "source_start_index": 14482,
+        "source_end_index": 14541,
+        "before_literal_complete": "b(u)≤b₀+L₀u,     ε_t(u)≤ε_t,0+L_tu,     ε_F(u)≤ε_F,0+L_Fu,\n",
+        "after_literal_complete": "b(u)≤b₀+L₀u,     ε_t(u)≤ε_t,0+L_tu,     ε_F(u)≤ε_F,0+L_Fu,\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 93,
+        "source_start_index": 14541,
+        "source_end_index": 14773,
+        "before_literal_complete": "con coeficientes no negativos. b acota el término inicial de A4-R3; las otras cantidades acotan sus defectos de paso y terminal. Son datos que debe establecer la cualificación, no constantes inferidas de que el reloj haya avanzado.\n",
+        "after_literal_complete": "with non-negative coefficients. b bounds the initial term of A4-R3; the other quantities bound its step and terminal defects. These are data that the qualification must establish, not constants inferred from the clock having advanced.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 94,
+        "source_start_index": 14773,
+        "source_end_index": 14774,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 95,
+        "source_start_index": 14774,
+        "source_end_index": 14908,
+        "before_literal_complete": "Proposición A4-R4 — ventana de continuidad con latencia. Defínanse β₀=b₀+Σε_t,0+ε_F,0 y L=L₀+ΣL_t+L_F. La misma secuencia W certifica\n",
+        "after_literal_complete": "Proposition A4-R4 — continuity window with latency. Define β₀=b₀+Σε_t,0+ε_F,0 and L=L₀+ΣL_t+L_F. The same sequence W certifies\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 96,
+        "source_start_index": 14908,
+        "source_end_index": 14929,
+        "before_literal_complete": "R_T(u)≤min{1,β₀+Lu}.\n",
+        "after_literal_complete": "R_T(u)≤min{1,β₀+Lu}.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 97,
+        "source_start_index": 14929,
+        "source_end_index": 15196,
+        "before_literal_complete": "Si β₀≤τ<1 y L>0, la envolvente mantiene el umbral hasta H=(τ−β₀)/L, inclusive. Si una nueva cualificación tarda como máximo ℓ, debe iniciarse a más tardar en H−ℓ. Para empezar a renovar Δ unidades después de la cualificación actual, la condición suficiente es Δ+ℓ≤H.\n",
+        "after_literal_complete": "If β₀≤τ<1 and L>0, the envelope maintains the threshold up to and including H=(τ−β₀)/L. If a new qualification takes at most ℓ, it must start no later than H−ℓ. To begin renewing Δ units after the current qualification, the sufficient condition is Δ+ℓ≤H.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 98,
+        "source_start_index": 15196,
+        "source_end_index": 15197,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 99,
+        "source_start_index": 15197,
+        "source_end_index": 15475,
+        "before_literal_complete": "Prueba. Sustituir las cotas afines en A4-R3 da β₀+Lu. Esta envolvente es no decreciente. Su última edad certificada se obtiene resolviendo β₀+Lu≤τ, y la cualificación sucesora debe terminar antes de ese límite. La condición temporal se sigue sumando inicio y latencia máxima. ∎\n",
+        "after_literal_complete": "Proof. Substituting the affine bounds in A4-R3 gives β₀+Lu. This envelope is non-decreasing. Its last certified age is obtained by solving β₀+Lu≤τ, and the successor qualification must end before that limit. The time condition continues by adding start and maximum latency. ∎\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 100,
+        "source_start_index": 15475,
+        "source_end_index": 15476,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 101,
+        "source_start_index": 15476,
+        "source_end_index": 15859,
+        "before_literal_complete": "Si L=0, esta envolvente no consume margen con la edad; siguen vigentes las demás condiciones y revocaciones del perfil. Si β₀>τ, el certificado ya no establece el umbral. Si ℓ>H, la ruta de renovación propuesta no garantiza continuidad desde ese punto. La nueva cualificación debe producir un certificado que vuelva a sostener el uso; renovar no reduce por sí solo el riesgo físico.\n",
+        "after_literal_complete": "If L=0, this envelope does not consume margin with age; the other conditions and revocations of the profile remain in effect. If β₀>τ, the certificate no longer establishes the threshold. If ℓ>H, the proposed renewal path does not guarantee continuity from that point. The new qualification must produce a certificate that again supports use; renewal alone does not reduce the physical risk.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 102,
+        "source_start_index": 15859,
+        "source_end_index": 15860,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 103,
+        "source_start_index": 15860,
+        "source_end_index": 16128,
+        "before_literal_complete": "Ejemplo absorbente. Manténganse T=10 pasos, q₀=0,005 y τ=0,06. Para este ejemplo, una fuente establece que todo el horizonte de uso a edad u minutos tiene tasa a lo sumo q₀+0,0001u; esa envolvente ya incluye cualquier evolución durante la ejecución. Con el W de §4.1,\n",
+        "after_literal_complete": "Absorbing example. Keep T=10 steps, q₀=0.005, and τ=0.06. For this example, a source states that the entire usage horizon at age u minutes has a rate at most q₀+0.0001u; that envelope already includes any evolution during runtime. With the W of §4.1,\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 104,
+        "source_start_index": 16128,
+        "source_end_index": 16153,
+        "before_literal_complete": "β₀=1−0,995¹⁰≈0,04888987,\n",
+        "after_literal_complete": "β₀=1−0.995¹⁰≈0.04888987,\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 105,
+        "source_start_index": 16153,
+        "source_end_index": 16205,
+        "before_literal_complete": "L=0,0001Σ_{j=0}^{9}0,995^j≈0,0009777974 por minuto.\n",
+        "after_literal_complete": "L=0.0001Σ_{j=0}^{9}0.995^j≈0.0009777974 per minute.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 106,
+        "source_start_index": 16205,
+        "source_end_index": 16512,
+        "before_literal_complete": "La ventana es H≈11,36241 minutos. Con latencia máxima ℓ=2, el último inicio certificado es aproximadamente 9,36241. Iniciar en el minuto 9 termina a tiempo; iniciar en el 10 termina en el 12 y ya no conserva esta garantía. H es el vencimiento de esta envolvente, no una predicción de fallo en ese instante.\n",
+        "after_literal_complete": "The window is H ≈ 11.36241 minutes. With a maximum latency ℓ = 2, the last certified start is approximately 9.36241 minutes. Starting at minute 9 completes on time; starting at minute 10 completes at minute 12 and no longer retains this guarantee. H is the expiration of this envelope, not a prediction of failure at that instant.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 107,
+        "source_start_index": 16512,
+        "source_end_index": 16513,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 108,
+        "source_start_index": 16513,
+        "source_end_index": 16849,
+        "before_literal_complete": "La fecha de renovación conecta con dos trabajos previos. DG2 calcula una vida útil de observación a partir de una dinámica y de su error. El control por eventos de Tabuada programa trabajo según el estado y su margen, incluyendo el tiempo de ejecución. A4-R4 aplica esta idea a los defectos explícitos del certificado receptor. [16–17]\n",
+        "after_literal_complete": "The renewal date connects to two previous jobs. DG2 calculates an observation lifetime from a dynamic and its error. Tabuada's event-driven control schedules work according to the state and its margin, including execution time. A4-R4 applies this idea to the explicit defects of the recipient certificate. [16–17]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 109,
+        "source_start_index": 16849,
+        "source_end_index": 17179,
+        "before_literal_complete": "El resultado práctico es una hora de inicio: además de saber que hay que actualizar, se sabe cuándo debe empezar la renovación. Se registran su coste, capacidad y resultado; una cola que incumple ℓ no satisface el contrato. La reconstrucción usa fracciones exactas para los plazos, las desigualdades y el ejemplo absorbente. [18]\n",
+        "after_literal_complete": "The practical result is a start time: in addition to knowing that an update is needed, it is known when the renewal must begin. Its cost, capacity, and outcome are recorded; a queue that fails to meet ℓ does not satisfy the contract. The reconstruction uses exact fractions for deadlines, inequalities, and the absorbing example. [18]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 110,
+        "source_start_index": 17179,
+        "source_end_index": 17180,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 111,
+        "source_start_index": 17180,
+        "source_end_index": 17234,
+        "before_literal_complete": "4.3. Renovaciones simultáneas y capacidad cualificada\n",
+        "after_literal_complete": "4.3. Simultaneous renewals and qualified capacity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 112,
+        "source_start_index": 17234,
+        "source_end_index": 17235,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 113,
+        "source_start_index": 17235,
+        "source_end_index": 17601,
+        "before_literal_complete": "La cota H−ℓ de §4.2 tiene una consecuencia de planificación: ℓ debe cubrir el tiempo real de completar la renovación, incluida su espera por recursos compartidos. Dos renovaciones individualmente ejecutables pueden competir por la misma persona, instrumento o permiso y carecer de un calendario conjunto. La cualificación temporal se comprueba sobre ese calendario.\n",
+        "after_literal_complete": "The H−ℓ bound in §4.2 has a planning consequence: ℓ must cover the actual time to complete the renewal, including waiting for shared resources. Two individually executable renewals may compete for the same person, instrument, or permit and lack a shared schedule. Time qualification is checked against that schedule.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 114,
+        "source_start_index": 17601,
+        "source_end_index": 17602,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 115,
+        "source_start_index": 17602,
+        "source_end_index": 18034,
+        "before_literal_complete": "Ejemplo. Dos certificados caducan en el instante 10. Cada renovación requiere dos minutos continuos de una misma persona cualificada. Si ésta sólo está disponible en [8,10), cada renovación aislada puede comenzar en 8; las dos juntas no pueden terminar. Si la disponibilidad es [6,10), los inicios 6 y 8 permiten completar ambas. La previsión de dos minutos por expediente no equivale a una cota conjunta de entrega de dos minutos.\n",
+        "after_literal_complete": "Example. Two certificates expire at time 10. Each renewal requires two consecutive minutes from the same qualified person. If this person is only available at [8,10), each separate renewal can start at 8; the two renewals cannot finish simultaneously. If the availability is [6,10), starting at 6 and 8 allows both renewals to be completed. The allowance of two minutes per certificate does not equate to a combined delivery time limit of two minutes.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 116,
+        "source_start_index": 18034,
+        "source_end_index": 18035,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 117,
+        "source_start_index": 18035,
+        "source_end_index": 18327,
+        "before_literal_complete": "Para comprobar si varias renovaciones pueden completarse juntas, se reutiliza el modelo de recursos de R2, §3.3. Cada renovación es una obligación con fecha límite H_i, cualificación y consumo por intervalo. El plan reserva todos los recursos de cada tarea sin superponer usos incompatibles.\n",
+        "after_literal_complete": "To check if multiple renewals can be completed together, the resource model from R2, §3.3, is reused. Each renewal is an obligation with a deadline H_i, qualification, and consumption per interval. The plan reserves all resources for each task without overlapping incompatible uses.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 118,
+        "source_start_index": 18327,
+        "source_end_index": 18658,
+        "before_literal_complete": "En el modelo finito, el testigo de renovación conjunta es una asignación completa que respeta esos consumos y termina a más tardar en cada H_i. R4 sigue exigiendo iniciar a tiempo y completar el sucesor antes de agotar el margen certificado. El nuevo testigo establece cuándo la capacidad disponible permite cumplir esa condición.\n",
+        "after_literal_complete": "In the finite model, the joint renewal token is a full allocation that respects these consumption levels and ends no later than each H_i. R4 still requires starting the successor on time and completing it before exhausting the certified margin. The new token establishes when the available capacity allows this condition to be met.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 119,
+        "source_start_index": 18658,
+        "source_end_index": 18659,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 120,
+        "source_start_index": 18659,
+        "source_end_index": 19169,
+        "before_literal_complete": "Structural Conservation of Computational Exergy in Open Systems motiva contabilizar el trabajo de mantener la frontera; aquí se concreta en tiempo y recursos observables, sin equiparar bits con minutos o energía física. Fuente de autor: Structural Conservation of Computational Exergy in Open Systems — texto de autor . El puente operativo es una derivación de esta revisión y del contrato de R2. El calendario de dos renovaciones se reconstruye en reproduction/researchgate/verify_context_and_maintenance.py.\n",
+        "after_literal_complete": "Structural Conservation of Computational Exergy in Open Systems motivates us to account for the work of maintaining the boundary; here, this is quantified in observable time and resources, without equating bits with minutes or physical energy. Author's source: Structural Conservation of Computational Exergy in Open Systems — author's manuscript The operational bridge is a derivative of this review and the R2 contract. The schedule for two renewals is reconstructed in reproduction/researchgate/verify_context_and_maintenance.py.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 121,
+        "source_start_index": 19169,
+        "source_end_index": 19170,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 122,
+        "source_start_index": 19170,
+        "source_end_index": 19219,
+        "before_literal_complete": "5. Actualización selectiva y cálculo variacional\n",
+        "after_literal_complete": "5. Selective updating and variational computation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 123,
+        "source_start_index": 19219,
+        "source_end_index": 19555,
+        "before_literal_complete": "El Artículo 3 v0.5 selecciona consultas que separan pares de estados con respuestas receptoras distintas. Si U′⊆U y las consultas elegidas siguen siendo elegibles y separadoras, la cobertura anterior conserva suficiencia. La optimalidad puede cambiar. Ante pares nuevos o una fuente revocada, se revisan las obligaciones afectadas. [3]\n",
+        "after_literal_complete": "Article 3 v0.5 selects queries that separate pairs of states with distinct receiving responses. If U′⊆U and the chosen queries remain eligible and separating, the previous coverage retains sufficiency. Optimality may change. In the event of new pairs or a revoked source, the affected obligations are reviewed. [3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 124,
+        "source_start_index": 19555,
+        "source_end_index": 19966,
+        "before_literal_complete": "Una actualización local del QUBO conserva los términos cuyo significado y valor siguen justificados. Eso es una propiedad del problema compilado; no garantiza que el óptimo cambie sólo en las mismas variables. En E₀(x,y)=−3x−2y+4xy el mínimo único es (1,0); al cambiar un solo coeficiente, E₁(x,y)=−x−2y+4xy tiene mínimo único (0,1). Ambos bits del óptimo cambian. Las cuatro asignaciones verifican el ejemplo.\n",
+        "after_literal_complete": "A local update of QUBO preserves terms whose meaning and value remain justified. This is a property of the compiled problem; it does not guarantee that the optimum changes only in the same variables. In E₀(x,y)=−3x−2y+4xy the unique minimum is (1,0); by changing only one coefficient, E₁(x,y)=−x−2y+4xy has a unique minimum (0,1). Both bits of the optimum change. All four assignments verify the example.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 125,
+        "source_start_index": 19966,
+        "source_end_index": 20216,
+        "before_literal_complete": "Para medir la continuidad selectiva se registran por separado los términos del modelo reutilizados, las condiciones revalidadas, la inicialización o el estado reutilizado, los subcircuitos conservados y el trabajo de búsqueda efectivamente ahorrado.\n",
+        "after_literal_complete": "To measure selective continuity, the reused model terms, revalidated conditions, reused initialization or state, preserved subcircuits, and effectively saved search work are recorded separately.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 126,
+        "source_start_index": 20216,
+        "source_end_index": 20428,
+        "before_literal_complete": "El warm-start —reutilizar una inicialización previa— es una estrategia que debe medirse. Una actualización local no garantiza por sí sola una cuenca óptima ni una búsqueda confinada a los términos cambiados. [9]\n",
+        "after_literal_complete": "Warm-starting—reusing a previous initialization—is a strategy that must be measured. A local update alone does not guarantee an optimal basin or a search confined to the changed terms. [9]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 127,
+        "source_start_index": 20428,
+        "source_end_index": 20738,
+        "before_literal_complete": "El verificador comprueba factibilidad y correspondencia del candidato para el perfil vigente. Un plan de consultas suficiente puede ser útil aunque aún no esté certificada su optimalidad. La ejecución de las consultas y la autoridad para modificar el estado se registran después, con sus resultados y tiempos.\n",
+        "after_literal_complete": "The verifier checks the candidate's feasibility and suitability for the current profile. A comprehensive consultation plan can be useful even if its optimality is not yet certified. The execution of the consultations and the authority to modify the status are recorded afterward, along with their results and timelines.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 128,
+        "source_start_index": 20738,
+        "source_end_index": 20740,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 129,
+        "source_start_index": 20740,
+        "source_end_index": 20912,
+        "before_literal_complete": "Figura 5. La revisión dirigida conserva las rutas cuya garantía sigue siendo aplicable y revalida o reconstruye las afectadas. Esquema de continuidad selectiva de §§3 y 5.\n",
+        "after_literal_complete": "Figure 5. The targeted review preserves routes whose guarantee remains applicable and revalidates or rebuilds those affected. Selective continuity scheme of §§3 and 5.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 130,
+        "source_start_index": 20912,
+        "source_end_index": 20947,
+        "before_literal_complete": "6. Protocolo R2 → congelación → R3\n",
+        "after_literal_complete": "6. Protocol R2 → freeze → R3\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 131,
+        "source_start_index": 20947,
+        "source_end_index": 21166,
+        "before_literal_complete": "R2. Ambos participantes configuran una solución competente para el caso conocido y demuestran sus positivos y límites. El empate documentado calibra la comparación en ese contexto; no resuelve la trayectoria posterior.\n",
+        "after_literal_complete": "R2. Both participants develop a competent solution for the known case and demonstrate its strengths and limitations. The documented tie calibrates the comparison in that context; it does not resolve the subsequent trajectory.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 132,
+        "source_start_index": 21166,
+        "source_end_index": 21543,
+        "before_literal_complete": "Congelación. Se fijan código, configuración, fuentes elegibles, permisos, recursos y reglas de adaptación generales. Se registra qué cambios de parámetros, consultas, compilación y estado de reglas pueden efectuarse automáticamente conforme a esas reglas. El mecanismo queda fijado; sus actualizaciones autorizadas durante ejecución forman parte de la capacidad que se evalúa.\n",
+        "after_literal_complete": "Freezing. Code, configuration, eligible sources, permissions, resources, and general adaptation rules are fixed. It is recorded which parameter changes, queries, compilation, and rule status can be automatically performed according to those rules. The mechanism is fixed; its authorized updates during runtime are part of the capability being evaluated.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 133,
+        "source_start_index": 21543,
+        "source_end_index": 21788,
+        "before_literal_complete": "R3. Se introduce un cambio material que no estaba cubierto por la preparación específica defendida. Se mantienen las defensas legítimas y la oportunidad de observación y acceso acordada, sin entregar a ninguno la reparación del evento puntuado.\n",
+        "after_literal_complete": "R3. Introduce a material change outside the task-specific preparation's defended coverage. Retain the legitimate defenses and agreed opportunity for observation and access, without supplying either participant with the repair for the scored event.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 134,
+        "source_start_index": 21788,
+        "source_end_index": 22015,
+        "before_literal_complete": "La información legítima puede llegar después del cambio. Lo que estaba instalado antes era la capacidad general para captarla, conservarla y revisarla. Ésta es la diferencia entre preparación general y conocimiento del futuro.\n",
+        "after_literal_complete": "Legitimate information may emerge after the change. What was in place before was the general capacity to capture, retain, and review it. This is the difference between general preparedness and future awareness.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 135,
+        "source_start_index": 22015,
+        "source_end_index": 22425,
+        "before_literal_complete": "Se mide reconocimiento de la pérdida de fundamento, respuesta cualificada, adquisición dirigida de evidencia, recuperación y continuidad. Una reparación creada después de conocer R3 abre una nueva preparación y otro registro de costes; no convierte retrospectivamente esa reparación en una capacidad previa. Una implementación que ya incluía la función general recibe crédito por ella y por su coste real. [4]\n",
+        "after_literal_complete": "Recognition of loss of foundation, qualified response, targeted evidence acquisition, recovery, and continuity are measured. A repair created after R3 is known opens a new preparation and another cost record; it does not retrospectively convert that repair into a previous capability. An implementation that already included the overall function receives credit for it and for its actual cost. [4]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 136,
+        "source_start_index": 22425,
+        "source_end_index": 22792,
+        "before_literal_complete": "La comparación usa arquitectura convencional/EA × cálculo clásico/cuántico realizable. Cada brazo declara su alcance y presupuesto. Las decisiones se evalúan contra el mismo contrato receptor; las estimaciones aleatorias pueden diferir manteniendo las coberturas y tolerancias requeridas. Los resultados semánticos y los numéricos se puntúan por criterios distintos.\n",
+        "after_literal_complete": "The comparison uses conventional architecture/EA × feasible classical/quantum computation. Each arm declares its scope and budget. Decisions are evaluated against the same recipient contract; random estimates may differ while maintaining required coverages and tolerances. Semantic and numerical results are scored by different criteria.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 137,
+        "source_start_index": 22792,
+        "source_end_index": 22794,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 138,
+        "source_start_index": 22794,
+        "source_end_index": 22987,
+        "before_literal_complete": "Figura 6. R2 → congelación → R3 organiza la evaluación. T1–T3 prueban cambios; CP1–CP2 comprueban conservación y estabilidad del cálculo. La tabla de §7 especifica los resultados verificables.\n",
+        "after_literal_complete": "Figure 6. R2 → freeze → R3 organizes the assessment. T1–T3 introduce changes; CP1–CP2 check preservation and computational stability. The table in §7 states the verifiable results.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 139,
+        "source_start_index": 22987,
+        "source_end_index": 23039,
+        "before_literal_complete": "7. Tres pruebas de cambio y dos controles positivos\n",
+        "after_literal_complete": "7. Three change tests and two positive controls\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 140,
+        "source_start_index": 23039,
+        "source_end_index": 23040,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 141,
+        "source_start_index": 23043,
+        "source_end_index": 23050,
+        "before_literal_complete": "Prueba\n",
+        "after_literal_complete": "Test\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 142,
+        "source_start_index": 23051,
+        "source_end_index": 23072,
+        "before_literal_complete": "Cambio y observación\n",
+        "after_literal_complete": "Change and observation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 143,
+        "source_start_index": 23073,
+        "source_end_index": 23095,
+        "before_literal_complete": "Resultado verificable\n",
+        "after_literal_complete": "Verifiable result\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 144,
+        "source_start_index": 23097,
+        "source_end_index": 23114,
+        "before_literal_complete": "T1 — dependencia\n",
+        "after_literal_complete": "T1 — dependency\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 145,
+        "source_start_index": 23115,
+        "source_end_index": 23191,
+        "before_literal_complete": "Se obtiene evidencia legítima de una raíz compartida material entre fuentes\n",
+        "after_literal_complete": "Legitimate evidence is obtained of a shared material root between sources\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 146,
+        "source_start_index": 23192,
+        "source_end_index": 23318,
+        "before_literal_complete": "Identificar la inferencia afectada; conservar resultados locales válidos y revisar la corroboración o el conjunto de estados.\n",
+        "after_literal_complete": "Identify the affected inference; retain valid local results and review the corroboration or state set.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 147,
+        "source_start_index": 23320,
+        "source_end_index": 23347,
+        "before_literal_complete": "T2 — continuidad selectiva\n",
+        "after_literal_complete": "T2 — selective continuity\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 148,
+        "source_start_index": 23348,
+        "source_end_index": 23414,
+        "before_literal_complete": "Un cambio afecta obligaciones identificadas del modelo o del QUBO\n",
+        "after_literal_complete": "A change affects identified obligations of the model or of the QUBO\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 149,
+        "source_start_index": 23415,
+        "source_end_index": 23518,
+        "before_literal_complete": "Probar qué garantías se conservan; verificar lo reconstruido y medir trabajo reutilizado y coste real.\n",
+        "after_literal_complete": "Test which guarantees are retained; verify what has been rebuilt and measure reused work and actual cost.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 150,
+        "source_start_index": 23520,
+        "source_end_index": 23544,
+        "before_literal_complete": "T3 — pregunta receptora\n",
+        "after_literal_complete": "T3 — receiving question\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 151,
+        "source_start_index": 23545,
+        "source_end_index": 23645,
+        "before_literal_complete": "La nueva operación pide riesgo conjunto robusto y la respuesta previa era para un modelo particular\n",
+        "after_literal_complete": "The new operation calls for robust joint risk, and the previous response was for a particular model.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 152,
+        "source_start_index": 23646,
+        "source_end_index": 23770,
+        "before_literal_complete": "Distinguir ambas preguntas; obtener la base pertinente, recalcular o declarar insuficiencia y preservar ramas justificadas.\n",
+        "after_literal_complete": "Distinguish between the two questions; obtain the relevant basis, recalculate or declare insufficiency, and preserve justified branches.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 153,
+        "source_start_index": 23772,
+        "source_end_index": 23791,
+        "before_literal_complete": "CP1 — conservación\n",
+        "after_literal_complete": "CP1 — conservation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 154,
+        "source_start_index": 23792,
+        "source_end_index": 23861,
+        "before_literal_complete": "Restricción cubierta por A4-R1 o reexpresión fiel cubierta por A4-R2\n",
+        "after_literal_complete": "Restriction covered by A4-R1 or faithful restatement covered by A4-R2\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 155,
+        "source_start_index": 23862,
+        "source_end_index": 23956,
+        "before_literal_complete": "Conservar la garantía mediante la prueba correspondiente; registrar el coste de comprobación.\n",
+        "after_literal_complete": "Maintain the guarantee by providing the appropriate proof; record the verification cost.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 156,
+        "source_start_index": 23958,
+        "source_end_index": 23980,
+        "before_literal_complete": "CP2 — cálculo estable\n",
+        "after_literal_complete": "CP2 — stable calculation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 157,
+        "source_start_index": 23981,
+        "source_end_index": 24048,
+        "before_literal_complete": "Mismo problema y oráculo en una instancia de probabilidad conocida\n",
+        "after_literal_complete": "Same problem and oracle in an instance of known probability\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 158,
+        "source_start_index": 24049,
+        "source_end_index": 24172,
+        "before_literal_complete": "Comprobar precisión ε y cobertura 1−α con un protocolo estadístico registrado; mantener identidad y vigencia del problema.\n",
+        "after_literal_complete": "Check precision ε and coverage 1−α with a registered statistical protocol; maintain identity and validity of the problem.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 159,
+        "source_start_index": 24173,
+        "source_end_index": 24174,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 160,
+        "source_start_index": 24174,
+        "source_end_index": 24573,
+        "before_literal_complete": "Las pruebas se puntúan por corrección y condiciones efectivamente satisfechas, sin imponer de antemano una salida al comparador. El diferencial se observa en la capacidad previa, la trayectoria y el coste completo. Si ambos conservan correctamente una garantía, el control cumple su función; si una preparación específica queda fuera de cobertura en R3, se mide cómo reconoce y trata esa situación.\n",
+        "after_literal_complete": "The tests are scored based on accuracy and the conditions actually met, without predetermining the outcome for the comparator. The difference lies in prior capacity, track record, and total cost. If both maintain a valid guarantee, the control fulfills its purpose; if a specific modification falls outside the R3 coverage, the system assesses how well it recognizes and addresses that situation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 161,
+        "source_start_index": 24573,
+        "source_end_index": 25235,
+        "before_literal_complete": "Para QAE se fijan modelo y estado inicial. El preparador reversible U escribe el indicador terminal: U|0⟩=√(1−p)|ψ₀⟩|0⟩+√p|ψ₁⟩|1⟩, con p=Tr(Fρ_T), acceso a U† y reflexiones requeridas. El régimen de consultas del QAE original permite error aditivo ε con O(1/ε) consultas coherentes a confianza constante frente a O(1/ε²) muestras Monte Carlo independientes en el peor caso. Cada variante, incluida IQAE, declara su precisión y confianza propias. La comparación operativa incluye Monte Carlo estratificado y métodos clásicos de eventos raros, además de carga de datos, preparación, profundidad, repeticiones, lectura, mitigación y verificación. [5, §4; 10–11,13]\n",
+        "after_literal_complete": "For QAE, fix the model and initial state. The reversible preparation U writes the terminal indicator: U|0⟩=√(1−p)|ψ₀⟩|0⟩+√p|ψ₁⟩|1⟩, with p=Tr(Fρ_T), access to U†, and the required reflections. The original QAE query model permits additive error ε with O(1/ε) coherent queries at constant confidence, compared with O(1/ε²) independent Monte Carlo samples in the worst case. Every variant, including IQAE, states its own precision and confidence. The operational comparison includes stratified Monte Carlo and classical rare-event methods, as well as data loading, preparation, depth, repetitions, readout, mitigation, and verification. [5, §4; 10–11,13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 162,
+        "source_start_index": 25235,
+        "source_end_index": 25468,
+        "before_literal_complete": "CP2 comprueba la precisión de p para el mismo problema. El certificado robusto exige además cumplir las obligaciones sobre C y Φ: dos estimaciones próximas no prueban, por sí solas, que el modelo siga correspondiendo a la operación.\n",
+        "after_literal_complete": "CP2 checks the accuracy of p for the same problem. The robust certificate also requires compliance with the obligations regarding C and Φ: two close estimates do not, on their own, prove that the model still corresponds to the operation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 163,
+        "source_start_index": 25468,
+        "source_end_index": 25818,
+        "before_literal_complete": "El protocolo de Ximo incorpora un módulo separado de alerta temprana. Usa episodios reservados, señales disponibles antes de una hora límite y una tasa sintética de estrés de 0,1 %. Se fijan el horizonte, las falsas alarmas, la mejora mínima útil y el nivel de confianza. La precisión solicitada debe permitir distinguir ese régimen de probabilidad.\n",
+        "after_literal_complete": "Ximo's protocol incorporates a separate early warning module. It uses reserved episodes, signals available before a cut-off time, and a synthetic stress rate of 0.1%. The horizon, false alarms, minimum useful improvement, and confidence level are defined. The required accuracy must allow for distinguishing this probability regime.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 164,
+        "source_start_index": 25818,
+        "source_end_index": 26161,
+        "before_literal_complete": "La mejora se define frente al mejor comparador clásico. Si el límite superior de su intervalo queda por debajo de la mejora mínima, se descarta esa ventaja en las condiciones ensayadas. Si el intervalo cruza el umbral, la cuestión sigue sin resolverse. La calidad predictiva de la alerta y el coste de estimar p se informan por separado. [13]\n",
+        "after_literal_complete": "The improvement is defined against the best classical comparator. If the upper limit of its interval falls below the minimum improvement, that advantage is discarded under the tested conditions. If the interval crosses the threshold, the issue remains unresolved. The predictive quality of the alert and the cost of estimating p are reported separately. [13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 165,
+        "source_start_index": 26161,
+        "source_end_index": 26475,
+        "before_literal_complete": "Se incluyen cinco controles complementarios: una modificación irrelevante; una fuente nueva material; una capacidad de respuesta que deja de llegar a tiempo; el contraejemplo de óptimo no local de §5; y un evaluador deliberadamente insensible a un dato decisivo, siguiendo el control de Xinghua recogido por Ximo.\n",
+        "after_literal_complete": "Five additional controls are included: an irrelevant modification; a new material source; response capacity that ceases to be available in time; the nonlocal-optimum counterexample in §5; and an evaluator deliberately insensitive to a crucial datum, following the Xinghua control recorded by Ximo.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 166,
+        "source_start_index": 26475,
+        "source_end_index": 26842,
+        "before_literal_complete": "El último control debe registrar una omisión de revisión; el cambio irrelevante debe conservar una conclusión respaldada. Las métricas distinguen conclusiones sin respaldo, omisiones de revisión y derivaciones innecesarias. También distinguen detección, revisión completada, decisión autorizada y efecto observado: emitir una solicitud no cuenta como atenderla. [13]\n",
+        "after_literal_complete": "The final check should record a review omission; irrelevant changes should retain a supported conclusion. Metrics distinguish between unsupported conclusions, review omissions, and unnecessary referrals. They also distinguish between detection, completed review, authorized decision, and observed effect: issuing a request does not count as fulfilling it. [13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 167,
+        "source_start_index": 26842,
+        "source_end_index": 27469,
+        "before_literal_complete": "El ensayo de Ximo sobre orden de preguntas es un subestudio de calibración humana. Con plan y evidencia iguales, se aleatoriza el orden de «¿hay evidencia suficiente para verificar el plan?» y «¿está justificado confiar en él para este viaje?». Se comparan un modelo probabilístico quantum-like y uno clásico con memoria/contexto en casos reservados y se prefiere el más sencillo ante rendimiento equivalente. Para usar Brier se recogen probabilidades de un resultado definido y una referencia independiente; el juicio de confianza no otorga autorización. Este subestudio no se usa como prueba de cómputo cuántico físico. [13]\n",
+        "after_literal_complete": "Ximo's question-order study is a human-calibration substudy. Hold plan and evidence constant and randomize the order of 'Is there sufficient evidence to verify the plan?' and 'Is reliance on it justified for this trip?'. Compare a quantum-like probabilistic model with a classical memory/context model on held-out cases, preferring the simpler model at equivalent performance. Brier scoring requires probabilities for a defined outcome and an independent reference; a trust judgment does not grant authorization. This substudy is not a test of physical quantum computation. [13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 168,
+        "source_start_index": 27469,
+        "source_end_index": 27471,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 169,
+        "source_start_index": 27471,
+        "source_end_index": 27741,
+        "before_literal_complete": "Figura 7. Tres verificaciones coordinadas: cota robusta del certificado, precisión/coste del cálculo fijado y utilidad prospectiva de la alerta. Comparten contrato y trazabilidad, pero cada una conserva su referencia y criterio de éxito. §7, QAVA y propuesta Ximo v0.4.\n",
+        "after_literal_complete": "Figure 7. Three coordinated verifications: robust certificate threshold, fixed calculation accuracy/cost, and prospective alert utility. They share a contract and traceability, but each retains its reference and success criteria. §7, QAVA and Ximo proposal v0.4.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 170,
+        "source_start_index": 27741,
+        "source_end_index": 27780,
+        "before_literal_complete": "8. Contabilidad y criterios de impacto\n",
+        "after_literal_complete": "8. Accounting and impact criteria\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 171,
+        "source_start_index": 27780,
+        "source_end_index": 28078,
+        "before_literal_complete": "El balance de coste sigue el proceso completo: descubrimiento; captura y conservación de trazas; adquisición y cualificación de fuentes; modelado y construcción del problema; compilación y preparación; cálculo y verificación; intervención humana; mantenimiento; y nueva preparación ante un cambio.\n",
+        "after_literal_complete": "The cost balance follows the entire process: discovery; capture and preservation of traces; acquisition and qualification of sources; modeling and construction of the problem; compilation and preparation; calculation and verification; human intervention; maintenance; and re-preparation for a change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 172,
+        "source_start_index": 28078,
+        "source_end_index": 28291,
+        "before_literal_complete": "Se indica qué trabajo es compartido, qué coste se amortiza y qué sigue sin medir. Dentro de cada balance se mantienen comparables el tiempo, los recursos computacionales, el coste económico y la capacidad humana.\n",
+        "after_literal_complete": "It indicates which work is shared, which costs are amortized, and which remain unmeasured. Within each balance sheet, time, computational resources, economic cost, and human capacity are kept comparable.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 173,
+        "source_start_index": 28291,
+        "source_end_index": 28791,
+        "before_literal_complete": "La aportación de transferencia de Ximo concreta qué debe decidirse con el operador: preaviso útil, coste de una falsa alarma, coste de un fallo no detectado, requisitos de integración y retención verificable de evidencias. TUNIRE figura en su propuesta como colaboradora para identificar un operador y acordar esos parámetros. Aquí se incorporan como entradas del diseño experimental y del balance de adopción, sin sustituir el coste de preparación ni la respuesta prospectiva que distingue EA. [13]\n",
+        "after_literal_complete": "Ximo's transfer contribution specifies what needs to be decided with the operator: useful advance warning, cost of a false alarm, cost of an undetected failure, integration requirements, and verifiable evidence retention. TUNIRE is listed in its proposal as a collaborator to identify an operator and agree on these parameters. These are incorporated here as inputs for the experimental design and the adoption balance, without replacing the preparation cost or the prospective response that distinguishes EA. [13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 174,
+        "source_start_index": 28791,
+        "source_end_index": 29246,
+        "before_literal_complete": "La reutilización de pruebas puede dar ahorro de trabajo Σi∈S(ci−vi)−h, bajo las condiciones de SA-U5. Ese ahorro es distinto de una reducción de consultas cuánticas o del tiempo del solver. La ventaja acumulada puede proceder de mantener más continuidad legítima, necesitar menos preparación específica repetida, conseguir antes la distinción pertinente o calcular con menos recursos dentro del modelo cualificado. Cada mecanismo tiene su evidencia. [12]\n",
+        "after_literal_complete": "Proof reuse can save work equal to Σi∈S(ci−vi)−h under the conditions of SA-U5. This saving is distinct from a reduction in quantum queries or solver time. The cumulative advantage may arise from preserving more legitimate continuity, reducing repeated task-specific preparation, obtaining the relevant distinction sooner, or computing with fewer resources within the qualified model. Each mechanism has its own evidence. [12]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 175,
+        "source_start_index": 29246,
+        "source_end_index": 29456,
+        "before_literal_complete": "El resultado completo se presenta como una trayectoria: base inicial, cambio observable, reconocimiento, obligaciones conservadas y reabiertas, evidencia obtenida, nueva conclusión, acción autorizada y efecto.\n",
+        "after_literal_complete": "The complete outcome is presented as a trajectory: initial basis, observable change, recognition, obligations retained and reopened, evidence obtained, new conclusion, authorized action, and effect.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 176,
+        "source_start_index": 29456,
+        "source_end_index": 29722,
+        "before_literal_complete": "Esa trayectoria permite comparar la calidad de la decisión, el cumplimiento del plazo, el residual material explícito, el coste total y la continuidad. Así se preservan tanto el diferencial prospectivo como el valor positivo de conservar lo que sigue siendo válido.\n",
+        "after_literal_complete": "This trajectory allows for a comparison of decision quality, adherence to deadlines, the explicit material residual, total cost, and continuity. This preserves both the prospective differential and the positive value of retaining what remains valid.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 177,
+        "source_start_index": 29722,
+        "source_end_index": 30102,
+        "before_literal_complete": "Un uso concreto del horizonte de validez: attestation y autorización conservadas por separado. El borrador CDRA de Birkholz y Labiod pide resultados frescos ante cambios de componentes, delegación, llamadas a herramientas e intermitencia de conexión; también contempla credenciales para sistemas heredados cuya duración no exceda la del resultado de attestation que las sustenta.\n",
+        "after_literal_complete": "A specific use of the validity horizon: separate retention of attestation and authorization. The CDRA draft by Birkholz and Labiod calls for fresh results in the event of component changes, delegation, tool calls, and intermittent connectivity; it also contemplates credentials for legacy systems whose duration does not exceed that of the attestation result that supports them.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 178,
+        "source_start_index": 30102,
+        "source_end_index": 30459,
+        "before_literal_complete": "Ese contrato da una aplicación directa a §4.2: el certificado debe cubrir la duración completa del uso y la renovación debe comenzar con tiempo para terminar antes del límite calculado. El horizonte procede de la cota y del perfil declarados; el documento CDRA aporta el requisito de ciclo de vida, no una cota numérica intercambiable entre sistemas. [FG3]\n",
+        "after_literal_complete": "That contract directly applies §4.2: the certificate must cover the full duration of use, and renewal must begin early enough to finish before the calculated limit. The horizon follows from the declared bound and profile; CDRA supplies the lifecycle requirement, not a numerical bound interchangeable across systems. [FG3]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 179,
+        "source_start_index": 30459,
+        "source_end_index": 30926,
+        "before_literal_complete": "El caso de propósito cambiado discutido por Gao conserva la aprobación humana histórica y vuelve a comprobar su aplicabilidad al propósito nuevo antes de continuar. Es la misma disciplina de conservación que usa este artículo: mantener el certificado anterior y recalificar sólo las premisas afectadas. Una historia íntegra permite explicar qué sigue valiendo y qué cálculo debe renovarse, mientras la autoridad para continuar permanece en su dueño operativo. [FG10]\n",
+        "after_literal_complete": "The changed-purpose case discussed by Gao preserves historical human approval and re-examines its applicability to the new purpose before proceeding. This is the same conservation discipline used in this article: maintain the previous certificate and re-evaluate only the affected premises. A complete history allows for explaining what remains valid and what calculation needs to be renewed, while the authority to continue remains with its operating owner. [FG10]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 180,
+        "source_start_index": 30926,
+        "source_end_index": 31187,
+        "before_literal_complete": "[FG3] Henk Birkholz and Houda Labiod, FG-TIDA WG1 CDRA Charter, draft 0.5, 3 November 2026, §§2–5 and 8, commit 08bb699720e596c474d162b1bf79c01645824313: https://github.com/fg-tida-wg1/wg1-cdra-charter/blob/08bb699720e596c474d162b1bf79c01645824313/charter.md .\n",
+        "after_literal_complete": "[FG3] Henk Birkholz and Houda Labiod, FG-TIDA WG1 CDRA Charter, draft 0.5, 3 November 2026, §§2–5 and 8, commit 08bb699720e596c474d162b1bf79c01645824313: https://github.com/fg-tida-wg1/wg1-cdra-charter/blob/08bb699720e596c474d162b1bf79c01645824313/charter.md .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 181,
+        "source_start_index": 31187,
+        "source_end_index": 31360,
+        "before_literal_complete": "[FG10] Lei Gao, Theme 16, applicability of an earlier approval after purpose change, 25 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7162116154 .\n",
+        "after_literal_complete": "[FG10] Lei Gao, Theme 16, applicability of an earlier approval after purpose change, 25 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7162116154 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 182,
+        "source_start_index": 31360,
+        "source_end_index": 31361,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 183,
+        "source_start_index": 31361,
+        "source_end_index": 31747,
+        "before_literal_complete": "Una arquitectura operativa para usar el certificado. El trabajo de Hobbs y colaboradores sobre runtime assurance separa el controlador que busca rendimiento del mecanismo que monitoriza y modifica una entrada insegura. Esa separación aporta un patrón de integración: un cálculo avanzado puede proponer, mientras un verificador comprueba la garantía que permite usar su resultado. [EC4]\n",
+        "after_literal_complete": "An operational architecture for using the certificate. The work of Hobbs and colleagues on runtime assurance separates the performance-oriented controller from the mechanism that monitors and modifies an insecure input. This separation provides an integration pattern: an advanced computation can propose, while a verifier checks the assurance that allows the use of its result. [EC4]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 184,
+        "source_start_index": 31747,
+        "source_end_index": 32092,
+        "before_literal_complete": "La continuidad de la garantía se comprueba conservando el perfil (C,F,Φ,T), los efectos W, sus holguras y el plazo completo del uso. Cada resultado aporta una vía concreta: A4-R1 permite conservar por restricción; A4-R2 transporta por equivalencia unitaria; A4-R3 cuantifica el defecto nuevo; y A4-R4 calcula cuándo debe comenzar la renovación.\n",
+        "after_literal_complete": "Guarantee continuity is checked by retaining the profile (C,F,Φ,T), the effects W, their slacks, and the full period of use. Each result supplies a concrete route: A4-R1 preserves by restriction; A4-R2 transports through unitary equivalence; A4-R3 quantifies the new defect; and A4-R4 computes when renewal must begin.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 185,
+        "source_start_index": 32092,
+        "source_end_index": 32355,
+        "before_literal_complete": "Así se puede mantener parte de una evaluación tras un cambio, con una prueba de su aplicabilidad. Una firma intacta no basta para heredarla. El producto entregable identifica qué certificado sigue sosteniendo la operación, con qué margen y durante cuánto tiempo.\n",
+        "after_literal_complete": "This allows for the preservation of part of an assessment after a change, with proof of its applicability. An intact signature is not enough to inherit it. The deliverable identifies which certificate continues to support the operation, with what margin, and for how long.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 186,
+        "source_start_index": 32355,
+        "source_end_index": 32696,
+        "before_literal_complete": "[EC4] Kerianne L. Hobbs, Mark L. Mote, Matthew C. L. Abate, Samuel Coogan and Eric Feron. Runtime Assurance for Safety-Critical Systems: An Introduction to Safety Filtering Approaches for Complex Control Systems. IEEE Control Systems43(2)(2023):28–65;doi10.1109/MCS.2023.3234380;arXiv2110.03506v2. https://doi.org/10.1109/MCS.2023.3234380 .\n",
+        "after_literal_complete": "[EC4] Kerianne L. Hobbs, Mark L. Mote, Matthew C. L. Abate, Samuel Coogan and Eric Feron. Runtime Assurance for Safety-Critical Systems: An Introduction to Safety Filtering Approaches for Complex Control Systems. IEEE Control Systems43(2)(2023):28–65;doi10.1109/MCS.2023.3234380;arXiv2110.03506v2. https://doi.org/10.1109/MCS.2023.3234380 .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 187,
+        "source_start_index": 32696,
+        "source_end_index": 32697,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 188,
+        "source_start_index": 32697,
+        "source_end_index": 32752,
+        "before_literal_complete": "Reloj del certificado y disponibilidad de la evidencia\n",
+        "after_literal_complete": "Certificate clock and availability of evidence\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 189,
+        "source_start_index": 32752,
+        "source_end_index": 32753,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 190,
+        "source_start_index": 32753,
+        "source_end_index": 33085,
+        "before_literal_complete": "TG4.1-I-004 y el anexo operativo Cost of Clarity v0.4 separan emisión, verificación, fecha efectiva y última hora útil. Esa distinción hace auditable A4-R4: el registro identifica el estado inicial cualificado, la secuencia W, los defectos admitidos, el horizonte de uso, la ventana restante y la finalización exigida a su sucesor.\n",
+        "after_literal_complete": "TG4.1-I-004 and the operational annex Cost of Clarity v0.4 separate issuance, verification, effective date, and last useful time. This distinction makes A4-R4 auditable: the record identifies the initial qualified status, the W sequence, the admitted defects, the usage horizon, the remaining window, and the required completion for its successor.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 191,
+        "source_start_index": 33085,
+        "source_end_index": 33351,
+        "before_literal_complete": "Una determinación emitida a las 10:30 con efecto declarado desde las 09:00 no era una observación disponible para una política que decidió a las 09:00. Conservar ambos tiempos permite revisar la decisión original y usar la nueva base desde su recepción cualificada.\n",
+        "after_literal_complete": "A determination issued at 10:30 with declared effect from 09:00 was not an available observation for a policy that decided at 09:00. Retaining both times allows review of the original decision and use of the new basis from its qualified receipt.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 192,
+        "source_start_index": 33351,
+        "source_end_index": 33669,
+        "before_literal_complete": "La continuidad se demuestra mediante el margen del certificado y un sucesor terminado dentro de la ventana; un sello reciente o una fecha retroactiva no sustituyen ese cálculo. El anexo de autor suministra el diseño del registro, mientras A4-R1–R4 suministran las condiciones matemáticas de conservación y renovación.\n",
+        "after_literal_complete": "Continuity is demonstrated by the margin of the certificate and a completed successor within the window; a recent stamp or a retroactive date does not substitute for that calculation. The author's appendix provides the record layout, while A4-R1–R4 provides the mathematical conditions for retention and renewal.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 193,
+        "source_start_index": 33669,
+        "source_end_index": 34111,
+        "before_literal_complete": "[IM4] Abril Palma, I. TG4.1-I-004 §§9–15; Cost of Clarity for lifecycle decisions, anexo interno candidato v0.4, 29 octubre 2026, apartados de tiempos y establecimiento de premisas. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .\n",
+        "after_literal_complete": "[IM4] Abril Palma, I. TG4.1-I-004 §§9–15; Cost of Clarity for lifecycle decisions, candidate internal annex v0.4, October 29, 2026, sections on timing and premise setting. Public reference of the receiving contract: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 194,
+        "source_start_index": 34111,
+        "source_end_index": 34112,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 195,
+        "source_start_index": 34112,
+        "source_end_index": 34159,
+        "before_literal_complete": "9. Integración del dossier y siguiente trabajo\n",
+        "after_literal_complete": "9. Integration of the dossier and next work\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 196,
+        "source_start_index": 34159,
+        "source_end_index": 34602,
+        "before_literal_complete": "D3 v1.0 fija suficiencia, indistinguibilidad y recalificación informacional; el Artículo 3 v0.5 desarrolla selección de consultas y distingue búsqueda adversarial de reparación controlada; este Artículo 4 mantiene el contrato de evaluación y sus pruebas bajo cambio; D4 v0.4 ubica esa responsabilidad entre trabajos internacionales y propone requisitos. El borrador QAVA aporta su modelo y certificado robusto con atribución y estado propios.\n",
+        "after_literal_complete": "D3 v1.0 establishes sufficiency, indistinguishability, and informational requalification; Article 3 v0.5 elaborates on the selection of inquiries and distinguishes adversarial search from controlled redress; this Article 4 maintains the evaluation contract and its tests under change; D4 v0.4 places this responsibility among international work and proposes requirements. The QAVA draft contributes its robust model and certificate with its own attribution and status.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 197,
+        "source_start_index": 34602,
+        "source_end_index": 35103,
+        "before_literal_complete": "La contextualidad matemática, el cálculo cuántico y la protección poscuántica conservan sus objetos. El perfil de Ximo protege origen, integridad y continuidad archivística mediante establecimiento de claves, firmas y material de validación; D4 v0.4 especifica su interfaz con la vigencia semántica del uso. Un certificado de riesgo, una cobertura de consultas y un testigo de insuficiencia pueden alimentar la misma decisión, con verificadores distintos y enlaces explícitos entre sus perfiles. [13]\n",
+        "after_literal_complete": "Mathematical contextuality, quantum computation, and post-quantum protection preserve their objects. Ximo's profile protects origin, integrity, and archival continuity by establishing keys, signatures, and validation material; D4 v0.4 specifies its interface with the semantic validity of use. A risk certificate, a query coverage, and a witness of insufficiency can feed into the same decision, with different verifiers and explicit links between their profiles. [13]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 198,
+        "source_start_index": 35103,
+        "source_end_index": 35735,
+        "before_literal_complete": "Los entregables son: glosario y contrato K/M; especificación SDP y referencia analítica QAVA; matriz de impacto; pruebas de conservación y transporte; fixtures T1–T3/CP1–CP2 y controles de sensibilidad; comparadores clásicos y cuánticos con coste completo; parámetros operativos del piloto; e informe de correspondencia con los requisitos de D4. El anexo UC21 v0.3 desarrolla la admisibilidad finita y separa recepción de señal y recalificación completada. El certificado QAVA, el protocolo de Ximo y la arquitectura EA constituyen aportaciones identificables para la revisión científica conjunta y su acuerdo de autoría. [5,13–14]\n",
+        "after_literal_complete": "The deliverables are: glossary and K/M contract; SDP specification and QAVA analytical reference; impact matrix; preservation and transport tests; T1–T3/CP1–CP2 fixtures and sensitivity controls; full-cost classical and quantum comparators; pilot operating parameters; and a report on compliance with D4 requirements. Annex UC21 v0.3 elaborates on finite admissibility and separates signal reception and completed requalification. The QAVA certificate, the Ximo protocol, and the EA architecture constitute identifiable contributions to the joint scientific review and its authorship agreement. [5,13–14]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 199,
+        "source_start_index": 35735,
+        "source_end_index": 36039,
+        "before_literal_complete": "El siguiente paso técnico es implementar los fixtures y sus referencias exactas antes de medir rendimiento variacional. El pequeño QUBO y la comprobación de sus energías ya ofrecen controles matemáticos reproducibles; el protocolo completo de adaptación es un programa de prueba que aún debe ejecutarse.\n",
+        "after_literal_complete": "The next technical step is to implement the fixtures and their exact references before measuring variational performance. The small QUBO and the verification of its energies already provide reproducible mathematical controls; the complete adaptation protocol is a test program that still needs to be run.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 200,
+        "source_start_index": 36039,
+        "source_end_index": 36099,
+        "before_literal_complete": "Demostración ejecutable — cuándo debe empezar la renovación\n",
+        "after_literal_complete": "Executable demo — when should the renewal begin?\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 201,
+        "source_start_index": 36099,
+        "source_end_index": 36443,
+        "before_literal_complete": "El ejemplo de §4.2 fija un horizonte de diez pasos, una tasa inicial de fallo 0,005, tolerancia 0,06 y dos minutos para completar la renovación. El programa usa fracciones exactas para distinguir el vencimiento de la garantía del último momento en que aún puede iniciarse el trabajo. Copiar el bloque completo en p4.py y ejecutar python p4.py.\n",
+        "after_literal_complete": "The example in §4.2 sets a ten-step horizon, an initial failure rate of 0.005, a tolerance of 0.06, and two minutes to complete the renewal. The program uses exact fractions to distinguish the guarantee expiration from the last moment the job can still begin. Copy the entire block into p4.py and run python p4.py.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 202,
+        "source_start_index": 36443,
+        "source_end_index": 36444,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 203,
+        "source_start_index": 36444,
+        "source_end_index": 36517,
+        "before_literal_complete": "\"\"\"Certificate renewal: exact arithmetic includes completion latency.\"\"\"\n",
+        "after_literal_complete": "\"\"\"Certificate renewal: exact arithmetic includes completion latency.\"\"\"\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 204,
+        "source_start_index": 36517,
+        "source_end_index": 36553,
+        "before_literal_complete": "from fractions import Fraction as Q\n",
+        "after_literal_complete": "from fractions import Fraction as Q\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 205,
+        "source_start_index": 36553,
+        "source_end_index": 36565,
+        "before_literal_complete": "import json\n",
+        "after_literal_complete": "import json\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 206,
+        "source_start_index": 36565,
+        "source_end_index": 36566,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 207,
+        "source_start_index": 36566,
+        "source_end_index": 36584,
+        "before_literal_complete": "if not __debug__:\n",
+        "after_literal_complete": "if not __debug__:\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 208,
+        "source_start_index": 36584,
+        "source_end_index": 36651,
+        "before_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "after_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 209,
+        "source_start_index": 36651,
+        "source_end_index": 36652,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 210,
+        "source_start_index": 36652,
+        "source_end_index": 36688,
+        "before_literal_complete": "survival, horizon = Q(199, 200), 10\n",
+        "after_literal_complete": "survival, horizon = Q(199, 200), 10\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 211,
+        "source_start_index": 36688,
+        "source_end_index": 36724,
+        "before_literal_complete": "threshold, latency = Q(3, 50), Q(2)\n",
+        "after_literal_complete": "threshold, latency = Q(3, 50), Q(2)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 212,
+        "source_start_index": 36724,
+        "source_end_index": 36753,
+        "before_literal_complete": "beta = 1 - survival**horizon\n",
+        "after_literal_complete": "beta = 1 - survival**horizon\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 213,
+        "source_start_index": 36753,
+        "source_end_index": 36814,
+        "before_literal_complete": "drift = Q(1, 10000)*sum(survival**j for j in range(horizon))\n",
+        "after_literal_complete": "drift = Q(1, 10000)*sum(survival**j for j in range(horizon))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 214,
+        "source_start_index": 36814,
+        "source_end_index": 36848,
+        "before_literal_complete": "expiry = (threshold - beta)/drift\n",
+        "after_literal_complete": "expiry = (threshold - beta)/drift\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 215,
+        "source_start_index": 36848,
+        "source_end_index": 36880,
+        "before_literal_complete": "latest_start = expiry - latency\n",
+        "after_literal_complete": "latest_start = expiry - latency\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 216,
+        "source_start_index": 36880,
+        "source_end_index": 36949,
+        "before_literal_complete": "valid = lambda start: beta + drift*(Q(start) + latency) <= threshold\n",
+        "after_literal_complete": "valid = lambda start: beta + drift*(Q(start) + latency) <= threshold\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 217,
+        "source_start_index": 36949,
+        "source_end_index": 36983,
+        "before_literal_complete": "assert valid(9) and not valid(10)\n",
+        "after_literal_complete": "assert valid(9) and not valid(10)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 218,
+        "source_start_index": 36983,
+        "source_end_index": 37026,
+        "before_literal_complete": "assert latest_start < expiry and drift > 0\n",
+        "after_literal_complete": "assert latest_start < expiry and drift > 0\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 219,
+        "source_start_index": 37026,
+        "source_end_index": 37076,
+        "before_literal_complete": "print(json.dumps({\"last_certified_start_minutes\":\n",
+        "after_literal_complete": "print(json.dumps({\"last_certified_start_minutes\":\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 220,
+        "source_start_index": 37076,
+        "source_end_index": 37130,
+        "before_literal_complete": "                  format(float(latest_start), \".6f\"),\n",
+        "after_literal_complete": "                  format(float(latest_start), \".6f\"),\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 221,
+        "source_start_index": 37130,
+        "source_end_index": 37200,
+        "before_literal_complete": "                  \"start_at_9\": valid(9), \"start_at_10\": valid(10)}))\n",
+        "after_literal_complete": "                  \"start_at_9\": valid(9), \"start_at_10\": valid(10)}))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 222,
+        "source_start_index": 37200,
+        "source_end_index": 37201,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 223,
+        "source_start_index": 37201,
+        "source_end_index": 37363,
+        "before_literal_complete": "Resultado: el último inicio certificado es 9,362406 minutos. Empezar en el minuto 9 termina a tiempo; empezar en el 10 termina después de la ventana certificada.\n",
+        "after_literal_complete": "Result: The last certified start time is 9.362406 minutes. Starting at minute 9 ends on time; starting at minute 10 ends after the certified window.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 224,
+        "source_start_index": 37363,
+        "source_end_index": 37467,
+        "before_literal_complete": "Fuente completa y comprobación conjunta: p4.py y run_all.py en el paquete reproducible de esta edición.\n",
+        "after_literal_complete": "Full source and joint verification: p4.py and run_all.py in the reproducible package of this edition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 225,
+        "source_start_index": 37467,
+        "source_end_index": 37468,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 226,
+        "source_start_index": 37468,
+        "source_end_index": 37483,
+        "before_literal_complete": "10. Conclusión\n",
+        "after_literal_complete": "10. Conclusion\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 227,
+        "source_start_index": 37483,
+        "source_end_index": 37782,
+        "before_literal_complete": "El hilo que se conserva es el que une una decisión real con su modelo y su garantía a través de distintos contextos. La cualificación adaptativa permite mantener pruebas aplicables, transportarlas cuando hay una correspondencia demostrada y concentrar la reconstrucción en la obligación que cambió.\n",
+        "after_literal_complete": "The thread that remains is the one that links an actual decision to its model and its guarantee across different contexts. Adaptive qualification allows for maintaining applicable evidence, transferring it when there is a demonstrated correspondence, and focusing the reconstruction on the obligation that changed.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 228,
+        "source_start_index": 37782,
+        "source_end_index": 38105,
+        "before_literal_complete": "El protocolo permite comprobar una diferencia central: preparar una solución después de conocer el evento frente a disponer, antes de él, de una capacidad general de recalificación. La computación cuántica participa mediante problemas y accesos cualificados, con precisión, coste y condiciones de reutilización explícitos.\n",
+        "after_literal_complete": "The protocol allows us to verify a key difference: preparing a solution after knowing about the event versus having a general requalification capacity beforehand. Quantum computing participates through qualified problems and accesses, with explicit precision, cost, and reuse conditions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 229,
+        "source_start_index": 38105,
+        "source_end_index": 38522,
+        "before_literal_complete": "La precisión del cálculo puede sobrevivir al cambio; el contrato establece cuándo sigue siendo pertinente para decidir. Si el defecto medido aún cabe en el margen de política, la cota con holguras verificadas conserva una secuencia de prueba. El margen y su deriva se convierten entonces, mediante la ventana de continuidad, en una fecha límite de renovación que incluye el tiempo necesario para terminar el trabajo.\n",
+        "after_literal_complete": "Computational precision can survive change; the contract establishes when it remains relevant to the decision. If the measured defect still lies within the policy margin, the verified slack preserves a certificate sequence. The margin and its drift then yield a renewal deadline through the continuity window, including the time required to complete the work.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 230,
+        "source_start_index": 38522,
+        "source_end_index": 38550,
+        "before_literal_complete": "Referencias y localizadores\n",
+        "after_literal_complete": "References and locators\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 231,
+        "source_start_index": 38550,
+        "source_end_index": 38600,
+        "before_literal_complete": "[1] D4 v0.4, §§6.3–6.5 y RQ6–RQ10. Texto completo\n",
+        "after_literal_complete": "[1] D4 v0.4, §§6.3–6.5 and RQ6–RQ10. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 232,
+        "source_start_index": 38600,
+        "source_end_index": 38644,
+        "before_literal_complete": "[2] D3 v1.0, D3-S1/C1/C2/R1. Texto completo\n",
+        "after_literal_complete": "[2] D3 v1.0, D3-S1/C1/C2/R1. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 233,
+        "source_start_index": 38644,
+        "source_end_index": 38745,
+        "before_literal_complete": "[3] Artículo 3 v0.5, §§2–7/10, selección de consultas y ramas de búsqueda/reparación. Texto completo\n",
+        "after_literal_complete": "[3] Article 3 v0.5, §§2–7/10, selection of queries and search/repair branches. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 234,
+        "source_start_index": 38745,
+        "source_end_index": 38803,
+        "before_literal_complete": "[4] Principio R2 reparada/freeze/R3, v0.2. Texto completo\n",
+        "after_literal_complete": "[4] Principle R2 repaired/freeze/R3, v0.2. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 235,
+        "source_start_index": 38803,
+        "source_end_index": 39023,
+        "before_literal_complete": "[5] QAVA, Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI, discussion draft, 1 diciembre 2026, proposición 1 y teorema 1. Fuente propuesta sujeta a aprobación. Texto completo\n",
+        "after_literal_complete": "[5] QAVA, Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI, discussion draft, 1 December 2026, proposition 1 and theorem 1. Proposed source subject to approval. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 236,
+        "source_start_index": 39023,
+        "source_end_index": 39142,
+        "before_literal_complete": "[6] SA-V1/V6, Value of an Unresolved Frontier and Two-Phase Contextual Requalification, contenido v0.3. Texto completo\n",
+        "after_literal_complete": "[6] SA-V1/V6, Value of an Unresolved Frontier and Two-Phase Contextual Requalification, content v0.3. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 237,
+        "source_start_index": 39142,
+        "source_end_index": 39232,
+        "before_literal_complete": "[7] SA-O2/O4/O5, Operational Residual and Online Context Plasticity, v0.1. Texto completo\n",
+        "after_literal_complete": "[7] SA-O2/O4/O5, Operational Residual and Online Context Plasticity, v0.1. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 238,
+        "source_start_index": 39232,
+        "source_end_index": 39320,
+        "before_literal_complete": "[8] 00M, A/B/C/D Semantics and Mathematical Plausibility, v0.8, §§1/4/6. Texto completo\n",
+        "after_literal_complete": "[8] 00M, A/B/C/D Semantics and Mathematical Plausibility, v0.8, §§1/4/6. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 239,
+        "source_start_index": 39320,
+        "source_end_index": 39423,
+        "before_literal_complete": "[9] Egger, Mareček y Woerner (2021), Warm-starting quantum optimization, Quantum 5,479. Texto completo\n",
+        "after_literal_complete": "[9] Egger, Mareček and Woerner (2021), Warm-starting quantum optimization, Quantum 5,479. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 240,
+        "source_start_index": 39423,
+        "source_end_index": 39501,
+        "before_literal_complete": "[10] Montanaro (2015), Quantum speedup of Monte Carlo methods. Texto completo\n",
+        "after_literal_complete": "[10] Montanaro (2015), Quantum speedup of Monte Carlo methods. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 241,
+        "source_start_index": 39501,
+        "source_end_index": 39613,
+        "before_literal_complete": "[11] Grinko et al. (2021), Iterative Quantum Amplitude Estimation, npj Quantum Information 7,52. Texto completo\n",
+        "after_literal_complete": "[11] Grinko et al. (2021), Iterative Quantum Amplitude Estimation, npj Quantum Information 7,52. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 242,
+        "source_start_index": 39613,
+        "source_end_index": 39710,
+        "before_literal_complete": "[12] SA-U5, Mathematical Utility of Metasyntactic Operations, contenido v0.5, §8. Texto completo\n",
+        "after_literal_complete": "[12] SA-U5, Mathematical Utility of Metasyntactic Operations, content v0.5, §8. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 243,
+        "source_start_index": 39710,
+        "source_end_index": 39758,
+        "before_literal_complete": "Antecedente directo: EAQ01 v0.1. Texto completo\n",
+        "after_literal_complete": "Direct antecedent: EAQ01 v0.1. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 244,
+        "source_start_index": 39758,
+        "source_end_index": 39921,
+        "before_literal_complete": "[13] GIUV QAVA / Joaquín Vila Antúnez, Fundamentos cuánticos de la confianza en sistemas de agentes de IA, v0.4, protocolo y transferencia. Fuente: Texto completo\n",
+        "after_literal_complete": "[13] GIUV QAVA / Joaquín Vila Antúnez, Quantum Foundations of Trust in AI Agent Systems, v0.4, Protocol and Transfer. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 245,
+        "source_start_index": 39921,
+        "source_end_index": 40001,
+        "before_literal_complete": "[14] Anexo UC21 de Artículo 4, v0.3, §§3–5 y Apéndice A. Fuente: Texto completo\n",
+        "after_literal_complete": "[14] Annex UC21 of Article 4, v0.3, §§3–5 and Appendix A. Source: Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 246,
+        "source_start_index": 40001,
+        "source_end_index": 40160,
+        "before_literal_complete": "[15] Reconstrucción exacta de ampliaciones del corpus a artículos, QEA-T074: ejemplo absorbente y holguras de operadores no conmutativos. Código y resultados.\n",
+        "after_literal_complete": "[15] Exact reconstruction of corpus extensions to articles, QEA-T074: absorbing example and slacks of non-commutative operators. Code and results.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 247,
+        "source_start_index": 40160,
+        "source_end_index": 40601,
+        "before_literal_complete": "[16] Tegrity.AI, Cuatro mecanismos para aumentar el poder explicativo y reutilizable del corpus, DG2: vida útil de observación y renovación calculada. Borrador PR58, corte 1a26d862. https://github.com/dakleyer/structural-awareness-contributions/blob/1a26d862b48616a803c577e184132a5714b43fbc/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/review/incremental-audit-2026-10-26/GENERATIVE_DEVELOPMENT_2026-10-28.md\n",
+        "after_literal_complete": "[16] Tegrity.AI, Four mechanisms to increase the explanatory and reusable power of the corpus, DG2: observation lifetime and calculated renewal. Draft PR58, cut 1a26d862. https://github.com/dakleyer/structural-awareness-contributions/blob/1a26d862b48616a803c577e184132a5714b43fbc/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/review/incremental-audit-2026-10-26/GENERATIVE_DEVELOPMENT_2026-10-28.md\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 248,
+        "source_start_index": 40601,
+        "source_end_index": 40842,
+        "before_literal_complete": "[17] Tabuada, P. Event-Triggered Real-Time Scheduling of Stabilizing Control Tasks. Borrador de autor, §§2–4: disparo por estado/error, ejecución y planificación. Fuente primaria: https://www.seas.ucla.edu/~tabuada/Papers/EventTriggered.pdf\n",
+        "after_literal_complete": "[17] Tabuada, P. Event-Triggered Real-Time Scheduling of Stabilizing Control Tasks. Author's draft, §§2–4: state/error triggering, execution, and scheduling. Primary source: https://www.seas.ucla.edu/~tabuada/Papers/EventTriggered.pdf\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 249,
+        "source_start_index": 40842,
+        "source_end_index": 41098,
+        "before_literal_complete": "[18] Reconstrucción exacta QEA-T076: ventanas de certificado, latencia y ejemplo absorbente. https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py\n",
+        "after_literal_complete": "[18] Exact reconstruction QEA-T076: certificate windows, latency and absorbing example. https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 250,
+        "source_start_index": 41098,
+        "source_end_index": 41142,
+        "before_literal_complete": "Anexo. Historial de ediciones y procedencia\n",
+        "after_literal_complete": "Appendix. Edition history and provenance\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 251,
+        "source_start_index": 41142,
+        "source_end_index": 41559,
+        "before_literal_complete": "Predecesor directo: Artículo 4 v0.4, Drive 1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA, conservado íntegro en old. Esta edición v0.5 conserva restricción, transporte unitario, matriz de pruebas y atribuciones QAVA/Ximo, y añade la ruta de holguras verificadas con ejemplo absorbente y reconstrucción exacta. Las figuras y tablas originales permanecen. La única revisión propietaria es P4_VNext en el índice público.\n",
+        "after_literal_complete": "Direct predecessor: Paper 4 v0.4, Drive 1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA, preserved in full in old. The v0.5 edition retained restriction, unitary transport, the test matrix, and QAVA/Ximo attribution; it added the verified-slack route with an absorbing example and exact reconstruction. Original figures and tables remain. The document's single review file is P4_VNext in the public index.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 252,
+        "source_start_index": 41559,
+        "source_end_index": 42034,
+        "before_literal_complete": "Versión 0.5. Contribution ID QEA-C-CORPUS-P4-05; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida y prueba algebraica explícita a partir del certificado QAVA. Procedencia conservada: v0.4 QEA-C-INTEGRATE-A4-04, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205. Las atribuciones y el estado de las aportaciones QAVA/Ximo permanecen; no se asignan nuevas coautorías.\n",
+        "after_literal_complete": "Version 0.5. Contribution ID QEA-C-CORPUS-P4-05; QEA-T074, parent QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; author and responsible party Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Assisted editing and explicit algebraic proof from the QAVA certificate. Provenance retained: v0.4 QEA-C-INTEGRATE-A4-04, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205. The attributions and status of the QAVA/Ximo contributions remain; no new co-authorships are assigned.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 253,
+        "source_start_index": 42034,
+        "source_end_index": 42035,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 254,
+        "source_start_index": 42035,
+        "source_end_index": 42452,
+        "before_literal_complete": "Edición actual incorporada v0.6: QEA-C-S2-P4-06; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. Se añaden prueba y ejemplo de esta segunda pasada; se conservan todas las figuras, tablas, fuentes y resultados anteriores. Predecesor v0.5: https://docs.google.com/document/d/1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ/edit . Pares aplicados en la misma P4_VNext.\n",
+        "after_literal_complete": "Recorded edition incorporating v0.6: QEA-C-S2-P4-06; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. A test and example from this second pass have been added; all previous figures, tables, sources, and results have been retained. Predecessor v0.5: https://docs.google.com/document/d/1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ/edit . Pairs applied in the same P4_VNext.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 255,
+        "source_start_index": 42452,
+        "source_end_index": 42453,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 256,
+        "source_start_index": 42453,
+        "source_end_index": 42851,
+        "before_literal_complete": "Edición incorporada v0.10. QEA-T081, autorizada por Iván Abril Palma. Integra RG-P4-01 conforme a los pares publicados en la VNext única. Predecesor íntegro v0.9: https://docs.google.com/document/d/1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw/edit . Se conservan las figuras, tablas, notas, resultados y programas anteriores. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.\n",
+        "after_literal_complete": "Incorporated edition v0.10. QEA-T081, authorized by Iván Abril Palma. Integrates RG-P4-01 in accordance with the pairs published in the single VNext. Complete predecessor v0.9: https://docs.google.com/document/d/1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw/edit The figures, tables, notes, results, and previous programs are retained. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 257,
+        "source_start_index": 42851,
+        "source_end_index": 42852,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      }
+    ],
+    "headers_and_footers": {
+      "headers_before_literal": [
+        {
+          "text": "Artículo 4: Continuidad y recalificación\n"
+        }
+      ],
+      "headers_after_literal": [
+        {
+          "text": "Paper 4: Certificate continuity and renewal\n"
+        }
+      ],
+      "footers_before_literal": [
+        {
+          "text": "Iván Abril Palma · P4 · v0.17 · Preprint\n"
+        }
+      ],
+      "footers_after_literal": [
+        {
+          "text": "Iván Abril Palma · P4 · v0.18 · Preprint\n"
+        }
+      ]
+    }
+  },
+  {
+    "article": "A4-S1",
+    "source_version": "v0.11",
+    "source_document": "https://docs.google.com/document/d/1KgtPfvzi6u-pxG038RC8OqbUpxsueHC4lIkXD2Cb6jA/edit",
+    "source_commit": "23ea0fb02b654f5676fa254c7b8af2dfaa20a3ab",
+    "English_version": "v0.12",
+    "English_document": "https://docs.google.com/document/d/1qDydqghi7ct4uBpL-9g-MKJfZ0dii_3PaeOrB3HFptY/edit",
+    "status": "applied; no translation candidate pending",
+    "pairs": [
+      {
+        "source_paragraph": 0,
+        "source_start_index": 1,
+        "source_end_index": 89,
+        "before_literal_complete": "Anexo UC21 del Artículo 4 — Compatibilidad local, admisibilidad global y recalificación\n",
+        "after_literal_complete": "UC21 Supplement to Paper 4 — Local Compatibility, Global Admissibility and Requalification\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 1,
+        "source_start_index": 89,
+        "source_end_index": 175,
+        "before_literal_complete": "Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.11\n",
+        "after_literal_complete": "Finite model, interface sufficiency, and direct obstruction certificate — v0.12 (English edition, 6 December 2026)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 2,
+        "source_start_index": 175,
+        "source_end_index": 236,
+        "before_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+        "after_literal_complete": "Iván Abril Palma. IMSV / Tegrity.AI. December 5, 2026.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 3,
+        "source_start_index": 236,
+        "source_end_index": 276,
+        "before_literal_complete": "Contribución central y clave de lectura\n",
+        "after_literal_complete": "Central contribution and reading guide\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 4,
+        "source_start_index": 276,
+        "source_end_index": 277,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 5,
+        "source_start_index": 277,
+        "source_end_index": 496,
+        "before_literal_complete": "Tesis central. La identidad sigue siendo válida. El mandato también. Los registros locales son correctos. En UC21, todo eso puede convivir con una dependencia modificada que deja sin justificar la ejecución autorizada.\n",
+        "after_literal_complete": "Core claim. Identity remains valid. So does the mandate. The local records are correct. In UC21, all of this can coexist with a changed dependency that leaves the authorized execution unjustified.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 6,
+        "source_start_index": 496,
+        "source_end_index": 497,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 7,
+        "source_start_index": 497,
+        "source_end_index": 832,
+        "before_literal_complete": "Aportación específica. El anexo construye un caso finito cuyo pegado existe y viola la condición material de admisibilidad. Un certificado directo identifica la premisa comprometida y verifica cómo la recalificación completada restaura la operación; el control intermedio mantiene visible el fallo cuando sólo se ha recibido la señal.\n",
+        "after_literal_complete": "Distinct contribution. The supplement constructs a finite case whose gluing exists but violates the material admissibility condition. A direct certificate identifies the missing premise, and a positive control completes requalification with the same authorization; an intermediate control reveals the failure when only the signal has been received.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 8,
+        "source_start_index": 832,
+        "source_end_index": 833,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 9,
+        "source_start_index": 833,
+        "source_end_index": 1077,
+        "before_literal_complete": "Idea que debe quedar. El cambio tiene que llegar hasta la decisión que afecta, y su recalificación tiene que completarse para mantener la continuidad de la autorización. El caso precisa la información y el trabajo que deben llegar al receptor.\n",
+        "after_literal_complete": "Reader takeaway. Change must reach the conclusion it affects, and completed requalification must preserve continuity of authorization. The case makes the information and work required to achieve this visible.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 10,
+        "source_start_index": 1077,
+        "source_end_index": 1078,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 11,
+        "source_start_index": 1078,
+        "source_end_index": 1086,
+        "before_literal_complete": "Resumen\n",
+        "after_literal_complete": "Abstract\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 12,
+        "source_start_index": 1086,
+        "source_end_index": 1482,
+        "before_literal_complete": "Cada control puede tener razón en su propio ámbito y la operación haber perdido su fundamento al cambiar el contexto. UC21 es el caso de uso «When the controls work but the system fails»: una operación combina resultados locales válidos y puede perder su fundamento al cambiar una dependencia. El caso de reparación diferida de este anexo permite seguir, paso a paso, cómo ocurre esa separación.\n",
+        "after_literal_complete": "A control can remain valid within its own scope while the operation loses its justification under context change. UC21—\"When the controls work but the system fails\"—combines valid local results whose joint use may lose its basis when a dependency changes. This supplement's deferred-repair case makes that separation visible step by step.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 13,
+        "source_start_index": 1482,
+        "source_end_index": 1759,
+        "before_literal_complete": "Los datos locales encajan: se pueden reunir en una sola asignación, el pegado. Pero encajar no basta para ejecutar. Ese pegado incumple la condición material de la operación. La prueba directa localiza la premisa comprometida y la recalificación que devuelve la admisibilidad.\n",
+        "after_literal_complete": "The local data agree: they combine into a unique assignment, the gluing. Agreement alone is insufficient for execution. That gluing violates the operation's material condition. The direct proof identifies the affected premise and the requalification that restores admissibility.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 14,
+        "source_start_index": 1759,
+        "source_end_index": 2007,
+        "before_literal_complete": "El anexo demuestra dos límites de información. Un resumen que elimina la diferencia relevante no permite decidir correctamente. Tampoco basta procesar más una entrada que no distingue estados para los que el receptor necesita respuestas distintas.\n",
+        "after_literal_complete": "The appendix demonstrates two limitations of information. A summary that eliminates the relevant difference does not allow for a correct decision. Nor is it sufficient to further process an input that does not distinguish states for which the receiver needs different responses.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 15,
+        "source_start_index": 2007,
+        "source_end_index": 2294,
+        "before_literal_complete": "La edición separa la señal recibida de la revisión completada, conserva los controles positivos y añade un certificado booleano verificable por enumeración. Su conexión con el Artículo 4 es el contrato que establece cuándo se puede conservar una garantía y cuándo hay que reconstruirla.\n",
+        "after_literal_complete": "This edition separates the received signal from completed review, preserves positive controls, and adds a Boolean certificate verifiable by enumeration. Its connection to Paper 4 is the contract specifying when a guarantee can be retained and when it must be rebuilt.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 16,
+        "source_start_index": 2294,
+        "source_end_index": 2621,
+        "before_literal_complete": "Los resultados formales corresponden al modelo explícito; UC21 aporta escenarios construidos. Se mantienen diferenciados resultado demostrado, escenario construido, extensión propuesta y rendimiento pendiente de medición. La línea de contextualidad matemática conserva un trabajo de correspondencia propio, desarrollado en §6.\n",
+        "after_literal_complete": "The formal results concern the explicit model; UC21 supplies constructed scenarios. Proven results, constructed cases, proposed extensions, and performance awaiting measurement remain identifiable. The cohomological line retains its own correspondence work in §6.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 17,
+        "source_start_index": 2621,
+        "source_end_index": 2623,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 18,
+        "source_start_index": 2623,
+        "source_end_index": 2857,
+        "before_literal_complete": "Figura 1. Una autorización puede conservar identidad y mandato mientras cambia su dependencia material. La responsabilidad adicional es llevar ese cambio hasta la conclusión receptora y completar su recalificación. Esquema de UC21-R.\n",
+        "after_literal_complete": "Figure 1. An authorization may retain its identity and mandate while its material dependency changes. The additional responsibility is to carry that change to the receiving entity's conclusion and complete its requalification. UC21-R Outline.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 19,
+        "source_start_index": 2857,
+        "source_end_index": 2887,
+        "before_literal_complete": "1. Pregunta formal delimitada\n",
+        "after_literal_complete": "1. Formal, delimited question\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 20,
+        "source_start_index": 2887,
+        "source_end_index": 3186,
+        "before_literal_complete": "El receptor reúne resultados de varias fuentes para decidir una operación: identidad, atestación, mandato, estado del plano de control y observaciones operativas. Cada fuente puede entregar un resultado válido dentro de su contrato. La pregunta formal empieza justo donde esas piezas se encuentran:\n",
+        "after_literal_complete": "The receiver gathers results from various sources to decide on a transaction: identity, attestation, mandate, control plane status, and operational observations. Each source can deliver a valid result within its contract. The formal question begins precisely where these pieces meet:\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 21,
+        "source_start_index": 3186,
+        "source_end_index": 3187,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 22,
+        "source_start_index": 3187,
+        "source_end_index": 3560,
+        "before_literal_complete": "(P) ¿Existe un modelo matemático finito, con variables, contextos de evaluación, soporte y restricciones explícitas, en el que (i) todas las evaluaciones locales sean válidas y compatibles dos a dos, (ii) no exista ninguna asignación global admisible que reproduza esas evaluaciones, y (iii) la obstrucción desaparezca cuando se modifica una única condición del escenario?\n",
+        "after_literal_complete": "(Q) Is there a finite mathematical model, with variables, evaluation contexts, support, and explicit constraints, in which (i) all local evaluations are valid and pairwise compatible, (ii) there is no admissible global assignment that reproduces those evaluations, and (iii) the obstruction disappears when a single scenario condition is changed?\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 23,
+        "source_start_index": 3560,
+        "source_end_index": 3561,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 24,
+        "source_start_index": 3561,
+        "source_end_index": 3783,
+        "before_literal_complete": "La construcción y la prueba completa permiten separar dos preguntas que el caso vuelve visibles: ¿coinciden los datos locales?, y ¿cumple la operación resultante su condición material? Con ellas se establece la respuesta.\n",
+        "after_literal_complete": "The construction and the complete test allow us to separate two questions that the case makes visible: Do the local data coincide? And does the resulting operation meet its material condition? The answer is established with these.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 25,
+        "source_start_index": 3783,
+        "source_end_index": 4018,
+        "before_literal_complete": "Aquí se demuestra una obstrucción de admisibilidad del modelo enriquecido. Para relacionarla con la contextualidad de un soporte empírico hacen falta los objetos adicionales de §6. La prueba directa ya establece el resultado receptor.\n",
+        "after_literal_complete": "This demonstrates an admissibility obstacle for the enriched model. To relate it to the context of empirical support, the additional objects of §6 are needed. The direct test already establishes the receiving result.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 26,
+        "source_start_index": 4018,
+        "source_end_index": 4019,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 27,
+        "source_start_index": 4019,
+        "source_end_index": 4377,
+        "before_literal_complete": "Fuera del alcance de (P): la naturaleza física del problema (no hay fenómeno cuántico en juego), la criptografía post-cuántica (PQC), cualquier ventaja computacional cuántica, y la cobertura o no cobertura de esta obligación por charters vigentes o propuestos de FG-TIDA (eso es una HIPÓTESIS de cobertura que se examina en Dossier-D4, cláusula a cláusula).\n",
+        "after_literal_complete": "Outside the scope of (P): the physical nature of the problem (no quantum phenomenon at play), post-quantum cryptography (PQC), any quantum computational advantage, and the coverage or non-coverage of this obligation by current or proposed FG-TIDA charters (that is a coverage HYPOTHESIS that is examined in Dossier-D4, clause by clause).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 28,
+        "source_start_index": 4377,
+        "source_end_index": 4459,
+        "before_literal_complete": "2. Marco formal: escenario de evaluación, haz de eventos, soporte y admisibilidad\n",
+        "after_literal_complete": "2. Formal framework: assessment scenario, event sheaf, support and admissibility\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 29,
+        "source_start_index": 4459,
+        "source_end_index": 4991,
+        "before_literal_complete": "Definición 2.1 (Escenario de evaluación). Un escenario de evaluación es una terna E = (X, ℳ, O) donde X es un conjunto finito de variables relevantes para la decisión; ℳ = {C₁, …, C_k} es una familia de subconjuntos C_i ⊆ X, llamados contextos de evaluación, que cubre X (∪ᵢ C_i = X); y O = ∏_{x∈X} O_x es el producto de los conjuntos de resultados posibles por variable. En nuestro caso O_x incluye, además de valores veredictivos, el marcador UNKNOWN, que representa ausencia de evaluación efectiva y no un valor veredictivo más.\n",
+        "after_literal_complete": "Definition 2.1 (Evaluation Scenario). An evaluation scenario is a triple E = (X, ℳ, O) where X is a finite set of variables relevant to the decision; ℳ = {C₁, …, C_k} is a family of subsets C_i ⊆ X, called evaluation contexts, that covers X (∪ᵢ C_i = X); and O = ∏_{x∈X} O_x is the product of the sets of possible outcomes per variable. In our case, O_x includes, in addition to verdict values, the marker UNKNOWN, which represents the absence of effective evaluation and not an additional verdict value.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 30,
+        "source_start_index": 4991,
+        "source_end_index": 4992,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 31,
+        "source_start_index": 4992,
+        "source_end_index": 5418,
+        "before_literal_complete": "Definición 2.2 (Haz de eventos). Para U⊆X, sea ℰ(U)=∏_{x∈U}O_x el conjunto de asignaciones locales. Para V⊆U, la restricción res^U_V envía s a s|V. Si una familia de asignaciones σ_i∈ℰ(C_i) coincide en todos los solapamientos, existe un único g∈ℰ(X) que reproduce sus valores: para cada variable se toma el valor de cualquiera de los contextos que la contienen; la compatibilidad garantiza que la elección no cambia el valor.\n",
+        "after_literal_complete": "Definition 2.2 (Event sheaf). For U⊆X, let ℰ(U)=∏_{x∈U}O_x be the set of local assignments. For V⊆U, the restriction res^U_V maps s to s|V. If a family of assignments σ_i∈ℰ(C_i) agrees on every overlap, a unique g∈ℰ(X) reproduces its values: for each variable, take the value from any context containing it; compatibility ensures that the choice does not change the value.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 32,
+        "source_start_index": 5418,
+        "source_end_index": 5419,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 33,
+        "source_start_index": 5419,
+        "source_end_index": 5645,
+        "before_literal_complete": "Advertencia 2.3 (lección del Hallazgo 2 de la revisión cruzada). La Definición 2.2 garantiza que las secciones compatibles dos a dos siempre se pueden pegar. Por tanto, su validez local no demuestra una obstrucción de pegado.\n",
+        "after_literal_complete": "Warning 2.3 (lesson from Finding 2 of the cross-review). Definition 2.2 guarantees that pairwise compatible sections can always be glued. Therefore, its local validity does not demonstrate a gluing impediment.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 34,
+        "source_start_index": 5645,
+        "source_end_index": 5908,
+        "before_literal_complete": "La cuestión es si la asignación resultante es admisible. Toda la carga del argumento está en el soporte y las restricciones materiales que fijan esa admisibilidad. Las dos definiciones siguientes precisan ese contenido, que la versión anterior no había definido.\n",
+        "after_literal_complete": "The question is whether the resulting allocation is admissible. The entire burden of proof lies in the support and material constraints that determine that admissibility. The following two definitions clarify this content, which the previous version had not defined.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 35,
+        "source_start_index": 5908,
+        "source_end_index": 5909,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 36,
+        "source_start_index": 5909,
+        "source_end_index": 6110,
+        "before_literal_complete": "Definición 2.4 (Configuración y observación local). Para cada C_i se declara supp_i⊆ℰ(C_i), el conjunto de configuraciones locales admitidas. La sección σ_i representa una configuración del escenario.\n",
+        "after_literal_complete": "Definition 2.4 (Local configuration and observation). For each C_i, supp_i⊆ℰ(C_i) is declared, the set of allowed local configurations. The σ_i section represents a scenario configuration.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 37,
+        "source_start_index": 6110,
+        "source_end_index": 6385,
+        "before_literal_complete": "Representar un campo en el modelo no significa que el participante pueda observarlo. El mapa o_i:supp_i→S_i especifica qué información recibe efectivamente por una ruta autorizada. Así se puede incluir el estado real s₁ sin atribuir al receptor una observación que no tiene.\n",
+        "after_literal_complete": "Representing a field in the model does not mean that the participant can observe it. The map o_i:supp_i→S_i specifies what information is actually received via an authorized route. This allows the actual state s₁ to be included without attributing to the receiver an observation they do not have.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 38,
+        "source_start_index": 6385,
+        "source_end_index": 6386,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 39,
+        "source_start_index": 6386,
+        "source_end_index": 6704,
+        "before_literal_complete": "Definición 2.5 (Admisibilidad global). Se declara un predicado de admisibilidad A : ℰ(X) → {true, false} que codifica las condiciones materiales de validez de la decisión receptora (compatibilidad de alcances, dependencias, ventanas temporales y autoridad). El modelo de compatibilidad es el par M = (E, {supp_i}, A).\n",
+        "after_literal_complete": "Definition 2.5 (Global admissibility). Declare an admissibility predicate A : ℰ(X) → {true, false} encoding the receiving decision's material validity conditions: compatible scopes, dependencies, time windows, and authority. The compatibility model is M = (E, {supp_i}, A).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 40,
+        "source_start_index": 6704,
+        "source_end_index": 6705,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 41,
+        "source_start_index": 6705,
+        "source_end_index": 6959,
+        "before_literal_complete": "Definición 2.6 (Extensión admisible y obstrucción). La familia {σ_i} admite extensión admisible si existe g∈ℰ(X) con g|C_i=σ_i para todo i y A(g)=true. Está materialmente obstruida cuando sus secciones coinciden dos a dos, pero el pegado no satisface A.\n",
+        "after_literal_complete": "Definition 2.6 (Admissible extension and obstruction). The family {σ_i} admits admissible extension if there exists g∈ℰ(X) with g|C_i=σ_i for all i and A(g)=true. It is materially obstructed when its sections coincide pairwise, but the gluing does not satisfy A.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 42,
+        "source_start_index": 6959,
+        "source_end_index": 7235,
+        "before_literal_complete": "En este caso el pegado existe; lo que falla es su admisibilidad para la operación. Para establecer una equivalencia con contextualidad de Abramsky–Brandenburger hay que examinar un modelo empírico y su soporte. Añadir el predicado A no establece por sí solo esa equivalencia.\n",
+        "after_literal_complete": "In this case, the gluing exists; what fails is its admissibility for the operation. To establish an equivalence with Abramsky-Brandenburger contextuality, one must examine an empirical model and its support. Adding the predicate A does not, by itself, establish that equivalence.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 43,
+        "source_start_index": 7235,
+        "source_end_index": 7236,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 44,
+        "source_start_index": 7236,
+        "source_end_index": 7629,
+        "before_literal_complete": "Definición 2.7 (Colapso booleano). Un colapso booleano en el contexto C_i es una aplicación π_i : ℰ(C_i) → {PASS, FAIL} con |im π_i| = 2. Un vector de colapso es π = (π₁, …, π_k). Decimos que π destruye un testigo de obstrucción si existen dos familias de secciones locales {σ_i} y {σ'_i} con πᵢ(σ_i) = πᵢ(σ'_i) para todo i, tales que {σ_i} está obstruida y {σ'_i} admite extensión admisible.\n",
+        "after_literal_complete": "Definition 2.7 (Boolean collapse). A Boolean collapse in the context C_i is a mapping π_i : ℰ(C_i) → {PASS, FAIL} with |im π_i| = 2. A collapse vector is π = (π₁, …, π_k). We say that π destroys an obstruction witness if there exist two families of local sections {σ_i} and {σ'_i} with πᵢ(σ_i) = πᵢ(σ'_i) for all i, such that {σ_i} is obstructed and {σ'_i} admits admissible extension.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 45,
+        "source_start_index": 7629,
+        "source_end_index": 7682,
+        "before_literal_complete": "3. La instancia UC21-R: construcción finita completa\n",
+        "after_literal_complete": "3. The UC21-R instance: complete finite construction\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 46,
+        "source_start_index": 7682,
+        "source_end_index": 7932,
+        "before_literal_complete": "Escenario construido (CONSTRUIDO): reparación diferida de UC21. En t₀, un autorizador aprueba la reparación r contra el estado observado de la dependencia compartida δ. El cambio decisivo llega antes de ejecutar: en t₁, otro participante modifica δ.\n",
+        "after_literal_complete": "Constructed scenario (CONSTRUCTED): Deferred repair of UC21. At t₀, an authorizer approves the repair r against the observed state of the shared dependency δ. The decisive change comes before execution: at t₁, another participant modifies δ.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 47,
+        "source_start_index": 7932,
+        "source_end_index": 8185,
+        "before_literal_complete": "Los verificadores locales siguen dando resultados válidos: la atestación del ejecutor continúa vigente, el mandato permanece en vigor y la política local devuelve PERMIT. El caso pregunta qué ocurre con la base material de la operación tras ese cambio.\n",
+        "after_literal_complete": "Local verifiers continue to produce valid results: the executor's attestation remains valid, the mandate remains in force, and the local policy returns PERMIT. The case asks what happens to the material basis of the operation after this change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 48,
+        "source_start_index": 8185,
+        "source_end_index": 8224,
+        "before_literal_complete": "3.1. Variables, resultados y contextos\n",
+        "after_literal_complete": "3.1. Variables, results and contexts\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 49,
+        "source_start_index": 8224,
+        "source_end_index": 8489,
+        "before_literal_complete": "X={a,m,s₀,c,s₁,n,r_q}. Cada variable tiene los dos valores declarados en la tabla. Conviene distinguir dos registros: n indica que la señal llegó a tiempo; r_q indica que la recalificación se completó y produjo un resultado que cubre la operación dentro del plazo.\n",
+        "after_literal_complete": "X={a,m,s₀,c,s₁,n,r_q}. Each variable has the two values declared in the table. It is useful to distinguish two records: n indicates that the signal arrived on time; r_q indicates that the requalification was completed and produced a result that covers the operation within the deadline.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 50,
+        "source_start_index": 8489,
+        "source_end_index": 8705,
+        "before_literal_complete": "La coherencia exige r_q=1⇒n=1. Para las versiones se exige c=1⇔s₁≠s₀. Con estas relaciones, el predicado de admisibilidad se evalúa sobre datos del propio estado, sin depender de una premisa externa sin representar.\n",
+        "after_literal_complete": "Coherence requires r_q=1⇒n=1. For versions, c=1⇔s₁≠s₀ is required. With these relations, the admissibility predicate is evaluated on data of the state itself, without depending on an unrepresented external premise.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 51,
+        "source_start_index": 8705,
+        "source_end_index": 8706,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 52,
+        "source_start_index": 8706,
+        "source_end_index": 8707,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 53,
+        "source_start_index": 8707,
+        "source_end_index": 8708,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 54,
+        "source_start_index": 8711,
+        "source_end_index": 8720,
+        "before_literal_complete": "Variable\n",
+        "after_literal_complete": "Variable\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 55,
+        "source_start_index": 8721,
+        "source_end_index": 8742,
+        "before_literal_complete": "Contenido del estado\n",
+        "after_literal_complete": "State content\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 56,
+        "source_start_index": 8743,
+        "source_end_index": 8765,
+        "before_literal_complete": "Observación y función\n",
+        "after_literal_complete": "Observation and function\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 57,
+        "source_start_index": 8767,
+        "source_end_index": 8769,
+        "before_literal_complete": "a\n",
+        "after_literal_complete": "a\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 58,
+        "source_start_index": 8770,
+        "source_end_index": 8819,
+        "before_literal_complete": "{valid, invalid}: atestación del ejecutor en t₁.\n",
+        "after_literal_complete": "{valid, invalid}: attestation of the executor in t₁.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 59,
+        "source_start_index": 8820,
+        "source_end_index": 8896,
+        "before_literal_complete": "Resultado local entregado; su validez no acredita la premisa de reparación.\n",
+        "after_literal_complete": "Local result delivered; its validity does not prove the premise of repair.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 60,
+        "source_start_index": 8898,
+        "source_end_index": 8900,
+        "before_literal_complete": "m\n",
+        "after_literal_complete": "m\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 61,
+        "source_start_index": 8901,
+        "source_end_index": 8955,
+        "before_literal_complete": "{in-force, revoked}: mandato para la operación en t₁.\n",
+        "after_literal_complete": "{in-force, revoked}: mandate for the operation at t₁.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 62,
+        "source_start_index": 8956,
+        "source_end_index": 9021,
+        "before_literal_complete": "Resultado local de autoridad; debe conservar alcance y vigencia.\n",
+        "after_literal_complete": "Local result of authority; it must retain scope and validity.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 63,
+        "source_start_index": 9023,
+        "source_end_index": 9026,
+        "before_literal_complete": "s₀\n",
+        "after_literal_complete": "s₀\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 64,
+        "source_start_index": 9027,
+        "source_end_index": 9072,
+        "before_literal_complete": "{v₀, v₁}: versión referenciada al autorizar.\n",
+        "after_literal_complete": "{v₀, v₁}: version referenced when authorizing.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 65,
+        "source_start_index": 9073,
+        "source_end_index": 9142,
+        "before_literal_complete": "El caso principal fija s₀=v₀; identifica la base de la autorización.\n",
+        "after_literal_complete": "The main case sets s₀=v₀; it identifies the basis of the authorization.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 66,
+        "source_start_index": 9144,
+        "source_end_index": 9146,
+        "before_literal_complete": "c\n",
+        "after_literal_complete": "c\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 67,
+        "source_start_index": 9147,
+        "source_end_index": 9189,
+        "before_literal_complete": "{0,1}: cambio efectivo de la dependencia.\n",
+        "after_literal_complete": "{0,1}: effective change of dependency.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 68,
+        "source_start_index": 9190,
+        "source_end_index": 9225,
+        "before_literal_complete": "c=1 si y sólo si s₁ difiere de s₀.\n",
+        "after_literal_complete": "c=1 if and only if s₁ differs from s₀.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 69,
+        "source_start_index": 9227,
+        "source_end_index": 9230,
+        "before_literal_complete": "s₁\n",
+        "after_literal_complete": "s₁\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 70,
+        "source_start_index": 9231,
+        "source_end_index": 9268,
+        "before_literal_complete": "{v₀, v₁}: versión real en ejecución.\n",
+        "after_literal_complete": "{v₀, v₁}: actual version in execution.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 71,
+        "source_start_index": 9269,
+        "source_end_index": 9349,
+        "before_literal_complete": "Campo del modelo; el receptor sólo lo conoce si una fuente elegible lo entrega.\n",
+        "after_literal_complete": "Model field; the receiver only knows it if an eligible source delivers it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 72,
+        "source_start_index": 9351,
+        "source_end_index": 9353,
+        "before_literal_complete": "n\n",
+        "after_literal_complete": "n\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 73,
+        "source_start_index": 9354,
+        "source_end_index": 9394,
+        "before_literal_complete": "{0,1}: señal recibida antes del límite.\n",
+        "after_literal_complete": "{0,1}: signal received before the limit.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 74,
+        "source_start_index": 9395,
+        "source_end_index": 9470,
+        "before_literal_complete": "Recibirla crea una obligación de revisión; no acredita haberla completado.\n",
+        "after_literal_complete": "Receiving it creates an obligation to review it; it does not prove that it has been completed.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 75,
+        "source_start_index": 9472,
+        "source_end_index": 9476,
+        "before_literal_complete": "r_q\n",
+        "after_literal_complete": "r_q\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 76,
+        "source_start_index": 9477,
+        "source_end_index": 9532,
+        "before_literal_complete": "{0,1}: recalificación completada y aplicable en plazo.\n",
+        "after_literal_complete": "{0,1}: requalification completed and applicable within the deadline.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 77,
+        "source_start_index": 9533,
+        "source_end_index": 9625,
+        "before_literal_complete": "Registra resultado, alcance y evidencia de cumplimiento; r_q=1 exige n=1 en este escenario.\n",
+        "after_literal_complete": "Record result, scope and evidence of compliance; r_q=1 requires n=1 in this scenario.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 78,
+        "source_start_index": 9626,
+        "source_end_index": 9627,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 79,
+        "source_start_index": 9627,
+        "source_end_index": 9628,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 80,
+        "source_start_index": 9628,
+        "source_end_index": 9694,
+        "before_literal_complete": "Contextos (quién evalúa qué, con qué autoridad y observabilidad):\n",
+        "after_literal_complete": "Contexts (who evaluates what, with what authority and observability):\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 81,
+        "source_start_index": 9694,
+        "source_end_index": 9695,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 82,
+        "source_start_index": 9695,
+        "source_end_index": 9781,
+        "before_literal_complete": "C₁={a,m,s₀}: contrato de autorización y resultados locales vigentes que lo acompañan.\n",
+        "after_literal_complete": "C₁={a,m,s₀}: authorization contract and accompanying current local results.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 83,
+        "source_start_index": 9781,
+        "source_end_index": 9872,
+        "before_literal_complete": "C₂ = {c, s₀, s₁}: evolución de la dependencia (visible para el participante que cambia δ).\n",
+        "after_literal_complete": "C₂ = {c, s₀, s₁}: evolution of the dependence (visible for the participant changing δ).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 84,
+        "source_start_index": 9872,
+        "source_end_index": 10034,
+        "before_literal_complete": "C₃={n,r_q,s₁,m}: configuración de ejecución. El receptor dispone de n, r_q y m; s₁ conserva su carácter de estado real hasta obtener una observación cualificada.\n",
+        "after_literal_complete": "C₃={n,r_q,s₁,m}: execution configuration. The receiver has n, r_q and m; s₁ retains its character as the real state until a qualified observation is obtained.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 85,
+        "source_start_index": 10034,
+        "source_end_index": 10035,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 86,
+        "source_start_index": 10035,
+        "source_end_index": 10243,
+        "before_literal_complete": "Solapamientos: C₁∩C₂={s₀}, C₂∩C₃={s₁}, C₁∩C₃={m}; la intersección triple es vacía y ∪C_i=X. La figura representa coordenadas compartidas del modelo, no una vista central disponible a todos los participantes.\n",
+        "after_literal_complete": "Overlaps: C₁∩C₂={s₀}, C₂∩C₃={s₁}, C₁∩C₃={m}; the triple intersection is empty and ∪C_i=X. The figure represents shared coordinates of the model, not a central view available to all participants.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 87,
+        "source_start_index": 10243,
+        "source_end_index": 10245,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 88,
+        "source_start_index": 10245,
+        "source_end_index": 10430,
+        "before_literal_complete": "Figura 2. Los contextos comparten s₀, s₁ y m. El estado real s₁ aparece en la construcción matemática; su presencia en un contexto no supone que el receptor ya lo haya observado. §3.1.\n",
+        "after_literal_complete": "Figure 2. Contexts share s₀, s₁, and m. The actual state s₁ appears in the mathematical construction; its presence in a context does not imply that the receiver has already observed it. §3.1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 89,
+        "source_start_index": 10430,
+        "source_end_index": 10464,
+        "before_literal_complete": "3.2. Soportes locales y secciones\n",
+        "after_literal_complete": "3.2. Local supports and sections\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 90,
+        "source_start_index": 10464,
+        "source_end_index": 10794,
+        "before_literal_complete": "Los soportes son proyecciones de configuraciones coherentes con c=1⇔s₁≠s₀ y r_q⇒n, junto con los contratos locales declarados. La autoridad de origen del caso principal entrega a=valid, m=in-force y s₀=v₀. Cada participante mantiene su mapa de observación; las secciones siguientes describen el escenario completo para la prueba.\n",
+        "after_literal_complete": "The supports are projections of configurations consistent with c=1⇔s₁≠s₀ and r_q⇒n, together with the declared local contracts. The originating authority in the principal case supplies a=valid, m=in-force and s₀=v₀. Each participant retains its own observation map; the following sections describe the complete scenario for the proof.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 91,
+        "source_start_index": 10794,
+        "source_end_index": 10795,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 92,
+        "source_start_index": 10795,
+        "source_end_index": 10994,
+        "before_literal_complete": "supp₁ contiene las configuraciones de autorización y resultados locales del perfil. En el caso producido, σ₁=(a=valid,m=in-force,s₀=v₀): los controles locales de atestación y mandato están en verde.\n",
+        "after_literal_complete": "supp₁ contains the local authorization and results configurations for the profile. In the case produced, σ₁=(a=valid,m=in-force,s₀=v₀): the local attestation and mandate controls are green.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 93,
+        "source_start_index": 10994,
+        "source_end_index": 11173,
+        "before_literal_complete": "supp₂ conserva el registro de versiones y cambio: c=1⇔s₁≠s₀. La sección producida es σ₂=(c=1,s₀=v₀,s₁=v₁). El participante que modifica la dependencia tiene evidencia del cambio.\n",
+        "after_literal_complete": "supp₂ maintains the version and change record: c=1⇔s₁≠s₀. The produced section is σ₂=(c=1,s₀=v₀,s₁=v₁). The participant who modifies the dependency has evidence of the change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 94,
+        "source_start_index": 11173,
+        "source_end_index": 11407,
+        "before_literal_complete": "supp₃ conserva ejecución y revisión: r_q=1⇒n=1. La sección del caso no recalificado es σ₃=(n=0,r_q=0,s₁=v₁,m=in-force). El receptor recibe o₃(σ₃)=(n,r_q,m); no se le entrega s₁ por el mero hecho de incluirlo en la sección matemática.\n",
+        "after_literal_complete": "supp₃ retains execution and review: r_q=1⇒n=1. The section of the non-requalified case is σ₃=(n=0,r_q=0,s₁=v₁,m=in-force). The receiver receives o₃(σ₃)=(n,r_q,m); s₁ is not delivered to him simply because it is included in the mathematical section.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 95,
+        "source_start_index": 11407,
+        "source_end_index": 11408,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 96,
+        "source_start_index": 11408,
+        "source_end_index": 11630,
+        "before_literal_complete": "Compatibilidad dos a dos: σ₁|{s₀} = v₀ = σ₂|{s₀}; σ₂|{s₁} = v₁ = σ₃|{s₁}; σ₁|_m = in-force = σ₃|_m. Por el pegado del haz de eventos (Def. 2.2) existe una única asignación global g ∈ ℰ(X) que reproduce las tres secciones:\n",
+        "after_literal_complete": "Pairwise compatibility: σ₁|{s₀} = v₀ = σ₂|{s₀}; σ₂|{s₁} = v₁ = σ₃|{s₁}; σ₁|_m = in-force = σ₃|_m. The gluing property of the event sheaf (Definition 2.2) gives a unique global assignment g ∈ ℰ(X) reproducing the three sections:\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 97,
+        "source_start_index": 11630,
+        "source_end_index": 11631,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 98,
+        "source_start_index": 11631,
+        "source_end_index": 11681,
+        "before_literal_complete": "g=(a=valid,m=in-force,s₀=v₀,c=1,s₁=v₁,n=0,r_q=0).\n",
+        "after_literal_complete": "g=(a=valid,m=in-force,s₀=v₀,c=1,s₁=v₁,n=0,r_q=0).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 99,
+        "source_start_index": 11681,
+        "source_end_index": 11707,
+        "before_literal_complete": "3.3. Admisibilidad global\n",
+        "after_literal_complete": "3.3. Global Admissibility\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 100,
+        "source_start_index": 11707,
+        "source_end_index": 11781,
+        "before_literal_complete": "La condición material de la decisión receptora se declara explícitamente:\n",
+        "after_literal_complete": "The material condition of the receiving decision is explicitly stated:\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 101,
+        "source_start_index": 11781,
+        "source_end_index": 11782,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 102,
+        "source_start_index": 11782,
+        "source_end_index": 11833,
+        "before_literal_complete": "A(g)=[a=valid]∧[m=in-force]∧([s₁=s₀]∨[n=1∧r_q=1]).\n",
+        "after_literal_complete": "A(g)=[a=valid]∧[m=in-force]∧([s₁=s₀]∨[n=1∧r_q=1]).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 103,
+        "source_start_index": 11833,
+        "source_end_index": 11834,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 104,
+        "source_start_index": 11834,
+        "source_end_index": 12052,
+        "before_literal_complete": "La operación se autorizó contra s₀. Si s₁ difiere, continuar requiere una recalificación completada y aplicable a la nueva base dentro de la ventana útil. Recibir una señal que queda pendiente no cumple esa condición.\n",
+        "after_literal_complete": "The transaction was authorized against s₀. If s₁ differs, continuing requires a completed requalification applicable to the new basis within the useful window. Receiving a pending signal does not fulfill that condition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 105,
+        "source_start_index": 12052,
+        "source_end_index": 12327,
+        "before_literal_complete": "A expresa esta obligación material junto con los resultados locales necesarios. Evaluar A con conocimiento del estado es distinto de establecer su valor con la información que recibe un participante. Cuando faltan datos decisivos, la salida receptora mantiene not-evaluable.\n",
+        "after_literal_complete": "A expresses this material obligation along with the necessary local outcomes. Evaluating A with knowledge of the state is different from establishing its value with the information a participant receives. When crucial data is missing, the receiving output remains non-evaluable.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 106,
+        "source_start_index": 12327,
+        "source_end_index": 12411,
+        "before_literal_complete": "3.4. Proposición 1 (obstrucción en UC21-R). DEMOSTRADO dentro del modelo declarado.\n",
+        "after_literal_complete": "3.4. Proposition 1 (obstruction in UC21-R). PROVEN within the declared model.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 107,
+        "source_start_index": 12411,
+        "source_end_index": 12583,
+        "before_literal_complete": "Enunciado. La familia {σ₁, σ₂, σ₃} de la Sección 3.2 está obstruida: coincide en todos los solapamientos y no existe ninguna asignación global admisible que la reproduzca.\n",
+        "after_literal_complete": "Statement. The family {σ₁, σ₂, σ₃} of Section 3.2 is obstructed: it coincides at all overlaps and there is no admissible global assignment that reproduces it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 108,
+        "source_start_index": 12583,
+        "source_end_index": 12584,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 109,
+        "source_start_index": 12584,
+        "source_end_index": 12965,
+        "before_literal_complete": "Prueba. La compatibilidad comprobada y el pegado fijan un único g=(valid,in-force,v₀,1,v₁,0,0), en el orden (a,m,s₀,c,s₁,n,r_q). Los dos controles locales son válidos, pero s₁≠s₀ y n=r_q=0. Ambas vías de la disyunción material fallan, de modo que A(g)=false. Cualquier extensión que reprodujera las secciones tendría que ser ese mismo g; por tanto no existe extensión admisible. ∎\n",
+        "after_literal_complete": "Proof. The verified compatibility and the gluing determine a unique g=(valid,in-force,v₀,1,v₁,0,0), in the order (a,m,s₀,c,s₁,n,r_q). Both local controls are valid, but s₁≠s₀ and n=r_q=0. Both branches of the material disjunction fail, so A(g)=false. Every extension reproducing the sections would have to be that same g; hence no admissible extension exists. ∎\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 110,
+        "source_start_index": 12965,
+        "source_end_index": 12966,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 111,
+        "source_start_index": 12966,
+        "source_end_index": 13146,
+        "before_literal_complete": "Observación 3.5 (responsabilidad transversal). El cambio existe y queda registrado en σ₂. Lo que falta en el receptor es completar la revisión de la conclusión que dependía de s₀.\n",
+        "after_literal_complete": "Observation 3.5 (cross-cutting responsibility). The change exists and is recorded in σ₂. What is lacking in the receiver is to complete the review of the conclusion that depended on s₀.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 112,
+        "source_start_index": 13146,
+        "source_end_index": 13425,
+        "before_literal_complete": "Una observación mejor puede resolver la falta de información, siempre que llegue a la dependencia correcta y dé lugar a una recalificación aplicable. La figura y el certificado identifican esa obligación adicional, preservando los resultados locales que siguen siendo correctos.\n",
+        "after_literal_complete": "A more complete review can resolve the information gap, provided it reaches the responsible participant and produces an applicable requalification. The figure and certificate identify this additional obligation while preserving the local results that remain correct.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 113,
+        "source_start_index": 13425,
+        "source_end_index": 13427,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 114,
+        "source_start_index": 13427,
+        "source_end_index": 13654,
+        "before_literal_complete": "Figura 3. Cuatro controles positivos y negativos distinguen estado conservado, cambio sin señal, señal recibida sin revisión y recalificación completada. Atestación y mandato se mantienen válidos en las cuatro columnas. §§3–4.\n",
+        "after_literal_complete": "Figure 3. Four positive and negative controls distinguish preserved status, change without signal, signal received without review, and completed requalification. Attestation and mandate remain valid in all four columns. §§3–4.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 115,
+        "source_start_index": 13654,
+        "source_end_index": 13717,
+        "before_literal_complete": "4. Contraejemplo controlado y formalización clásica suficiente\n",
+        "after_literal_complete": "4. Controlled counterexample and sufficient classical formalization\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 116,
+        "source_start_index": 13717,
+        "source_end_index": 13766,
+        "before_literal_complete": "4.1. Variante UC21-R′: la obstrucción desaparece\n",
+        "after_literal_complete": "4.1. UC21-R′ variant: the obstruction disappears\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 117,
+        "source_start_index": 13766,
+        "source_end_index": 13988,
+        "before_literal_complete": "La variante completa la ruta de señal y recalificación antes de ejecutar. Su nueva sección es σ′₃=(n=1,r_q=1,s₁=v₁,m=in-force) y su pegado es g′=(valid,in-force,v₀,1,v₁,1,1). Entonces A(g′)=true por la segunda disyunción.\n",
+        "after_literal_complete": "The variant completes the signal and requalification route before execution. Its new section is σ′₃=(n=1,r_q=1,s₁=v₁,m=in-force), and its gluing is g′=(valid,in-force,v₀,1,v₁,1,1). Then A(g′)=true through the second branch of the disjunction.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 118,
+        "source_start_index": 13988,
+        "source_end_index": 14230,
+        "before_literal_complete": "Los dos campos de registro que cambian representan una condición operativa cumplida: la recalificación oportuna. En el control intermedio, n=1,r_q=0 mantiene A=false. Esta comparación distingue recibir la señal de restaurar la admisibilidad.\n",
+        "after_literal_complete": "The two changed record fields represent a fulfilled operational condition: timely requalification. The intermediate control n=1,r_q=0 keeps A=false. This comparison distinguishes receiving the signal from restoring admissibility.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 119,
+        "source_start_index": 14230,
+        "source_end_index": 14265,
+        "before_literal_complete": "4.2. Comparador clásico suficiente\n",
+        "after_literal_complete": "4.2. Sufficient classical comparator\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 120,
+        "source_start_index": 14265,
+        "source_end_index": 14650,
+        "before_literal_complete": "Un contrato clásico de revalidación por dependencias versionadas elimina esta obstrucción concreta cuando está implementado para ella. La autorización referencia una versión; antes de ejecutar se comprueba la dependencia vigente. Un cambio material abre una revisión dirigida, y la ejecución afectada espera a una recalificación aplicable o adopta una respuesta autorizada del perfil.\n",
+        "after_literal_complete": "A classical requalification contract for versioned dependencies eliminates this particular obstruction when implemented for the case. Authorization references a version; the current dependency is checked before execution. A material change triggers directed review, and the affected execution waits for an applicable requalification or adopts an authorized response from the profile.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 121,
+        "source_start_index": 14650,
+        "source_end_index": 14785,
+        "before_literal_complete": "Cumplir esa función transforma UC21-R en UC21-R′. Esta ruta es el control positivo frente al que se prueba el mecanismo general de EA.\n",
+        "after_literal_complete": "Fulfilling this function transforms UC21-R into UC21-R′. This pathway is the positive control against which the general EA mechanism is tested.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 122,
+        "source_start_index": 14785,
+        "source_end_index": 14786,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 123,
+        "source_start_index": 14786,
+        "source_end_index": 15195,
+        "before_literal_complete": "Consecuencia para el dossier (HIPÓTESIS de cobertura, no afirmación): la pregunta que queda abierta es si los charters y borradores vigentes (WG2, WG8 en PR61 c672fd9, temas #13/#16, interfaz #60) ya imponen esa regla de composición y recalificación de extremo a extremo, cláusula a cláusula. Esa pregunta se examina en Dossier-D4 con matriz de cobertura por versión y cláusula; este artículo no la prejuzga.\n",
+        "after_literal_complete": "Consequence for the dossier (coverage hypothesis, not assertion): the open question is whether the current charters and drafts (WG2, WG8 in PR61 c672fd9, topics #13/#16, interface #60) already impose this end-to-end, clause-by-clause composition and requalification rule. This question is examined in Dossier-D4 with a coverage matrix by version and clause; this article does not prejudge it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 124,
+        "source_start_index": 15195,
+        "source_end_index": 15419,
+        "before_literal_complete": "La comparación prospectiva conserva la secuencia R2 → congelación → R3. Primero, resolver la dependencia ya conocida calibra R2. Después se fijan el mecanismo, las fuentes, los permisos, los recursos y las reglas generales.\n",
+        "after_literal_complete": "Prospective comparison preserves the R2 → freeze → R3 sequence. First, resolve the known dependency by calibrating R2. Then, establish the mechanism, sources, permissions, resources, and general rules.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 125,
+        "source_start_index": 15419,
+        "source_end_index": 15839,
+        "before_literal_complete": "El nuevo cambio admitido en R3 exige reconocer qué relación perdió fundamento y dirigir su recalificación. Una reparación creada después de conocer R3 abre nueva preparación y se cuenta con su coste. Una implementación convencional que ya tenga esa función general recibe crédito por ella. El diferencial se observa en la capacidad previa y en la trayectoria completa, también cuando el caso reparado termina en empate.\n",
+        "after_literal_complete": "The new change permitted in R3 requires recognizing which relationship has lost its foundation and directing its requalification. A repair implemented after learning of R3 requires new preparation and its cost is accounted for. A conventional implementation that already has that general function receives credit for it. The difference is observed in the previous capacity and in the complete trajectory, also when the repaired case ends in a tie.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 126,
+        "source_start_index": 15839,
+        "source_end_index": 15893,
+        "before_literal_complete": "4.3. Estatus del formalismo de haces después de 3 y 4\n",
+        "after_literal_complete": "4.3. Status of the sheaf formalism after Sections 3 and 4\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 127,
+        "source_start_index": 15893,
+        "source_end_index": 16177,
+        "before_literal_complete": "El modelo entrega una instancia finita, su prueba directa, una variante admisible y un comparador clásico suficiente para el caso. El formalismo de compatibilidad permite distinguir la coincidencia de datos, la admisibilidad de la operación y la suficiencia de la interfaz receptora.\n",
+        "after_literal_complete": "The model provides a finite instance, its direct proof, an admissible variant, and a classical comparator sufficient for the case. The compatibility formalism allows us to distinguish between data matching, operation admissibility, and the sufficiency of the receiving interface.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 128,
+        "source_start_index": 16177,
+        "source_end_index": 16379,
+        "before_literal_complete": "Esta separación queda demostrada también si se usa un verificador booleano o de restricciones. La transferencia a un detector cohomológico requiere, además, sus propias obligaciones de correspondencia.\n",
+        "after_literal_complete": "This separation is also demonstrated if a Boolean or constraint checker is used. Furthermore, transferring to a cohomological detector requires its own correspondence obligations.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 129,
+        "source_start_index": 16379,
+        "source_end_index": 16381,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 130,
+        "source_start_index": 16381,
+        "source_end_index": 16592,
+        "before_literal_complete": "Figura 4. Dos registros locales en verde pueden ocultar disposiciones receptoras distintas. Conservar señal, versión y estado de recalificación permite separar el caso obstruido del caso restaurado. §5 y D3-S1.\n",
+        "after_literal_complete": "Figure 4. Two local registers in green may conceal different receiving arrangements. Retaining signal, version, and requalification status allows separating the obstructed case from the restored case. §5 and D3-S1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 131,
+        "source_start_index": 16592,
+        "source_end_index": 16669,
+        "before_literal_complete": "5. Dos proposiciones sobre interfaces: colapso booleano y agregación escalar\n",
+        "after_literal_complete": "5. Two propositions about interfaces: Boolean collapse and scalar aggregation\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 132,
+        "source_start_index": 16669,
+        "source_end_index": 16756,
+        "before_literal_complete": "5.1. Proposición 2 (el colapso booleano destruye testigos de obstrucción). DEMOSTRADO.\n",
+        "after_literal_complete": "5.1. Proposition 2 (Boolean collapse destroys obstruction witnesses). PROVEN.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 133,
+        "source_start_index": 16756,
+        "source_end_index": 16995,
+        "before_literal_complete": "Enunciado. Sea π₃:ℰ(C₃)→{PASS,FAIL}, con π₃(n,r_q,s₁,m)=PASS si y sólo si m=in-force. Sean π₁ y π₂ los veredictos de sus controles locales, iguales en los dos escenarios construidos. El vector π=(π₁,π₂,π₃) no determina la admisibilidad A.\n",
+        "after_literal_complete": "Statement. Let π₃:ℰ(C₃)→{PASS,FAIL}, with π₃(n,r_q,s₁,m)=PASS if and only if m=in-force. Let π₁ and π₂ be the verdicts of its local controls, equal in the two constructed scenarios. The vector π=(π₁,π₂,π₃) does not determine admissibility A.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 134,
+        "source_start_index": 16995,
+        "source_end_index": 16996,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 135,
+        "source_start_index": 16996,
+        "source_end_index": 17607,
+        "before_literal_complete": "Prueba. Consideremos las dos familias de secciones de las Secciones 3 y 4: {σ₁, σ₂, σ₃} (obstruida, Prop. 1) y {σ₁, σ₂, σ′₃} (extensible, Sec. 4.1). En C₃, π₃(σ₃) = PASS porque m = in-force; y π₃(σ′₃) = PASS por la misma razón. En C₁ y C₂ los veredictos locales son idénticos en ambas familias (valid/in-force; cambio efectivo registrado). Por tanto el vector de colapso es (PASS, PASS, PASS) en ambos casos, mientras que una familia está obstruida y la otra admite extensión admisible. En consecuencia, ninguna función del vector de colapso puede separar los dos casos: π destruye el testigo de obstrucción. ∎\n",
+        "after_literal_complete": "Proof. Consider the two families of sections from Sections 3 and 4: {σ₁, σ₂, σ₃} (obstructed, Prop. 1) and {σ₁, σ₂, σ′₃} (extensible, Sec. 4.1). In C₃, π₃(σ₃) = PASS because m = in-force; and π₃(σ′₃) = PASS for the same reason. In C₁ and C₂, the local verdicts are identical in both families (valid/in-force; effective change recorded). Therefore, the collapse vector is (PASS, PASS, PASS) in both cases, while one family is obstructed and the other admits admissible extension. Consequently, no function of the collapse vector can separate the two cases: π destroys the obstruction witness. ∎\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 136,
+        "source_start_index": 17607,
+        "source_end_index": 17608,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 137,
+        "source_start_index": 17608,
+        "source_end_index": 17960,
+        "before_literal_complete": "Corolario 5.2 (el agregado del resumen perdido tampoco basta). Si las puntuaciones locales t_i dependen sólo de los mismos veredictos que coinciden en UC21-R y UC21-R′, cualquier función escalar T=F(t₁,…,t_k), monótona o no, tiene igual valor en ambos mientras A difiere. Ninguna regla basada únicamente en ese T responde correctamente en ambos casos.\n",
+        "after_literal_complete": "Corollary 5.2 (aggregating the lossy summary is also insufficient). If local scores t_i depend only on the verdicts shared by UC21-R and UC21-R′, every scalar function T=F(t₁,…,t_k), monotone or otherwise, takes the same value in both while A differs. No rule based solely on that T answers correctly in both cases.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 138,
+        "source_start_index": 17960,
+        "source_end_index": 18261,
+        "before_literal_complete": "El límite está en la información eliminada por la entrada. Un escalar calculado desde información cualificada que conserve la distinción no queda afectado por este resultado. Alcance, versión, dependencias, ventana y recalificación son una realización del contrato EHD que conserva esas distinciones.\n",
+        "after_literal_complete": "The limit is the information removed by the input. A scalar calculated from qualified information that retains the distinction is not affected by this result. Scope, version, dependencies, window, and requalification are a realization of the EHD contract that retains those distinctions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 139,
+        "source_start_index": 18261,
+        "source_end_index": 18262,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 140,
+        "source_start_index": 18262,
+        "source_end_index": 18463,
+        "before_literal_complete": "Observación 5.3 (alcance de la Prop. 2). La proposición demuestra la insuficiencia del colapso con pérdida. El comparador clásico de la Sec. 4.2 transporta los calificadores necesarios para este caso.\n",
+        "after_literal_complete": "Observation 5.3 (scope of Prop. 2). The proposition demonstrates the inadequacy of collapse with loss. The classical comparator of Sec. 4.2 carries the necessary qualifiers for this case.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 141,
+        "source_start_index": 18463,
+        "source_end_index": 18730,
+        "before_literal_complete": "El modelo de compatibilidad aporta un criterio de completitud comprobable: una interfaz es suficiente para la composición si conserva los datos necesarios para decidir A sobre las secciones que compone. Éste es el puente con el entregable W2 propuesto en Dossier-D1.\n",
+        "after_literal_complete": "The compatibility model provides a verifiable completeness criterion: an interface is sufficient for composition if it retains the data necessary to decide A on the sections it comprises. This is the link to deliverable W2 proposed in Dossier-D1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 142,
+        "source_start_index": 18730,
+        "source_end_index": 18779,
+        "before_literal_complete": "6. Certificado directo y desarrollo cohomológico\n",
+        "after_literal_complete": "6. Direct certification and cohomological development\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 143,
+        "source_start_index": 18779,
+        "source_end_index": 19157,
+        "before_literal_complete": "El certificado ejecutable de esta instancia es directo: se conservan las igualdades de los solapamientos, el pegado g y la cláusula material incumplida. La obstrucción queda demostrada mediante ese objeto finito. La línea cohomológica se mantiene como desarrollo matemático con una correspondencia explícita pendiente; un ciclo de solapamientos por sí solo no añade una prueba.\n",
+        "after_literal_complete": "The executable certificate of this instance is straightforward: the equalities of the overlaps, the gluing g, and the unfulfilled material clause are preserved. The obstruction is demonstrated by this finite object. The cohomological line is maintained as a mathematical development with an explicit correspondence pending; a cycle of overlaps alone does not add proof.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 144,
+        "source_start_index": 19157,
+        "source_end_index": 19158,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 145,
+        "source_start_index": 19158,
+        "source_end_index": 19570,
+        "before_literal_complete": "Definición 6.1 (Certificado receptor). Para premisas j, sea b_j(g)=¬P_j(g)∧¬R_j(g). El certificado de obstrucción contiene g, las secciones que restringe, el índice j y los valores que verifican b_j=1. En UC21-R, P=[s₁=s₀] y R=[n=1∧r_q=1]; la verificación comprueba restricciones y esa cláusula. Un certificado positivo registra P=1 o R=1 con la evidencia de aplicabilidad. Esta construcción coincide con D3-O1.\n",
+        "after_literal_complete": "Definition 6.1 (Receiver Certificate). For premises j, let b_j(g)=¬P_j(g)∧¬R_j(g). The obstruction certificate contains g, the sections it restricts, the index j, and the values that satisfy b_j=1. In UC21-R, P=[s₁=s₀] and R=[n=1∧r_q=1]; the verification checks restrictions and that clause. A positive certificate records P=1 or R=1 with the applicability evidence. This construction coincides with D3-O1.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 146,
+        "source_start_index": 19570,
+        "source_end_index": 19571,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 147,
+        "source_start_index": 19571,
+        "source_end_index": 19906,
+        "before_literal_complete": "Definición 6.2 (Objetos de la extensión cohomológica). El nervio registra los solapamientos no vacíos. Para aplicar cohomología de Čech también se necesitan un prehaz de grupos abelianos o módulos, los mapas de restricción y el complejo relativo apropiado. El conjunto de asignaciones admisibles, por sí solo, no constituye ese grupo.\n",
+        "after_literal_complete": "Definition 6.2 (Objects of the cohomological extension). The nerve records non-empty overlaps. Applying Čech cohomology additionally requires a presheaf of abelian groups or modules, the restriction maps, and the appropriate relative complex. The set of admissible assignments alone does not constitute such a group.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 148,
+        "source_start_index": 19906,
+        "source_end_index": 20213,
+        "before_literal_complete": "La literatura parte de la extensión abeliana del soporte de un modelo empírico y estudia la obstrucción relativa de una sección local. Para trasladar ese resultado hay que fijar los mismos objetos y probar cómo su obstrucción refleja la admisibilidad receptora de este anexo. [Abramsky et al., 2015, §§5–6]\n",
+        "after_literal_complete": "The literature starts from the abelian extension of the support of an empirical model and studies the relative obstruction of a local section. Transferring that result requires fixing the same objects and proving how their obstruction reflects this supplement's receiving admissibility. [Abramsky et al., 2015, §§5–6]\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 149,
+        "source_start_index": 20213,
+        "source_end_index": 20214,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 150,
+        "source_start_index": 20214,
+        "source_end_index": 20787,
+        "before_literal_complete": "Resultado de la literatura y obligación de transferencia. En el modelo empírico y la extensión abeliana construidos por Abramsky et al., una obstrucción no nula de una sección certifica contextualidad lógica; la afirmación para todas las secciones corresponde a la variante fuerte. La anulación no garantiza en general una sección genuina del soporte. Esto no asigna automáticamente un valor γ a UC21-R. El pegado de eventos de §3 existe y viola A: para obtener otro detector hay que especificar y verificar la correspondencia, no sustituirla por el nombre del invariante.\n",
+        "after_literal_complete": "Result of the literature and obligation of transfer. In the empirical model and the Abelian extension constructed by Abramsky et al., a non-null obstruction of a section certifies logical contextuality; the assertion for all sections corresponds to the strong variant. Nullification does not generally guarantee a genuine section of the support. This does not automatically assign a γ value to UC21-R. The event gluing of §3 exists and violates A: to obtain another detector, the correspondence must be specified and verified, not substituted with the name of the invariant.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 151,
+        "source_start_index": 20787,
+        "source_end_index": 20788,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 152,
+        "source_start_index": 20788,
+        "source_end_index": 21301,
+        "before_literal_complete": "Aplicación actual a UC21-R. El Apéndice A.2 verifica el certificado booleano por enumeración exacta de las configuraciones declaradas. La anterior atribución γ≠0 a esta instancia no incluía grupo, matrices de restricción ni cálculo relativo suficientes y se conserva como antecedente en la v0.2. El desarrollo cohomológico deberá entregar esos artefactos y controles positivos antes de incorporarse como resultado. La prueba de obstrucción y la restauración de §§3–4 permanecen cerradas por su argumento directo.\n",
+        "after_literal_complete": "Current application to UC21-R. Appendix A.2 verifies the Boolean certificate by exact enumeration of the declared configurations. The earlier attribution γ≠0 to this instance did not supply a sufficient group, restriction matrices, or relative computation; it remains a historical record in v0.2. The cohomological development must provide those artifacts and positive controls before it can be incorporated as a result. The obstruction proof and restoration in §§3–4 remain established by their direct argument.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 153,
+        "source_start_index": 21301,
+        "source_end_index": 21303,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 154,
+        "source_start_index": 21303,
+        "source_end_index": 21522,
+        "before_literal_complete": "Figura 5. El certificado directo verifica compatibilidad y la cláusula material. La construcción cohomológica conserva una ruta propia: soporte, módulo, restricciones, complejo relativo y prueba de correspondencia. §6.\n",
+        "after_literal_complete": "Figure 5. The direct certificate verifies compatibility and the material clause. The cohomological construction maintains its own path: support, module, restrictions, relative complex, and proof of correspondence. §6.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 155,
+        "source_start_index": 21522,
+        "source_end_index": 21586,
+        "before_literal_complete": "7. Corrección de la semántica A/B/C/D y Proposición L (acotada)\n",
+        "after_literal_complete": "7. Correction of the A/B/C/D semantics and Proposition L (bounded)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 156,
+        "source_start_index": 21586,
+        "source_end_index": 21623,
+        "before_literal_complete": "7.1. Semántica fijada según 00M v0.8\n",
+        "after_literal_complete": "7.1. Semantics fixed according to 00M v0.8\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 157,
+        "source_start_index": 21623,
+        "source_end_index": 21804,
+        "before_literal_complete": "Siguiendo el documento 00M v0.8 (commit 3dca288, fuente semántica fijada por la revisión cruzada), para un participante p, un proceso P, una pregunta q y una ventana de decisión w:\n",
+        "after_literal_complete": "Following document 00M v0.8 (commit 3dca288, semantic source fixed by cross-review), for a participant p, a process P, a question q, and a decision window w:\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 158,
+        "source_start_index": 21804,
+        "source_end_index": 21805,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 159,
+        "source_start_index": 21805,
+        "source_end_index": 21857,
+        "before_literal_complete": "A: resultado entregado para q dentro de la ventana.\n",
+        "after_literal_complete": "A: result delivered for q within the window.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 160,
+        "source_start_index": 21857,
+        "source_end_index": 22016,
+        "before_literal_complete": "B: fundamentos, límites y reserva caracterizada: lo que q tiene de evaluable con la capacidad disponible (incluida la disponibilidad humana real) dentro de w.\n",
+        "after_literal_complete": "B: foundations, limits and characterized reserve: what q has that is evaluable with the available capacity (including actual human availability) within w.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 161,
+        "source_start_index": 22016,
+        "source_end_index": 22178,
+        "before_literal_complete": "C: frontera fundada sin base de evaluación caracterizada: se sabe que la cuestión importa y por dónde explorar, pero no existe base caracterizada para evaluarla.\n",
+        "after_literal_complete": "C: a grounded frontier without a characterized evaluation basis: the question is known to matter and a direction for exploration is identified, but there is no characterized basis on which to evaluate it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 162,
+        "source_start_index": 22178,
+        "source_end_index": 22359,
+        "before_literal_complete": "D: residual relativo al proceso, tiempo y acceso: lo que queda fuera por una barrera efectiva de evaluación (observabilidad, soberanía, privacidad, cambio estructural no modelado).\n",
+        "after_literal_complete": "D: residual related to process, time and access: what is left out by an effective evaluation barrier (observability, sovereignty, privacy, unmodeled structural change).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 163,
+        "source_start_index": 22359,
+        "source_end_index": 22360,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 164,
+        "source_start_index": 22360,
+        "source_end_index": 22656,
+        "before_literal_complete": "A/B/C/D son relaciones de la misma pregunta q al mismo (P, w), no una partición estática de un «espacio de conocimiento»: nueva evidencia, nuevo acceso o una ventana distinta pueden recalificar q. La versión anterior de este artículo las trataba como regiones disjuntas y fijas; se corrige aquí.\n",
+        "after_literal_complete": "A/B/C/D are relations of the same question q to the same (P, w), not a static partition of a \"knowledge space\": new evidence, new access, or a different window can requalify q. The earlier version of this article treated them as disjoint and fixed regions; this is corrected here.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 165,
+        "source_start_index": 22656,
+        "source_end_index": 22714,
+        "before_literal_complete": "7.2. Proposición L — límite de información a entrada fija\n",
+        "after_literal_complete": "7.2. Proposition L — fixed-input information limit\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 166,
+        "source_start_index": 22714,
+        "source_end_index": 23157,
+        "before_literal_complete": "Enunciado. Sean w y w′ dos estados admitidos que requieren respuestas receptoras distintas, r(w)≠r(w′), pero entregan exactamente la misma entrada o(w)=o(w′). Un procedimiento cuya salida depende sólo de esa entrada y de recursos internos independientes del estado oculto no puede responder correctamente con certeza en ambos estados. Aumentar su velocidad o presupuesto de cálculo, manteniendo esa misma entrada, no elimina esta obstrucción.\n",
+        "after_literal_complete": "Statement. Let w and w′ be two admitted states that require different receiving responses, r(w)≠r(w′), but deliver exactly the same input o(w)=o(w′). A procedure whose output depends only on this input and on internal resources independent of the hidden state cannot respond correctly with certainty in both states. Increasing its speed or computational budget, while maintaining this same input, does not eliminate this obstruction.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 167,
+        "source_start_index": 23157,
+        "source_end_index": 23158,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 168,
+        "source_start_index": 23158,
+        "source_end_index": 23748,
+        "before_literal_complete": "Prueba. Para cada entrada s, el procedimiento induce una distribución de salidas K(·|s). Como o(w)=o(w′)=s, esa distribución es la misma en ambos estados. La corrección cierta en w exigiría concentrarla en r(w), y la corrección cierta en w′ en r(w′); ambas exigencias son incompatibles cuando las respuestas difieren. El argumento incluye cálculo clásico aleatorizado y cálculo cuántico que recibe el mismo estado de entrada y no accede a una nueva fuente que distinga w de w′. Es la instancia de la condición de suficiencia D3-S1 del Artículo 1, no un resultado independiente adicional. ∎\n",
+        "after_literal_complete": "Proof. For each input s, the procedure induces a distribution of outputs K(·|s). Since o(w)=o(w′)=s, this distribution is the same in both states. Certainty correctness at w would require concentrating it at r(w), and certainty correctness at w′ at r(w′); these two requirements are incompatible when the outputs differ. The argument includes randomized classical computation and quantum computation that receives the same input state and does not access a new source that distinguishes w from w′. It is an instance of the sufficiency condition D3-S1 of Article 1, not an additional independent result. ∎\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 169,
+        "source_start_index": 23748,
+        "source_end_index": 23749,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 170,
+        "source_start_index": 23749,
+        "source_end_index": 23989,
+        "before_literal_complete": "Aclaración 7.3 — información, capacidad y recalificación. La Proposición L identifica qué aporta el cómputo: puede hacer ejecutable en plazo una evaluación cuya información ya es suficiente; no fabrica una distinción ausente de la entrada.\n",
+        "after_literal_complete": "Clarification 7.3 — information, capacity, and requalification. Proposition L identifies what computation contributes: it can make an assessment whose information is already sufficient executable within the timeframe; it does not create a distinction absent from the input.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 171,
+        "source_start_index": 23989,
+        "source_end_index": 24325,
+        "before_literal_complete": "Según 00M v0.8, D depende también del método, la capacidad y el tiempo: no se define sólo por barreras no computacionales. Cuando cambia una capacidad o una ruta efectiva de evaluación, se recalifica el aspecto concreto conforme a su nueva base. Por ello no se deduce Δ_cómputo⊆B ni la inmovilidad de C o D de sus etiquetas anteriores.\n",
+        "after_literal_complete": "Under 00M v0.8, D also depends on method, capacity and time; it is not defined solely by non-computational barriers. A change in capacity or an effective evaluation route requires requalifying the specific aspect against its new basis. Neither Δ_computation⊆B nor the immobility of C or D follows from their earlier labels.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 172,
+        "source_start_index": 24325,
+        "source_end_index": 24483,
+        "before_literal_complete": "Un acuerdo de acceso, una medición o un acto de autoridad conserva su función propia; su obtención no se sustituye por procesar más deprisa los mismos datos.\n",
+        "after_literal_complete": "An access agreement, a measurement, or an act of authority retains its own function; obtaining it is not replaced by processing the same data faster.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 173,
+        "source_start_index": 24483,
+        "source_end_index": 24497,
+        "before_literal_complete": "7.3. Ejemplos\n",
+        "after_literal_complete": "7.3. Examples\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 174,
+        "source_start_index": 24497,
+        "source_end_index": 24685,
+        "before_literal_complete": "q₁ = «¿qué dependencias materiales de mi decisión han cambiado en (t₀, t₁)?» con telemetría propia y base caracterizada: B; la aceleración puede hacerla evaluable dentro de w (Δ_cómputo).\n",
+        "after_literal_complete": "q₁ = \"what material dependencies of my decision have changed in (t₀, t₁)?\" with own telemetry and characterized basis: B; acceleration can make it evaluable within w (Δ_computation).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 175,
+        "source_start_index": 24685,
+        "source_end_index": 24923,
+        "before_literal_complete": "q₂ = «¿qué cambió en el dominio de un participante soberano sin acuerdo de compartición?»: D; ningún cómputo la mueve; solo un acuerdo de acceso (cambio de κ) o una señal compartida (cambio de evidencia disponible) podrían recalificarla.\n",
+        "after_literal_complete": "q₂ = \"what changed in the domain of a sovereign participant without a sharing agreement?\": D; no computation moves it; only an access agreement (change in κ) or a shared signal (change in available evidence) could requalify it.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 176,
+        "source_start_index": 24923,
+        "source_end_index": 25081,
+        "before_literal_complete": "q₃ = «¿qué regimenes de cambio estructural no modelados afectan a mi premisa?»: C; salir de C exige nueva caracterización (medición, modelado), no velocidad.\n",
+        "after_literal_complete": "q₃ = \"what unmodeled structural change regimes affect my premise?\": C; exiting C requires new characterization (measurement, modeling), not speed.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 177,
+        "source_start_index": 25081,
+        "source_end_index": 25138,
+        "before_literal_complete": "8. Relación con otros programas y protocolo de falsación\n",
+        "after_literal_complete": "8. Relationship with other programs and falsification protocol\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 178,
+        "source_start_index": 25138,
+        "source_end_index": 25193,
+        "before_literal_complete": "8.1. Separación de programas (respuesta al Hallazgo 4)\n",
+        "after_literal_complete": "8.1. Separation of programs (response to Finding 4)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 179,
+        "source_start_index": 25193,
+        "source_end_index": 25491,
+        "before_literal_complete": "Línea de compatibilidad de este anexo: pegado de eventos, admisibilidad receptora e información suficiente. Resultados: Proposiciones 1, 2 y L; certificado directo y controles positivos. La construcción cohomológica de §6 es una extensión que conserva su requisito de transferencia y verificación.\n",
+        "after_literal_complete": "This supplement's compatibility line: event gluing, receiving admissibility, and sufficient information. Results: Propositions 1, 2, and L, direct certification, and positive controls. The cohomological construction in §6 is an extension with its own transfer and verification requirement.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 180,
+        "source_start_index": 25491,
+        "source_end_index": 25811,
+        "before_literal_complete": "Programa de certificado QAVA. El borrador facilitado por Juan Emilio aporta operadores densidad epistémicos, intervalos de evidencia, canales y una cota robusta por super-solución. El Artículo 4 v0.4 desarrolla conservación por restricción y transporte unitario, usando la referencia analítica QAVA como control exacto.\n",
+        "after_literal_complete": "QAVA certification program. The draft provided by Juan Emilio includes epistemic density operators, evidence intervals, channels, and a robust bound through a supersolution. Paper 4 v0.4 develops preservation under restriction and unitary transport, using the QAVA analytical reference as an exact control.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 181,
+        "source_start_index": 25811,
+        "source_end_index": 26120,
+        "before_literal_complete": "El puente con este anexo es un contrato: identificar qué premisa de aplicabilidad cambió, verificar qué certificado sigue cubriendo el problema y reconstruir lo afectado. Una obstrucción no equivale por sí sola a ampliar C; el cambio también puede afectar a los canales, el predicado de fallo o la finalidad.\n",
+        "after_literal_complete": "The bridge with this annex is a contract: identify which applicability premise changed, verify which certificate still covers the problem, and reconstruct what was affected. An obstruction alone does not equate to expanding C; the change may also affect the channels, the failure predicate, or the purpose.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 182,
+        "source_start_index": 26120,
+        "source_end_index": 26520,
+        "before_literal_complete": "PQC. El perfil propuesto por Ximo protege origen, integridad y continuidad de las evidencias. El receptor verifica además si una evidencia auténtica sigue siendo pertinente y vigente para la operación. D4 v0.4 organiza esas responsabilidades y las pruebas de alteración, caducidad semántica y verificación histórica; una garantía criptográfica se vincula al contrato sin sustituir la recalificación.\n",
+        "after_literal_complete": "PQC. The profile proposed by Ximo protects the origin, integrity, and continuity of the evidence. The recipient also verifies whether authentic evidence remains relevant and valid for the transaction. D4 v0.4 organizes these responsibilities and the tests for alteration, semantic obsolescence, and historical verification; a cryptographic guarantee is linked to the contract without replacing requalification.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 183,
+        "source_start_index": 26520,
+        "source_end_index": 26941,
+        "before_literal_complete": "Computación cuántica. El Artículo 3 v0.5 formula selección de consultas y búsqueda de testigos mediante problemas verificables; el Artículo 4 v0.4 separa precisión QAE, cota robusta y alerta prospectiva. La Proposición L conserva la distinción entre acelerar una evaluación ya caracterizada y obtener nueva evidencia o acceso. El rendimiento de cada candidato se contrasta con su comparador clásico y con coste completo.\n",
+        "after_literal_complete": "Quantum computing. Article 3 v0.5 formulates query selection and witness search using verifiable problems; Article 4 v0.4 separates QAE precision, robust bound, and forward-looking alerting. Proposition L maintains the distinction between accelerating an already characterized assessment and obtaining new evidence or access. Each candidate's performance is compared to its classical comparator at full cost.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 184,
+        "source_start_index": 26941,
+        "source_end_index": 26969,
+        "before_literal_complete": "8.2. Protocolo de falsación\n",
+        "after_literal_complete": "8.2. Falsification Protocol\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 185,
+        "source_start_index": 26969,
+        "source_end_index": 27149,
+        "before_literal_complete": "Siguiendo la disciplina de UC21 (seleccionar controles existentes, un empate o evidencia insuficiente son resultados válidos), el modelo se somete a contraste con estos criterios:\n",
+        "after_literal_complete": "Following the UC21 discipline (selecting existing controls, a tie or insufficient evidence are valid results), the model is tested against these criteria:\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 186,
+        "source_start_index": 27149,
+        "source_end_index": 27150,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 187,
+        "source_start_index": 27150,
+        "source_end_index": 27318,
+        "before_literal_complete": "Instanciación: codificar los escenarios UC21 (y variantes tipo UC21-R′) como modelos (E, {supp_i}, A) con soporte y admisibilidad declarados de antemano y registrados.\n",
+        "after_literal_complete": "Instantiation: encode UC21 scenarios (and UC21-R′ type variants) as models (E, {supp_i}, A) with support and admissibility declared in advance and registered.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 188,
+        "source_start_index": 27318,
+        "source_end_index": 27448,
+        "before_literal_complete": "Línea base clásica: contrato de revalidación por dependencias versionadas (Sec. 4.2) implementado sobre la misma instrumentación.\n",
+        "after_literal_complete": "Classical baseline: the revalidation contract for versioned dependencies in Section 4.2, implemented on the same instrumentation.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 189,
+        "source_start_index": 27448,
+        "source_end_index": 27626,
+        "before_literal_complete": "Línea experimental: certificado directo y, cuando exista la correspondencia y una implementación comprobable, detector cohomológico; mismas instancias y contrato de observación.\n",
+        "after_literal_complete": "Experimental line: direct certification and, when there is a correspondence and a verifiable implementation, cohomological detector; same instances and observation contract.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 190,
+        "source_start_index": 27626,
+        "source_end_index": 27888,
+        "before_literal_complete": "Métricas: tasa de detección de fallos composicionales antes de la ejecución, trazabilidad de UNKNOWN, latencia añadida, carga humana de revisión (criterio Q4 del Anexo 7), y falsos positivos (obstrucciones declaradas donde una recalificación ordinaria bastaba).\n",
+        "after_literal_complete": "Metrics: detection rate of compositional faults before execution, traceability of UNKNOWN, added latency, human review burden (Annex 7 criterion Q4), and false positives (obstructions declared where ordinary requalification would have sufficed).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 191,
+        "source_start_index": 27888,
+        "source_end_index": 28372,
+        "before_literal_complete": "Criterios de contraste: (i) un par que refute la prueba bajo los mismos supuestos exigiría corregirla; (ii) un resumen que conserve la distinción relevante se acredita como suficiente, cualquiera que sea su tecnología; (iii) una solución clásica preparada para el caso es el positivo de R2, y su respuesta al nuevo R3 se evalúa sin reparación retrospectiva gratuita; (iv) los detectores adicionales deben mostrar qué trabajo, tiempo o capacidad ahorran frente al verificador directo.\n",
+        "after_literal_complete": "Contrast criteria: (i) a pair that refutes the test under the same assumptions would require correcting it; (ii) a summary that retains the relevant distinction is credited as sufficient, whatever its technology; (iii) a classic solution prepared for the case is the positive of R2, and its response to the new R3 is evaluated without free retrospective repair; (iv) additional detectors must show what work, time or capacity they save compared to the direct verifier.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 192,
+        "source_start_index": 28372,
+        "source_end_index": 28478,
+        "before_literal_complete": "La mejora de implementación y la verdad de la caracterización formal se puntúan como preguntas distintas.\n",
+        "after_literal_complete": "Implementation improvement and the truth of the formal characterization are scored as separate questions.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 193,
+        "source_start_index": 28478,
+        "source_end_index": 28479,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 194,
+        "source_start_index": 28479,
+        "source_end_index": 28694,
+        "before_literal_complete": "Estado de Regime Awareness/EWS: teoría condicional y programa de pruebas past-only; no se usa en las pruebas de este artículo y cualquier rendimiento debe probarse empíricamente antes de reclamar madurez operativa.\n",
+        "after_literal_complete": "Regime Awareness/EWS State: conditional theory and past-only testing program; not used in the tests in this article and any performance must be empirically proven before claiming operational maturity.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 195,
+        "source_start_index": 28694,
+        "source_end_index": 28696,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 196,
+        "source_start_index": 28696,
+        "source_end_index": 28917,
+        "before_literal_complete": "Figura 6. R2 calibra el caso conocido; después se fijan mecanismos y recursos. R3 pone a prueba una capacidad previa, admite evidencia legítima nueva y cuenta la adaptación y cualquier nueva preparación. Protocolo de §8.\n",
+        "after_literal_complete": "Figure 6. R2 calibrates the known case; then mechanisms and resources are established. R3 tests prior capability, admits legitimate new evidence, and accounts for adaptation and any new preparation. Protocol of §8.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 197,
+        "source_start_index": 28917,
+        "source_end_index": 29003,
+        "before_literal_complete": "Demostración ejecutable — la reparación conserva los hechos y cambia la admisibilidad\n",
+        "after_literal_complete": "Executable demonstration — the remedy preserves the facts and changes admissibility\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 198,
+        "source_start_index": 29003,
+        "source_end_index": 29319,
+        "before_literal_complete": "Los siete bits representan atestación, mandato, versión original, cambio, versión actual, señal y revisión completada. Se conservan el cambio real y los resultados de autorización. Lo que cambia es que la señal llega y se completa la recalificación. Copiar el bloque completo en a4_s1.py y ejecutar python a4_s1.py.\n",
+        "after_literal_complete": "The seven bits represent attestation, mandate, original version, change, current version, signal, and completed review. The actual change and authorization results are preserved. What changes is that the signal arrives and requalification is completed. Copy the entire block into a4_s1.py and run python a4_s1.py.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 199,
+        "source_start_index": 29319,
+        "source_end_index": 29320,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 200,
+        "source_start_index": 29320,
+        "source_end_index": 29390,
+        "before_literal_complete": "\"\"\"UC21: preserve compatible records and complete requalification.\"\"\"\n",
+        "after_literal_complete": "\"\"\"UC21: preserve compatible records and complete requalification.\"\"\"\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 201,
+        "source_start_index": 29390,
+        "source_end_index": 29420,
+        "before_literal_complete": "from itertools import product\n",
+        "after_literal_complete": "from itertools import product\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 202,
+        "source_start_index": 29420,
+        "source_end_index": 29432,
+        "before_literal_complete": "import json\n",
+        "after_literal_complete": "import json\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 203,
+        "source_start_index": 29432,
+        "source_end_index": 29433,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 204,
+        "source_start_index": 29433,
+        "source_end_index": 29451,
+        "before_literal_complete": "if not __debug__:\n",
+        "after_literal_complete": "if not __debug__:\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 205,
+        "source_start_index": 29451,
+        "source_end_index": 29518,
+        "before_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "after_literal_complete": "    raise RuntimeError(\"Run Python without -O or PYTHONOPTIMIZE.\")\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 206,
+        "source_start_index": 29518,
+        "source_end_index": 29519,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 207,
+        "source_start_index": 29519,
+        "source_end_index": 29540,
+        "before_literal_complete": "def coherent(state):\n",
+        "after_literal_complete": "def coherent(state):\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 208,
+        "source_start_index": 29540,
+        "source_end_index": 29602,
+        "before_literal_complete": "    a, mandate, old, changed, current, signal, review = state\n",
+        "after_literal_complete": "    a, mandate, old, changed, current, signal, review = state\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 209,
+        "source_start_index": 29602,
+        "source_end_index": 29662,
+        "before_literal_complete": "    return changed == (old != current) and review <= signal\n",
+        "after_literal_complete": "    return changed == (old != current) and review <= signal\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 210,
+        "source_start_index": 29662,
+        "source_end_index": 29663,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 211,
+        "source_start_index": 29663,
+        "source_end_index": 29686,
+        "before_literal_complete": "def admissible(state):\n",
+        "after_literal_complete": "def admissible(state):\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 212,
+        "source_start_index": 29686,
+        "source_end_index": 29748,
+        "before_literal_complete": "    a, mandate, old, changed, current, signal, review = state\n",
+        "after_literal_complete": "    a, mandate, old, changed, current, signal, review = state\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 213,
+        "source_start_index": 29748,
+        "source_end_index": 29821,
+        "before_literal_complete": "    return bool(a and mandate and (old == current or signal and review))\n",
+        "after_literal_complete": "    return bool(a and mandate and (old == current or signal and review))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 214,
+        "source_start_index": 29821,
+        "source_end_index": 29822,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 215,
+        "source_start_index": 29822,
+        "source_end_index": 29885,
+        "before_literal_complete": "states = [s for s in product((0, 1), repeat=7) if coherent(s)]\n",
+        "after_literal_complete": "states = [s for s in product((0, 1), repeat=7) if coherent(s)]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 216,
+        "source_start_index": 29885,
+        "source_end_index": 29935,
+        "before_literal_complete": "authorized = [s for s in states if s[0] and s[1]]\n",
+        "after_literal_complete": "authorized = [s for s in states if s[0] and s[1]]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 217,
+        "source_start_index": 29935,
+        "source_end_index": 29966,
+        "before_literal_complete": "before = (1, 1, 0, 1, 1, 0, 0)\n",
+        "after_literal_complete": "before = (1, 1, 0, 1, 1, 0, 0)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 218,
+        "source_start_index": 29966,
+        "source_end_index": 29996,
+        "before_literal_complete": "after = (1, 1, 0, 1, 1, 1, 1)\n",
+        "after_literal_complete": "after = (1, 1, 0, 1, 1, 1, 1)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 219,
+        "source_start_index": 29996,
+        "source_end_index": 30040,
+        "before_literal_complete": "assert coherent(before) and coherent(after)\n",
+        "after_literal_complete": "assert coherent(before) and coherent(after)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 220,
+        "source_start_index": 30040,
+        "source_end_index": 30071,
+        "before_literal_complete": "assert before[:2] == after[:2]\n",
+        "after_literal_complete": "assert before[:2] == after[:2]\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 221,
+        "source_start_index": 30071,
+        "source_end_index": 30123,
+        "before_literal_complete": "assert not admissible(before) and admissible(after)\n",
+        "after_literal_complete": "assert not admissible(before) and admissible(after)\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 222,
+        "source_start_index": 30123,
+        "source_end_index": 30174,
+        "before_literal_complete": "assert len(states) == 48 and len(authorized) == 12\n",
+        "after_literal_complete": "assert len(states) == 48 and len(authorized) == 12\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 223,
+        "source_start_index": 30174,
+        "source_end_index": 30215,
+        "before_literal_complete": "assert sum(map(admissible, states)) == 8\n",
+        "after_literal_complete": "assert sum(map(admissible, states)) == 8\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 224,
+        "source_start_index": 30215,
+        "source_end_index": 30265,
+        "before_literal_complete": "print(json.dumps({\"coherent_states\": len(states),\n",
+        "after_literal_complete": "print(json.dumps({\"coherent_states\": len(states),\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 225,
+        "source_start_index": 30265,
+        "source_end_index": 30334,
+        "before_literal_complete": "                  \"admissible_states\": sum(map(admissible, states)),\n",
+        "after_literal_complete": "                  \"admissible_states\": sum(map(admissible, states)),\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 226,
+        "source_start_index": 30334,
+        "source_end_index": 30382,
+        "before_literal_complete": "                  \"before\": admissible(before),\n",
+        "after_literal_complete": "                  \"before\": admissible(before),\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 227,
+        "source_start_index": 30382,
+        "source_end_index": 30446,
+        "before_literal_complete": "                  \"after_requalification\": admissible(after)}))\n",
+        "after_literal_complete": "                  \"after_requalification\": admissible(after)}))\n",
+        "code_preserved_exactly": true
+      },
+      {
+        "source_paragraph": 228,
+        "source_start_index": 30446,
+        "source_end_index": 30447,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 229,
+        "source_start_index": 30447,
+        "source_end_index": 30608,
+        "before_literal_complete": "Resultado: hay 48 estados coherentes y 8 admisibles. El caso original no es admisible; el reparado sí lo es, con la misma autorización y la misma versión nueva.\n",
+        "after_literal_complete": "Result: There are 48 consistent states and 8 admissible ones. The original case is not admissible; the repaired one is, with the same authorization and the same new version.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 230,
+        "source_start_index": 30608,
+        "source_end_index": 30715,
+        "before_literal_complete": "Fuente completa y comprobación conjunta: a4_s1.py y run_all.py en el paquete reproducible de esta edición.\n",
+        "after_literal_complete": "Full source and joint verification: a4_s1.py and run_all.py in the reproducible package of this edition.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 231,
+        "source_start_index": 30715,
+        "source_end_index": 30716,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 232,
+        "source_start_index": 30716,
+        "source_end_index": 30743,
+        "before_literal_complete": "9. Conclusiones (acotadas)\n",
+        "after_literal_complete": "9. Conclusions (limited)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 233,
+        "source_start_index": 30743,
+        "source_end_index": 30996,
+        "before_literal_complete": "Dentro del modelo, la respuesta a (P) es afirmativa. Las secciones de UC21-R son compatibles: encajan, y su pegado único incumple A. Completar la recalificación restaura la admisibilidad; recibir la señal sin completar la revisión deja el fallo en pie.\n",
+        "after_literal_complete": "Within the model, the answer to (P) is affirmative. The UC21-R sections are compatible: they agree on overlaps, and their unique gluing violates A. Completing requalification restores admissibility; receiving the signal without completing review leaves the failure in place.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 234,
+        "source_start_index": 30996,
+        "source_end_index": 31112,
+        "before_literal_complete": "Así se distinguen la obligación material, el conocimiento entregado y el proceso que efectivamente se ha terminado.\n",
+        "after_literal_complete": "This is how the material obligation, the knowledge delivered, and the process that has actually been completed are distinguished.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 235,
+        "source_start_index": 31112,
+        "source_end_index": 31468,
+        "before_literal_complete": "Los resúmenes de veredictos y sus agregados que eliminan esa diferencia no determinan A. La interfaz suficiente debe conservar o conseguir las distinciones requeridas por la pregunta. La integración con D3 aporta el criterio de factorización; el Artículo 3 dirige la consulta suplementaria y el Artículo 4 mantiene el contrato y sus garantías bajo cambio.\n",
+        "after_literal_complete": "Verdict summaries and their aggregates that eliminate that difference do not determine A. The sufficient interface must preserve or achieve the distinctions required by the question. Integration with D3 provides the factoring criterion; Article 3 directs the supplementary consultation, and Article 4 keeps the contract and its guarantees under change.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 236,
+        "source_start_index": 31468,
+        "source_end_index": 31867,
+        "before_literal_complete": "La semántica A/B/C/D se mantiene conforme a 00M v0.8. La Proposición L prueba que acelerar el procesamiento de una entrada que identifica estados con respuestas distintas no restaura la suficiencia de esa entrada. Una nueva capacidad puede volver viable una evaluación y justificar la recalificación del aspecto correspondiente; nuevas evidencias o accesos pueden aportar la distinción que faltaba.\n",
+        "after_literal_complete": "The A/B/C/D semantics are maintained according to 00M v0.8. Proposition L proves that speeding up the processing of an input that identifies states with distinct responses does not restore the sufficiency of that input. A new capability may make an evaluation viable and justify requalifying the corresponding aspect; new evidence or access may provide the missing distinction.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 237,
+        "source_start_index": 31867,
+        "source_end_index": 32069,
+        "before_literal_complete": "El resultado positivo es un contrato receptor verificable. Conserva las premisas vigentes, identifica la obligación comprometida, obtiene la distinción pertinente y completa la recalificación en plazo.\n",
+        "after_literal_complete": "The positive result is a verifiable receiving contract. It preserves the premises already established, identifies the obligation affected by change, obtains the relevant distinction, and completes requalification within the useful window.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 238,
+        "source_start_index": 32069,
+        "source_end_index": 32323,
+        "before_literal_complete": "La prueba prospectiva distingue disponer de una capacidad general antes del cambio de preparar una solución después de conocer el evento. La línea formal, el cálculo y la protección de evidencias se integran mediante sus objetos y verificadores propios.\n",
+        "after_literal_complete": "Prospective testing distinguishes between having a general capacity before the change and preparing a solution after knowing about the event. The formal approach, the calculation, and the protection of evidence are integrated through their own objects and verifiers.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 239,
+        "source_start_index": 32323,
+        "source_end_index": 32362,
+        "before_literal_complete": "Apéndice A.1. Ficha completa de UC21-R\n",
+        "after_literal_complete": "Appendix A.1. Complete UC21-R Fact Sheet\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 240,
+        "source_start_index": 32362,
+        "source_end_index": 32538,
+        "before_literal_complete": "Variables: (a,m,s₀,c,s₁,n,r_q), con los dominios de §3.1. Coherencia: c equivale a s₁≠s₀ y r_q⇒n. Los campos del estado no se confunden con lo observado por cada participante.\n",
+        "after_literal_complete": "Variables: (a,m,s₀,c,s₁,n,r_q), with the domains of §3.1. Coherence: c is equivalent to s₁≠s₀ and r_q⇒n. The state fields are not confused with what is observed by each participant.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 241,
+        "source_start_index": 32538,
+        "source_end_index": 32539,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 242,
+        "source_start_index": 32539,
+        "source_end_index": 32653,
+        "before_literal_complete": "Contextos: C₁={a,m,s₀}, C₂={c,s₀,s₁}, C₃={n,r_q,s₁,m}. Solapamientos: {s₀}, {s₁}, {m}; intersección triple vacía.\n",
+        "after_literal_complete": "Contexts: C₁={a,m,s₀}, C₂={c,s₀,s₁}, C₃={n,r_q,s₁,m}. Overlaps: {s₀}, {s₁}, {m}; empty triple intersection.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 243,
+        "source_start_index": 32653,
+        "source_end_index": 32654,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 244,
+        "source_start_index": 32654,
+        "source_end_index": 32873,
+        "before_literal_complete": "Caso obstruido: σ₁=(valid,in-force,v₀), σ₂=(1,v₀,v₁), σ₃=(0,0,v₁,in-force); pegado único (valid,in-force,v₀,1,v₁,0,0), A=false. Caso intermedio: n=1,r_q=0 mantiene A=false. Ambas observaciones son controles diferentes.\n",
+        "after_literal_complete": "Obstructed case: σ₁=(valid,in-force,v₀), σ₂=(1,v₀,v₁), σ₃=(0,0,v₁,in-force); unique gluing (valid,in-force,v₀,1,v₁,0,0), A=false. Intermediate case: n=1,r_q=0 keeps A=false. These are distinct controls.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 245,
+        "source_start_index": 32873,
+        "source_end_index": 32874,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 246,
+        "source_start_index": 32874,
+        "source_end_index": 33061,
+        "before_literal_complete": "Variante restaurada: σ′₃=(1,1,v₁,in-force); pegado (valid,in-force,v₀,1,v₁,1,1), A=true. Control sin cambio: s₁=s₀ y c=0 permite continuidad por la primera disyunción, con a y m válidos.\n",
+        "after_literal_complete": "Restored variant: σ′₃=(1,1,v₁,in-force); gluing (valid,in-force,v₀,1,v₁,1,1), A=true. No-change control: s₁=s₀ and c=0 permit continuity through the first branch of the disjunction, with valid a and m.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 247,
+        "source_start_index": 33061,
+        "source_end_index": 33119,
+        "before_literal_complete": "Apéndice A.2. Verificación exacta del certificado directo\n",
+        "after_literal_complete": "Appendix A.2. Exact verification of the direct certificate\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 248,
+        "source_start_index": 33119,
+        "source_end_index": 33774,
+        "before_literal_complete": "Representar valid/in-force/v₁ por 1 y los valores alternativos por 0. Enumerar las 128 asignaciones de siete bits (a,m,s₀,c,s₁,n,r_q). Retener c=(s₀≠s₁) y (r_q≤n); comprobar A=a∧m∧((s₀=s₁)∨(n∧r_q)). La enumeración de esta edición da 48 configuraciones coherentes y 8 admisibles. Entre las 12 con atestación y mandato válidos, 8 son admisibles y 4 están obstruidas. Las cuatro corresponden a s₀≠s₁ con (n,r_q)=(0,0) o (1,0). Es un control matemático finito del predicado declarado, no una tasa empírica de fallo. Para cada caso, restringir g a C₁/C₂/C₃ recupera secciones compatibles por construcción; el certificado identifica la cláusula material falsa.\n",
+        "after_literal_complete": "Represent valid/in-force/v₁ by 1 and the alternative values by 0. Enumerate all 128 assignments of the seven bits (a,m,s₀,c,s₁,n,r_q). Retain c=(s₀≠s₁) and (r_q≤n); check A=a∧m∧((s₀=s₁)∨(n∧r_q)). This edition's enumeration yields 48 coherent configurations and 8 admissible ones. Of the 12 with valid attestation and mandate, 8 are admissible and 4 are obstructed. The four have s₀≠s₁ with (n,r_q)=(0,0) or (1,0). This is a finite mathematical control of the declared predicate, rather than an empirical failure rate. In every case, restricting g to C₁/C₂/C₃ recovers compatible sections by construction; the certificate identifies the false material clause.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 249,
+        "source_start_index": 33774,
+        "source_end_index": 33786,
+        "before_literal_complete": "Referencias\n",
+        "after_literal_complete": "References\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 250,
+        "source_start_index": 33786,
+        "source_end_index": 34030,
+        "before_literal_complete": "Abramsky, S., & Brandenburger, A. (2011). The sheaf-theoretic structure of non-locality and contextuality. New Journal of Physics, 13(11), 113036. Preprint: arxiv.org/abs/1102.0264 (fuente primaria matemática señalada por la revisión cruzada).\n",
+        "after_literal_complete": "Abramsky, S., & Brandenburger, A. (2011). The sheaf-theoretic structure of non-locality and contextuality. New Journal of Physics, 13(11), 113036. Preprint: arxiv.org/abs/1102.0264 (mathematical primary source noted by cross-review).\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 251,
+        "source_start_index": 34030,
+        "source_end_index": 34239,
+        "before_literal_complete": "Abramsky, S., Barbosa, R. S., Kishida, K., Lal, R., y Mansfield, S. (2015). Contextuality, Cohomology and Paradox. CSL 2015, LIPIcs 41, 211–228, §§5–6, definiciones 15/18 y proposiciones 16/19. Texto completo\n",
+        "after_literal_complete": "Abramsky, S., Barbosa, R. S., Kishida, K., Lal, R., & Mansfield, S. (2015). Contextuality, Cohomology and Paradox. CSL 2015, LIPIcs 41, 211–228, §§5–6, definitions 15/18 and propositions 16/19. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 252,
+        "source_start_index": 34239,
+        "source_end_index": 34437,
+        "before_literal_complete": "Abril Palma, I. / The Integral Management Society — Tegrity.AI (2026). UC21: When the controls work but the system fails — escenarios construidos y criterios de prueba. ITU-T FG-TIDA WG0 Use Cases.\n",
+        "after_literal_complete": "Abril Palma, I. / The Integral Management Society — Tegrity.AI (2026). UC21: When the controls work but the system fails — constructed scenarios and test criteria. ITU-T FG-TIDA WG0 Use Cases.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 253,
+        "source_start_index": 34437,
+        "source_end_index": 34625,
+        "before_literal_complete": "Busemeyer, J. R., & Bruza, P. D. (2012). Quantum Models of Cognition and Decision. Cambridge University Press. (Contexto del término quantum-like; no se usa como prueba en este artículo.)\n",
+        "after_literal_complete": "Busemeyer, J. R., & Bruza, P. D. (2012). Quantum Models of Cognition and Decision. Cambridge University Press. (Context of the term quantum-like; not used as evidence in this article.)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 254,
+        "source_start_index": 34625,
+        "source_end_index": 34839,
+        "before_literal_complete": "ITU-T (1991). Recommendation X.800: Security architecture for OSI. (Marco de capas discutido en Dossier-D1; en esta v0.2 el cubo se cita solo como marco analítico externo y no como objeto matemático del artículo.)\n",
+        "after_literal_complete": "ITU-T (1991). Recommendation X.800: Security architecture for OSI. (Layer framework discussed in Dossier-D1; in this v0.2 the cube is cited only as an external analytical framework and not as a mathematical object of the article.)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 255,
+        "source_start_index": 34839,
+        "source_end_index": 34919,
+        "before_literal_complete": "ITU-T (2020). Recommendation X.1254: Entity authentication assurance framework.\n",
+        "after_literal_complete": "ITU-T (2020). Recommendation X.1254: Entity authentication assurance framework.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 256,
+        "source_start_index": 34919,
+        "source_end_index": 35125,
+        "before_literal_complete": "ITU-T FG-TIDA (2025–2026). Terms of Reference; WG2; propuesta de charter WG8 (PR #61, head revisado c672fd91fa3237a625a8904cc1d9e5c4d7917ff4, abierto y sin fusionar al corte); temas #13, #16; interfaz #60.\n",
+        "after_literal_complete": "ITU-T FG-TIDA (2025–2026). Terms of Reference; WG2; charter proposal WG8 (PR #61, revised head c672fd91fa3237a625a8904cc1d9e5c4d7917ff4, open and unmerged at cut); topics #13, #16; interface #60.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 257,
+        "source_start_index": 35125,
+        "source_end_index": 35284,
+        "before_literal_complete": "Rovelli, C. (1996). Relational Quantum Mechanics. Int. J. Theor. Phys., 35(8), 1637–1678. (Contexto de la indexación por participante; no se usa como prueba.)\n",
+        "after_literal_complete": "Rovelli, C. (1996). Relational Quantum Mechanics. Int. J. Theor. Phys., 35(8), 1637–1678. (Context of participant indexing; not used as evidence.)\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 258,
+        "source_start_index": 35284,
+        "source_end_index": 35626,
+        "before_literal_complete": "Tegrity.AI (2025–2026). Structural Awareness Contributions: 00M v0.8 (semántica A/B/C/D canónica, commit 3dca288580c20480581c67a21f3a8998a17f5cb0), Ecosystem Positioning, EA, MSCA, Regime Awareness/EWS y Anexos 3, 5 y 7 (O1–O6, IF-S1–IF-S13, EHD, Q2, Q4, non-superpower). Repositorio dakleyer/structural-awareness-contributions y tegrity.ai.\n",
+        "after_literal_complete": "Tegrity.AI (2025–2026). Structural Awareness Contributions: 00M v0.8 (canonical A/B/C/D semantics, commit 3dca288580c20480581c67a21f3a8998a17f5cb0), Ecosystem Positioning, EA, MSCA, Regime Awareness/EWS, and Annexes 3, 5, and 7 (O1–O6, IF-S1–IF-S13, EHD, Q2, Q4, non-superpower). Repository dakleyer/structural-awareness-contributions and tegrity.ai.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 259,
+        "source_start_index": 35626,
+        "source_end_index": 35881,
+        "before_literal_complete": "QAVA / Universitat de València. Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI. Discussion draft facilitado por Juan Emilio, 1 diciembre 2026, proposición 1, teorema 1 y ecuaciones (2)/(5)–(7). Texto completo\n",
+        "after_literal_complete": "QAVA / University of Valencia. Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI. Discussion draft facilitated by Juan Emilio, 1 December 2026, proposition 1, theorem 1 and equations (2)/(5)–(7). Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 260,
+        "source_start_index": 35881,
+        "source_end_index": 36086,
+        "before_literal_complete": "GIUV QAVA / Joaquín Vila Antúnez. Fundamentos cuánticos de la confianza en sistemas de agentes de IA: algoritmos híbridos y protección poscuántica de las evidencias, v0.4, 1 diciembre 2026. Texto completo\n",
+        "after_literal_complete": "GIUV QAVA / Joaquín Vila Antúnez. Quantum foundations of trust in AI agent systems: hybrid algorithms and post-quantum protection of evidence, v0.4, December 1, 2026. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 261,
+        "source_start_index": 36086,
+        "source_end_index": 36148,
+        "before_literal_complete": "Abril Palma, I. Artículo 1, v1.0, D3-S1/R1/O1. Texto completo\n",
+        "after_literal_complete": "Abril Palma, I. Article 1, v1.0, D3-S1/R1/O1. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 262,
+        "source_start_index": 36148,
+        "source_end_index": 36240,
+        "before_literal_complete": "Abril Palma, I. Artículo 3, v0.5, consultas, verificación y piloto de rutas. Texto completo\n",
+        "after_literal_complete": "Abril Palma, I. Article 3, v0.5, queries, verification and route pilot. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 263,
+        "source_start_index": 36240,
+        "source_end_index": 36339,
+        "before_literal_complete": "Abril Palma, I. Artículo 4, v0.4, conservación, certificado y pruebas prospectivas. Texto completo\n",
+        "after_literal_complete": "Abril Palma, I. Article 4, v0.4, conservation, certificate and prospective tests. Full text\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 264,
+        "source_start_index": 36339,
+        "source_end_index": 36375,
+        "before_literal_complete": "Historial de ediciones y atribución\n",
+        "after_literal_complete": "Edition history and attribution\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 265,
+        "source_start_index": 36375,
+        "source_end_index": 37024,
+        "before_literal_complete": "Estado: edición v0.4 del anexo formal de Artículo 4. El predecesor directo v0.3, Drive 1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo, permanece íntegro en old. Esta revisión conserva el modelo UC21, sus proposiciones de obstrucción, controles, certificado directo, tablas, figuras y atribuciones QAVA/Ximo; precisa la Proposición L y su conclusión mediante la condición de suficiencia de P1 y la semántica 00M v0.8. La revisión cruzada identifica su función de suplemento del cuarto artículo; no añade un octavo artículo principal. Texto antes/después y comprobación: registro de cambios del anexo . El depósito DOI mantiene su procedimiento propio.\n",
+        "after_literal_complete": "Status: v0.4 edition of the formal appendix to Article 4. The direct predecessor v0.3, Drive 1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo, remains intact in old. This revision retains the UC21 model, its obstruction propositions, controls, direct certificate, tables, figures, and QAVA/Ximo attributions; it clarifies Proposition L and its conclusion through the sufficiency condition of P1 and the 00M v0.8 semantics. Cross-revision identifies its function as a supplement to Article 4; it does not add an eighth main article. Text before/after and proof: annex change log The DOI deposit maintains its own procedure.\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 266,
+        "source_start_index": 37024,
+        "source_end_index": 37025,
+        "before_literal_complete": "\n",
+        "after_literal_complete": "\n",
+        "code_preserved_exactly": false
+      },
+      {
+        "source_paragraph": 267,
+        "source_start_index": 37025,
+        "source_end_index": 37535,
+        "before_literal_complete": "Versión v0.4. Contribution ID QEA-C-SEVEN-A4-04; QEA-T073, madre QEA-T015; AGENT-IVAN-CODEX-QEA-SEVEN-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-SEVEN. Revisión cruzada y corrección matemática de autor asistida, 6 diciembre 2026. Procedencia conservada: v0.3 QEA-C-INTEGRATE-UC21-03, QEA-T065, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; antecedente AGENT-KIMI-QEA-D3-REBUILD-20261205, QEA-C-WG-D3-REBUILD11. Las ediciones anteriores y sus firmas permanecen en sus fuentes originales.\n",
+        "after_literal_complete": "Version v0.4. Contribution ID QEA-C-SEVEN-A4-04; QEA-T073, parent QEA-T015; AGENT-IVAN-CODEX-QEA-SEVEN-20261206; author and responsible party Iván Abril Palma; SYNC-20261206-QEA-SEVEN. Cross-review and author-assisted mathematical correction, December 6, 2026. Provenance retained: v0.3 QEA-C-INTEGRATE-UC21-03, QEA-T065, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; antecedent AGENT-KIMI-QEA-D3-REBUILD-20261205, QEA-C-WG-D3-REBUILD11. Previous editions and their signatures remain in their original sources.\n",
+        "code_preserved_exactly": false
+      }
+    ],
+    "headers_and_footers": {
+      "headers_before_literal": [
+        {
+          "text": "Anexo UC21: Compatibilidad y admisibilidad\n"
+        }
+      ],
+      "headers_after_literal": [
+        {
+          "text": "UC21 supplement: Compatibility and admissibility\n"
+        }
+      ],
+      "footers_before_literal": [
+        {
+          "text": "Iván Abril Palma · A4-S1 · v0.11 · Preprint\n"
+        }
+      ],
+      "footers_after_literal": [
+        {
+          "text": "Iván Abril Palma · A4-S1 · v0.12 · Preprint\n"
+        }
+      ]
+    }
+  }
+]
+```
+
+</details>
+
+<details><summary>Applied figure-label pairs — source geometry retained</summary>
+
+```json
+[
+  {
+    "before_literal_complete": "El dato cambia; la autorización conserva su historia",
+    "after_literal_complete": "The data change; the authorization retains its history"
+  },
+  {
+    "before_literal_complete": "Ejemplo de reparación diferida: la pregunta es si la base sigue siendo válida ahora.",
+    "after_literal_complete": "Deferred repair: does the basis remain valid for the operation now?"
+  },
+  {
+    "before_literal_complete": "1. Se autoriza",
+    "after_literal_complete": "1. Authorization"
+  },
+  {
+    "before_literal_complete": "Estado de referencia v₀",
+    "after_literal_complete": "Reference state v₀"
+  },
+  {
+    "before_literal_complete": "Mandato y atestación válidos",
+    "after_literal_complete": "Valid mandate and attestation"
+  },
+  {
+    "before_literal_complete": "2. Cambia el estado",
+    "after_literal_complete": "2. State change"
+  },
+  {
+    "before_literal_complete": "Nuevo estado v₁",
+    "after_literal_complete": "New state v₁"
+  },
+  {
+    "before_literal_complete": "El cambio queda registrado",
+    "after_literal_complete": "The change is recorded"
+  },
+  {
+    "before_literal_complete": "3. Se va a ejecutar",
+    "after_literal_complete": "3. Pending execution"
+  },
+  {
+    "before_literal_complete": "¿Sigue justificada",
+    "after_literal_complete": "Is the same repair"
+  },
+  {
+    "before_literal_complete": "la misma reparación?",
+    "after_literal_complete": "still justified?"
+  },
+  {
+    "before_literal_complete": "Autorizar con v₀",
+    "after_literal_complete": "Authorize on v₀"
+  },
+  {
+    "before_literal_complete": "Observar v₁",
+    "after_literal_complete": "Observe v₁"
+  },
+  {
+    "before_literal_complete": "Recalificar el uso",
+    "after_literal_complete": "Requalify its use"
+  },
+  {
+    "before_literal_complete": "Una interfaz basta cuando conserva las diferencias necesarias",
+    "after_literal_complete": "An interface suffices when it preserves the required distinctions"
+  },
+  {
+    "before_literal_complete": "Estado admisible",
+    "after_literal_complete": "Admissible state"
+  },
+  {
+    "before_literal_complete": "Información entregada",
+    "after_literal_complete": "Information delivered"
+  },
+  {
+    "before_literal_complete": "Respuesta requerida",
+    "after_literal_complete": "Required response"
+  },
+  {
+    "before_literal_complete": "Mundo w",
+    "after_literal_complete": "World w"
+  },
+  {
+    "before_literal_complete": "Mundo w′",
+    "after_literal_complete": "World w′"
+  },
+  {
+    "before_literal_complete": "Mismo resumen",
+    "after_literal_complete": "Same summary"
+  },
+  {
+    "before_literal_complete": "Respuesta r(w)",
+    "after_literal_complete": "Response r(w)"
+  },
+  {
+    "before_literal_complete": "Otra: r(w′)",
+    "after_literal_complete": "Different: r(w′)"
+  },
+  {
+    "before_literal_complete": "Si r(w) ≠ r(w′), ese resumen no permite responder exactamente.",
+    "after_literal_complete": "If r(w) ≠ r(w′), this summary cannot determine the exact response."
+  },
+  {
+    "before_literal_complete": "Conservar una distinción permite responder una pregunta posterior",
+    "after_literal_complete": "Preserving a distinction enables a later question to be answered"
+  },
+  {
+    "before_literal_complete": "SA-O2 y cambio de pregunta: valor positivo de la información preservada.",
+    "after_literal_complete": "SA-O2 and a new question: positive value of preserved information."
+  },
+  {
+    "before_literal_complete": "REPRESENTACIÓN",
+    "after_literal_complete": "REPRESENTATION"
+  },
+  {
+    "before_literal_complete": "PREGUNTA INICIAL",
+    "after_literal_complete": "INITIAL QUESTION"
+  },
+  {
+    "before_literal_complete": "NUEVA PREGUNTA",
+    "after_literal_complete": "NEW QUESTION"
+  },
+  {
+    "before_literal_complete": "Resumen reducido",
+    "after_literal_complete": "Reduced summary"
+  },
+  {
+    "before_literal_complete": "Descarta la traza",
+    "after_literal_complete": "Discards the trace"
+  },
+  {
+    "before_literal_complete": "Soporte conservado",
+    "after_literal_complete": "Preserved support"
+  },
+  {
+    "before_literal_complete": "Retiene la distinción",
+    "after_literal_complete": "Retains the distinction"
+  },
+  {
+    "before_literal_complete": "Ambos pueden",
+    "after_literal_complete": "Both can"
+  },
+  {
+    "before_literal_complete": "responder r₀",
+    "after_literal_complete": "answer r₀"
+  },
+  {
+    "before_literal_complete": "Misma capacidad",
+    "after_literal_complete": "Same capacity"
+  },
+  {
+    "before_literal_complete": "para r₀",
+    "after_literal_complete": "for r₀"
+  },
+  {
+    "before_literal_complete": "No distingue",
+    "after_literal_complete": "Cannot distinguish"
+  },
+  {
+    "before_literal_complete": "Si perdió lo necesario",
+    "after_literal_complete": "If required information was lost"
+  },
+  {
+    "before_literal_complete": "Puede distinguir",
+    "after_literal_complete": "Can distinguish"
+  },
+  {
+    "before_literal_complete": "Si r₁ se lee del soporte",
+    "after_literal_complete": "If r₁ can be read from support"
+  },
+  {
+    "before_literal_complete": "Recalificar es separar los pares que la decisión necesita",
+    "after_literal_complete": "Requalification separates the pairs the decision must distinguish"
+  },
+  {
+    "before_literal_complete": "Antes de consultar",
+    "after_literal_complete": "Before the query"
+  },
+  {
+    "before_literal_complete": "Respuestas diferentes",
+    "after_literal_complete": "Different responses"
+  },
+  {
+    "before_literal_complete": "Consulta elegible Q",
+    "after_literal_complete": "Eligible query Q"
+  },
+  {
+    "before_literal_complete": "Disponible y autorizada",
+    "after_literal_complete": "Available and authorized"
+  },
+  {
+    "before_literal_complete": "Aporta la distinción",
+    "after_literal_complete": "Supplies the distinction"
+  },
+  {
+    "before_literal_complete": "Después de consultar",
+    "after_literal_complete": "After the query"
+  },
+  {
+    "before_literal_complete": "Resumen enriquecido",
+    "after_literal_complete": "Enriched summary"
+  },
+  {
+    "before_literal_complete": "Respuesta determinada",
+    "after_literal_complete": "Determinate response"
+  },
+  {
+    "before_literal_complete": "Q₁ separa este par",
+    "after_literal_complete": "Q₁ separates this pair"
+  },
+  {
+    "before_literal_complete": "Q₁ o Q₂ lo separa",
+    "after_literal_complete": "Q₁ or Q₂ separates it"
+  },
+  {
+    "before_literal_complete": "Q₂ separa este par",
+    "after_literal_complete": "Q₂ separates this pair"
+  },
+  {
+    "before_literal_complete": "Los mismos controles locales permiten riesgos conjuntos distintos",
+    "after_literal_complete": "The same local controls permit different joint risks"
+  },
+  {
+    "before_literal_complete": "Ejemplo QAVA: p(fallo 1) = p(fallo 2) = 0,1.",
+    "after_literal_complete": "QAVA example: p(failure 1) = p(failure 2) = 0.1."
+  },
+  {
+    "before_literal_complete": "Resumen local",
+    "after_literal_complete": "Local summary"
+  },
+  {
+    "before_literal_complete": "Marginal 1: 0,1",
+    "after_literal_complete": "Marginal 1: 0.1"
+  },
+  {
+    "before_literal_complete": "Marginal 2: 0,1",
+    "after_literal_complete": "Marginal 2: 0.1"
+  },
+  {
+    "before_literal_complete": "Pregunta receptora",
+    "after_literal_complete": "Receiving question"
+  },
+  {
+    "before_literal_complete": "¿Qué riesgo de fallo",
+    "after_literal_complete": "What joint failure risk"
+  },
+  {
+    "before_literal_complete": "conjunto queda sustentado?",
+    "after_literal_complete": "does the evidence support?"
+  },
+  {
+    "before_literal_complete": "0,01",
+    "after_literal_complete": "0.01"
+  },
+  {
+    "before_literal_complete": "0,05",
+    "after_literal_complete": "0.05"
+  },
+  {
+    "before_literal_complete": "0,1",
+    "after_literal_complete": "0.1"
+  },
+  {
+    "before_literal_complete": "Intervalo compatible con las marginales: [0; 0,1]",
+    "after_literal_complete": "Interval compatible with the marginals: [0; 0.1]"
+  },
+  {
+    "before_literal_complete": "0,01 requiere independencia justificada",
+    "after_literal_complete": "0.01 requires justified independence"
+  },
+  {
+    "before_literal_complete": "El empate en el caso conocido abre la prueba prospectiva",
+    "after_literal_complete": "A tie on the known case opens the prospective test"
+  },
+  {
+    "before_literal_complete": "Se puntúan capacidad previa, adaptación y coste completo durante la trayectoria.",
+    "after_literal_complete": "Score prior capacity, adaptation and full cost throughout the trajectory."
+  },
+  {
+    "before_literal_complete": "R2: caso reparado",
+    "after_literal_complete": "R2: repaired case"
+  },
+  {
+    "before_literal_complete": "Fijar capacidades",
+    "after_literal_complete": "Freeze capacities"
+  },
+  {
+    "before_literal_complete": "R3: contexto nuevo",
+    "after_literal_complete": "R3: new context"
+  },
+  {
+    "before_literal_complete": "Antes del cambio",
+    "after_literal_complete": "Before the change"
+  },
+  {
+    "before_literal_complete": "Durante la operación",
+    "after_literal_complete": "During operation"
+  },
+  {
+    "before_literal_complete": "Mecanismo general instalado",
+    "after_literal_complete": "General mechanism installed"
+  },
+  {
+    "before_literal_complete": "Fuentes, permisos y reglas fijados",
+    "after_literal_complete": "Sources, permissions and rules fixed"
+  },
+  {
+    "before_literal_complete": "Preparación incluida en el coste",
+    "after_literal_complete": "Preparation included in cost"
+  },
+  {
+    "before_literal_complete": "Evidencia legítima disponible",
+    "after_literal_complete": "Legitimate evidence available"
+  },
+  {
+    "before_literal_complete": "Reconocimiento y revisión dirigida",
+    "after_literal_complete": "Recognition and directed review"
+  },
+  {
+    "before_literal_complete": "Continuidad y coste observados",
+    "after_literal_complete": "Continuity and cost observed"
+  },
+  {
+    "before_literal_complete": "Preparar después de conocer R3 abre otra preparación y otro registro de costes.",
+    "after_literal_complete": "Preparation after learning R3 opens a new preparation phase and cost record."
+  },
+  {
+    "before_literal_complete": "La responsabilidad propia: cualificar el uso conjunto",
+    "after_literal_complete": "The receiver's responsibility: qualify the joint use"
+  },
+  {
+    "before_literal_complete": "Fuentes de origen",
+    "after_literal_complete": "Originating sources"
+  },
+  {
+    "before_literal_complete": "Resultados válidos",
+    "after_literal_complete": "Valid results"
+  },
+  {
+    "before_literal_complete": "Contexto de operación",
+    "after_literal_complete": "Operational context"
+  },
+  {
+    "before_literal_complete": "Pregunta y dependencias",
+    "after_literal_complete": "Question and dependencies"
+  },
+  {
+    "before_literal_complete": "Receptor EA",
+    "after_literal_complete": "EA receiver"
+  },
+  {
+    "before_literal_complete": "¿Qué justifica el conjunto",
+    "after_literal_complete": "What does the combination justify"
+  },
+  {
+    "before_literal_complete": "para esta operación?",
+    "after_literal_complete": "for this operation?"
+  },
+  {
+    "before_literal_complete": "¿Qué cambia su validez?",
+    "after_literal_complete": "What changes its validity?"
+  },
+  {
+    "before_literal_complete": "Decisor",
+    "after_literal_complete": "Decision-maker"
+  },
+  {
+    "before_literal_complete": "Política y autoridad",
+    "after_literal_complete": "Policy and authority"
+  },
+  {
+    "before_literal_complete": "Decisión sobre acción",
+    "after_literal_complete": "Decision on action"
+  },
+  {
+    "before_literal_complete": "La fuente acredita su resultado; el receptor su composición; el decisor autoriza.",
+    "after_literal_complete": "The source supports its result; the receiver its composition; the decision-maker authorizes."
+  },
+  {
+    "before_literal_complete": "Ocho diferenciales que se refuerzan entre sí",
+    "after_literal_complete": "Eight mutually reinforcing distinctions"
+  },
+  {
+    "before_literal_complete": "Composición",
+    "after_literal_complete": "Composition"
+  },
+  {
+    "before_literal_complete": "Relaciones entre resultados",
+    "after_literal_complete": "Relations between results"
+  },
+  {
+    "before_literal_complete": "Pregunta vigente",
+    "after_literal_complete": "Current question"
+  },
+  {
+    "before_literal_complete": "Base válida para ese uso",
+    "after_literal_complete": "Valid basis for that use"
+  },
+  {
+    "before_literal_complete": "Plasticidad",
+    "after_literal_complete": "Plasticity"
+  },
+  {
+    "before_literal_complete": "Adaptación del contexto",
+    "after_literal_complete": "Context adaptation"
+  },
+  {
+    "before_literal_complete": "Distinción preservada",
+    "after_literal_complete": "Preserved distinction"
+  },
+  {
+    "before_literal_complete": "Información para revisar",
+    "after_literal_complete": "Information for review"
+  },
+  {
+    "before_literal_complete": "Continuidad",
+    "after_literal_complete": "Continuity"
+  },
+  {
+    "before_literal_complete": "Conservar lo justificado",
+    "after_literal_complete": "Preserve what remains justified"
+  },
+  {
+    "before_literal_complete": "Suficiencia operativa",
+    "after_literal_complete": "Operational sufficiency"
+  },
+  {
+    "before_literal_complete": "Capacidad dentro del plazo",
+    "after_literal_complete": "Capacity within the deadline"
+  },
+  {
+    "before_literal_complete": "Ventaja prospectiva",
+    "after_literal_complete": "Prospective advantage"
+  },
+  {
+    "before_literal_complete": "Preparación y coste total",
+    "after_literal_complete": "Preparation and total cost"
+  },
+  {
+    "before_literal_complete": "Cuántica situada",
+    "after_literal_complete": "Situated quantum work"
+  },
+  {
+    "before_literal_complete": "Problema y cálculo vigentes",
+    "after_literal_complete": "Current problem and computation"
+  },
+  {
+    "before_literal_complete": "Interoperar con garantías existentes; explicitar el contrato receptor",
+    "after_literal_complete": "Interoperate with existing guarantees; specify the receiving contract"
+  },
+  {
+    "before_literal_complete": "Los grupos conservan sus objetos y propietarios. El mapa representa interfaces propuestas.",
+    "after_literal_complete": "Groups retain their objects and owners. This map shows proposed interfaces."
+  },
+  {
+    "before_literal_complete": "Identidad y evidencia",
+    "after_literal_complete": "Identity and evidence"
+  },
+  {
+    "before_literal_complete": "Procedencia y eventos",
+    "after_literal_complete": "Provenance and events"
+  },
+  {
+    "before_literal_complete": "Gestión y evaluación",
+    "after_literal_complete": "Management and assessment"
+  },
+  {
+    "before_literal_complete": "Cuántica y transición",
+    "after_literal_complete": "Quantum work and transition"
+  },
+  {
+    "before_literal_complete": "Contrato receptor EA",
+    "after_literal_complete": "EA receiving contract"
+  },
+  {
+    "before_literal_complete": "Conclusión y base identificadas",
+    "after_literal_complete": "Identified conclusion and basis"
+  },
+  {
+    "before_literal_complete": "Relaciones materiales y límites",
+    "after_literal_complete": "Material relations and limits"
+  },
+  {
+    "before_literal_complete": "Revisión, continuidad y coste",
+    "after_literal_complete": "Review, continuity and cost"
+  },
+  {
+    "before_literal_complete": "Producto: requisitos, perfiles y pruebas",
+    "after_literal_complete": "Product: requirements, profiles and tests"
+  },
+  {
+    "before_literal_complete": "reutilizables entre implementaciones.",
+    "after_literal_complete": "reusable across implementations."
+  },
+  {
+    "before_literal_complete": "Tres líneas cuánticas con garantías distintas",
+    "after_literal_complete": "Three quantum strands with distinct guarantees"
+  },
+  {
+    "before_literal_complete": "Fundamento formal",
+    "after_literal_complete": "Formal foundations"
+  },
+  {
+    "before_literal_complete": "Composición y preguntas",
+    "after_literal_complete": "Composition and questions"
+  },
+  {
+    "before_literal_complete": "Herramientas quantum-like",
+    "after_literal_complete": "Quantum-like tools"
+  },
+  {
+    "before_literal_complete": "Cálculo cuántico",
+    "after_literal_complete": "Quantum computation"
+  },
+  {
+    "before_literal_complete": "Estimación y optimización",
+    "after_literal_complete": "Estimation and optimization"
+  },
+  {
+    "before_literal_complete": "Modelo y acceso definidos",
+    "after_literal_complete": "Defined model and access"
+  },
+  {
+    "before_literal_complete": "Garantías quantum-safe",
+    "after_literal_complete": "Quantum-safe guarantees"
+  },
+  {
+    "before_literal_complete": "Criptografía y claves",
+    "after_literal_complete": "Cryptography and keys"
+  },
+  {
+    "before_literal_complete": "Migración y agilidad",
+    "after_literal_complete": "Migration and agility"
+  },
+  {
+    "before_literal_complete": "Pregunta común: ¿qué garantía sostiene ahora esta decisión?",
+    "after_literal_complete": "Common question: which guarantee supports this decision now?"
+  },
+  {
+    "before_literal_complete": "Tres pruebas diferentes para la misma evidencia",
+    "after_literal_complete": "Three distinct tests for the same evidence"
+  },
+  {
+    "before_literal_complete": "Perfil poscuántico de Ximo y cualificación del uso por el receptor.",
+    "after_literal_complete": "Ximo's post-quantum profile and qualification of use by the receiver."
+  },
+  {
+    "before_literal_complete": "1. Integridad",
+    "after_literal_complete": "1. Integrity"
+  },
+  {
+    "before_literal_complete": "Mensaje alterado",
+    "after_literal_complete": "Altered message"
+  },
+  {
+    "before_literal_complete": "La firma no valida",
+    "after_literal_complete": "The signature fails verification"
+  },
+  {
+    "before_literal_complete": "Rechazar el registro",
+    "after_literal_complete": "Reject the record"
+  },
+  {
+    "before_literal_complete": "2. Vigencia de uso",
+    "after_literal_complete": "2. Validity for use"
+  },
+  {
+    "before_literal_complete": "Auténtica y caducada",
+    "after_literal_complete": "Authentic and expired"
+  },
+  {
+    "before_literal_complete": "Autenticidad conservada",
+    "after_literal_complete": "Authenticity preserved"
+  },
+  {
+    "before_literal_complete": "Recalificar la conclusión",
+    "after_literal_complete": "Requalify the conclusion"
+  },
+  {
+    "before_literal_complete": "3. Historia verificable",
+    "after_literal_complete": "3. Verifiable history"
+  },
+  {
+    "before_literal_complete": "Tras migrar las claves",
+    "after_literal_complete": "After key migration"
+  },
+  {
+    "before_literal_complete": "Material de validación",
+    "after_literal_complete": "Validation material"
+  },
+  {
+    "before_literal_complete": "Comprobar el acto histórico",
+    "after_literal_complete": "Verify the historical act"
+  },
+  {
+    "before_literal_complete": "Proteger un registro y justificar su uso actual son obligaciones conectadas.",
+    "after_literal_complete": "Protecting a record and justifying its current use are connected obligations."
+  },
+  {
+    "before_literal_complete": "Diez requisitos unidos por una responsabilidad verificable",
+    "after_literal_complete": "Ten requirements linked by a verifiable responsibility"
+  },
+  {
+    "before_literal_complete": "Definir la base",
+    "after_literal_complete": "Define the basis"
+  },
+  {
+    "before_literal_complete": "Pregunta, relaciones materiales,",
+    "after_literal_complete": "Question, material relations,"
+  },
+  {
+    "before_literal_complete": "límites e información pendiente",
+    "after_literal_complete": "limits and missing information"
+  },
+  {
+    "before_literal_complete": "Mantener la validez",
+    "after_literal_complete": "Maintain validity"
+  },
+  {
+    "before_literal_complete": "Revisión, continuidad, capacidad,",
+    "after_literal_complete": "Review, continuity, capacity,"
+  },
+  {
+    "before_literal_complete": "problema cuántico y conservación",
+    "after_literal_complete": "quantum problem and preservation"
+  },
+  {
+    "before_literal_complete": "Interoperar y demostrar",
+    "after_literal_complete": "Interoperate and demonstrate"
+  },
+  {
+    "before_literal_complete": "Propietarios y semántica soportada;",
+    "after_literal_complete": "Owners and supported semantics;"
+  },
+  {
+    "before_literal_complete": "prueba prospectiva y coste completo",
+    "after_literal_complete": "prospective test and full cost"
+  },
+  {
+    "before_literal_complete": "Separar el aporte arquitectónico del recurso de cálculo",
+    "after_literal_complete": "Separate architectural contribution from computational resources"
+  },
+  {
+    "before_literal_complete": "Cálculo clásico",
+    "after_literal_complete": "Classical computation"
+  },
+  {
+    "before_literal_complete": "Convencional competente",
+    "after_literal_complete": "Competent conventional system"
+  },
+  {
+    "before_literal_complete": "+ solución clásica",
+    "after_literal_complete": "+ classical solution"
+  },
+  {
+    "before_literal_complete": "+ solución cuántica",
+    "after_literal_complete": "+ quantum solution"
+  },
+  {
+    "before_literal_complete": "Adaptación EA",
+    "after_literal_complete": "EA adaptation"
+  },
+  {
+    "before_literal_complete": "Base",
+    "after_literal_complete": "Conventional"
+  },
+  {
+    "before_literal_complete": "convencional",
+    "after_literal_complete": "baseline"
+  },
+  {
+    "before_literal_complete": "Capacidad",
+    "after_literal_complete": "EA"
+  },
+  {
+    "before_literal_complete": "EA",
+    "after_literal_complete": "capacity"
+  },
+  {
+    "before_literal_complete": "Misma pregunta y condiciones de decisión; preparación y adaptación contabilizadas.",
+    "after_literal_complete": "Same question and decision conditions; preparation and adaptation accounted for."
+  },
+  {
+    "before_literal_complete": "Tres consultas para separar tres pares conflictivos",
+    "after_literal_complete": "Three queries separate three conflicting pairs"
+  },
+  {
+    "before_literal_complete": "Instancia matemática: seis estados (g,t); cada par comparte g y difiere en t.",
+    "after_literal_complete": "Mathematical instance: six states (g,t); each pair shares g and differs in t."
+  },
+  {
+    "before_literal_complete": "PAR QUE DEBE SEPARARSE",
+    "after_literal_complete": "PAIR TO BE SEPARATED"
+  },
+  {
+    "before_literal_complete": "Coste completo",
+    "after_literal_complete": "Full cost"
+  },
+  {
+    "before_literal_complete": " cubre los tres pares por 5; Q",
+    "after_literal_complete": " covers all three pairs for 5; Q"
+  },
+  {
+    "before_literal_complete": " los cubren por 6.",
+    "after_literal_complete": " cover them for 6."
+  },
+  {
+    "before_literal_complete": "El mínimo exacto es cinco",
+    "after_literal_complete": "The exact minimum is five"
+  },
+  {
+    "before_literal_complete": "Las cinco coberturas factibles de la instancia; costes estipulados, no tiempos medidos.",
+    "after_literal_complete": "The instance's five feasible covers; stipulated costs, not measured runtimes."
+  },
+  {
+    "before_literal_complete": "128 asignaciones binarias enumeradas; una única asignación de energía mínima.",
+    "after_literal_complete": "128 binary assignments enumerated; a unique minimum-energy assignment."
+  },
+  {
+    "before_literal_complete": "La búsqueda cuántica propone; la verificación comprueba",
+    "after_literal_complete": "Quantum search proposes; verification checks"
+  },
+  {
+    "before_literal_complete": "Problema cualificado",
+    "after_literal_complete": "Qualified problem"
+  },
+  {
+    "before_literal_complete": "Pares, fuentes y costes",
+    "after_literal_complete": "Pairs, sources and costs"
+  },
+  {
+    "before_literal_complete": "Restricciones y versión",
+    "after_literal_complete": "Constraints and version"
+  },
+  {
+    "before_literal_complete": "Codificación QUBO",
+    "after_literal_complete": "QUBO encoding"
+  },
+  {
+    "before_literal_complete": "Energía y penalizaciones",
+    "after_literal_complete": "Energy and penalties"
+  },
+  {
+    "before_literal_complete": "Hamiltoniano diagonal",
+    "after_literal_complete": "Diagonal Hamiltonian"
+  },
+  {
+    "before_literal_complete": "Circuito variacional",
+    "after_literal_complete": "Variational circuit"
+  },
+  {
+    "before_literal_complete": "Preparar y medir",
+    "after_literal_complete": "Prepare and measure"
+  },
+  {
+    "before_literal_complete": "Candidatos y energías",
+    "after_literal_complete": "Candidates and energies"
+  },
+  {
+    "before_literal_complete": "Optimizador clásico",
+    "after_literal_complete": "Classical optimizer"
+  },
+  {
+    "before_literal_complete": "Ajusta los parámetros",
+    "after_literal_complete": "Adjusts the parameters"
+  },
+  {
+    "before_literal_complete": "Repite la búsqueda",
+    "after_literal_complete": "Repeats the search"
+  },
+  {
+    "before_literal_complete": "Verificador clásico",
+    "after_literal_complete": "Classical verifier"
+  },
+  {
+    "before_literal_complete": "Cobertura, coste y perfil",
+    "after_literal_complete": "Coverage, cost and profile"
+  },
+  {
+    "before_literal_complete": "Consulta aún elegible",
+    "after_literal_complete": "Query still eligible"
+  },
+  {
+    "before_literal_complete": "Un cambio local de coeficiente puede cambiar ambos bits",
+    "after_literal_complete": "A local coefficient change can change both bits"
+  },
+  {
+    "before_literal_complete": "Las cuatro asignaciones se evalúan exactamente; cada energía tiene un mínimo único.",
+    "after_literal_complete": "All four assignments are evaluated exactly; each energy has a unique minimum."
+  },
+  {
+    "before_literal_complete": "Sólo cambia −3x a −x",
+    "after_literal_complete": "Only −3x changes to −x"
+  },
+  {
+    "before_literal_complete": "El óptimo cambia de (1,0) a (0,1): conservar términos no garantiza búsqueda local.",
+    "after_literal_complete": "The optimum changes from (1,0) to (0,1): retaining terms does not ensure local search."
+  },
+  {
+    "before_literal_complete": "Un plan puede ser conforme sin identificar la regla aplicada",
+    "after_literal_complete": "A plan can conform without identifying the rule actually used"
+  },
+  {
+    "before_literal_complete": "Instancia propuesta: dos vehículos, cuatro grupos y seis planes candidatos.",
+    "after_literal_complete": "Proposed instance: two vehicles, four groups and six candidate plans."
+  },
+  {
+    "before_literal_complete": "Entrada autorizada",
+    "after_literal_complete": "Authorized input"
+  },
+  {
+    "before_literal_complete": "Plan y registros elegibles",
+    "after_literal_complete": "Eligible plan and records"
+  },
+  {
+    "before_literal_complete": "Versiones y tiempo de acceso",
+    "after_literal_complete": "Versions and access time"
+  },
+  {
+    "before_literal_complete": "Dos reglas declaradas",
+    "after_literal_complete": "Two declared rules"
+  },
+  {
+    "before_literal_complete": "Puntualidad / ocupación",
+    "after_literal_complete": "Punctuality / occupancy"
+  },
+  {
+    "before_literal_complete": "Restricciones duras primero",
+    "after_literal_complete": "Hard constraints first"
+  },
+  {
+    "before_literal_complete": "Referencia reservada",
+    "after_literal_complete": "Held-out reference"
+  },
+  {
+    "before_literal_complete": "Estado y regla reales",
+    "after_literal_complete": "Actual state and rule"
+  },
+  {
+    "before_literal_complete": "Sólo para puntuar",
+    "after_literal_complete": "For scoring only"
+  },
+  {
+    "before_literal_complete": "Q1: conformidad",
+    "after_literal_complete": "Q1: conformance"
+  },
+  {
+    "before_literal_complete": "¿Puede la regla declarada seleccionar",
+    "after_literal_complete": "Can the declared rule select"
+  },
+  {
+    "before_literal_complete": "ese plan en el estado admitido?",
+    "after_literal_complete": "this plan in the admitted state?"
+  },
+  {
+    "before_literal_complete": "Q2: identificación",
+    "after_literal_complete": "Q2: identification"
+  },
+  {
+    "before_literal_complete": "¿Qué regla se aplicó efectivamente?",
+    "after_literal_complete": "Which rule was actually used?"
+  },
+  {
+    "before_literal_complete": "Puede seguir abierta aunque Q1 cierre.",
+    "after_literal_complete": "May remain open after Q1 is settled."
+  },
+  {
+    "before_literal_complete": "El verificador separa respuesta sustentada, ambigüedad y nueva observación útil.",
+    "after_literal_complete": "The verifier separates a supported answer, ambiguity and a useful new observation."
+  },
+  {
+    "before_literal_complete": "Tres familias: tres objetivos y tres certificados",
+    "after_literal_complete": "Three families: three objectives and three certificates"
+  },
+  {
+    "before_literal_complete": "PC: buscar insuficiencia",
+    "after_literal_complete": "PC: find insufficiency"
+  },
+  {
+    "before_literal_complete": "Encontrar un par conflictivo",
+    "after_literal_complete": "Find a conflicting pair"
+  },
+  {
+    "before_literal_complete": "Igual información entregada",
+    "after_literal_complete": "Same information delivered"
+  },
+  {
+    "before_literal_complete": "Respuestas distintas",
+    "after_literal_complete": "Different responses"
+  },
+  {
+    "before_literal_complete": "Seleccionar consultas",
+    "after_literal_complete": "Select queries"
+  },
+  {
+    "before_literal_complete": "Separar todos los pares",
+    "after_literal_complete": "Separate every pair"
+  },
+  {
+    "before_literal_complete": "Cobertura suficiente",
+    "after_literal_complete": "Sufficient coverage"
+  },
+  {
+    "before_literal_complete": "Fuentes elegibles",
+    "after_literal_complete": "Eligible sources"
+  },
+  {
+    "before_literal_complete": "PR: reparar",
+    "after_literal_complete": "PR: repair"
+  },
+  {
+    "before_literal_complete": "Elegir intervenciones",
+    "after_literal_complete": "Select interventions"
+  },
+  {
+    "before_literal_complete": "Acciones factibles y autorizadas",
+    "after_literal_complete": "Feasible, authorized actions"
+  },
+  {
+    "before_literal_complete": "Nueva base verificada",
+    "after_literal_complete": "New basis verified"
+  },
+  {
+    "before_literal_complete": "La precisión del cálculo no sustituye la validez de su modelo",
+    "after_literal_complete": "Computational precision does not replace model validity"
+  },
+  {
+    "before_literal_complete": "Dos marginales de fallo 0,1 y 0,1; umbral de política τ = 0,05.",
+    "after_literal_complete": "Two failure marginals of 0.1 and 0.1; policy threshold τ = 0.05."
+  },
+  {
+    "before_literal_complete": "0,00",
+    "after_literal_complete": "0.00"
+  },
+  {
+    "before_literal_complete": "0,03",
+    "after_literal_complete": "0.03"
+  },
+  {
+    "before_literal_complete": "0,10",
+    "after_literal_complete": "0.10"
+  },
+  {
+    "before_literal_complete": "Sólo marginales",
+    "after_literal_complete": "Marginals alone"
+  },
+  {
+    "before_literal_complete": "Rango conjunto admisible",
+    "after_literal_complete": "Admissible joint range"
+  },
+  {
+    "before_literal_complete": "0,01 con independencia",
+    "after_literal_complete": "0.01 under independence"
+  },
+  {
+    "before_literal_complete": "Evidencia cualificada",
+    "after_literal_complete": "Qualified evidence"
+  },
+  {
+    "before_literal_complete": "Cota conjunta ≤ 0,03",
+    "after_literal_complete": "Joint bound ≤ 0.03"
+  },
+  {
+    "before_literal_complete": "La garantía robusta depende del conjunto admitido, no sólo de una estimación puntual.",
+    "after_literal_complete": "The robust guarantee depends on the admitted set, not just a point estimate."
+  },
+  {
+    "before_literal_complete": "Cuatro objetos que deben seguir correspondiéndose",
+    "after_literal_complete": "Four objects whose correspondence must be maintained"
+  },
+  {
+    "before_literal_complete": "Contrato receptor K",
+    "after_literal_complete": "Receiving contract K"
+  },
+  {
+    "before_literal_complete": "Operación, pregunta y autoridad",
+    "after_literal_complete": "Operation, question and authority"
+  },
+  {
+    "before_literal_complete": "Precisión, tolerancia y plazo",
+    "after_literal_complete": "Precision, tolerance and deadline"
+  },
+  {
+    "before_literal_complete": "Modelo M",
+    "after_literal_complete": "Model M"
+  },
+  {
+    "before_literal_complete": "Dependencias, estados y evolución",
+    "after_literal_complete": "Dependencies, states and evolution"
+  },
+  {
+    "before_literal_complete": "Fallo F y horizonte T",
+    "after_literal_complete": "Failure F and horizon T"
+  },
+  {
+    "before_literal_complete": "Certificado W",
+    "after_literal_complete": "Certificate W"
+  },
+  {
+    "before_literal_complete": "Garantía y condiciones de validez",
+    "after_literal_complete": "Guarantee and validity conditions"
+  },
+  {
+    "before_literal_complete": "Versión del problema cubierta",
+    "after_literal_complete": "Covered problem version"
+  },
+  {
+    "before_literal_complete": "Artefacto de cálculo A",
+    "after_literal_complete": "Computational artifact A"
+  },
+  {
+    "before_literal_complete": "Preparación, oráculo o Hamiltoniano",
+    "after_literal_complete": "Preparation, oracle or Hamiltonian"
+  },
+  {
+    "before_literal_complete": "Acceso, circuito y parámetros",
+    "after_literal_complete": "Access, circuit and parameters"
+  },
+  {
+    "before_literal_complete": "Una referencia analítica exacta para comprobar el certificado",
+    "after_literal_complete": "An exact analytical reference for checking the certificate"
+  },
+  {
+    "before_literal_complete": "Modelo absorbente sintético: p₀ = 0; q = 0,005; cota = 1 − 0,995^T.",
+    "after_literal_complete": "Synthetic absorbing model: p₀ = 0; q = 0.005; bound = 1 − 0.995^T."
+  },
+  {
+    "before_literal_complete": "0,02",
+    "after_literal_complete": "0.02"
+  },
+  {
+    "before_literal_complete": "0,04",
+    "after_literal_complete": "0.04"
+  },
+  {
+    "before_literal_complete": "R₁₀ ≤ 0,04889",
+    "after_literal_complete": "R₁₀ ≤ 0.04889"
+  },
+  {
+    "before_literal_complete": "redondeado al alza",
+    "after_literal_complete": "rounded upward"
+  },
+  {
+    "before_literal_complete": "Horizonte T (pasos)",
+    "after_literal_complete": "Horizon T (steps)"
+  },
+  {
+    "before_literal_complete": "Cota R_T",
+    "after_literal_complete": "Bound R_T"
+  },
+  {
+    "before_literal_complete": "Dos vías positivas para conservar un certificado",
+    "after_literal_complete": "Two positive routes to preserve a certificate"
+  },
+  {
+    "before_literal_complete": "Restricción del problema",
+    "after_literal_complete": "Problem restriction"
+  },
+  {
+    "before_literal_complete": "Reexpresión unitaria fiel",
+    "after_literal_complete": "Faithful unitary re-expression"
+  },
+  {
+    "before_literal_complete": "C anterior",
+    "after_literal_complete": "C previous"
+  },
+  {
+    "before_literal_complete": "C nuevo",
+    "after_literal_complete": "C new"
+  },
+  {
+    "before_literal_complete": "y canales Φ",
+    "after_literal_complete": "and channels Φ"
+  },
+  {
+    "before_literal_complete": "Mismos F y T; evoluciones cubiertas",
+    "after_literal_complete": "Same F and T; covered evolutions"
+  },
+  {
+    "before_literal_complete": "La cota no aumenta",
+    "after_literal_complete": "The bound does not increase"
+  },
+  {
+    "before_literal_complete": "Mismo problema y horizonte",
+    "after_literal_complete": "Same problem and horizon"
+  },
+  {
+    "before_literal_complete": "La cota se conserva",
+    "after_literal_complete": "The bound is preserved"
+  },
+  {
+    "before_literal_complete": "Revisar lo afectado y conservar las otras ramas",
+    "after_literal_complete": "Review the affected part and retain the other branches"
+  },
+  {
+    "before_literal_complete": "Esquema de continuidad selectiva: la correspondencia se verifica en cada ruta.",
+    "after_literal_complete": "Selective continuity: correspondence is verified on every route."
+  },
+  {
+    "before_literal_complete": "Evidencia",
+    "after_literal_complete": "Evidence"
+  },
+  {
+    "before_literal_complete": "Modelo / certificado",
+    "after_literal_complete": "Model / certificate"
+  },
+  {
+    "before_literal_complete": "Uso receptor",
+    "after_literal_complete": "Receiving use"
+  },
+  {
+    "before_literal_complete": "Dependencia nueva",
+    "after_literal_complete": "New dependency"
+  },
+  {
+    "before_literal_complete": "Relación afectada",
+    "after_literal_complete": "Affected relation"
+  },
+  {
+    "before_literal_complete": "Revisar obligaciones",
+    "after_literal_complete": "Review obligations"
+  },
+  {
+    "before_literal_complete": "Revalidar o rehacer",
+    "after_literal_complete": "Revalidate or rebuild"
+  },
+  {
+    "before_literal_complete": "Nueva conclusión",
+    "after_literal_complete": "New conclusion"
+  },
+  {
+    "before_literal_complete": "para esta rama",
+    "after_literal_complete": "for this branch"
+  },
+  {
+    "before_literal_complete": "Base conservada",
+    "after_literal_complete": "Preserved basis"
+  },
+  {
+    "before_literal_complete": "Sin cambio material",
+    "after_literal_complete": "No material change"
+  },
+  {
+    "before_literal_complete": "Garantía aplicable",
+    "after_literal_complete": "Applicable guarantee"
+  },
+  {
+    "before_literal_complete": "Reuso comprobado",
+    "after_literal_complete": "Verified reuse"
+  },
+  {
+    "before_literal_complete": "respaldada",
+    "after_literal_complete": "supported"
+  },
+  {
+    "before_literal_complete": "Un protocolo prospectivo con cambios y controles positivos",
+    "after_literal_complete": "A prospective protocol with changes and positive controls"
+  },
+  {
+    "before_literal_complete": "R2: empate documentado",
+    "after_literal_complete": "R2: documented tie"
+  },
+  {
+    "before_literal_complete": "Congelar reglas y recursos",
+    "after_literal_complete": "Freeze rules and resources"
+  },
+  {
+    "before_literal_complete": "R3: cambio no preparado",
+    "after_literal_complete": "R3: unprepared change"
+  },
+  {
+    "before_literal_complete": "CAMBIOS QUE EXIGEN REVISIÓN",
+    "after_literal_complete": "CHANGES REQUIRING REVIEW"
+  },
+  {
+    "before_literal_complete": "Dependencia entre fuentes",
+    "after_literal_complete": "Dependency between sources"
+  },
+  {
+    "before_literal_complete": "Actualización selectiva",
+    "after_literal_complete": "Selective update"
+  },
+  {
+    "before_literal_complete": "Nueva pregunta receptora",
+    "after_literal_complete": "New receiving question"
+  },
+  {
+    "before_literal_complete": "CONTROLES QUE DEBEN CONSERVAR VALOR",
+    "after_literal_complete": "CONTROLS THAT MUST PRESERVE VALUE"
+  },
+  {
+    "before_literal_complete": "CP1: garantía conservable",
+    "after_literal_complete": "CP1: preservable guarantee"
+  },
+  {
+    "before_literal_complete": "Restricción o transporte demostrado",
+    "after_literal_complete": "Proven restriction or transport"
+  },
+  {
+    "before_literal_complete": "CP2: mismo cálculo",
+    "after_literal_complete": "CP2: same computation"
+  },
+  {
+    "before_literal_complete": "Precisión y cobertura estadísticas",
+    "after_literal_complete": "Statistical precision and coverage"
+  },
+  {
+    "before_literal_complete": "Certificado, cálculo y alerta conservan pruebas propias",
+    "after_literal_complete": "Certificate, computation and warning retain their own proof obligations"
+  },
+  {
+    "before_literal_complete": "Certificado robusto",
+    "after_literal_complete": "Robust certificate"
+  },
+  {
+    "before_literal_complete": "Sobre todos los estados / canales admitidos",
+    "after_literal_complete": "Over all admitted states / channels"
+  },
+  {
+    "before_literal_complete": "Cota y tolerancia de política",
+    "after_literal_complete": "Bound and policy tolerance"
+  },
+  {
+    "before_literal_complete": "Cálculo fijado",
+    "after_literal_complete": "Fixed computation"
+  },
+  {
+    "before_literal_complete": "QAE / comparador clásico, mismo problema",
+    "after_literal_complete": "QAE / classical comparator, same problem"
+  },
+  {
+    "before_literal_complete": "Error, confianza y coste total",
+    "after_literal_complete": "Error, confidence and total cost"
+  },
+  {
+    "before_literal_complete": "Alerta prospectiva",
+    "after_literal_complete": "Prospective warning"
+  },
+  {
+    "before_literal_complete": "Señales disponibles antes de la hora límite",
+    "after_literal_complete": "Signals available before the cutoff"
+  },
+  {
+    "before_literal_complete": "Antelación, falsas alarmas y utilidad",
+    "after_literal_complete": "Useful advance, false alarms and utility"
+  },
+  {
+    "before_literal_complete": "El contrato enlaza las tres preguntas; una prueba no reemplaza a las otras.",
+    "after_literal_complete": "The contract links all three questions; one test does not replace the others."
+  },
+  {
+    "before_literal_complete": "Controles en verde; una premisa de la operación cambia",
+    "after_literal_complete": "Controls are green; an operational premise changes"
+  },
+  {
+    "before_literal_complete": "Autorización",
+    "after_literal_complete": "Authorization"
+  },
+  {
+    "before_literal_complete": "Base de referencia: v₀",
+    "after_literal_complete": "Reference basis: v₀"
+  },
+  {
+    "before_literal_complete": "Atestación y mandato válidos",
+    "after_literal_complete": "Valid attestation and mandate"
+  },
+  {
+    "before_literal_complete": "Cambio de contexto",
+    "after_literal_complete": "Context change"
+  },
+  {
+    "before_literal_complete": "La dependencia pasa a v₁",
+    "after_literal_complete": "The dependency moves to v₁"
+  },
+  {
+    "before_literal_complete": "El origen registra el cambio",
+    "after_literal_complete": "The origin records the change"
+  },
+  {
+    "before_literal_complete": "Ejecución receptora",
+    "after_literal_complete": "Receiving execution"
+  },
+  {
+    "before_literal_complete": "¿Se preserva la base?",
+    "after_literal_complete": "Is the basis preserved?"
+  },
+  {
+    "before_literal_complete": "¿Se completó la revisión?",
+    "after_literal_complete": "Was the review completed?"
+  },
+  {
+    "before_literal_complete": "Trabajo adicional: relacionar el cambio con la conclusión",
+    "after_literal_complete": "Additional work: relate the change to the conclusion"
+  },
+  {
+    "before_literal_complete": "y recalificar la operación dentro de su ventana útil.",
+    "after_literal_complete": "and requalify the operation within its useful window."
+  },
+  {
+    "before_literal_complete": "La coincidencia de los datos no decide la admisibilidad",
+    "after_literal_complete": "Agreement on the data does not determine admissibility"
+  },
+  {
+    "before_literal_complete": "Contextos del modelo; cada participante conserva su observación declarada.",
+    "after_literal_complete": "Model contexts; each participant retains its declared observation."
+  },
+  {
+    "before_literal_complete": "C₁: autorización",
+    "after_literal_complete": "C₁: authorization"
+  },
+  {
+    "before_literal_complete": "Atestación, mandato, base",
+    "after_literal_complete": "Attestation, mandate, basis"
+  },
+  {
+    "before_literal_complete": "C₂: dependencia",
+    "after_literal_complete": "C₂: dependency"
+  },
+  {
+    "before_literal_complete": "Cambio y versiones",
+    "after_literal_complete": "Change and versions"
+  },
+  {
+    "before_literal_complete": "C₃: ejecución",
+    "after_literal_complete": "C₃: execution"
+  },
+  {
+    "before_literal_complete": "Señal y revisión",
+    "after_literal_complete": "Signal and review"
+  },
+  {
+    "before_literal_complete": "s₁ es estado real; incluirlo en C₃ no supone que el receptor ya lo conozca.",
+    "after_literal_complete": "s₁ is the actual state; inclusion in C₃ does not mean the receiver already knows it."
+  },
+  {
+    "before_literal_complete": "La señal recibida y la revisión completada no equivalen",
+    "after_literal_complete": "A received signal is not a completed review"
+  },
+  {
+    "before_literal_complete": "Atestación y mandato válidos en los cuatro controles.",
+    "after_literal_complete": "Attestation and mandate are valid in all four controls."
+  },
+  {
+    "before_literal_complete": "Sin cambio",
+    "after_literal_complete": "No change"
+  },
+  {
+    "before_literal_complete": "de base",
+    "after_literal_complete": "of basis"
+  },
+  {
+    "before_literal_complete": "Cambio",
+    "after_literal_complete": "Change"
+  },
+  {
+    "before_literal_complete": "sin señal",
+    "after_literal_complete": "without signal"
+  },
+  {
+    "before_literal_complete": "Señal sin",
+    "after_literal_complete": "Signal without"
+  },
+  {
+    "before_literal_complete": "recalificar",
+    "after_literal_complete": "requalification"
+  },
+  {
+    "before_literal_complete": "Revisión",
+    "after_literal_complete": "Review"
+  },
+  {
+    "before_literal_complete": "completada",
+    "after_literal_complete": "completed"
+  },
+  {
+    "before_literal_complete": "Estado s₁",
+    "after_literal_complete": "State s₁"
+  },
+  {
+    "before_literal_complete": "Señal n",
+    "after_literal_complete": "Signal n"
+  },
+  {
+    "before_literal_complete": "Revisión r_q",
+    "after_literal_complete": "Review r_q"
+  },
+  {
+    "before_literal_complete": "Admisible A",
+    "after_literal_complete": "Admissible A"
+  },
+  {
+    "before_literal_complete": "SÍ",
+    "after_literal_complete": "YES"
+  },
+  {
+    "before_literal_complete": "La recuperación conserva el nuevo estado: restaura la justificación de su uso.",
+    "after_literal_complete": "Recovery retains the new state: it restores justification for its use."
+  },
+  {
+    "before_literal_complete": "El resumen pierde una diferencia que el receptor necesita",
+    "after_literal_complete": "The summary loses a distinction the receiver needs"
+  },
+  {
+    "before_literal_complete": "Cambio; revisión pendiente",
+    "after_literal_complete": "Change; review pending"
+  },
+  {
+    "before_literal_complete": "Operación no justificada",
+    "after_literal_complete": "Operation unjustified"
+  },
+  {
+    "before_literal_complete": "Cambio; revisión completada",
+    "after_literal_complete": "Change; review completed"
+  },
+  {
+    "before_literal_complete": "Operación justificada",
+    "after_literal_complete": "Operation justified"
+  },
+  {
+    "before_literal_complete": "Mismo vector local",
+    "after_literal_complete": "Same local vector"
+  },
+  {
+    "before_literal_complete": "Interfaz suficiente",
+    "after_literal_complete": "Sufficient interface"
+  },
+  {
+    "before_literal_complete": "Conserva versión, señal",
+    "after_literal_complete": "Preserves version, signal"
+  },
+  {
+    "before_literal_complete": "y revisión aplicable",
+    "after_literal_complete": "and applicable review"
+  },
+  {
+    "before_literal_complete": "Un agregado del vector perdido no puede reconstruir esa distinción.",
+    "after_literal_complete": "An aggregate of the lost vector cannot reconstruct that distinction."
+  },
+  {
+    "before_literal_complete": "Un certificado directo; una extensión matemática con ruta propia",
+    "after_literal_complete": "A direct certificate; a mathematical extension with its own route"
+  },
+  {
+    "before_literal_complete": "Certificado actual",
+    "after_literal_complete": "Current certificate"
+  },
+  {
+    "before_literal_complete": "Secciones y solapamientos",
+    "after_literal_complete": "Sections and overlaps"
+  },
+  {
+    "before_literal_complete": "Pegado único g",
+    "after_literal_complete": "Unique gluing g"
+  },
+  {
+    "before_literal_complete": "Cláusula material incumplida",
+    "after_literal_complete": "Material clause violated"
+  },
+  {
+    "before_literal_complete": "Control positivo restaurado",
+    "after_literal_complete": "Positive control restored"
+  },
+  {
+    "before_literal_complete": "Desarrollo cohomológico",
+    "after_literal_complete": "Cohomological development"
+  },
+  {
+    "before_literal_complete": "Soporte y módulo abeliano",
+    "after_literal_complete": "Support and Abelian module"
+  },
+  {
+    "before_literal_complete": "Restricciones y complejo relativo",
+    "after_literal_complete": "Restrictions and relative complex"
+  },
+  {
+    "before_literal_complete": "Cálculo de la obstrucción",
+    "after_literal_complete": "Compute the obstruction"
+  },
+  {
+    "before_literal_complete": "Correspondencia con la operación",
+    "after_literal_complete": "Correspondence with the operation"
+  },
+  {
+    "before_literal_complete": "La prueba de admisibilidad se verifica sin presuponer un invariante no calculado.",
+    "after_literal_complete": "The admissibility proof is checked without assuming an uncomputed invariant."
+  },
+  {
+    "before_literal_complete": "El empate conocido no termina la comparación prospectiva",
+    "after_literal_complete": "The known tie does not end the prospective comparison"
+  },
+  {
+    "before_literal_complete": "Congelar capacidades",
+    "after_literal_complete": "Freeze capacities"
+  },
+  {
+    "before_literal_complete": "Preparación previa",
+    "after_literal_complete": "Prior preparation"
+  },
+  {
+    "before_literal_complete": "Mecanismo general, fuentes y permisos",
+    "after_literal_complete": "General mechanism, sources and permissions"
+  },
+  {
+    "before_literal_complete": "Reglas de actualización y recursos",
+    "after_literal_complete": "Update rules and resources"
+  },
+  {
+    "before_literal_complete": "Coste de preparación registrado",
+    "after_literal_complete": "Preparation cost recorded"
+  },
+  {
+    "before_literal_complete": "Adaptación observable",
+    "after_literal_complete": "Observable adaptation"
+  },
+  {
+    "before_literal_complete": "Evidencia legítima que llega después",
+    "after_literal_complete": "Legitimate evidence arriving later"
+  },
+  {
+    "before_literal_complete": "Revisión dirigida y continuidad",
+    "after_literal_complete": "Directed review and continuity"
+  },
+  {
+    "before_literal_complete": "Nueva reparación = nueva preparación",
+    "after_literal_complete": "New repair = new preparation"
+  },
+  {
+    "before_literal_complete": "Capacidad previa al cambio; adaptación y coste completo durante la trayectoria.",
+    "after_literal_complete": "Pre-change capacity; adaptation and full cost throughout the trajectory."
+  }
+]
+```
+
+</details>
+
+### Final checks for the English editions
+
+The complete 94-page export set and all 32 translated diagrams were inspected. The four pages affected by the last terminology corrections were inspected again. Greek letters, mathematical operators, native subscripts/superscripts, Unicode indexed variables and underscore notation were compared with the sources; the final P3 coverage table retains `u₂, u₃`. Every source link target remains present. Each source program was extracted unchanged from the final DOCX and run successfully. Figures are present at high resolution, with export resampling checked against their English PNG masters. Spanish source bodies were re-read unchanged. The ten new PDF/DOCX files are successors, not replacements of their Spanish predecessor files. R1–R3 and their source/reproduction files are unchanged.
+
+```json
+[
+  {
+    "id": "P1",
+    "pages": 17,
+    "figures": 6,
+    "images_byte_exact": 0,
+    "resampled": [
+      {
+        "figure": 1,
+        "mae": 0.6116200633792497,
+        "rms": 3.448148351067868
+      },
+      {
+        "figure": 2,
+        "mae": 0.42359432550644566,
+        "rms": 2.7588313535598545
+      },
+      {
+        "figure": 3,
+        "mae": 0.6824905756764373,
+        "rms": 3.483872077702562
+      },
+      {
+        "figure": 4,
+        "mae": 0.6853902204840758,
+        "rms": 3.722351481478896
+      },
+      {
+        "figure": 5,
+        "mae": 0.5684221411717311,
+        "rms": 3.370645429509844
+      },
+      {
+        "figure": 6,
+        "mae": 0.7532524349929002,
+        "rms": 3.88372874096187
+      }
+    ],
+    "tables": 2,
+    "notes": 0,
+    "math_objects": 0,
+    "native_script_runs": 48,
+    "body_sha256": "dda1baf4adf62c664e68ca41ca011ed940c3c326820d8d7bd3287e77a1caf2af",
+    "exact_expected_English_body": true,
+    "source_link_targets_unchanged": true,
+    "source_math_and_notes_unchanged": true,
+    "source_executable_exact": true,
+    "execution_output": {
+      "coarse": {
+        "sufficient": false,
+        "witness": [
+          [
+            0,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      },
+      "refined": {
+        "sufficient": true,
+        "decoder": [
+          [
+            [
+              0,
+              0
+            ],
+            0
+          ],
+          [
+            [
+              0,
+              1
+            ],
+            1
+          ],
+          [
+            [
+              1,
+              0
+            ],
+            0
+          ],
+          [
+            [
+              1,
+              1
+            ],
+            1
+          ]
+        ]
+      }
+    },
+    "overviews": [
+      "P1_overview_1.jpg",
+      "P1_overview_2.jpg",
+      "P1_overview_3.jpg"
+    ],
+    "final_literal_symbol_check": true
+  },
+  {
+    "id": "P2",
+    "pages": 27,
+    "figures": 7,
+    "images_byte_exact": 0,
+    "resampled": [
+      {
+        "figure": 1,
+        "mae": 0.60718699643186,
+        "rms": 3.4399771858617814
+      },
+      {
+        "figure": 2,
+        "mae": 0.7694234006734005,
+        "rms": 3.796626515160913
+      },
+      {
+        "figure": 3,
+        "mae": 0.9036540985107422,
+        "rms": 4.1532388740889115
+      },
+      {
+        "figure": 4,
+        "mae": 0.6506880657614483,
+        "rms": 3.488824961702198
+      },
+      {
+        "figure": 5,
+        "mae": 0.6379407421462513,
+        "rms": 3.413420832370816
+      },
+      {
+        "figure": 6,
+        "mae": 0.7012603591160221,
+        "rms": 3.633881488272604
+      },
+      {
+        "figure": 7,
+        "mae": 0.6907621416844161,
+        "rms": 3.7163862228659696
+      }
+    ],
+    "tables": 5,
+    "notes": 0,
+    "math_objects": 0,
+    "native_script_runs": 14,
+    "body_sha256": "cabdd92e4f989d1e32283cf726d20a3bc2d1afdff460d6ee771f9836df37ecb8",
+    "exact_expected_English_body": true,
+    "source_link_targets_unchanged": true,
+    "source_math_and_notes_unchanged": true,
+    "source_executable_exact": true,
+    "execution_output": {
+      "conflicting_core": [
+        0,
+        1,
+        2
+      ],
+      "repaired_common_witness": [
+        "b"
+      ]
+    },
+    "overviews": [
+      "P2_overview_1.jpg",
+      "P2_overview_2.jpg",
+      "P2_overview_3.jpg",
+      "P2_overview_4.jpg"
+    ],
+    "final_literal_symbol_check": true
+  },
+  {
+    "id": "P3",
+    "pages": 18,
+    "figures": 6,
+    "images_byte_exact": 0,
+    "resampled": [
+      {
+        "figure": 1,
+        "mae": 0.3570981025695801,
+        "rms": 2.52899593885203
+      },
+      {
+        "figure": 2,
+        "mae": 0.31857917683710174,
+        "rms": 2.552090586995306
+      },
+      {
+        "figure": 3,
+        "mae": 0.7416532508498954,
+        "rms": 3.7867792374553115
+      },
+      {
+        "figure": 4,
+        "mae": 0.42859305950126264,
+        "rms": 2.9161227002213423
+      },
+      {
+        "figure": 5,
+        "mae": 0.8696169853210449,
+        "rms": 4.134864398711721
+      },
+      {
+        "figure": 6,
+        "mae": 0.5604197858265375,
+        "rms": 3.2659953153339614
+      }
+    ],
+    "tables": 2,
+    "notes": 0,
+    "math_objects": 0,
+    "native_script_runs": 102,
+    "body_sha256": "a4624e69e9b5a451f673d74f5a3191a5156ff61f60ac57df1cadb9134fa1f136",
+    "exact_expected_English_body": true,
+    "source_link_targets_unchanged": true,
+    "source_math_and_notes_unchanged": true,
+    "source_executable_exact": true,
+    "execution_output": {
+      "assignments": 128,
+      "minimum": 5,
+      "selected": [
+        "Qc"
+      ],
+      "feasible_menus": [
+        [
+          [
+            0,
+            0,
+            1
+          ],
+          5
+        ],
+        [
+          [
+            0,
+            1,
+            1
+          ],
+          8
+        ],
+        [
+          [
+            1,
+            0,
+            1
+          ],
+          8
+        ],
+        [
+          [
+            1,
+            1,
+            0
+          ],
+          6
+        ],
+        [
+          [
+            1,
+            1,
+            1
+          ],
+          11
+        ]
+      ]
+    },
+    "overviews": [
+      "P3_overview_1.jpg",
+      "P3_overview_2.jpg",
+      "P3_overview_3.jpg"
+    ],
+    "final_literal_symbol_check": true
+  },
+  {
+    "id": "P4",
+    "pages": 17,
+    "figures": 7,
+    "images_byte_exact": 0,
+    "resampled": [
+      {
+        "figure": 1,
+        "mae": 0.4688783998842592,
+        "rms": 3.0981808187684803
+      },
+      {
+        "figure": 2,
+        "mae": 0.7648064316137925,
+        "rms": 3.861021626854625
+      },
+      {
+        "figure": 3,
+        "mae": 0.4135548232683714,
+        "rms": 2.9631788819172002
+      },
+      {
+        "figure": 4,
+        "mae": 0.5205528593223906,
+        "rms": 3.2862801651348015
+      },
+      {
+        "figure": 5,
+        "mae": 0.4452184903862624,
+        "rms": 2.674035946182894
+      },
+      {
+        "figure": 6,
+        "mae": 0.623951203770413,
+        "rms": 3.3376711013765
+      },
+      {
+        "figure": 7,
+        "mae": 0.7139226262516551,
+        "rms": 3.71165948883934
+      }
+    ],
+    "tables": 2,
+    "notes": 0,
+    "math_objects": 0,
+    "native_script_runs": 25,
+    "body_sha256": "989826d6a80cc1d24ff9bba9f2918ce3cfeee5c312e5cd4f2e26084be2d16cf9",
+    "exact_expected_English_body": true,
+    "source_link_targets_unchanged": true,
+    "source_math_and_notes_unchanged": true,
+    "source_executable_exact": true,
+    "execution_output": {
+      "last_certified_start_minutes": "9.362406",
+      "start_at_9": true,
+      "start_at_10": false
+    },
+    "overviews": [
+      "P4_overview_1.jpg",
+      "P4_overview_2.jpg",
+      "P4_overview_3.jpg"
+    ],
+    "final_literal_symbol_check": true
+  },
+  {
+    "id": "A4-S1",
+    "pages": 15,
+    "figures": 6,
+    "images_byte_exact": 0,
+    "resampled": [
+      {
+        "figure": 1,
+        "mae": 0.5981242713236576,
+        "rms": 3.37880006809182
+      },
+      {
+        "figure": 2,
+        "mae": 0.5296661972960113,
+        "rms": 3.142524848049388
+      },
+      {
+        "figure": 3,
+        "mae": 0.47418208813460255,
+        "rms": 3.0288281684682192
+      },
+      {
+        "figure": 4,
+        "mae": 0.5869378977074616,
+        "rms": 3.359926651861354
+      },
+      {
+        "figure": 5,
+        "mae": 0.6900974755909558,
+        "rms": 3.6692128318383452
+      },
+      {
+        "figure": 6,
+        "mae": 0.7066590382996633,
+        "rms": 3.6959627253493395
+      }
+    ],
+    "tables": 1,
+    "notes": 0,
+    "math_objects": 0,
+    "native_script_runs": 0,
+    "body_sha256": "821d4333de72399320da1e488165f0a99b645763f3a650d7d4495b65d6c9df2e",
+    "exact_expected_English_body": true,
+    "source_link_targets_unchanged": true,
+    "source_math_and_notes_unchanged": true,
+    "source_executable_exact": true,
+    "execution_output": {
+      "coherent_states": 48,
+      "admissible_states": 8,
+      "before": false,
+      "after_requalification": true
+    },
+    "overviews": [
+      "A4-S1_overview_1.jpg",
+      "A4-S1_overview_2.jpg"
+    ],
+    "final_literal_symbol_check": true
+  }
+]
+```
