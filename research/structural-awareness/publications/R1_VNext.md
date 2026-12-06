@@ -473,3 +473,7 @@ Iván Abril Palma · R1 · v0.11 · Preprint
 16 objetos/rangos de composición delimitados en el modelo nativo. Sus estilos anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. No se modifica la formulación, prueba, cifra, referencia ni interpretación de los resultados.
 
 AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206. QEA-T087. Iván Abril Palma. SYNC-20261206-QEA-PREMIUM-LAYOUT. Estado: preparado para aplicar y verificar bajo autorización vigente.
+
+### Cierre de párrafo del abstract
+
+En la prueba de R1, la última frase del resumen empezaba al final de la primera página y continuaba en la siguiente. Se conserva el párrafo íntegro como unidad: «Together, the results identify what additional processing cannot overcome when the information stays unchanged, and what a priced information intervention can restore. A further finite Bellman theorem covers clarification that includes authorized state change, with a matching policy and an obstruction for passive retrieval alone.». Antes: división de párrafo permitida. Después: keepLinesTogether true y avoidWidowAndOrphan true. No se reduce la letra ni se cambia ninguna palabra; la composición evita el remate aislado. Prioridad Primera, impacto Alto de lectura, riesgo Bajo de contenido y sujeto al cotejo de paginación.
