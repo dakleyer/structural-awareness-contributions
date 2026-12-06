@@ -573,3 +573,9 @@ Native footnote: L. R. Ford Jr. and D. R. Fulkerson, “A Primal–Dual Algorith
 ## Final application state
 
 All bounded editorial changes in this record are incorporated in v0.2. The before/after blocks above are application history, not proposals left in a pending queue. Scientific follow-up consists of the empirical tests described in the article and subsequent external review. The previous edition remains readable and separately identified.
+
+## R3 v0.4 — receiving-value cross-review
+
+The strengthened R3 [Theorem 5 and audit](R3_VNext.md) add a value-directed choice when several warnings compete for qualified unit slots. The assignment uses failure probabilities conditioned on recorded dispatch information, with scorer labels excluded, under a fixed predictive scoring regime and modeled slot completion. Its weighted matching and dual certificate supplement R2's count/feasibility question. They leave R2's eligible-capacity theorem, cost-repair construction, timing assurance, contribution record and causal design intact. A selected service still needs its execution record; prevention benefits retain their own comparison.
+
+This cross-reading is received in both existing VNext records. R2's article body, original figures, empirical status and v0.2 publication files are unchanged. The new R3 source-quality and inverse-propensity results concern the observation/calibration side of that chain. No R2 article change is proposed by this note. State: cross-review received; R3 changes incorporated in its v0.4 edition.

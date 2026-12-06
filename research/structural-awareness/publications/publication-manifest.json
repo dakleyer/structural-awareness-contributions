@@ -71,16 +71,17 @@
     },
     {
       "id": "P7-R3",
-      "drive": "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok",
-      "version": "v0.3",
+      "drive": "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA",
+      "version": "v0.4",
       "slug": "Prospective_Warning_Frontiers",
       "title": "Prospective Warning of Systemic Failures from Partial Evidence",
-      "scope": "Exact robust detection, selective context acquisition and actionable receiving contracts, with fixed-law and finite-law-set proofs.",
+      "scope": "Exact detection and acquisition with source-quality frontiers, qualified weighted receiving and logged-query calibration.",
       "language": "en",
-      "predecessor_drive_id": "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
+      "predecessor_drive_id": "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok",
       "preserved_predecessor_drive_ids": [
         "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
-        "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk"
+        "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
+        "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok"
       ]
     }
   ],
@@ -397,23 +398,23 @@
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 7184,
-      "sha256": "cbbebaf11b5f3acc3f11fc18897594bb5e8332eb2b354a5cfb68aee506ec8397"
+      "bytes": 8105,
+      "sha256": "cf2712220b8b7ba4e73fa19e78dd1530575ee3f4d2f220d453acc58ebd3f9b24"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 32409,
-      "sha256": "c893e60468d1fb52bfa5d3a799082cfdb01afbe721cc266863a24141ec26011f"
+      "bytes": 33910,
+      "sha256": "a0b9cc72863e939b204da52f459ee383993983c48e9b3d817150453e647174eb"
     },
     {
       "file": "reproduction/REPRODUCTION.md",
-      "bytes": 4713,
-      "sha256": "05bf2672ecfe989509d32c0251283f5049a4096fc9a1472790edec9e44317cd0"
+      "bytes": 5868,
+      "sha256": "e6e1cf41325eaacd9771855e9e39d96ad5af9d013bd288f4bcebd5e8377cb300"
     },
     {
       "file": "articles.bib",
       "bytes": 3693,
-      "sha256": "85ed677b5ed4a26aabc60d738c94e602f50c706bec079b409b9d8ee124d918ea"
+      "sha256": "afc92ef6137b1a10566784094fffb9dacba0e0e344e56369c0a3ed21f5dfc989"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.2.md",
@@ -427,13 +428,13 @@
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 62067,
-      "sha256": "4815f1c42e1348335f8248123913fa3db8afbc62fec0f644cf2f4a9e9413d8ff"
+      "bytes": 63155,
+      "sha256": "40b29e6c2ea4221393814a98455a92f308c5280b587c7924bbd9e16ad16f5e45"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 113441,
-      "sha256": "24b26f5e28d2e7792aa6d419ef9eeeb7f3e3bdf1d41d4c6a7b8085f2c612ee4d"
+      "bytes": 161539,
+      "sha256": "af0cd49440f0af217e5ec5973a232e8dac9f25be6cf799e002a1adf8736b0102"
     },
     {
       "file": "reproduction/R2/verify_r2_strengthening.py",
@@ -494,6 +495,46 @@
       "file": "reproduction/R3/robust_context_recovery.png",
       "bytes": 49008,
       "sha256": "1eb52c5e4ab475a291c07296bea0f7e0c3af84530a08edf127b66eb71b135f87"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.4.md",
+      "bytes": 84964,
+      "sha256": "46dfc27b15725839fa0f706dae6a271b35e4bea076d4cb06487922ae5e27213b"
+    },
+    {
+      "file": "reproduction/R3/verify_r3_audit_strengthening.py",
+      "bytes": 6927,
+      "sha256": "2ab850e21a65dfd96d57bc8f381d0557ae53ca806e90efa44c7ed289daab6886"
+    },
+    {
+      "file": "reproduction/R3/r3_audit_strengthening_report.json",
+      "bytes": 2715,
+      "sha256": "fa5277683c085a58db79eda48aa3dc8c6b6caa4a410254d43108f75a58865bb5"
+    },
+    {
+      "file": "reproduction/R3/plot_r3_quality.py",
+      "bytes": 3378,
+      "sha256": "430c0a05bd962111343acf6d79804de2ce538ff938a6a96a048743bdf3ac0b6b"
+    },
+    {
+      "file": "reproduction/R3/imperfect_context_frontier.svg",
+      "bytes": 6065,
+      "sha256": "cde689581c84c9f18ffa302058e397c09b743805e699d3a6682a6f77fd22b24b"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.4.pdf",
+      "bytes": 673953,
+      "sha256": "f1fd7c06558b90056e0f65b163cca27384eb9dfe8eded2367c1c575591a94e0c"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.4.docx",
+      "bytes": 2111673,
+      "sha256": "9ad8fc5e0176d3f6171898ccc61346242f575dd9cb316e9669def34e192b2008"
+    },
+    {
+      "file": "reproduction/R3/imperfect_context_frontier.png",
+      "bytes": 52343,
+      "sha256": "1d58a78599d2d10d7859bfbc1552cc178b344326986b9d3355871b21b31b49c4"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -714,5 +755,171 @@
       "failures": []
     },
     "review": "R3_VNext.md"
-  }
+  },
+  "r3_strengthening_audit_v04": {
+    "date": "2026-12-06",
+    "source_edition": "v0.3",
+    "source_commit": "1733e236ec2aa78757425d31dc04cd21033cfaf2",
+    "applied_body_pairs": 16,
+    "review_readings": 5,
+    "independent_auditors_claimed": false,
+    "current_review_drive_id": "1Q4pAhnVVjNDFng6LreSOXPTfLtZUmI-oxSVC1DyN9_M",
+    "exact_body_readback": true,
+    "original_table_cells": 25,
+    "original_native_notes_preserved": 11,
+    "original_image_bytes_preserved": 3,
+    "current_native_footnotes": 13,
+    "current_figures": 4,
+    "rendered_and_reviewed_pages": 29,
+    "ready_editorial_pending": 0,
+    "previous_verifiers_pass": true,
+    "optimized_execution_rejected": true,
+    "checks": {
+      "article": "R3 v0.4",
+      "scope": "Exact finite reconstructions; no operational trial",
+      "arithmetic": "fractions.Fraction",
+      "counts": {
+        "imperfect_marker_primal_dual_cases": 63,
+        "target_budget_cases": 12,
+        "weighted_eligibility_graphs": 64,
+        "weighted_matching_graph_profile_cases": 256,
+        "ipw_expectation_cells": 48,
+        "positivity_counterexamples": 1
+      },
+      "imperfect_marker_curves": [
+        {
+          "availability": "1",
+          "error": "0",
+          "query_budget": "0",
+          "sensitivity": "1/2"
+        },
+        {
+          "availability": "1",
+          "error": "0",
+          "query_budget": "1/200",
+          "sensitivity": "5/8"
+        },
+        {
+          "availability": "1",
+          "error": "0",
+          "query_budget": "1/100",
+          "sensitivity": "3/4"
+        },
+        {
+          "availability": "1",
+          "error": "0",
+          "query_budget": "3/200",
+          "sensitivity": "7/8"
+        },
+        {
+          "availability": "1",
+          "error": "0",
+          "query_budget": "1/50",
+          "sensitivity": "1"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/20",
+          "query_budget": "0",
+          "sensitivity": "1/2"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/20",
+          "query_budget": "1/200",
+          "sensitivity": "481/800"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/20",
+          "query_budget": "1/100",
+          "sensitivity": "281/400"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/20",
+          "query_budget": "3/200",
+          "sensitivity": "643/800"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/20",
+          "query_budget": "1/50",
+          "sensitivity": "181/200"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/10",
+          "query_budget": "0",
+          "sensitivity": "1/2"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/10",
+          "query_budget": "1/200",
+          "sensitivity": "59/100"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/10",
+          "query_budget": "1/100",
+          "sensitivity": "17/25"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/10",
+          "query_budget": "3/200",
+          "sensitivity": "77/100"
+        },
+        {
+          "availability": "9/10",
+          "error": "1/10",
+          "query_budget": "1/50",
+          "sensitivity": "43/50"
+        }
+      ],
+      "target_0.9": {
+        "availability_0.9_error_0.05": {
+          "maximum": "181/200",
+          "minimum_query_budget": "8/405"
+        },
+        "availability_0.9_error_0.1": {
+          "maximum": "43/50",
+          "target_attainable": false
+        }
+      },
+      "query_selection_bias_example": {
+        "true_X0": "1/2",
+        "queried_only_X0": "1/3"
+      },
+      "weighted_dispatch_example": {
+        "one_slot_optimum": "9/10",
+        "other_max_cardinality_choice": "1/10"
+      },
+      "failures": []
+    },
+    "R2_reception": {
+      "review": "R2_VNext.md",
+      "current_native_review_id": "1OD2w89uoi_xSUV9AaK8FFR2DqipUnyP9ExziQznPTQM",
+      "article_body_changed": false
+    }
+  },
+  "r3_versioned_check_routes": [
+    {
+      "edition": "v0.1",
+      "report": "reproduction/R3/r3_exact_report.json"
+    },
+    {
+      "edition": "v0.2",
+      "report": "reproduction/R3/r3_strengthening_report.json"
+    },
+    {
+      "edition": "v0.3",
+      "report": "reproduction/R3/r3_robust_report.json"
+    },
+    {
+      "edition": "v0.4",
+      "report": "reproduction/R3/r3_audit_strengthening_report.json"
+    }
+  ]
 }
