@@ -435,3 +435,104 @@ AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206. QEA-T085. Iván Abril Palma. SY
 La tesis y la aportación existentes quedan reunidas en un recuadro de apertura. Los resultados seleccionados se distinguen con una regla lateral discreta; las tablas usan cabecera oscura, filas alternas y cabecera repetida; las figuras mantienen su relación con las leyendas. Se revisó el PDF completo y se comprobó la igualdad del cuerpo científico, tablas, figuras, notas, subíndices y destinos de enlaces. Los únicos reemplazos de texto identifican la nueva edición en la apertura y el pie.
 
 Los pares literales y los estilos anteriores/posteriores aplicados pasan al [historial acumulativo](REVISION_HISTORY.md#premium-composition--qea-t087). Esta tanda está aplicada y verificada; no queda en la cola pendiente. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Autor/revisor de esta pasada: AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206 (misma revisión serial, no auditor independiente). Iván Abril Palma. QEA-T087. SYNC-20261206-QEA-PREMIUM-LAYOUT.
+
+
+## Ayudas visuales científicas — QEA-T088 — plan preparado
+
+6 de diciembre de 2026. Instrucción de Iván: revisar y editar las ayudas existentes y crear las necesarias con calidad de artículo científico. Se reutiliza este único expediente. Fuente actual: [v0.11](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P5-R1_Information_Acquisition_Frontiers_v0.11.pdf), [documento nativo](https://docs.google.com/document/d/1eoDFiPL2pFqj0L0XlAQXS1itxtQyhKycULpqQWs0cUw/edit). Predecessor exacto de esta VNext: commit 30bc1362854b438dd63694b80609c2b9c854d89e; su texto íntegro permanece en Git y en el prefijo de esta edición.
+
+La revisión distingue la forma visual de la afirmación científica. Los 32 esquemas conservan todos sus rótulos y geometría material; se corrigen separación de columnas, espacios matemáticos, tipografía y contraste. Ocho trazados/diagramas de R1–R3 se reconstruyen con las ecuaciones y contratos del artículo. Cada SVG conserva texto y descripción accesibles; la imagen de lectura tiene 2400 píxeles de ancho. Los tres nuevos paneles explican una distinción o certificado ya demostrado, sin sustituir el argumento.
+
+Impacto esperado: Alto en comprensión y verificabilidad. Riesgo: Bajo, limitado a representación, rotulación y colocación; se cotejan datos, fórmulas, leyendas y cuerpo literal. Esfuerzo: Medio para reconstrucción y revisión de las páginas. Prioridad: Primera, tanda QEA-T088. Dependencia: fuente v0.11 y ecuaciones citadas; las versiones previas no se borran. Autorización de Iván: editar, crear, integrar y publicar estas ayudas. Estado de esta entrada: preparado para aplicar y comprobar.
+
+### Sustituciones de imagen delimitadas
+
+El antes binario se conserva en el PDF/DOCX de la edición fuente, con el SHA256 de cada imagen extraída del DOCX. El después tiene SVG editable y PNG de lectura. Se conserva literalmente la leyenda de cada figura y su ubicación; reemplazar el dibujo no elimina el resultado ni su fuente.
+
+#### R1_F01 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P5-R1_Information_Acquisition_Frontiers_v0.11.pdf), figura 1, parte DOCX `media/image1.png`; SHA256 `bd879c60d16bff4dabc148f41fc9703e7551f3f18562aec3c6771cfe4443c2d3`.
+
+**Después:** [SVG](reproduction/visual-edition/R1_F01.svg), [PNG](reproduction/visual-edition/R1_F01.png); PNG SHA256 `e178fe75fd8cde963c783a0705e1773c032f7635870d9a28096e3269f015659a`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figure 1. The shared-dependency information threshold. For the stated L=4, N=2, K=3 profile and p=0.95, every hard budget below 35 leaves the same parity distinction unresolved. The minimum risk is 19/1980 at budgets 32–34 and zero once all three items can be acquired. Reducing the risk target to 0.001 requires the final acquisition. Values are exact model calculations; the plot does not depict a deployment.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figure 1. The shared-dependency information threshold. For the stated L=4, N=2, K=3 profile and p=0.95, every hard budget below 35 leaves the same parity distinction unresolved. The minimum risk is 19/1980 at budgets 32–34 and zero once all three items can be acquired. Reducing the risk target to 0.001 requires the final acquisition. Values are exact model calculations; the plot does not depict a deployment.
+```
+
+#### R1_F02 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P5-R1_Information_Acquisition_Frontiers_v0.11.pdf), figura 2, parte DOCX `media/image2.png`; SHA256 `57509718c5f93b416191961db992392f5bf34b568892a77fad3843ed50e8f6f3`.
+
+**Después:** [SVG](reproduction/visual-edition/R1_F02.svg), [PNG](reproduction/visual-edition/R1_F02.png); PNG SHA256 `56689fd33c6523fdbf9a0c773fe1fb55e43fac65d16aadc3d3b6d1c7344d12b4`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figure 2. Additional acquired facts reduce the minimum process risk while preserving a 95% legitimate-success target. The staircase comes from a per-execution cost ceiling and indivisible exact reads. The endpoints are included; intermediate points on a horizontal step do not purchase a further fact. AVG and per-world contracts must be plotted with their respective q.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figure 2. Additional acquired facts reduce the minimum process risk while preserving a 95% legitimate-success target. The staircase comes from a per-execution cost ceiling and indivisible exact reads. The endpoints are included; intermediate points on a horizontal step do not purchase a further fact. AVG and per-world contracts must be plotted with their respective q.
+```
+
+### Adición visual R1_F03
+
+Ubicación: inmediatamente después del siguiente párrafo vigente, sin reemplazarlo. Nuevo SVG [R1_F03](reproduction/visual-edition/R1_F03.svg) y PNG de lectura. El panel conserva los contratos, unidades y condiciones de la sección identificada.
+
+**Texto antes — contexto literal completo**
+
+```text
+With one high decision, C₀=c=1 and a=1/2, a policy can attempt only with probability 1/2, read the fact on that branch, act safely and otherwise abstain at zero cost. Its expected expenditure is 1, legitimate success is 1/2 and risk is zero. Its maximum cost is 2. The hard-ceiling R=1 frontier would instead require positive risk for that delivery target. The example demonstrates why a maximum-cost theorem must not be used as an expected-cost theorem.
+```
+
+**Texto después — contexto conservado y leyenda nueva completos**
+
+```text
+With one high decision, C₀=c=1 and a=1/2, a policy can attempt only with probability 1/2, read the fact on that branch, act safely and otherwise abstain at zero cost. Its expected expenditure is 1, legitimate success is 1/2 and risk is zero. Its maximum cost is 2. The hard-ceiling R=1 frontier would instead require positive risk for that delivery target. The example demonstrates why a maximum-cost theorem must not be used as an expected-cost theorem.
+
+Figure 3. The same numerical budget defines different feasible policies under a hard ceiling and an expectation. In the one-decision construction of §9.4, acquiring the fact and acting costs two units on a branch chosen with probability 1/2, while abstention costs zero. Expected cost is one, maximum cost is two, legitimate success is 1/2 and violation risk is zero. Under the hard ceiling R=1, the unqueried a=1/2 frontier needs risk 1/2 to attain the same legitimate-success target. Values follow the declared contracts.
+```
+
+Entre el contexto y la leyenda nueva se inserta la imagen R1_F03; no se elimina ni acorta el párrafo anterior.
+
+### Identificadores de la nueva edición
+
+#### VISUAL-LAYOUT-R1-EDITION
+
+**Texto antes — completo**
+
+```text
+Public preprint v0.11 | 5 December 2026 | R01 / P5
+```
+
+**Texto después — propuesto completo**
+
+```text
+Public preprint v0.12 | 5 December 2026 | R01 / P5
+```
+
+#### VISUAL-LAYOUT-R1-FOOTER
+
+**Texto antes — completo**
+
+```text
+Iván Abril Palma · R1 · v0.11 · Preprint
+```
+
+**Texto después — propuesto completo**
+
+```text
+Iván Abril Palma · R1 · v0.12 · Preprint
+```
+
+AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS. La revisión visual es serial del mismo agente; no se presenta como auditoría científica independiente.

@@ -557,3 +557,174 @@ AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206. QEA-T085. Iván Abril Palma. SY
 La tesis y la aportación existentes quedan reunidas en un recuadro de apertura. Los resultados seleccionados se distinguen con una regla lateral discreta; las tablas usan cabecera oscura, filas alternas y cabecera repetida; las figuras mantienen su relación con las leyendas. Se revisó el PDF completo y se comprobó la igualdad del cuerpo científico, tablas, figuras, notas, subíndices y destinos de enlaces. Los únicos reemplazos de texto identifican la nueva edición en la apertura y el pie.
 
 Los pares literales y los estilos anteriores/posteriores aplicados pasan al [historial acumulativo](REVISION_HISTORY.md#premium-composition--qea-t087). Esta tanda está aplicada y verificada; no queda en la cola pendiente. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Autor/revisor de esta pasada: AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206 (misma revisión serial, no auditor independiente). Iván Abril Palma. QEA-T087. SYNC-20261206-QEA-PREMIUM-LAYOUT.
+
+
+## Ayudas visuales científicas — QEA-T088 — plan preparado
+
+6 de diciembre de 2026. Instrucción de Iván: revisar y editar las ayudas existentes y crear las necesarias con calidad de artículo científico. Se reutiliza este único expediente. Fuente actual: [v0.15](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf), [documento nativo](https://docs.google.com/document/d/1au9JpzdEeKDO02W6N5jiqNS5gv_ceQ04n1B5QuDpxtU/edit). Predecessor exacto de esta VNext: commit 30bc1362854b438dd63694b80609c2b9c854d89e; su texto íntegro permanece en Git y en el prefijo de esta edición.
+
+La revisión distingue la forma visual de la afirmación científica. Los 32 esquemas conservan todos sus rótulos y geometría material; se corrigen separación de columnas, espacios matemáticos, tipografía y contraste. Ocho trazados/diagramas de R1–R3 se reconstruyen con las ecuaciones y contratos del artículo. Cada SVG conserva texto y descripción accesibles; la imagen de lectura tiene 2400 píxeles de ancho. Los tres nuevos paneles explican una distinción o certificado ya demostrado, sin sustituir el argumento.
+
+Impacto esperado: Alto en comprensión y verificabilidad. Riesgo: Bajo, limitado a representación, rotulación y colocación; se cotejan datos, fórmulas, leyendas y cuerpo literal. Esfuerzo: Medio para reconstrucción y revisión de las páginas. Prioridad: Primera, tanda QEA-T088. Dependencia: fuente v0.15 y ecuaciones citadas; las versiones previas no se borran. Autorización de Iván: editar, crear, integrar y publicar estas ayudas. Estado de esta entrada: preparado para aplicar y comprobar.
+
+### Sustituciones de imagen delimitadas
+
+El antes binario se conserva en el PDF/DOCX de la edición fuente, con el SHA256 de cada imagen extraída del DOCX. El después tiene SVG editable y PNG de lectura. Se conserva literalmente la leyenda de cada figura y su ubicación; reemplazar el dibujo no elimina el resultado ni su fuente.
+
+#### P4_F01 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf), figura 1, parte DOCX `media/image4.png`; SHA256 `7afe9b3f8cea44fba0acf9360313e040f4a349af535c57e61f56c8b6bcee1f78`.
+
+**Después:** [SVG](reproduction/visual-edition/P4_F01.svg), [PNG](reproduction/visual-edition/P4_F01.png); PNG SHA256 `a6f0e8ccdfa054e3f6fd2dfbb68b0005065845ed2b94d69203aa57068388d744`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 1. Ejemplo de §1: con marginales 0,1 y 0,1 el riesgo conjunto admite [0; 0,1]; la independencia da 0,01. Una nueva cota cualificada 0,03 puede sostener el umbral 0,05. [5, proposición 1].
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 1. Ejemplo de §1: con marginales 0,1 y 0,1 el riesgo conjunto admite [0; 0,1]; la independencia da 0,01. Una nueva cota cualificada 0,03 puede sostener el umbral 0,05. [5, proposición 1].
+```
+
+#### P4_F02 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf), figura 2, parte DOCX `media/image7.png`; SHA256 `cfa66b2ae50f87c1c86b7980b5101b21474c17173670707fe56221d7885a83f8`.
+
+**Después:** [SVG](reproduction/visual-edition/P4_F02.svg), [PNG](reproduction/visual-edition/P4_F02.png); PNG SHA256 `b7d23d24e3380178240f69c20b2a95caedf8529cb3014a213c8953b6b5527692`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 2. Contrato, modelo, certificado y artefacto deben referenciar el mismo problema y sus condiciones vigentes. Las flechas muestran correspondencia, no una secuencia causal de ejecución. §2.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 2. Contrato, modelo, certificado y artefacto deben referenciar el mismo problema y sus condiciones vigentes. Las flechas muestran correspondencia, no una secuencia causal de ejecución. §2.
+```
+
+#### P4_F03 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf), figura 3, parte DOCX `media/image6.png`; SHA256 `b5b1b817d946b298d488ce13cef34c0bc92003ffda579cd208bc1c5cd682d4a0`.
+
+**Después:** [SVG](reproduction/visual-edition/P4_F03.svg), [PNG](reproduction/visual-edition/P4_F03.png); PNG SHA256 `eb2fe91f9d0e09975a27df5f84db0190af59dcf900f9bbe1cfc20a63388bc305`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 3. Referencia analítica QAVA para p₀=0 y q=0,005: 1−0,995^T. Los puntos representan valores exactos del modelo sintético; a diez pasos la cota redondeada al alza es 0,04889. §4 y [5, ecuación 6].
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 3. Referencia analítica QAVA para p₀=0 y q=0,005: 1−0,995^T. Los puntos representan valores exactos del modelo sintético; a diez pasos la cota redondeada al alza es 0,04889. §4 y [5, ecuación 6].
+```
+
+#### P4_F04 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf), figura 4, parte DOCX `media/image3.png`; SHA256 `7f40aefacbbd8625fbfc018cc4a811017ea5d7b4d8199ea09a84148ca86db14e`.
+
+**Después:** [SVG](reproduction/visual-edition/P4_F04.svg), [PNG](reproduction/visual-edition/P4_F04.png); PNG SHA256 `8d482c2e4c97b074f1bda2fc563351a696af7429042b983d7813c8c7be52a2bd`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 4. Dos resultados positivos: restringir estados y evoluciones ya cubiertos conserva el certificado sin aumentar la cota; una reexpresión unitaria fiel transporta la misma cota. Se mantienen los supuestos de A4-R1/R2, §4.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 4. Dos resultados positivos: restringir estados y evoluciones ya cubiertos conserva el certificado sin aumentar la cota; una reexpresión unitaria fiel transporta la misma cota. Se mantienen los supuestos de A4-R1/R2, §4.
+```
+
+#### P4_F05 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf), figura 5, parte DOCX `media/image1.png`; SHA256 `68ee671549342ebbb80ad8cb6f57ad6ed5dd708b0b8ef2b13d2b62e65a468983`.
+
+**Después:** [SVG](reproduction/visual-edition/P4_F05.svg), [PNG](reproduction/visual-edition/P4_F05.png); PNG SHA256 `5734e1064d6d8c8fd92584ec7ad2d55d8e31d845ab0664e1590a536db379050f`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 5. La revisión dirigida conserva las rutas cuya garantía sigue siendo aplicable y revalida o reconstruye las afectadas. Esquema de continuidad selectiva de §§3 y 5.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 5. La revisión dirigida conserva las rutas cuya garantía sigue siendo aplicable y revalida o reconstruye las afectadas. Esquema de continuidad selectiva de §§3 y 5.
+```
+
+#### P4_F06 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf), figura 6, parte DOCX `media/image2.png`; SHA256 `2b79d97f75424b38ee15f0b55382b2df7bc6f7a3f27423dadcf7abeb47523d79`.
+
+**Después:** [SVG](reproduction/visual-edition/P4_F06.svg), [PNG](reproduction/visual-edition/P4_F06.png); PNG SHA256 `8c5d673b580950a2a7978ec196b5865a1aa7547f5d3dce6b462060e3a128b8ed`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 6. R2 → congelación → R3 organiza la evaluación. T1–T3 prueban cambios; CP1–CP2 comprueban conservación y estabilidad del cálculo. La tabla de §7 especifica los resultados verificables.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 6. R2 → congelación → R3 organiza la evaluación. T1–T3 prueban cambios; CP1–CP2 comprueban conservación y estabilidad del cálculo. La tabla de §7 especifica los resultados verificables.
+```
+
+#### P4_F07 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf), figura 7, parte DOCX `media/image5.png`; SHA256 `0147a8c9176c6ee2261ec440da27a2d0b3967078e89aa381f6a7afb5f73e4f9f`.
+
+**Después:** [SVG](reproduction/visual-edition/P4_F07.svg), [PNG](reproduction/visual-edition/P4_F07.png); PNG SHA256 `152946182c3e01c1c297581295f199af05fd0a154977540b42390c3f77fa104b`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 7. Tres verificaciones coordinadas: cota robusta del certificado, precisión/coste del cálculo fijado y utilidad prospectiva de la alerta. Comparten contrato y trazabilidad, pero cada una conserva su referencia y criterio de éxito. §7, QAVA y propuesta Ximo v0.4.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 7. Tres verificaciones coordinadas: cota robusta del certificado, precisión/coste del cálculo fijado y utilidad prospectiva de la alerta. Comparten contrato y trazabilidad, pero cada una conserva su referencia y criterio de éxito. §7, QAVA y propuesta Ximo v0.4.
+```
+
+### Identificadores de la nueva edición
+
+#### VISUAL-LAYOUT-P4-EDITION
+
+**Texto antes — completo**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.15
+```
+
+**Texto después — propuesto completo**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.16
+```
+
+#### VISUAL-LAYOUT-P4-FOOTER
+
+**Texto antes — completo**
+
+```text
+Iván Abril Palma · P4 · v0.15 · Preprint
+```
+
+**Texto después — propuesto completo**
+
+```text
+Iván Abril Palma · P4 · v0.16 · Preprint
+```
+
+AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS. La revisión visual es serial del mismo agente; no se presenta como auditoría científica independiente.

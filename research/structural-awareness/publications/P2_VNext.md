@@ -384,3 +384,174 @@ AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206. QEA-T085. Iván Abril Palma. SY
 La tesis y la aportación existentes quedan reunidas en un recuadro de apertura. Los resultados seleccionados se distinguen con una regla lateral discreta; las tablas usan cabecera oscura, filas alternas y cabecera repetida; las figuras mantienen su relación con las leyendas. Se revisó el PDF completo y se comprobó la igualdad del cuerpo científico, tablas, figuras, notas, subíndices y destinos de enlaces. Los únicos reemplazos de texto identifican la nueva edición en la apertura y el pie.
 
 Los pares literales y los estilos anteriores/posteriores aplicados pasan al [historial acumulativo](REVISION_HISTORY.md#premium-composition--qea-t087). Esta tanda está aplicada y verificada; no queda en la cola pendiente. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Autor/revisor de esta pasada: AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206 (misma revisión serial, no auditor independiente). Iván Abril Palma. QEA-T087. SYNC-20261206-QEA-PREMIUM-LAYOUT.
+
+
+## Ayudas visuales científicas — QEA-T088 — plan preparado
+
+6 de diciembre de 2026. Instrucción de Iván: revisar y editar las ayudas existentes y crear las necesarias con calidad de artículo científico. Se reutiliza este único expediente. Fuente actual: [v0.14](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf), [documento nativo](https://docs.google.com/document/d/1UJ3xsbwzG8UleZWNzFUQTuFgjWchVgm4NquXS1n89UY/edit). Predecessor exacto de esta VNext: commit 30bc1362854b438dd63694b80609c2b9c854d89e; su texto íntegro permanece en Git y en el prefijo de esta edición.
+
+La revisión distingue la forma visual de la afirmación científica. Los 32 esquemas conservan todos sus rótulos y geometría material; se corrigen separación de columnas, espacios matemáticos, tipografía y contraste. Ocho trazados/diagramas de R1–R3 se reconstruyen con las ecuaciones y contratos del artículo. Cada SVG conserva texto y descripción accesibles; la imagen de lectura tiene 2400 píxeles de ancho. Los tres nuevos paneles explican una distinción o certificado ya demostrado, sin sustituir el argumento.
+
+Impacto esperado: Alto en comprensión y verificabilidad. Riesgo: Bajo, limitado a representación, rotulación y colocación; se cotejan datos, fórmulas, leyendas y cuerpo literal. Esfuerzo: Medio para reconstrucción y revisión de las páginas. Prioridad: Primera, tanda QEA-T088. Dependencia: fuente v0.14 y ecuaciones citadas; las versiones previas no se borran. Autorización de Iván: editar, crear, integrar y publicar estas ayudas. Estado de esta entrada: preparado para aplicar y comprobar.
+
+### Sustituciones de imagen delimitadas
+
+El antes binario se conserva en el PDF/DOCX de la edición fuente, con el SHA256 de cada imagen extraída del DOCX. El después tiene SVG editable y PNG de lectura. Se conserva literalmente la leyenda de cada figura y su ubicación; reemplazar el dibujo no elimina el resultado ni su fuente.
+
+#### P2_F01 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf), figura 1, parte DOCX `media/image5.png`; SHA256 `c23854809c99741df75eefbc250c4622f21cb0bc6392f98282a10e391df73717`.
+
+**Después:** [SVG](reproduction/visual-edition/P2_F01.svg), [PNG](reproduction/visual-edition/P2_F01.png); PNG SHA256 `5a8e482548a900bde5e72009dd0006d050275a8e714cc4ccadf068f346f9ab87`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 1. La cualificación receptora relaciona resultados de origen y condiciones de uso para sostener una conclusión. La decisión sobre la acción conserva su autoridad propia. §§1 y 4.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 1. La cualificación receptora relaciona resultados de origen y condiciones de uso para sostener una conclusión. La decisión sobre la acción conserva su autoridad propia. §§1 y 4.
+```
+
+#### P2_F02 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf), figura 2, parte DOCX `media/image1.png`; SHA256 `54cc390de82b9abefde26fc55ce5094f7b0086606d11072d0121f54d6a681f06`.
+
+**Después:** [SVG](reproduction/visual-edition/P2_F02.svg), [PNG](reproduction/visual-edition/P2_F02.png); PNG SHA256 `bf00a628385094bdb7988647b88ce14fd3d843ef8806e03a5b4b530521c668f0`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 2. Mapa de los ocho diferenciales acumulativos. La tabla de §3 detalla el objeto adicional y el comportamiento observable de cada uno.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 2. Mapa de los ocho diferenciales acumulativos. La tabla de §3 detalla el objeto adicional y el comportamiento observable de cada uno.
+```
+
+#### P2_F03 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf), figura 3, parte DOCX `media/image7.png`; SHA256 `28752fad49786455ed59804a3c3ddb4e5fe56e000e82b6fb7a20d70f98183709`.
+
+**Después:** [SVG](reproduction/visual-edition/P2_F03.svg), [PNG](reproduction/visual-edition/P2_F03.png); PNG SHA256 `6593eee21251fc4b749c9e696a5e275bb65aadc9a8e72cbba8db2d133959564e`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 3. Interfaces propuestas con familias de garantías existentes. La aportación común es explicitar y comprobar el contrato receptor; el mapa no representa asignaciones o aprobaciones institucionales. §5.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 3. Interfaces propuestas con familias de garantías existentes. La aportación común es explicitar y comprobar el contrato receptor; el mapa no representa asignaciones o aprobaciones institucionales. §5.
+```
+
+#### P2_F04 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf), figura 4, parte DOCX `media/image3.png`; SHA256 `87695d093aeea9e1ca06d9d848446cba9ef80efdbdc05317ea22bf73ca253332`.
+
+**Después:** [SVG](reproduction/visual-edition/P2_F04.svg), [PNG](reproduction/visual-edition/P2_F04.png); PNG SHA256 `5f34627599e9caf7a698450dde727e8e1273538c66e7122beb2cb06e2f8ef9bd`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 4. Fundamento formal, cálculo cuántico y garantías quantum-safe tienen objetos diferentes. La interfaz común pregunta qué garantía sostiene la decisión actual. §§6.1–6.2.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 4. Fundamento formal, cálculo cuántico y garantías quantum-safe tienen objetos diferentes. La interfaz común pregunta qué garantía sostiene la decisión actual. §§6.1–6.2.
+```
+
+#### P2_F05 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf), figura 5, parte DOCX `media/image6.png`; SHA256 `008abe5f3151c2b1e9c73a4017a05acab1bbe0ef7311a50ea56d4461ad8b0183`.
+
+**Después:** [SVG](reproduction/visual-edition/P2_F05.svg), [PNG](reproduction/visual-edition/P2_F05.png); PNG SHA256 `f35f42147863bd605e24f07f1880e3f895d314809255204db00c80cb6f16e592`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 5. Integridad, vigencia de uso y autenticidad histórica se comprueban por separado. El perfil de Ximo aporta protección criptográfica; EA cualifica qué conclusión continúa justificada. §6.2 y [43].
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 5. Integridad, vigencia de uso y autenticidad histórica se comprueban por separado. El perfil de Ximo aporta protección criptográfica; EA cualifica qué conclusión continúa justificada. §6.2 y [43].
+```
+
+#### P2_F06 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf), figura 6, parte DOCX `media/image2.png`; SHA256 `162accf8bc05ee2763e043fa84a1bcaa2c7a5ff39e1fd4323f8e0029db58ad2c`.
+
+**Después:** [SVG](reproduction/visual-edition/P2_F06.svg), [PNG](reproduction/visual-edition/P2_F06.png); PNG SHA256 `d513990038fec71fb4cd4d235191d63be6ce76b206c5cca0ba8c47f899404bc9`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 6. Guía de los diez requisitos: definir la base, mantener su validez y demostrar interoperabilidad y comportamiento prospectivo. El texto de RQ1–RQ10 conserva las obligaciones completas.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 6. Guía de los diez requisitos: definir la base, mantener su validez y demostrar interoperabilidad y comportamiento prospectivo. El texto de RQ1–RQ10 conserva las obligaciones completas.
+```
+
+#### P2_F07 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf), figura 7, parte DOCX `media/image4.png`; SHA256 `251de69817e8bf494466db90a1e7368554dde85c33362f81af7d2ec9fab48734`.
+
+**Después:** [SVG](reproduction/visual-edition/P2_F07.svg), [PNG](reproduction/visual-edition/P2_F07.png); PNG SHA256 `be3892753651532b9194b6ce09062fd33e248a40859069cc963d6b59eec4f88d`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 7. Diseño de cuatro brazos para separar cualificación arquitectónica y cálculo. Todos conservan la misma pregunta, calidad y condición de decisión, con coste completo. §8.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 7. Diseño de cuatro brazos para separar cualificación arquitectónica y cálculo. Todos conservan la misma pregunta, calidad y condición de decisión, con coste completo. §8.
+```
+
+### Identificadores de la nueva edición
+
+#### VISUAL-LAYOUT-P2-EDITION
+
+**Texto antes — completo**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.14. 5 de diciembre de 2026.
+```
+
+**Texto después — propuesto completo**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.15. 5 de diciembre de 2026.
+```
+
+#### VISUAL-LAYOUT-P2-FOOTER
+
+**Texto antes — completo**
+
+```text
+Iván Abril Palma · P2 · v0.14 · Preprint
+```
+
+**Texto después — propuesto completo**
+
+```text
+Iván Abril Palma · P2 · v0.15 · Preprint
+```
+
+AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS. La revisión visual es serial del mismo agente; no se presenta como auditoría científica independiente.

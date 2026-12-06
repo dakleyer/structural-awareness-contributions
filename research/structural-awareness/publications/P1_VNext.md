@@ -559,3 +559,156 @@ AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206. QEA-T085. Iván Abril Palma. SY
 La tesis y la aportación existentes quedan reunidas en un recuadro de apertura. Los resultados seleccionados se distinguen con una regla lateral discreta; las tablas usan cabecera oscura, filas alternas y cabecera repetida; las figuras mantienen su relación con las leyendas. Se revisó el PDF completo y se comprobó la igualdad del cuerpo científico, tablas, figuras, notas, subíndices y destinos de enlaces. Los únicos reemplazos de texto identifican la nueva edición en la apertura y el pie.
 
 Los pares literales y los estilos anteriores/posteriores aplicados pasan al [historial acumulativo](REVISION_HISTORY.md#premium-composition--qea-t087). Esta tanda está aplicada y verificada; no queda en la cola pendiente. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Autor/revisor de esta pasada: AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206 (misma revisión serial, no auditor independiente). Iván Abril Palma. QEA-T087. SYNC-20261206-QEA-PREMIUM-LAYOUT.
+
+
+## Ayudas visuales científicas — QEA-T088 — plan preparado
+
+6 de diciembre de 2026. Instrucción de Iván: revisar y editar las ayudas existentes y crear las necesarias con calidad de artículo científico. Se reutiliza este único expediente. Fuente actual: [v1.11](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P1_Obstruction_and_Interface_Sufficiency_v1.11.pdf), [documento nativo](https://docs.google.com/document/d/1n-Q1rByn9SzHevW8w_FW7IYmp9N0VPJo6cggM4BzigI/edit). Predecessor exacto de esta VNext: commit 30bc1362854b438dd63694b80609c2b9c854d89e; su texto íntegro permanece en Git y en el prefijo de esta edición.
+
+La revisión distingue la forma visual de la afirmación científica. Los 32 esquemas conservan todos sus rótulos y geometría material; se corrigen separación de columnas, espacios matemáticos, tipografía y contraste. Ocho trazados/diagramas de R1–R3 se reconstruyen con las ecuaciones y contratos del artículo. Cada SVG conserva texto y descripción accesibles; la imagen de lectura tiene 2400 píxeles de ancho. Los tres nuevos paneles explican una distinción o certificado ya demostrado, sin sustituir el argumento.
+
+Impacto esperado: Alto en comprensión y verificabilidad. Riesgo: Bajo, limitado a representación, rotulación y colocación; se cotejan datos, fórmulas, leyendas y cuerpo literal. Esfuerzo: Medio para reconstrucción y revisión de las páginas. Prioridad: Primera, tanda QEA-T088. Dependencia: fuente v1.11 y ecuaciones citadas; las versiones previas no se borran. Autorización de Iván: editar, crear, integrar y publicar estas ayudas. Estado de esta entrada: preparado para aplicar y comprobar.
+
+### Sustituciones de imagen delimitadas
+
+El antes binario se conserva en el PDF/DOCX de la edición fuente, con el SHA256 de cada imagen extraída del DOCX. El después tiene SVG editable y PNG de lectura. Se conserva literalmente la leyenda de cada figura y su ubicación; reemplazar el dibujo no elimina el resultado ni su fuente.
+
+#### P1_F01 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P1_Obstruction_and_Interface_Sufficiency_v1.11.pdf), figura 1, parte DOCX `media/image4.png`; SHA256 `f7fb366af4ffffbe660835adad84ecca85988392863b25514371023ccff9d593`.
+
+**Después:** [SVG](reproduction/visual-edition/P1_F01.svg), [PNG](reproduction/visual-edition/P1_F01.png); PNG SHA256 `f3b6484bcaa12dd75ff9029f7874aece7c3dc55e92d4638f16e94f2908ea1463`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 1. Una reparación autorizada sobre v₀ debe recalificarse si la dependencia pasa a v₁ antes de ejecutar. Atestación, mandato y registro del cambio pueden seguir siendo correctos. Esquema de §1.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 1. Una reparación autorizada sobre v₀ debe recalificarse si la dependencia pasa a v₁ antes de ejecutar. Atestación, mandato y registro del cambio pueden seguir siendo correctos. Esquema de §1.
+```
+
+#### P1_F02 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P1_Obstruction_and_Interface_Sufficiency_v1.11.pdf), figura 2, parte DOCX `media/image2.png`; SHA256 `433a15a5f2ddec09e336887bb8d4d0ab527d59a833618dfa0b5e934b792d9449`.
+
+**Después:** [SVG](reproduction/visual-edition/P1_F02.svg), [PNG](reproduction/visual-edition/P1_F02.png); PNG SHA256 `f129f9f1b86ee29a602e3b1a674622c14c6303f5bc1673199c4aad2fd7938be0`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 2. Testigo exacto de insuficiencia: dos estados con igual información entregada requieren respuestas distintas. El resumen debe conservar las distinciones pertinentes para la pregunta. D3-S1, §3.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 2. Testigo exacto de insuficiencia: dos estados con igual información entregada requieren respuestas distintas. El resumen debe conservar las distinciones pertinentes para la pregunta. D3-S1, §3.
+```
+
+#### P1_F03 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P1_Obstruction_and_Interface_Sufficiency_v1.11.pdf), figura 3, parte DOCX `media/image5.png`; SHA256 `4abb2f775c54398c1c29fc910eb333be842856e02ce1aa4229e05dd243fd56cd`.
+
+**Después:** [SVG](reproduction/visual-edition/P1_F03.svg), [PNG](reproduction/visual-edition/P1_F03.png); PNG SHA256 `355313bb4653658117f404df057ca08c459d09678a9a8c9f6e69a74232d0dc48`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 3. El resumen y el soporte conservado pueden empatar para r₀; ante r₁, conservar la distinción abre una capacidad que el resumen reducido perdió. Las condiciones son las de D3-C2, §5.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 3. El resumen y el soporte conservado pueden empatar para r₀; ante r₁, conservar la distinción abre una capacidad que el resumen reducido perdió. Las condiciones son las de D3-C2, §5.
+```
+
+#### P1_F04 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P1_Obstruction_and_Interface_Sufficiency_v1.11.pdf), figura 4, parte DOCX `media/image3.png`; SHA256 `85a674b56b7ec46004ab88e55d9f76be9801e71fe7e51bb244a2b6a5ac5992f0`.
+
+**Después:** [SVG](reproduction/visual-edition/P1_F04.svg), [PNG](reproduction/visual-edition/P1_F04.png); PNG SHA256 `24b150b2dc31214bcf1e4669fc659be544e45a27c6f43fa1c367f14280f8dcfa`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 4. La recalificación enriquece el resumen mediante consultas elegibles que separan todos los pares conflictivos. El dibujo ilustra la condición de cobertura D3-R1, §6.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 4. La recalificación enriquece el resumen mediante consultas elegibles que separan todos los pares conflictivos. El dibujo ilustra la condición de cobertura D3-R1, §6.
+```
+
+#### P1_F05 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P1_Obstruction_and_Interface_Sufficiency_v1.11.pdf), figura 5, parte DOCX `media/image1.png`; SHA256 `fdd8bd4d00aa5291deef2f570f28a0159f16f46150a1ea4ee799ca4a70c1a54f`.
+
+**Después:** [SVG](reproduction/visual-edition/P1_F05.svg), [PNG](reproduction/visual-edition/P1_F05.png); PNG SHA256 `0c618f21751ff7e2d0e66dc8172bdd00c3d3e7da9605186aed79709e972af6b7`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 5. Mismas marginales locales, respuestas colectivas diferentes: el riesgo conjunto puede recorrer [0; 0,1]. La distinción requerida por la pregunta debe llegar al receptor. Ejemplo QAVA, proposición 1, y puente de §8.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 5. Mismas marginales locales, respuestas colectivas diferentes: el riesgo conjunto puede recorrer [0; 0,1]. La distinción requerida por la pregunta debe llegar al receptor. Ejemplo QAVA, proposición 1, y puente de §8.
+```
+
+#### P1_F06 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P1_Obstruction_and_Interface_Sufficiency_v1.11.pdf), figura 6, parte DOCX `media/image6.png`; SHA256 `0e8d07675cda2021cad514a561a6af2ff3c3f106e6a529d150bf70bf5ef809ba`.
+
+**Después:** [SVG](reproduction/visual-edition/P1_F06.svg), [PNG](reproduction/visual-edition/P1_F06.png); PNG SHA256 `ee2e61d8a208ea64c916b178b89cbbe6c79b1385c9a441ba858ac2cbea1cb6ce`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figura 6. El empate R2 calibra el caso conocido. La capacidad se fija antes de R3; la evidencia legítima puede llegar después. Preparación repetida y adaptación se cuentan durante toda la trayectoria. §9 y [7].
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figura 6. El empate R2 calibra el caso conocido. La capacidad se fija antes de R3; la evidencia legítima puede llegar después. Preparación repetida y adaptación se cuentan durante toda la trayectoria. §9 y [7].
+```
+
+### Identificadores de la nueva edición
+
+#### VISUAL-LAYOUT-P1-EDITION
+
+**Texto antes — completo**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.11
+```
+
+**Texto después — propuesto completo**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.12
+```
+
+#### VISUAL-LAYOUT-P1-FOOTER
+
+**Texto antes — completo**
+
+```text
+Iván Abril Palma · P1 · v1.11 · Preprint
+```
+
+**Texto después — propuesto completo**
+
+```text
+Iván Abril Palma · P1 · v1.12 · Preprint
+```
+
+AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS. La revisión visual es serial del mismo agente; no se presenta como auditoría científica independiente.

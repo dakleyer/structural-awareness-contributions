@@ -1118,3 +1118,104 @@ AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206. QEA-T085. Iván Abril Palma. SY
 La tesis y la aportación existentes quedan reunidas en un recuadro de apertura. Los resultados seleccionados se distinguen con una regla lateral discreta; las tablas usan cabecera oscura, filas alternas y cabecera repetida; las figuras mantienen su relación con las leyendas. Se revisó el PDF completo y se comprobó la igualdad del cuerpo científico, tablas, figuras, notas, subíndices y destinos de enlaces. Los únicos reemplazos de texto identifican la nueva edición en la apertura y el pie.
 
 Los pares literales y los estilos anteriores/posteriores aplicados pasan al [historial acumulativo](REVISION_HISTORY.md#premium-composition--qea-t087). Esta tanda está aplicada y verificada; no queda en la cola pendiente. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Autor/revisor de esta pasada: AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206 (misma revisión serial, no auditor independiente). Iván Abril Palma. QEA-T087. SYNC-20261206-QEA-PREMIUM-LAYOUT.
+
+
+## Ayudas visuales científicas — QEA-T088 — plan preparado
+
+6 de diciembre de 2026. Instrucción de Iván: revisar y editar las ayudas existentes y crear las necesarias con calidad de artículo científico. Se reutiliza este único expediente. Fuente actual: [v0.12](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P6-R2_Effective_Human_Contribution_v0.12.pdf), [documento nativo](https://docs.google.com/document/d/1GkbJISg1E_Rya7pv7pMpAYtwVd2hnNQzY-pHaxineRQ/edit). Predecessor exacto de esta VNext: commit 30bc1362854b438dd63694b80609c2b9c854d89e; su texto íntegro permanece en Git y en el prefijo de esta edición.
+
+La revisión distingue la forma visual de la afirmación científica. Los 32 esquemas conservan todos sus rótulos y geometría material; se corrigen separación de columnas, espacios matemáticos, tipografía y contraste. Ocho trazados/diagramas de R1–R3 se reconstruyen con las ecuaciones y contratos del artículo. Cada SVG conserva texto y descripción accesibles; la imagen de lectura tiene 2400 píxeles de ancho. Los tres nuevos paneles explican una distinción o certificado ya demostrado, sin sustituir el argumento.
+
+Impacto esperado: Alto en comprensión y verificabilidad. Riesgo: Bajo, limitado a representación, rotulación y colocación; se cotejan datos, fórmulas, leyendas y cuerpo literal. Esfuerzo: Medio para reconstrucción y revisión de las páginas. Prioridad: Primera, tanda QEA-T088. Dependencia: fuente v0.12 y ecuaciones citadas; las versiones previas no se borran. Autorización de Iván: editar, crear, integrar y publicar estas ayudas. Estado de esta entrada: preparado para aplicar y comprobar.
+
+### Sustituciones de imagen delimitadas
+
+El antes binario se conserva en el PDF/DOCX de la edición fuente, con el SHA256 de cada imagen extraída del DOCX. El después tiene SVG editable y PNG de lectura. Se conserva literalmente la leyenda de cada figura y su ubicación; reemplazar el dibujo no elimina el resultado ni su fuente.
+
+#### R2_F01 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P6-R2_Effective_Human_Contribution_v0.12.pdf), figura 1, parte DOCX `media/image1.png`; SHA256 `1e86110f40807cd31945343ed1d43b7960925e237422fcac199b8ef94c58ab1f`.
+
+**Después:** [SVG](reproduction/visual-edition/R2_F01.svg), [PNG](reproduction/visual-edition/R2_F01.png); PNG SHA256 `3a0b3f48ddf6dc80d9b3638bacb3b7a0fd7cce474cc37b43c647c97e7ede77fa`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figure 1. A contribution becomes inspectable through request, examination, review result, receiver uptake and observed effect. The comparison branch freezes a baseline and assesses outcomes under a declared intervention. The diagram is an evidence architecture, not a model of private human cognition.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figure 1. A contribution becomes inspectable through request, examination, review result, receiver uptake and observed effect. The comparison branch freezes a baseline and assesses outcomes under a declared intervention. The diagram is an evidence architecture, not a model of private human cognition.
+```
+
+#### R2_F02 — imagen antes / imagen después
+
+**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P6-R2_Effective_Human_Contribution_v0.12.pdf), figura 2, parte DOCX `media/image2.png`; SHA256 `0a7de82d0e267a337c463b456e770fffc8bee181ce6c7cc224f3ff26c99a8783`.
+
+**Después:** [SVG](reproduction/visual-edition/R2_F02.svg), [PNG](reproduction/visual-edition/R2_F02.png); PNG SHA256 `f8ac421c4fc973476b09137cbd802e3598055892c68bfd0e7f4998cf8b53c712`. Misma figura, mismo tamaño nativo y mismo contenido científico.
+
+**Leyenda antes — completa**
+
+```text
+Figure 2. Qualified recovery changes the bottleneck. With eight general slots, specialist expansion serves min(6,s)+2 obligations; with four specialist slots, general expansion serves 4+min(2,g). The required eight reviews are reached only by repairing the specialist deficiency. Curves describe the declared unit-review construction.
+```
+
+**Leyenda después — conservada completa**
+
+```text
+Figure 2. Qualified recovery changes the bottleneck. With eight general slots, specialist expansion serves min(6,s)+2 obligations; with four specialist slots, general expansion serves 4+min(2,g). The required eight reviews are reached only by repairing the specialist deficiency. Curves describe the declared unit-review construction.
+```
+
+### Adición visual R2_F03
+
+Ubicación: inmediatamente después del siguiente párrafo vigente, sin reemplazarlo. Nuevo SVG [R2_F03](reproduction/visual-edition/R2_F03.svg) y PNG de lectura. El panel conserva los contratos, unidades y condiciones de la sección identificada.
+
+**Texto antes — contexto literal completo**
+
+```text
+Figure 2. Qualified recovery changes the bottleneck. With eight general slots, specialist expansion serves min(6,s)+2 obligations; with four specialist slots, general expansion serves 4+min(2,g). The required eight reviews are reached only by repairing the specialist deficiency. Curves describe the declared unit-review construction.
+```
+
+**Texto después — contexto conservado y leyenda nueva completos**
+
+```text
+Figure 2. Qualified recovery changes the bottleneck. With eight general slots, specialist expansion serves min(6,s)+2 obligations; with four specialist slots, general expansion serves 4+min(2,g). The required eight reviews are reached only by repairing the specialist deficiency. Curves describe the declared unit-review construction.
+
+Figure 3. A Hall certificate makes the qualified-capacity bottleneck visible. Six specialist obligations share four eligible slots; two general obligations have eight separate general slots. The twelve nominal opportunities serve six of eight obligations, and the specialist deficiency is two. Two additional compatible specialist slots restore full coverage; four additional general slots leave coverage unchanged. The graph and profile bars reproduce the unit-review construction in §§4 and 9.3.
+```
+
+Entre el contexto y la leyenda nueva se inserta la imagen R2_F03; no se elimina ni acorta el párrafo anterior.
+
+### Identificadores de la nueva edición
+
+#### VISUAL-LAYOUT-R2-EDITION
+
+**Texto antes — completo**
+
+```text
+Public preprint v0.12 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Texto después — propuesto completo**
+
+```text
+Public preprint v0.13 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+#### VISUAL-LAYOUT-R2-FOOTER
+
+**Texto antes — completo**
+
+```text
+Iván Abril Palma · R2 · v0.12 · Preprint
+```
+
+**Texto después — propuesto completo**
+
+```text
+Iván Abril Palma · R2 · v0.13 · Preprint
+```
+
+AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS. La revisión visual es serial del mismo agente; no se presenta como auditoría científica independiente.

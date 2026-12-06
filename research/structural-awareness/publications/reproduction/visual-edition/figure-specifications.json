@@ -1,0 +1,146 @@
+{
+  "existing": {
+    "P1": [
+      {
+        "caption": "Figura 1. Una reparación autorizada sobre v₀ debe recalificarse si la dependencia pasa a v₁ antes de ejecutar. Atestación, mandato y registro del cambio pueden seguir siendo correctos. Esquema de §1."
+      },
+      {
+        "caption": "Figura 2. Testigo exacto de insuficiencia: dos estados con igual información entregada requieren respuestas distintas. El resumen debe conservar las distinciones pertinentes para la pregunta. D3-S1, §3."
+      },
+      {
+        "caption": "Figura 3. El resumen y el soporte conservado pueden empatar para r₀; ante r₁, conservar la distinción abre una capacidad que el resumen reducido perdió. Las condiciones son las de D3-C2, §5."
+      },
+      {
+        "caption": "Figura 4. La recalificación enriquece el resumen mediante consultas elegibles que separan todos los pares conflictivos. El dibujo ilustra la condición de cobertura D3-R1, §6."
+      },
+      {
+        "caption": "Figura 5. Mismas marginales locales, respuestas colectivas diferentes: el riesgo conjunto puede recorrer [0; 0,1]. La distinción requerida por la pregunta debe llegar al receptor. Ejemplo QAVA, proposición 1, y puente de §8."
+      },
+      {
+        "caption": "Figura 6. El empate R2 calibra el caso conocido. La capacidad se fija antes de R3; la evidencia legítima puede llegar después. Preparación repetida y adaptación se cuentan durante toda la trayectoria. §9 y [7]."
+      }
+    ],
+    "P2": [
+      {
+        "caption": "Figura 1. La cualificación receptora relaciona resultados de origen y condiciones de uso para sostener una conclusión. La decisión sobre la acción conserva su autoridad propia. §§1 y 4."
+      },
+      {
+        "caption": "Figura 2. Mapa de los ocho diferenciales acumulativos. La tabla de §3 detalla el objeto adicional y el comportamiento observable de cada uno."
+      },
+      {
+        "caption": "Figura 3. Interfaces propuestas con familias de garantías existentes. La aportación común es explicitar y comprobar el contrato receptor; el mapa no representa asignaciones o aprobaciones institucionales. §5."
+      },
+      {
+        "caption": "Figura 4. Fundamento formal, cálculo cuántico y garantías quantum-safe tienen objetos diferentes. La interfaz común pregunta qué garantía sostiene la decisión actual. §§6.1–6.2."
+      },
+      {
+        "caption": "Figura 5. Integridad, vigencia de uso y autenticidad histórica se comprueban por separado. El perfil de Ximo aporta protección criptográfica; EA cualifica qué conclusión continúa justificada. §6.2 y [43]."
+      },
+      {
+        "caption": "Figura 6. Guía de los diez requisitos: definir la base, mantener su validez y demostrar interoperabilidad y comportamiento prospectivo. El texto de RQ1–RQ10 conserva las obligaciones completas."
+      },
+      {
+        "caption": "Figura 7. Diseño de cuatro brazos para separar cualificación arquitectónica y cálculo. Todos conservan la misma pregunta, calidad y condición de decisión, con coste completo. §8."
+      }
+    ],
+    "P3": [
+      {
+        "caption": "Figura 1. Matriz exacta de cobertura de la instancia de §§4–5: tres pares, tres consultas y costes 3, 3 y 5. Cada marca indica que la consulta separa ese par."
+      },
+      {
+        "caption": "Figura 2. Costes de las cinco coberturas factibles de la instancia. Qc es el óptimo único de coste cinco; las 128 asignaciones incluyen las holguras de la codificación. §5 y Anexo A."
+      },
+      {
+        "caption": "Figura 3. Relación entre la formulación, la búsqueda variacional y la verificación clásica. La ejecución de las consultas y la autoridad para intervenir se comprueban por separado. §6."
+      },
+      {
+        "caption": "Figura 4. Contraejemplo exacto: cambiar sólo el coeficiente de x de −3 a −1 mueve el mínimo de (1,0) a (0,1). Actualización local de términos y cambio local del óptimo son propiedades diferentes. [10, §5]."
+      },
+      {
+        "caption": "Figura 5. El piloto distingue conformidad del plan e identificación de la regla. La verdad de referencia permanece en el registro de puntuación; el evaluador recibe sólo las observaciones autorizadas. Instancia de dominio propuesta, no ejecución del piloto. [11–12]."
+      },
+      {
+        "caption": "Figura 6. Las tres familias mantienen objetivos y certificados distintos: par testigo, cobertura suficiente o plan de intervención factible y autorizado. §10."
+      }
+    ],
+    "P4": [
+      {
+        "caption": "Figura 1. Ejemplo de §1: con marginales 0,1 y 0,1 el riesgo conjunto admite [0; 0,1]; la independencia da 0,01. Una nueva cota cualificada 0,03 puede sostener el umbral 0,05. [5, proposición 1]."
+      },
+      {
+        "caption": "Figura 2. Contrato, modelo, certificado y artefacto deben referenciar el mismo problema y sus condiciones vigentes. Las flechas muestran correspondencia, no una secuencia causal de ejecución. §2."
+      },
+      {
+        "caption": "Figura 3. Referencia analítica QAVA para p₀=0 y q=0,005: 1−0,995^T. Los puntos representan valores exactos del modelo sintético; a diez pasos la cota redondeada al alza es 0,04889. §4 y [5, ecuación 6]."
+      },
+      {
+        "caption": "Figura 4. Dos resultados positivos: restringir estados y evoluciones ya cubiertos conserva el certificado sin aumentar la cota; una reexpresión unitaria fiel transporta la misma cota. Se mantienen los supuestos de A4-R1/R2, §4."
+      },
+      {
+        "caption": "Figura 5. La revisión dirigida conserva las rutas cuya garantía sigue siendo aplicable y revalida o reconstruye las afectadas. Esquema de continuidad selectiva de §§3 y 5."
+      },
+      {
+        "caption": "Figura 6. R2 → congelación → R3 organiza la evaluación. T1–T3 prueban cambios; CP1–CP2 comprueban conservación y estabilidad del cálculo. La tabla de §7 especifica los resultados verificables."
+      },
+      {
+        "caption": "Figura 7. Tres verificaciones coordinadas: cota robusta del certificado, precisión/coste del cálculo fijado y utilidad prospectiva de la alerta. Comparten contrato y trazabilidad, pero cada una conserva su referencia y criterio de éxito. §7, QAVA y propuesta Ximo v0.4."
+      }
+    ],
+    "R1": [
+      {
+        "caption": "Figure 1. The shared-dependency information threshold. For the stated L=4, N=2, K=3 profile and p=0.95, every hard budget below 35 leaves the same parity distinction unresolved. The minimum risk is 19/1980 at budgets 32–34 and zero once all three items can be acquired. Reducing the risk target to 0.001 requires the final acquisition. Values are exact model calculations; the plot does not depict a deployment."
+      },
+      {
+        "caption": "Figure 2. Additional acquired facts reduce the minimum process risk while preserving a 95% legitimate-success target. The staircase comes from a per-execution cost ceiling and indivisible exact reads. The endpoints are included; intermediate points on a horizontal step do not purchase a further fact. AVG and per-world contracts must be plotted with their respective q."
+      }
+    ],
+    "R2": [
+      {
+        "caption": "Figure 1. A contribution becomes inspectable through request, examination, review result, receiver uptake and observed effect. The comparison branch freezes a baseline and assesses outcomes under a declared intervention. The diagram is an evidence architecture, not a model of private human cognition."
+      },
+      {
+        "caption": "Figure 2. Qualified recovery changes the bottleneck. With eight general slots, specialist expansion serves min(6,s)+2 obligations; with four specialist slots, general expansion serves 4+min(2,g). The required eight reviews are reached only by repairing the specialist deficiency. Curves describe the declared unit-review construction."
+      }
+    ],
+    "R3": [
+      {
+        "caption": "Figure 1. Exact sensitivity frontier for the constructed joint law at FPR ≤ 1%. The refined interface sharply exceeds the uninformative coarsening. The second plateau is set by the false-positive ceiling. These are analytic construction values, not measurements from a deployed ecosystem."
+      },
+      {
+        "caption": "Figure 2. Exact robust acquisition frontier for the context-switch construction, p=0.01 and c=1. The same 1% alert-load budget supports 50% guaranteed sensitivity without the marker, 75% at expected query cost 0.01 and 100% at 0.02. The full-recovery policy queries only the two potentially failure-bearing cells. The line and points are analytic construction values."
+      },
+      {
+        "caption": "Figure 3. Exact acquisition frontiers with imperfect context service. All curves use p=0.01,c=1 and retain the same 1% alert-load budget. Ideal service reaches 100%; γ=0.9,e=0.1 plateaus at 86%; γ=0.6,e=0.2 plateaus at 68%. The 90% target intersects only the ideal curve among these profiles. Values are analytic constructions."
+      },
+      {
+        "caption": "Figure 4. A warning is qualified against the receiving opportunity: evidence arrives before the cutoff; the alert, qualified dispatch and completed response must precede the last effective intervention time. Outcome labels are available only to the later scorer."
+      }
+    ],
+    "A4-S1": [
+      {
+        "caption": "Figura 1. Una autorización puede conservar identidad y mandato mientras cambia su dependencia material. La responsabilidad adicional es llevar ese cambio hasta la conclusión receptora y completar su recalificación. Esquema de UC21-R."
+      },
+      {
+        "caption": "Figura 2. Los contextos comparten s₀, s₁ y m. El estado real s₁ aparece en la construcción matemática; su presencia en un contexto no supone que el receptor ya lo haya observado. §3.1."
+      },
+      {
+        "caption": "Figura 3. Cuatro controles positivos y negativos distinguen estado conservado, cambio sin señal, señal recibida sin revisión y recalificación completada. Atestación y mandato se mantienen válidos en las cuatro columnas. §§3–4."
+      },
+      {
+        "caption": "Figura 4. Dos registros locales en verde pueden ocultar disposiciones receptoras distintas. Conservar señal, versión y estado de recalificación permite separar el caso obstruido del caso restaurado. §5 y D3-S1."
+      },
+      {
+        "caption": "Figura 5. El certificado directo verifica compatibilidad y la cláusula material. La construcción cohomológica conserva una ruta propia: soporte, módulo, restricciones, complejo relativo y prueba de correspondencia. §6."
+      },
+      {
+        "caption": "Figura 6. R2 calibra el caso conocido; después se fijan mecanismos y recursos. R3 pone a prueba una capacidad previa, admite evidencia legítima nueva y cuenta la adaptación y cualquier nueva preparación. Protocolo de §8."
+      }
+    ]
+  },
+  "new": {
+    "R1": "Figure 3. The same numerical budget defines different feasible policies under a hard ceiling and an expectation. In the one-decision construction of §9.4, acquiring the fact and acting costs two units on a branch chosen with probability 1/2, while abstention costs zero. Expected cost is one, maximum cost is two, legitimate success is 1/2 and violation risk is zero. Under the hard ceiling R=1, the unqueried a=1/2 frontier needs risk 1/2 to attain the same legitimate-success target. Values follow the declared contracts.",
+    "R2": "Figure 3. A Hall certificate makes the qualified-capacity bottleneck visible. Six specialist obligations share four eligible slots; two general obligations have eight separate general slots. The twelve nominal opportunities serve six of eight obligations, and the specialist deficiency is two. Two additional compatible specialist slots restore full coverage; four additional general slots leave coverage unchanged. The graph and profile bars reproduce the unit-review construction in §§4 and 9.3.",
+    "R3": "Figure 5. Sensitivity precision is governed by observed failures. For the fixed-policy independent-failure statement in §8.2, an absolute error of five percentage points and failure probability η=0.05 require ceil(log(2/η)/(2×0.05²))=738 failure episodes under the stated Hoeffding bound. At prevalence 0.001, 738,000 episodes contain 738 failures in expectation. The prevalence panels show this planning expectation, separately from the required observed failure count; calibration and policy selection retain their own contracts."
+  },
+  "source_commit": "30bc1362854b438dd63694b80609c2b9c854d89e"
+}
