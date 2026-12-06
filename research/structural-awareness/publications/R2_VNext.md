@@ -1085,3 +1085,178 @@ Edición vigente: [v0.9](https://docs.google.com/document/d/170I60AynhqQ6WSRPEV3
 Prioridad Primera; impacto Alto en comprensión; riesgo Bajo, revisado contra las condiciones, cifras y atribuciones; esfuerzo Alto por lectura y verificación de las ediciones completas. Se mantienen los resultados y la fuerza del argumento. No queda un par de esta tanda en la cola pendiente.
 
 AGENT-IVAN-CODEX-QEA-READABILITY-20261206. QEA-T083. Iván Abril Palma. SYNC-20261206-QEA-READABILITY. Planes preparados en 07b84358bd9b7ae2997d482f7992ab29da5c348c y 26f3c105ad243fb60a8410d1452320035c5f714e; incorporados tras cotejo literal y visual.
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.9](https://docs.google.com/document/d/170I60AynhqQ6WSRPEV3USmqLzmWQ3A91JjFvtMrJNhg/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.10. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** Qualified delivery remains necessary,not sufficient evidence of causal benefit. The valuable unchanged answer remains in the opening; review,uptake and causal effect retain separate records.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-R2-01
+
+Ubicación: párrafo fuente 7,índices nativos 258–431.
+
+Texto antes — viejo literal completo:
+
+```text
+Core claim. Effective human contribution requires an executable, qualified route from the judgment a decision needs to an intervention completed before its useful deadline.
+```
+
+Texto después — propuesto completo:
+
+```text
+Core claim. Effective human contribution has to reach the decision. It requires an executable, qualified route from the judgment needed to an intervention completed before its useful deadline.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-02
+
+Ubicación: párrafo fuente 11,índices nativos 753–1004.
+
+Texto antes — viejo literal completo:
+
+```text
+Reader takeaway. Recover the qualified capacity that serves the binding obligations, reserve the resources needed to use it and follow its contribution into the decision. Generic free time and approval counts do not measure that delivered capability.
+```
+
+Texto después — propuesto completo:
+
+```text
+Reader takeaway. Put qualified capacity where the binding obligations are, reserve the resources needed to use it and follow its contribution into the decision. Free time in general and counts of approvals do not measure that delivered capability.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-03
+
+Ubicación: párrafo fuente 23,índices nativos 3483–4063.
+
+Texto antes — viejo literal completo:
+
+```text
+An agentic service may record a human approval while the relevant person lacks current information, cannot interrupt the affected action, or shares a deadline with several other commitments. Another service may have a qualified reviewer who performs a valuable examination yet leaves exactly the same final answer as the machine. A third may spend substantial human time reconstructing context that a coherent interface should already supply. These situations call for different engineering responses. They cannot be diagnosed from a human-in-the-loop label or an approval count.
+```
+
+Texto después — propuesto completo:
+
+```text
+A human approval appears in the record. Yet the person may lack current information, be unable to interrupt the action, or face several commitments with the same deadline. Elsewhere, a qualified reviewer examines the case carefully and leaves the machine's final answer unchanged. In a third service, people spend substantial time rebuilding context that a coherent interface should already provide.
+These are different situations, calling for different repairs. A human-in-the-loop label or an approval count cannot tell them apart.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-04
+
+Ubicación: párrafo fuente 24,índices nativos 4063–4337.
+
+Texto antes — viejo literal completo:
+
+```text
+This article studies effective human contribution to a specified decision process. It connects three questions. Can the required intervention be delivered? What work and information did the review contribute? How can the architecture recover capacity for that contribution?
+```
+
+Texto después — propuesto completo:
+
+```text
+The article follows effective human contribution into a specified decision process. Can the required intervention actually be delivered? What work and information does the review contribute? How can the architecture recover the capacity that contribution needs? These three questions guide the investigation.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-05
+
+Ubicación: párrafo fuente 25,índices nativos 4337–4596.
+
+Texto antes — viejo literal completo:
+
+```text
+The first question concerns feasibility. The second needs a review record and, for claims of causal benefit, a defensible comparison. The third concerns how human work is produced and allocated, including avoidable burden introduced by fragmented interfaces.
+```
+
+Texto después — propuesto completo:
+
+```text
+First comes feasibility. Then comes the review record and, for claims of causal benefit, a defensible comparison. Finally comes the way the architecture produces and allocates human work, including the avoidable burden of fragmented interfaces. Each question needs its own evidence.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-06
+
+Ubicación: párrafo fuente 308,índices nativos 68418–68735.
+
+Texto antes — viejo literal completo:
+
+```text
+Effective human contribution has an engineering structure. First, the required judgment needs a qualified route to the decision before its useful deadline. Second, the review needs to leave evidence of what it examined and supplied. Third, the receiving process needs to show how it used that contribution in action.
+```
+
+Texto después — propuesto completo:
+
+```text
+Follow the judgment all the way to the decision. It needs a qualified route that arrives before the useful deadline. The review needs to show what it examined and supplied. The receiving process needs to show how it used that contribution in action. Together, these steps give effective human contribution its engineering structure.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-07
+
+Ubicación: párrafo fuente 309,índices nativos 68735–68843.
+
+Texto antes — viejo literal completo:
+
+```text
+A causal comparison then answers a further question: what difference did the specified review process make?
+```
+
+Texto después — propuesto completo:
+
+```text
+Then ask the causal question: what difference did this specified review process make? A causal comparison supplies the way to answer it.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-08
+
+Ubicación: párrafo fuente 312,índices nativos 69326–69585.
+
+Texto antes — viejo literal completo:
+
+```text
+Together these results support a concrete design objective: preserve scarce qualified judgment for the decisions that require it, choose a complete repair with a matching cost certificate, and demonstrate the delivered contribution at the receiving decision.
+```
+
+Texto después — propuesto completo:
+
+```text
+The design objective is concrete: keep scarce qualified judgment available for the decisions that need it, choose a complete repair backed by a matching cost certificate, and show the contribution delivered to the receiving decision. The results above support that sequence.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-VERSION
+
+Ubicación: párrafo fuente 4,índices nativos 132–218.
+
+Texto antes — viejo literal completo:
+
+```text
+Public preprint v0.9 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Texto después — propuesto completo:
+
+```text
+Public preprint v0.10 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+

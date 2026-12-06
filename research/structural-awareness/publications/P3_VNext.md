@@ -527,3 +527,178 @@ Edición vigente: [v0.13](https://docs.google.com/document/d/1CmZ5A789s26BEeYi--
 Prioridad Primera; impacto Alto en comprensión; riesgo Bajo, revisado contra las condiciones, cifras y atribuciones; esfuerzo Alto por lectura y verificación de las ediciones completas. Se mantienen los resultados y la fuerza del argumento. No queda un par de esta tanda en la cola pendiente.
 
 AGENT-IVAN-CODEX-QEA-READABILITY-20261206. QEA-T083. Iván Abril Palma. SYNC-20261206-QEA-READABILITY. Planes preparados en 07b84358bd9b7ae2997d482f7992ab29da5c348c y 26f3c105ad243fb60a8410d1452320035c5f714e; incorporados tras cotejo literal y visual.
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.13](https://docs.google.com/document/d/1CmZ5A789s26BEeYi--XClNc-YCoyvsaeN-Vio7JGZ5M/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.14. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** La búsqueda sigue siendo selección de consultas de menor coste legítimo. No se convierte la ruta variacional en una ventaja medida ni se altera la equivalencia del óptimo.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-P3-01
+
+Ubicación: párrafo fuente 6,índices nativos 266–455.
+
+Texto antes — viejo literal completo:
+
+```text
+Tesis central. La recalificación puede dirigirse a las distinciones exactas que faltan para responder a una pregunta, con un coste de adquisición explícito y un certificado de suficiencia.
+```
+
+Texto después — propuesto completo:
+
+```text
+Tesis central. La pregunta permite dirigir la búsqueda. La recalificación puede concentrarse en las distinciones exactas que faltan para responderla, con un coste de adquisición explícito y un certificado de que la información basta.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-02
+
+Ubicación: párrafo fuente 10,índices nativos 822–1006.
+
+Texto antes — viejo literal completo:
+
+```text
+Idea que debe quedar. El producto es un plan de información suficiente y de coste certificado para la decisión concreta: qué adquirir, cuánto cuesta y qué testigo demuestra que basta.
+```
+
+Texto después — propuesto completo:
+
+```text
+Idea que debe quedar. Al final debe haber un plan de información que permita decidir: qué adquirir, cuánto cuesta y qué testigo demuestra que basta. Suficiencia y coste quedan certificados para esa decisión concreta.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-03
+
+Ubicación: párrafo fuente 21,índices nativos 2747–3196.
+
+Texto antes — viejo literal completo:
+
+```text
+El Artículo 1 caracteriza cuándo una premisa material ha dejado de estar preservada y cuándo la información entregada permite decidirlo. Una operación puede quedar bloqueada por una diferencia precisa: origen compartido de evidencias, cambio de alcance, versión de una dependencia o capacidad de respuesta que ya no llega a tiempo. El trabajo siguiente es encontrar la combinación de fuentes que resuelve esa diferencia con el menor coste legítimo.
+```
+
+Texto después — propuesto completo:
+
+```text
+Una decisión puede atascarse en una diferencia muy precisa: dos evidencias comparten origen, cambió un alcance, una dependencia tiene otra versión o la respuesta ya no llega a tiempo. El Artículo 1 caracteriza cuándo la premisa material deja de estar preservada y cuándo la información entregada permite reconocerlo.
+Aquí damos el paso siguiente: encontrar la combinación de fuentes que resuelve esa diferencia con el menor coste legítimo.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-04
+
+Ubicación: párrafo fuente 22,índices nativos 3196–3375.
+
+Texto antes — viejo literal completo:
+
+```text
+La pregunta principal es: «¿Qué conjunto de consultas o pruebas basta para recuperar la suficiencia de esta decisión, y qué parte de la base anterior sigue siendo reutilizable?».
+```
+
+Texto después — propuesto completo:
+
+```text
+La pregunta que guía la búsqueda es concreta: «¿Qué conjunto de consultas o pruebas basta para recuperar la suficiencia de esta decisión, y qué parte de la base anterior sigue siendo reutilizable?».
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-05
+
+Ubicación: párrafo fuente 23,índices nativos 3375–3619.
+
+Texto antes — viejo literal completo:
+
+```text
+Aquí hay que elegir qué fuentes consultar. Aunque todas las condiciones de un estado sean evaluables, distintas fuentes pueden cubrir obligaciones diferentes y compartir costes. Encontrar la mejor selección puede exigir explorar combinaciones.
+```
+
+Texto después — propuesto completo:
+
+```text
+No basta con disponer de fuentes: hay que elegir cuáles consultar. Todas las condiciones de un estado pueden ser evaluables y, aun así, distintas fuentes cubrir obligaciones diferentes y compartir costes. La mejor selección puede encontrarse sólo después de explorar combinaciones.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-06
+
+Ubicación: párrafo fuente 24,índices nativos 3619–3813.
+
+Texto antes — viejo literal completo:
+
+```text
+La formulación especifica exactamente qué combinaciones estudia. La dificultad no se atribuye al mero hecho de tener más premisas, sino al problema de selección que éstas y las fuentes definen.
+```
+
+Texto después — propuesto completo:
+
+```text
+La formulación dice exactamente qué combinaciones se estudian. La dificultad nace del problema de selección que definen las premisas y las fuentes; acumular más premisas, por sí solo, no la explica.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-07
+
+Ubicación: párrafo fuente 217,índices nativos 41359–41733.
+
+Texto antes — viejo literal completo:
+
+```text
+La unión de EA y cuántica se vuelve técnicamente concreta al elegir la recalificación que falta para una decisión. El corpus ya contenía el criterio de suficiencia, los pares conflictivos y la ruta de selección de consultas. Esta versión los conecta mediante una reducción QUBO/Ising explícita, una prueba de conservación del óptimo y una instancia enumerada completamente.
+```
+
+Texto después — propuesto completo:
+
+```text
+Elegir la recalificación que falta para una decisión da una forma técnica concreta al encuentro entre EA y cuántica. El corpus ya contenía el criterio de suficiencia, los pares conflictivos y la selección de consultas. La reducción QUBO/Ising explícita, la prueba de conservación del óptimo y la instancia completamente enumerada conectan ahora esas piezas.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-08
+
+Ubicación: párrafo fuente 218,índices nativos 41733–42094.
+
+Texto antes — viejo literal completo:
+
+```text
+El beneficio arquitectónico es recuperar y mantener una base suficiente mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar cómo obtener candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión se vinculan en un contrato que sigue siendo aplicable bajo cambio cuando sus condiciones continúan establecidas.
+```
+
+Texto después — propuesto completo:
+
+```text
+El resultado arquitectónico es volver a disponer de una base suficiente y mantenerla mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar la búsqueda de candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan unidos por un contrato: bajo cambio, sigue siendo aplicable mientras sus condiciones continúen establecidas.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-VERSION
+
+Ubicación: párrafo fuente 2,índices nativos 59–164.
+
+Texto antes — viejo literal completo:
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.13
+```
+
+Texto después — propuesto completo:
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.14
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+

@@ -402,3 +402,178 @@ Edición vigente: [v0.8](https://docs.google.com/document/d/1iFonk3oW8RqRc1Au5I_
 Prioridad Primera; impacto Alto en comprensión; riesgo Bajo, revisado contra las condiciones, cifras y atribuciones; esfuerzo Alto por lectura y verificación de las ediciones completas. Se mantienen los resultados y la fuerza del argumento. No queda un par de esta tanda en la cola pendiente.
 
 AGENT-IVAN-CODEX-QEA-READABILITY-20261206. QEA-T083. Iván Abril Palma. SYNC-20261206-QEA-READABILITY. Planes preparados en 07b84358bd9b7ae2997d482f7992ab29da5c348c y 26f3c105ad243fb60a8410d1452320035c5f714e; incorporados tras cotejo literal y visual.
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.8](https://docs.google.com/document/d/1iFonk3oW8RqRc1Au5I_6e5d7K1SCG0ZIyXGgCUcVoE0/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.9. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** Process-wide risk and legitimate delivery remain distinct from technical completion. A delivery preceded by a violation remains illegitimate; authorized state creation is not rewritten as passive retrieval.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-R1-01
+
+Ubicación: párrafo fuente 7,índices nativos 299–477.
+
+Texto antes — viejo literal completo:
+
+```text
+Core claim. The information available before an irreversible effect determines a calculable frontier between cost, process-wide violation risk and legitimate completed delivery.
+```
+
+Texto después — propuesto completo:
+
+```text
+Core claim. Before an irreversible effect, the available information sets a calculable frontier: how much the process can cost, how much process-wide violation risk it can carry and how much legitimate delivery it can complete.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-02
+
+Ubicación: párrafo fuente 11,índices nativos 792–1022.
+
+Texto antes — viejo literal completo:
+
+```text
+Reader takeaway. A useful frontier identifies the obstruction and the information or authorized operation that restores feasibility at a certified cost. This turns an impossibility statement into a constructive resource decision.
+```
+
+Texto después — propuesto completo:
+
+```text
+Reader takeaway. A useful frontier does more than locate the obstruction. It identifies the information or authorized operation that restores feasibility, at a certified cost. Impossibility becomes a concrete resource decision.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-03
+
+Ubicación: párrafo fuente 24,índices nativos 3871–4450.
+
+Texto antes — viejo literal completo:
+
+```text
+A distributed service may have enough computation to assemble a high-quality answer and still lack the information that makes the resulting action admissible. A planner can find an attractive route without establishing a current permission; a collective evaluator can combine locally correct results without resolving a shared dependency; and an escalation service can produce a recommendation after the useful intervention window has closed. These are different mechanisms, but they share an engineering question: what must be acquired, verified and paid for before the effect?
+```
+
+Texto después — propuesto completo:
+
+```text
+A planner finds an attractive route, but has not established the current permission to use it. A collective evaluator combines locally correct results, but leaves a shared dependency unresolved. An escalation service delivers its recommendation after the useful intervention window has closed.
+Each service may have enough computation to assemble a high-quality answer and still lack what makes the resulting action admissible. The mechanisms differ; the engineering question is shared: what must be acquired, verified and paid for before the effect?
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-04
+
+Ubicación: párrafo fuente 25,índices nativos 4450–4700.
+
+Texto antes — viejo literal completo:
+
+```text
+The object of study is a feasible region: all combinations of targets achievable by policies admitted under a specified information contract. A policy may acquire information adaptively, remember it, coordinate, reuse evidence, randomize or abstain.
+```
+
+Texto después — propuesto completo:
+
+```text
+That question leads to a feasible region: the combinations of targets that policies can achieve under a specified information contract. The policies may acquire information adaptively, remember it, coordinate, reuse evidence, randomize or abstain. All these possibilities belong to the object we study.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-05
+
+Ubicación: párrafo fuente 27,índices nativos 5121–5464.
+
+Texto antes — viejo literal completo:
+
+```text
+This article develops the programme from the existing R01 proofs. Its primary efficacy measure is legitimate delivery: a result preceded by an inadmissible effect does not become legitimate merely because it later meets a technical target. We record technical delivery separately so that the reader can see exactly what a controller achieved.
+```
+
+Texto después — propuesto completo:
+
+```text
+The existing R01 proofs are the starting point. The article makes legitimate delivery its primary efficacy measure: a delivery preceded by an inadmissible effect does not become legitimate merely because the process later reaches a technical target. Technical delivery stays in the record as a separate outcome, showing exactly what the controller achieved.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-06
+
+Ubicación: párrafo fuente 279,índices nativos 57047–57310.
+
+Texto antes — viejo literal completo:
+
+```text
+The models locate the exact point at which three requirements become jointly achievable: a hard cost ceiling, a process-wide violation bound and a legitimate-success target. Under its assumptions, the causal information cut bounds every admitted adaptive policy.
+```
+
+Texto después — propuesto completo:
+
+```text
+The three requirements can now be read together: a hard cost ceiling, a process-wide violation bound and a legitimate-success target. The models locate the exact point where all three become achievable. Under its assumptions, the causal information cut bounds every admitted adaptive policy.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-07
+
+Ubicación: párrafo fuente 281,índices nativos 57712–57995.
+
+Texto antes — viejo literal completo:
+
+```text
+The engineering consequence is a precise resource question: which distinctions must be resolved before an irreversible effect, and at what fully accounted cost? A frontier supported by both a universal lower bound and attaining controls answers that question for the declared model.
+```
+
+Texto después — propuesto completo:
+
+```text
+The engineering question returns with a precise answer: which distinctions must be resolved before an irreversible effect, and at what fully accounted cost? For the declared model, the universal lower bound marks the limit and the attaining controls show how to reach it.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-08
+
+Ubicación: párrafo fuente 283,índices nativos 58315–58560.
+
+Texto antes — viejo literal completo:
+
+```text
+When a required institutional state has not been created, the clarification programme also prices its authorized creation and absorption; Section 9.6 constructs the complete safe policy rather than treating that change as another retrieved bit.
+```
+
+Texto después — propuesto completo:
+
+```text
+Sometimes the missing item is not a fact waiting to be retrieved: the required institutional state has not yet been created. The clarification programme prices its authorized creation and absorption. Section 9.6 constructs the complete safe policy for that change.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-VERSION
+
+Ubicación: párrafo fuente 4,índices nativos 209–259.
+
+Texto antes — viejo literal completo:
+
+```text
+Public preprint v0.8 | 5 December 2026 | R01 / P5
+```
+
+Texto después — propuesto completo:
+
+```text
+Public preprint v0.9 | 5 December 2026 | R01 / P5
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+

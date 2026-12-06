@@ -5388,5 +5388,24 @@
     "remaining_prepared_pairs": 0,
     "new_active_vnext": 0,
     "history": "REVISION_HISTORY.md#edición-de-fluidez-y-comprensión-incorporada--qea-t083"
+  },
+  "article_narrative_review": {
+    "task": "QEA-T084",
+    "status": "72 literal pairs prepared; authorized incorporation in progress",
+    "source_commit": "4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b",
+    "prose_pairs": 64,
+    "edition_identifiers": 8,
+    "fidelity_review": {
+      "P1": "Se conserva la suficiencia relativa a la pregunta y la separación entre dato disponible,entrega y decisión. El episodio v₀→v₁ no se convierte en fallo general de toda autorización.",
+      "P2": "La coincidencia de origen revisa la corroboración,sin volver falsas las referencias. La fuente conserva propiedad del resultado; receptor y autoridad mantienen sus responsabilidades distintas.",
+      "P3": "La búsqueda sigue siendo selección de consultas de menor coste legítimo. No se convierte la ruta variacional en una ventaja medida ni se altera la equivalencia del óptimo.",
+      "P4": "La conservación de garantía sigue condicionada a la aplicabilidad demostrada. Se preservan exactamente marginales,independencia justificada,cota y umbral del ejemplo.",
+      "R1": "Process-wide risk and legitimate delivery remain distinct from technical completion. A delivery preceded by a violation remains illegitimate; authorized state creation is not rewritten as passive retrieval.",
+      "R2": "Qualified delivery remains necessary,not sufficient evidence of causal benefit. The valuable unchanged answer remains in the opening; review,uptake and causal effect retain separate records.",
+      "R3": "The observation cutoff,alert burden,timely availability,conditional error and qualified response remain explicit. Constructed recovery and the next prospective empirical test retain their distinct status.",
+      "A4-S1": "Las secciones compatibles tienen pegado; ese pegado incumple A. Recibir señal sin revisión sigue fallando, y sólo la recalificación completada restaura el caso definido."
+    },
+    "new_vnext": 0,
+    "source_results_modified": 0
   }
 }

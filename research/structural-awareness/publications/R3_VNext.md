@@ -1777,3 +1777,178 @@ Edición vigente: [v0.11](https://docs.google.com/document/d/1MDAEYcsnelG4epoYhs
 Prioridad Primera; impacto Alto en comprensión; riesgo Bajo, revisado contra las condiciones, cifras y atribuciones; esfuerzo Alto por lectura y verificación de las ediciones completas. Se mantienen los resultados y la fuerza del argumento. No queda un par de esta tanda en la cola pendiente.
 
 AGENT-IVAN-CODEX-QEA-READABILITY-20261206. QEA-T083. Iván Abril Palma. SYNC-20261206-QEA-READABILITY. Planes preparados en 07b84358bd9b7ae2997d482f7992ab29da5c348c y 26f3c105ad243fb60a8410d1452320035c5f714e; incorporados tras cotejo literal y visual.
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.11](https://docs.google.com/document/d/1MDAEYcsnelG4epoYhshPJD2F3dqgSR8oHUUycTJKvXY/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.12. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** The observation cutoff,alert burden,timely availability,conditional error and qualified response remain explicit. Constructed recovery and the next prospective empirical test retain their distinct status.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-R3-01
+
+Ubicación: párrafo fuente 6,índices nativos 261–403.
+
+Texto antes — viejo literal completo:
+
+```text
+Core claim. Prospective warning is determined by the evidence available before the cutoff and the qualified response that can use it in time.
+```
+
+Texto después — propuesto completo:
+
+```text
+Core claim. A prospective warning depends on what the evidence can reveal before the cutoff and on a qualified response able to use it in time.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-02
+
+Ubicación: párrafo fuente 10,índices nativos 707–962.
+
+Texto antes — viejo literal completo:
+
+```text
+Reader takeaway. The result identifies what limits the warning, which observation can recover it and which receiving capacity makes it actionable. Prediction, timely information and completed response become linked parts of a verifiable warning contract.
+```
+
+Texto después — propuesto completo:
+
+```text
+Reader takeaway. Find what limits the warning, identify the observation that can recover it, and establish the receiving capacity that makes it actionable. Prediction, timely information and completed response form one verifiable warning contract.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-03
+
+Ubicación: párrafo fuente 20,índices nativos 3229–3780.
+
+Texto antes — viejo literal completo:
+
+```text
+A failed interaction may be predictable even when each participating service passes its own checks. Consider an agent ecosystem whose services report valid credentials, correct local executions and current interface versions. A receiving decision can still combine those observations under a dependency that has changed. A useful warning identifies that future problem early enough, with few enough false alarms, for a qualified receiver to respond. Adding another score to the same observations does not automatically supply the missing distinction.
+```
+
+Texto después — propuesto completo:
+
+```text
+The credentials are valid. Local executions are correct. Interface versions are current. Yet the receiving decision may combine those observations under a dependency that has changed, and the interaction can fail.
+That failure may be predictable. A useful warning must identify it early enough, with few enough false alarms, for a qualified receiver to respond. Another score over the same observations does not automatically reveal the missing distinction.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-04
+
+Ubicación: párrafo fuente 21,índices nativos 3780–4041.
+
+Texto antes — viejo literal completo:
+
+```text
+The design question is direct: which failures can be detected from the information available before a declared cutoff, under a declared burden on the receiver? The answer is a feasible set—a range of achievable combinations—rather than a single accuracy score.
+```
+
+Texto después — propuesto completo:
+
+```text
+What can the system see coming? More precisely, which failures can it detect from the information available before a declared cutoff, under a declared burden on the receiver? The answer is a feasible set—a range of achievable combinations—rather than a single accuracy score.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-05
+
+Ubicación: párrafo fuente 22,índices nativos 4041–4319.
+
+Texto antes — viejo literal completo:
+
+```text
+High sensitivity alone may still produce an unusable warning: too many alerts, the wrong receiver, or arrival after the last useful intervention. Even a finely calibrated probability can carry no useful distinction if all relevant worlds produce the same permitted observation.
+```
+
+Texto después — propuesto completo:
+
+```text
+A warning can detect many failures and still be unusable. It may raise too many alerts, reach the wrong receiver or arrive after the last useful intervention. Even a finely calibrated probability cannot supply a useful distinction when all relevant worlds produce the same permitted observation.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-06
+
+Ubicación: párrafo fuente 23,índices nativos 4319–4703.
+
+Texto antes — viejo literal completo:
+
+```text
+The certificate guides three engineering choices. If a policy lies below the current frontier, better processing of the available evidence may improve it. If the target lies outside that frontier, meeting it requires an eligible observation change or a declared budget change. If a statistically attainable warning misses its receiving opportunity, dispatch or response needs repair.
+```
+
+Texto después — propuesto completo:
+
+```text
+The certificate tells the engineer where to look next. Below the current frontier, better processing of the available evidence may help. Outside it, the target requires an eligible observation change or a declared budget change. When a statistically attainable warning misses its receiving opportunity, the repair belongs in dispatch or response.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-07
+
+Ubicación: párrafo fuente 373,índices nativos 79717–80165.
+
+Texto antes — viejo literal completo:
+
+```text
+The contract supplies an end-to-end design sequence. First, reconstruct the operating law from qualified observations or logged randomized acquisition. Next, solve the strongest permitted detector or robust query policy. Qualify the information service's timely availability and conditional error, allocate receiving slots using an explicit value and matching certificate, and verify actual completion. Evaluate the intervention effect separately.
+```
+
+Texto después — propuesto completo:
+
+```text
+Follow the warning from evidence to completed response. Reconstruct the operating law from qualified observations or logged randomized acquisition. Solve the strongest permitted detector or robust query policy. Establish the information service's timely availability and conditional error. Allocate receiving slots with an explicit value and matching certificate, then verify completion. The intervention effect is evaluated separately.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-08
+
+Ubicación: párrafo fuente 376,índices nativos 80765–81197.
+
+Texto antes — viejo literal completo:
+
+```text
+The constructed strict recovery demonstrates the method with a substantial, exact change in attainable sensitivity. The next empirical question is whether a real pre-cutoff dependency signal creates a comparable refinement under realistic acquisition costs and response constraints. That question has a concrete prospective test in Section 10 and a classical reference optimum against which any proposed acceleration can be judged.
+```
+
+Texto después — propuesto completo:
+
+```text
+The constructed recovery makes the change in attainable sensitivity substantial and exact. It also gives the next empirical question a precise shape: can a real dependency signal, available before the cutoff, create a comparable refinement at realistic acquisition costs and under response constraints? Section 10 provides the prospective test. The classical reference optimum provides the standard against which to judge any proposed acceleration.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-VERSION
+
+Ubicación: párrafo fuente 3,índices nativos 139–221.
+
+Texto antes — viejo literal completo:
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.11, 6 December 2026P7 / R3
+```
+
+Texto después — propuesto completo:
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.12, 6 December 2026P7 / R3
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+

@@ -524,3 +524,177 @@ Edición vigente: [v0.12](https://docs.google.com/document/d/1guI7_C5b4xHFWKJh3p
 Prioridad Primera; impacto Alto en comprensión; riesgo Bajo, revisado contra las condiciones, cifras y atribuciones; esfuerzo Alto por lectura y verificación de las ediciones completas. Se mantienen los resultados y la fuerza del argumento. No queda un par de esta tanda en la cola pendiente.
 
 AGENT-IVAN-CODEX-QEA-READABILITY-20261206. QEA-T083. Iván Abril Palma. SYNC-20261206-QEA-READABILITY. Planes preparados en 07b84358bd9b7ae2997d482f7992ab29da5c348c y 26f3c105ad243fb60a8410d1452320035c5f714e; incorporados tras cotejo literal y visual.
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.12](https://docs.google.com/document/d/1guI7_C5b4xHFWKJh3pCqZgml8tPh9ujaXRbqYI7L1ng/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.13. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** La conservación de garantía sigue condicionada a la aplicabilidad demostrada. Se preservan exactamente marginales,independencia justificada,cota y umbral del ejemplo.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-P4-01
+
+Ubicación: párrafo fuente 6,índices nativos 273–455.
+
+Texto antes — viejo literal completo:
+
+```text
+Tesis central. Una garantía puede conservarse a través del cambio cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que el nuevo uso requiere.
+```
+
+Texto después — propuesto completo:
+
+```text
+Tesis central. Un cambio no obliga por sí solo a empezar de cero. Una garantía puede conservarse cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que requiere el nuevo uso.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-02
+
+Ubicación: párrafo fuente 10,índices nativos 792–971.
+
+Texto antes — viejo literal completo:
+
+```text
+Idea que debe quedar. La continuidad se construye conservando prueba válida, identificando el cambio material y completando a tiempo la garantía que necesita la decisión vigente.
+```
+
+Texto después — propuesto completo:
+
+```text
+Idea que debe quedar. La continuidad se construye: conservar la prueba válida, reconocer el cambio material y completar a tiempo la garantía que necesita la decisión de ahora.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-03
+
+Ubicación: párrafo fuente 13,índices nativos 980–1271.
+
+Texto antes — viejo literal completo:
+
+```text
+Una evaluación cuántica puede seguir calculando con precisión una cantidad que ya no responde a la decisión actual. El problema aparece cuando cambia el contexto: hay que comprobar que la operación, la pregunta, la evidencia, el modelo, el certificado y el cálculo siguen correspondiéndose.
+```
+
+Texto después — propuesto completo:
+
+```text
+El cálculo puede seguir siendo preciso y haber dejado de responder a la pregunta que importa. Eso puede ocurrir en una evaluación cuántica cuando cambia el contexto. Entonces hay que volver a comprobar la correspondencia entre la operación, la pregunta, la evidencia, el modelo, el certificado y el cálculo.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-04
+
+Ubicación: párrafo fuente 14,índices nativos 1271–1482.
+
+Texto antes — viejo literal completo:
+
+```text
+Este artículo ofrece un protocolo para mantener esa correspondencia. Identifica el cambio material, conserva las garantías que siguen siendo aplicables y reconstruye la parte afectada dentro de la ventana útil.
+```
+
+Texto después — propuesto completo:
+
+```text
+El protocolo de este artículo sigue ese hilo. Localiza el cambio material, conserva las garantías que todavía se aplican y reconstruye la parte afectada antes de que termine la ventana útil.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-05
+
+Ubicación: párrafo fuente 20,índices nativos 2518–2764.
+
+Texto antes — viejo literal completo:
+
+```text
+Dos agentes tienen, cada uno, una probabilidad de fallo de 0,1. Esos dos valores no determinan por sí solos la probabilidad de que fallen juntos: ésta puede estar entre cero y 0,1. Si la independencia está justificada, el valor conjunto es 0,01.
+```
+
+Texto después — propuesto completo:
+
+```text
+Cada uno de dos agentes tiene una probabilidad de fallo de 0,1. La cifra parece sencilla; la pregunta conjunta es otra: ¿qué probabilidad hay de que fallen los dos? Con esos dos valores, puede estar entre cero y 0,1. Si la independencia está justificada, es 0,01.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-06
+
+Ubicación: párrafo fuente 21,índices nativos 2764–3215.
+
+Texto antes — viejo literal completo:
+
+```text
+Supongamos que una decisión requiere un riesgo conjunto robusto menor o igual que 0,05. Las probabilidades individuales no bastan para justificarla. Tampoco basta calcular con gran precisión el caso independiente si esa independencia no está establecida. El borrador QAVA presenta el ejemplo mediante distribuciones diagonales clásicas: muestra qué distinción debe conservar el modelo, sin atribuir coherencia física a los agentes. [5, proposición 1]
+```
+
+Texto después — propuesto completo:
+
+```text
+Ahora la decisión pide un riesgo conjunto robusto menor o igual que 0,05. Las probabilidades individuales no resuelven esa pregunta. Calcular con enorme precisión el caso independiente tampoco la resuelve si la independencia no está establecida. El ejemplo de QAVA usa distribuciones diagonales clásicas para mostrar la distinción que debe conservar el modelo, sin atribuir coherencia física a los agentes. [5, proposición 1]
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-07
+
+Ubicación: párrafo fuente 202,índices nativos 36004–36314.
+
+Texto antes — viejo literal completo:
+
+```text
+La cualificación adaptativa vincula una decisión real con el modelo y la garantía que la sostienen durante una secuencia de contextos. Su resultado positivo es conservar pruebas aplicables, transportarlas cuando existe una correspondencia demostrada y dirigir la reconstrucción hacia la obligación que cambió.
+```
+
+Texto después — propuesto completo:
+
+```text
+El hilo que se conserva es el que une una decisión real con su modelo y su garantía a través de distintos contextos. La cualificación adaptativa permite mantener pruebas aplicables, transportarlas cuando hay una correspondencia demostrada y concentrar la reconstrucción en la obligación que cambió.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-08
+
+Ubicación: párrafo fuente 204,índices nativos 36637–37061.
+
+Texto antes — viejo literal completo:
+
+```text
+Un cálculo puede seguir siendo preciso después de un cambio. El contrato establece cuándo esa precisión sigue siendo pertinente para la decisión. La cota con holguras verificadas conserva una secuencia de prueba cuando su defecto medido aún cabe en el margen de política. La ventana de continuidad convierte ese margen y su deriva en una fecha límite de renovación que incluye el tiempo necesario para completar el trabajo.
+```
+
+Texto después — propuesto completo:
+
+```text
+La precisión del cálculo puede sobrevivir al cambio; el contrato establece cuándo sigue siendo pertinente para decidir. Si el defecto medido aún cabe en el margen de política, la cota con holguras verificadas conserva una secuencia de prueba. El margen y su deriva se convierten entonces, mediante la ventana de continuidad, en una fecha límite de renovación que incluye el tiempo necesario para terminar el trabajo.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-VERSION
+
+Ubicación: párrafo fuente 2,índices nativos 90–171.
+
+Texto antes — viejo literal completo:
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.12
+```
+
+Texto después — propuesto completo:
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.13
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+

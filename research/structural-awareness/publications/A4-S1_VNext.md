@@ -218,3 +218,178 @@ Edición vigente: [v0.6](https://docs.google.com/document/d/1GdIsf4rrR4g2WJtFQIB
 Prioridad Primera; impacto Alto en comprensión; riesgo Bajo, revisado contra las condiciones, cifras y atribuciones; esfuerzo Alto por lectura y verificación de las ediciones completas. Se mantienen los resultados y la fuerza del argumento. No queda un par de esta tanda en la cola pendiente.
 
 AGENT-IVAN-CODEX-QEA-READABILITY-20261206. QEA-T083. Iván Abril Palma. SYNC-20261206-QEA-READABILITY. Planes preparados en 07b84358bd9b7ae2997d482f7992ab29da5c348c y 26f3c105ad243fb60a8410d1452320035c5f714e; incorporados tras cotejo literal y visual.
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.6](https://docs.google.com/document/d/1GdIsf4rrR4g2WJtFQIBazLFw3fnszqXazpox245YUSw/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.7. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** Las secciones compatibles tienen pegado; ese pegado incumple A. Recibir señal sin revisión sigue fallando, y sólo la recalificación completada restaura el caso definido.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-A4-S1-01
+
+Ubicación: párrafo fuente 6,índices nativos 276–458.
+
+Texto antes — viejo literal completo:
+
+```text
+Tesis central. En UC21 pueden seguir siendo válidos la identidad, el mandato y los registros locales mientras una dependencia modificada deja sin justificar la ejecución autorizada.
+```
+
+Texto después — propuesto completo:
+
+```text
+Tesis central. La identidad sigue siendo válida. El mandato también. Los registros locales son correctos. En UC21, todo eso puede convivir con una dependencia modificada que deja sin justificar la ejecución autorizada.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-02
+
+Ubicación: párrafo fuente 10,índices nativos 795–1019.
+
+Texto antes — viejo literal completo:
+
+```text
+Idea que debe quedar. La continuidad de la autorización requiere llevar el cambio hasta la decisión afectada y completar su recalificación. El caso muestra exactamente qué información y qué trabajo deben llegar al receptor.
+```
+
+Texto después — propuesto completo:
+
+```text
+Idea que debe quedar. El cambio tiene que llegar hasta la decisión que afecta, y su recalificación tiene que completarse para mantener la continuidad de la autorización. El caso precisa la información y el trabajo que deben llegar al receptor.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-03
+
+Ubicación: párrafo fuente 13,índices nativos 1028–1230.
+
+Texto antes — viejo literal completo:
+
+```text
+Varios controles pueden ser correctos por separado y, aun así, componer una operación que perdió su fundamento tras un cambio de contexto. Este anexo lo muestra mediante un caso de reparación diferida.
+```
+
+Texto después — propuesto completo:
+
+```text
+Cada control puede tener razón en su propio ámbito y la operación haber perdido su fundamento al cambiar el contexto. El caso de reparación diferida de este anexo permite seguir, paso a paso, cómo ocurre esa separación.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-04
+
+Ubicación: párrafo fuente 14,índices nativos 1230–1508.
+
+Texto antes — viejo literal completo:
+
+```text
+Las secciones locales coinciden y pueden reunirse en una sola asignación, llamada pegado. El problema es que ese pegado incumple la condición material exigida para ejecutar. La prueba directa identifica la premisa comprometida y la recalificación que restaura la admisibilidad.
+```
+
+Texto después — propuesto completo:
+
+```text
+Los datos locales encajan: se pueden reunir en una sola asignación, el pegado. Pero encajar no basta para ejecutar. Ese pegado incumple la condición material de la operación. La prueba directa localiza la premisa comprometida y la recalificación que devuelve la admisibilidad.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-05
+
+Ubicación: párrafo fuente 21,índices nativos 2636–2963.
+
+Texto antes — viejo literal completo:
+
+```text
+Un participante receptor debe decidir una operación a partir de varios resultados entregados por fuentes distintas: identidad, atestación, mandato, estado del plano de control y observaciones operativas. Cada resultado puede ser válido dentro de su propio contrato. La pregunta de este artículo es exclusivamente la siguiente:
+```
+
+Texto después — propuesto completo:
+
+```text
+El receptor reúne resultados de varias fuentes para decidir una operación: identidad, atestación, mandato, estado del plano de control y observaciones operativas. Cada fuente puede entregar un resultado válido dentro de su contrato. La pregunta formal empieza justo donde esas piezas se encuentran:
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-06
+
+Ubicación: párrafo fuente 25,índices nativos 3338–3584.
+
+Texto antes — viejo literal completo:
+
+```text
+La respuesta se establece mediante una construcción y una prueba completa. El lenguaje de contextos, restricciones y pegado permite separar dos preguntas: ¿coinciden los datos locales?, y ¿satisface la operación resultante su condición material?
+```
+
+Texto después — propuesto completo:
+
+```text
+La construcción y la prueba completa permiten separar dos preguntas que el caso vuelve visibles: ¿coinciden los datos locales?, y ¿cumple la operación resultante su condición material? Con ellas se establece la respuesta.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-07
+
+Ubicación: párrafo fuente 47,índices nativos 7483–7709.
+
+Texto antes — viejo literal completo:
+
+```text
+Escenario construido (CONSTRUIDO): reparación diferida de UC21. En t₀, un autorizador aprueba la reparación r contra el estado observado de una dependencia compartida δ. Antes de ejecutar, en t₁, otro participante modifica δ.
+```
+
+Texto después — propuesto completo:
+
+```text
+Escenario construido (CONSTRUIDO): reparación diferida de UC21. En t₀, un autorizador aprueba la reparación r contra el estado observado de la dependencia compartida δ. El cambio decisivo llega antes de ejecutar: en t₁, otro participante modifica δ.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-08
+
+Ubicación: párrafo fuente 199,índices nativos 28721–29098.
+
+Texto antes — viejo literal completo:
+
+```text
+La pregunta (P) tiene respuesta afirmativa dentro del modelo: las secciones de UC21-R son compatibles y su pegado único incumple A, mientras completar la recalificación restaura la admisibilidad. El control intermedio de señal recibida sin revisión conserva el fallo. La caracterización distingue obligación material, conocimiento entregado y proceso efectivamente completado.
+```
+
+Texto después — propuesto completo:
+
+```text
+Dentro del modelo, la respuesta a (P) es afirmativa. Las secciones de UC21-R son compatibles: encajan, y su pegado único incumple A. Completar la recalificación restaura la admisibilidad; recibir la señal sin completar la revisión deja el fallo en pie.
+Así se distinguen la obligación material, el conocimiento entregado y el proceso que efectivamente se ha terminado.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-VERSION
+
+Ubicación: párrafo fuente 2,índices nativos 89–174.
+
+Texto antes — viejo literal completo:
+
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.6
+```
+
+Texto después — propuesto completo:
+
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.7
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
