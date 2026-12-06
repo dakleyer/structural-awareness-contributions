@@ -635,3 +635,32 @@ Modelo finito, suficiencia de interfaces y certificado directo de obstrucción �
 
 Razón: Identificar la nueva edición de lectura; conservar la fecha de origen y las referencias históricas. Impacto Bajo; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
 
+
+
+### Ajuste de paginación y tipografía detectado al renderizar
+
+La revisión visual identifica separadores que permiten dejar un encabezado al pie de página y un estilo de título heredado en un párrafo de cierre de R1. Se corrige sólo formato, sin cambiar un carácter de contenido. Fuente exacta: edición sucesora v0.6, revisión nativa AHj4eMSbf2Fw-hYMB9f1_CT765avtuH6QpoIkkK76F10GIFnbvXtRgXZExg67aWP-cU3PkL9hwJHNQzm_t1UN4rNqdB6QkfRqO2Q6qExRtE. Estos ajustes forman parte de la misma edición de lectura.
+
+#### READ-A4-S1-PAGE-1
+
+Encabezado asociado: Contribución central y clave de lectura
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.

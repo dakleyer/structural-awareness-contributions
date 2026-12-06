@@ -983,3 +983,128 @@ Consistencia local, conservación de distinciones y recalificación de la decisi
 
 Razón: Identificar la nueva edición de lectura; conservar la fecha de origen y las referencias históricas. Impacto Bajo; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
 
+
+
+### Ajuste de paginación y tipografía detectado al renderizar
+
+La revisión visual identifica separadores que permiten dejar un encabezado al pie de página y un estilo de título heredado en un párrafo de cierre de R1. Se corrige sólo formato, sin cambiar un carácter de contenido. Fuente exacta: edición sucesora v1.8, revisión nativa AHj4eMQfygP-Kz3k8BGMyMal6XyrO3-TVjvqu293_EMZ3eFxcLt3bK1apVQGaNN3wYPvUw1ljoMmAotjXWmGYM1Sglt47wARUmnDIeXTavo. Estos ajustes forman parte de la misma edición de lectura.
+
+#### READ-P1-PAGE-1
+
+Encabezado asociado: Contribución central y clave de lectura
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-P1-PAGE-2
+
+Encabezado asociado: 3.1. Suficiencia dinámica: qué debe conservar la interfaz para el siguiente uso
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-P1-PAGE-3
+
+Encabezado asociado: 3.2. Precisión de una respuesta numérica: cuánto pierde exactamente el resumen
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-P1-PAGE-4
+
+Encabezado asociado: 3.3. La formación de la entrada: por qué un registro vacío no resuelve la decisión
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-P1-PAGE-5
+
+Encabezado asociado: 7. El valor positivo: información, prueba y continuidad
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.

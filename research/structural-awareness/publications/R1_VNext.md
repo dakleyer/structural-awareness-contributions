@@ -886,3 +886,92 @@ Public preprint v0.8 | 5 December 2026 | R01 / P5
 
 Razón: Identificar la nueva edición de lectura; conservar la fecha de origen y las referencias históricas. Impacto Bajo; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
 
+
+
+### Ajuste de paginación y tipografía detectado al renderizar
+
+La revisión visual identifica separadores que permiten dejar un encabezado al pie de página y un estilo de título heredado en un párrafo de cierre de R1. Se corrige sólo formato, sin cambiar un carácter de contenido. Fuente exacta: edición sucesora v0.8, revisión nativa AHj4eMTGYs4zq29iJrNir9FoVb0qx7_QDmiAR6MpjeOoBvh0kFBOi8W9QuMk_arwjUngey3rf-IlfXJzD2_CLHXZd1ySMf1Ft6myjjsZqrk. Estos ajustes forman parte de la misma edición de lectura.
+
+#### READ-R1-PAGE-1
+
+Encabezado asociado: Central contribution and reading guide
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-R1-BODY-1
+
+Texto antes (completo):
+
+```text
+The engineering consequence is a precise resource question: which distinctions must be resolved before an irreversible effect, and at what fully accounted cost? A frontier supported by both a universal lower bound and attaining controls answers that question for the declared model.
+```
+
+Texto después (mismo contenido completo):
+
+```text
+The engineering consequence is a precise resource question: which distinctions must be resolved before an irreversible effect, and at what fully accounted cost? A frontier supported by both a universal lower bound and attaining controls answers that question for the declared model.
+```
+
+Formato antes: `{"paragraphStyle":{"headingId":"h.kw8vudue28c4","namedStyleType":"HEADING_1","direction":"LEFT_TO_RIGHT","spaceBelow":{"magnitude":6,"unit":"PT"},"keepWithNext":true},"textStyle":{}}`.
+
+Formato después: `{"paragraphStyle":{"namedStyleType":"NORMAL_TEXT","keepWithNext":false},"textStyle":{"weightedFontFamily":{"fontFamily":"Arial"},"fontSize":{"magnitude":11,"unit":"PT"}}}`.
+
+Razón: Restituir la prosa de cierre como cuerpo de texto, evitando que un estilo de título heredado la amplíe al dividirla. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-R1-BODY-2
+
+Texto antes (completo):
+
+```text
+Extending the answer to an implementation requires a reduction covering every relevant target policy and implementations of the attaining controls. Within those conditions, the boundary identifies both what the system cannot achieve with its present information and what acquisition is sufficient to achieve the target.
+```
+
+Texto después (mismo contenido completo):
+
+```text
+Extending the answer to an implementation requires a reduction covering every relevant target policy and implementations of the attaining controls. Within those conditions, the boundary identifies both what the system cannot achieve with its present information and what acquisition is sufficient to achieve the target.
+```
+
+Formato antes: `{"paragraphStyle":{"headingId":"h.ux8rtnvm9bj6","namedStyleType":"HEADING_1","direction":"LEFT_TO_RIGHT","spaceBelow":{"magnitude":6,"unit":"PT"},"keepWithNext":true},"textStyle":{}}`.
+
+Formato después: `{"paragraphStyle":{"namedStyleType":"NORMAL_TEXT","keepWithNext":false},"textStyle":{"weightedFontFamily":{"fontFamily":"Arial"},"fontSize":{"magnitude":11,"unit":"PT"}}}`.
+
+Razón: Restituir la prosa de cierre como cuerpo de texto, evitando que un estilo de título heredado la amplíe al dividirla. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-R1-BODY-3
+
+Texto antes (completo):
+
+```text
+When a required institutional state has not been created, the clarification programme also prices its authorized creation and absorption; Section 9.6 constructs the complete safe policy rather than treating that change as another retrieved bit.
+```
+
+Texto después (mismo contenido completo):
+
+```text
+When a required institutional state has not been created, the clarification programme also prices its authorized creation and absorption; Section 9.6 constructs the complete safe policy rather than treating that change as another retrieved bit.
+```
+
+Formato antes: `{"paragraphStyle":{"headingId":"h.4ntimhlvzpmr","namedStyleType":"HEADING_1","direction":"LEFT_TO_RIGHT","spaceBelow":{"magnitude":6,"unit":"PT"},"keepWithNext":true},"textStyle":{}}`.
+
+Formato después: `{"paragraphStyle":{"namedStyleType":"NORMAL_TEXT","keepWithNext":false},"textStyle":{"weightedFontFamily":{"fontFamily":"Arial"},"fontSize":{"magnitude":11,"unit":"PT"}}}`.
+
+Razón: Restituir la prosa de cierre como cuerpo de texto, evitando que un estilo de título heredado la amplíe al dividirla. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.

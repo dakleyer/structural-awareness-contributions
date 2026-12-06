@@ -983,3 +983,80 @@ Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficie
 
 Razón: Identificar la nueva edición de lectura; conservar la fecha de origen y las referencias históricas. Impacto Bajo; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
 
+
+
+### Ajuste de paginación y tipografía detectado al renderizar
+
+La revisión visual identifica separadores que permiten dejar un encabezado al pie de página y un estilo de título heredado en un párrafo de cierre de R1. Se corrige sólo formato, sin cambiar un carácter de contenido. Fuente exacta: edición sucesora v0.13, revisión nativa AHj4eMSVKqNphK1BsVd5x-BDP6CWH6kbKyMM2QhWoCnDmKWIKKwQbRD05V9moFXALmMCc-7zy-KySd1UWHu8HNDRFcod9B0af85NqJi_D1Q. Estos ajustes forman parte de la misma edición de lectura.
+
+#### READ-P3-PAGE-1
+
+Encabezado asociado: Contribución central y clave de lectura
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-P3-PAGE-2
+
+Encabezado asociado: 6.2. Consultas suficientes que sobreviven a la pérdida de una raíz común
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.
+
+#### READ-P3-PAGE-3
+
+Encabezado asociado: 6.3. Ventana histórica mínima con certificado
+
+Texto antes (completo):
+
+```text
+
+
+```
+
+Texto después (mismo contenido completo):
+
+```text
+
+
+```
+
+Formato antes: `{"keepWithNext":false}`.
+
+Formato después: `{"keepWithNext":true}`.
+
+Razón: Mantener el encabezado unido al primer párrafo de contenido aunque haya un separador vacío. Prioridad Primera; impacto Medio; riesgo Bajo; esfuerzo Bajo. Decisión: edición de legibilidad autorizada por Iván.

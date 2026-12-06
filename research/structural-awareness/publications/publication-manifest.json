@@ -5164,6 +5164,7 @@
     "paragraph_flow_pairs": 32,
     "edition_identifiers": 8,
     "new_vnext": 0,
-    "source_results_modified": 0
+    "source_results_modified": 0,
+    "format_pairs": 28
   }
 }
