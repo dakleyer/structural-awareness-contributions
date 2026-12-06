@@ -686,3 +686,355 @@ Native footnote: G. M. Molchan, “Strategies in Strong Earthquake Prediction,�
 ## Final application state
 
 All bounded editorial changes in this record are incorporated in v0.2. The before/after blocks above are application history, not proposals left in a pending queue. Scientific follow-up consists of the empirical tests described in the article and subsequent external review. The previous edition remains readable and separately identified.
+
+# R3 v0.3 — Deep development of the third article
+
+Author instruction: develop the third article thoroughly, retaining the established publication and review method. The third additional article is the existing R3/P7; this development remains in that same article and cumulative VNext. Source: v0.2, public commit 8441de42bb5abdadc5db8145b13b0935dfd41fb2. Previous review history above is retained in full.
+
+## What the development adds
+
+Two exact robust design theorems now connect one implementable detector/query policy to every admitted event law, retaining each law's prevalence. The constructive context-switch example proves nominal sensitivity 1→0, robust no-query sensitivity 1/2, and full recovery at expected query budget 2pc with unchanged alert load p. Its attained dual and inverse target cost make the repair independently inspectable. A simultaneous-confidence transfer and finite-polytope reduction connect the models to estimated source evidence. A prospective protocol separates source-context information, future-label leakage and the receiving intervention.
+
+## Review, sources and limitations of the evidence
+
+This development was checked through mathematical proof, exact primal/dual reconstruction, receiving-contract consistency and complete-document editing/readability review by the drafting agent. It does not claim another independent five-agent review; the previous five-perspective record remains its own completed review.
+
+The robust LPs use classical minimax and robust-optimization tools. Huber and Strassen (1973), DOI 10.1214/aos/1176342363, are identified as the primary robust-testing neighbour; publisher access in this review exposed its bibliographic endpoint rather than full text, so no imported theorem depends on that read. Ben-Tal and Nemirovski (2002), DOI 10.1007/s101070100286, §§1–2.1 were read from the authors' full PDF; its robust-counterpart formulation supplies methodological context. The new finite proofs and example are derived in the manuscript. No third-party code, figures or data are imported. Original article/code retain CC BY-SA 4.0 with attribution; external source rights remain their own.
+
+The checker uses exact rational Gaussian elimination and enumerates primal vertices and nonnegative basis dual certificates: 27 robust-detector cases, six robust-query cases, 81 convex-mixture checks and 30 explicit context-switch certificates. It includes unequal prevalences and the single-law reduction to 17/90 sensitivity. All checks passed. These are constructed mathematical results; a marker's actual accuracy and availability remain inputs to establish in an operational comparison.
+
+## Priority and dependencies
+
+The new mathematical statements have expected High impact and Medium risk/effort: they change what the paper proves, so normalization, passive-query timing, source mode validity, whole-policy feasibility, figures, references and reproduction must be reviewed together. Source/navigation updates have Medium impact and Low risk/effort. All belong to the first development batch. The author authorized article development and immediate publication of grounded improvements. No empirical campaign or external journal submission is implied.
+
+## Exact bounded change plan
+
+### R3-D01 — Lead with the complete fixed-law, robust-acquisition and receiving results.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Medium; effort: Medium; priority: First. Benefit: Lead with the complete fixed-law, robust-acquisition and receiving results. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Systemic warning depends on which distinctions can be observed before a cutoff and which qualified response can use them. We give an exact design contract linking detection, selective information acquisition, false-alert budgets and receiving capacity. For a finite fixed observation interface, the false-positive and alert-load constraints share a posterior ordering: a prefix policy with at most one fractional cell attains the smaller of the two single-budget optima. A finite acquisition programme then selects when to buy an eligible pre-cutoff observation. Its separable dual compares the decision value of refinement with the full priced query cost. A rare-precursor construction shows strict complementarity: each individual signal is uninformative, while their joint observation separates the future event and has an attained acquisition frontier. The original four-cell construction retains its 60% sensitivity at 1% alert load and its exact 2397/3700 false-positive-limited optimum. We derive the complete investment curve and quantify how concentrated response demand can reduce its pooled actionable sensitivity to 38.04%. Sharp calibration requirements, a response manifest and linked predictive/intervention designs make each claim testable. The result directs a concrete change: improve a suboptimal detector, acquire the observation that changes the feasible set, or repair the receiving opportunity.
+```
+
+Text after — complete applied replacement:
+
+```text
+Systemic warning is a design problem over observations, event laws and qualified response. We give exact finite certificates for deciding whether to improve a detector, acquire information or repair the receiving opportunity. For a fixed observation interface, false-positive and alert-load budgets share a posterior ordering and admit an optimal prefix with at most one fractional cell. Selective acquisition is represented by a pre-cutoff query programme and its separable dual. We then derive a robust programme that guarantees one policy across possible event laws, including unequal prevalences, and an attained dual for robust selective acquisition. A context-switch construction shows the engineering consequence: a nominally perfect policy can fall to zero sensitivity, while the robust no-query optimum is 50%; an eligible context marker restores 100% by querying only 2% of episodes at unchanged 1% alert load. Its complete acquisition frontier and inverse target cost are proved. The original four-cell construction retains 60% sensitivity at 1% load and the exact 2397/3700 false-positive-limited optimum. Complementary signals, confidence-set transfer and a qualified receiving-batch calculation connect the certificates to measurable design choices. Exact reconstruction programs, source-version controls and a prospective comparison make the proposed improvement inspectable from observation production to the later outcome.
+```
+
+### R3-D02 — Prove the robust detector and selective-acquisition programmes with attained duals.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Medium; effort: Medium; priority: First. Benefit: Prove the robust detector and selective-acquisition programmes with attained duals. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Figure 1. Exact sensitivity frontier for the constructed joint law at FPR ≤ 1%. The refined interface sharply exceeds the uninformative coarsening. The second plateau is set by the false-positive ceiling. These are analytic construction values, not measurements from a deployed ecosystem.
+```
+
+Text after — complete applied replacement:
+
+```text
+Figure 1. Exact sensitivity frontier for the constructed joint law at FPR ≤ 1%. The refined interface sharply exceeds the uninformative coarsening. The second plateau is set by the false-positive ceiling. These are analytic construction values, not measurements from a deployed ecosystem.
+4.4 Theorem 3 — One policy for a set of possible event laws
+Let ℒ={1,…,m} index admitted joint laws on the same initial observation X and future event F. Law ℓ has masses f_x^ℓ,s_x^ℓ,w_x^ℓ and prevalence π_ℓ=Σ_x f_x^ℓ with 0<π_ℓ<1. The episode definition, observation availability, authority and useful horizon are common across the laws. A policy cannot choose a different a_x merely because the unobserved law is different.
+For declared α and b, set A_ℓ=α(1−π_ℓ). The robust attainable sensitivity R_ℒ is the value of the linear programme
+maximize r, subject, for every ℓ, to
+Σ_x f_x^ℓ a_x≥π_ℓ r,
+Σ_x s_x^ℓ a_x≤A_ℓ,
+Σ_x w_x^ℓ a_x≤b,     0≤a_x≤1.
+The variable r can be free in this LP: the zero policy attains r=0, while the detection inequalities imply r≤1. Thus the optimum is the largest sensitivity guaranteed by a single implementable policy under every admitted law. Different prevalences retain their own denominators.
+For λ_ℓ,μ_ℓ,ν_ℓ≥0 satisfying Σ_ℓλ_ℓπ_ℓ=1, put
+h_x=Σ_ℓ(λ_ℓf_x^ℓ−μ_ℓs_x^ℓ−ν_ℓw_x^ℓ).
+The attained dual is
+R_ℒ=min [Σ_ℓ(μ_ℓA_ℓ+ν_ℓb)+Σ_x[h_x]_+].
+Proof. Relax each detection inequality with λ_ℓ and each upper resource bound with μ_ℓ,ν_ℓ. The coefficient of free r is 1−Σ_ℓλ_ℓπ_ℓ, so a finite upper bound requires the stated normalization. Maximizing over the alert box gives Σ_x[h_x]_+. The primal is a feasible, bounded finite LP, so strong duality supplies equality and attained primal and dual solutions. □
+The normalized failure weights λ_ℓπ_ℓ sum to one; they certify the binding detection alternatives. The resource prices certify the budgets they consume. The residual h_x supplies the corresponding cell rule. It generally has no single-law posterior interpretation because the laws can disagree on which observation carries the risk. The common-prefix result of Section 4.1 remains exact for one fixed law; it is not silently carried across conflicting laws.
+A target r_req is robustly feasible exactly when r_req≤R_ℒ. Adding possible laws can only decrease this frontier; admitting a qualified informative observation can increase it. This separates two useful engineering operations: enlarge the uncertainty description when new evidence demands it, and recover the lost decision capacity through an observation or response change.
+
+4.5 Theorem 4 — Robust selective acquisition with an attained certificate
+For each law ℓ, let f_xz^ℓ,s_xz^ℓ,w_xz^ℓ describe the same eligible passive query and let κ_x^ℓ≥0 be its complete conditional cost in one common unit. The query finishes before t0 under every admitted operational condition. One shared policy (q_x,u_x,v_xz) is chosen with exactly the chronology and branch constraints of Section 4.3.
+Define
+T_ℓ=Σ_x f_x^ℓu_x+Σ_xz f_xz^ℓv_xz,
+S_ℓ=Σ_x s_x^ℓu_x+Σ_xz s_xz^ℓv_xz,
+L_ℓ=Σ_x w_x^ℓu_x+Σ_xz w_xz^ℓv_xz,
+C_ℓ=Σ_x w_x^ℓκ_x^ℓq_x.
+Maximize r subject to T_ℓ≥π_ℓr, S_ℓ≤A_ℓ, L_ℓ≤b and C_ℓ≤B_obs for every ℓ, with 0≤q_x≤1, 0≤u_x≤1−q_x and 0≤v_xz≤q_x. This is an exact finite LP, including when the prevalences differ. Acquisition is paid in every queried episode.
+For nonnegative λ,μ,ν,ξ with Σ_ℓλ_ℓπ_ℓ=1, put
+h_xz=Σ_ℓ(λ_ℓf_xz^ℓ−μ_ℓs_xz^ℓ−ν_ℓw_xz^ℓ),
+h_x=Σ_zh_xz,     d_x=Σ_ℓξ_ℓw_x^ℓκ_x^ℓ.
+Its attained dual is
+min [Σ_ℓ(μ_ℓA_ℓ+ν_ℓb+ξ_ℓB_obs)+Σ_x max{[h_x]_+, Σ_z[h_xz]_+−d_x}].
+Proof. The detection normalization eliminates free r exactly as in Theorem 3. After relaxing all model-specific budgets, the remaining maximum for each x and fixed q_x is
+(1−q_x)[h_x]_+ +q_xΣ_z[h_xz]_+−d_xq_x.
+Maximizing this affine expression over q_x∈[0,1] gives the displayed block. Finite LP strong duality establishes equality and attainment. The same branch implementation as Section 4.3 constructs a physical randomized policy. □
+The robust refinement gain g_x=Σ_z[h_xz]_+−[h_x]_+ prices a measurement against every binding alternative at once. Strict g_x>d_x selects the query; strict g_x<d_x omits it; equality permits the mixing required by the primal budgets. Thus uncertainty about the event law changes the value assigned to information without giving the policy advance access to the actual law.
+For fixed law set and costs, the frontier is nondecreasing and concave in the common expected acquisition allowance B_obs: mixing two admissible policies mixes their detection and resource bounds under every law. The least acquisition budget for a required robust sensitivity follows from the same LP by fixing r=r_req and minimizing B_obs. This produces an investment decision with a feasibility certificate, not an informal recommendation to collect more data.
+```
+
+### R3-D03 — Derive the exact context-switch recovery and inverse investment decision.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Medium; effort: Medium; priority: First. Benefit: Derive the exact context-switch recovery and inverse investment decision. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Each A alert has future failure probability 0.6. A response choice made without the hidden future labels therefore gives about 0.380381 expected qualified true detections per batch, against one expected target failure. Across these batches the pooled actionable sensitivity is about 38.04%, below the statistical 60%. Three interchangeable slots reduce overflow to about 1.84%; qualification restrictions require the full matching graph of R2. This calculation changes the receiving opportunity while preserving the forecasting law. It measures completed qualified warnings, not prevented failures.
+```
+
+Text after — complete applied replacement:
+
+```text
+Each A alert has future failure probability 0.6. A response choice made without the hidden future labels therefore gives about 0.380381 expected qualified true detections per batch, against one expected target failure. Across these batches the pooled actionable sensitivity is about 38.04%, below the statistical 60%. Three interchangeable slots reduce overflow to about 1.84%; qualification restrictions require the full matching graph of R2. This calculation changes the receiving opportunity while preserving the forecasting law. It measures completed qualified warnings, not prevented failures.
+6.6 A nominally perfect detector can fail completely after a context switch
+Consider three initial cells A,B,C with probabilities p,p,1−2p, where 0<p<1/2. Two possible episode-local source modes have the same initial observation distribution. In mode 1, the future event is F=1 exactly for cell A; in mode 2, exactly for B. Therefore each mode has prevalence p. The cells and current source mode exist before the cutoff; the target consequence is realized after it.
+Take an expected alert budget b=p and a false-positive ceiling α≥p/[2(1−p)]. A detector designed for mode 1 alerts on every A episode. Its sensitivity is 1 in mode 1 and 0 in mode 2. Passing the original detector test therefore does not establish a useful warning after the dependency interpretation changes.
+One frozen policy that covers both modes has sensitivity at most 1/2: if its alert probabilities on A and B are a_A,a_B, then r≤min(a_A,a_B), while the load constraint gives a_A+a_B≤1. The choice a_A=a_B=1/2 attains the bound. Its false-positive mass in either mode is p/2 and its alert load is p.
+At p=0.01 and α=0.01, the strongest robust no-query detector therefore has 50% sensitivity with 1% alert load. This is the exact reference to improve. Merely choosing the nominal detector for the other mode exchanges which mode receives zero warning.
+
+6.7 Qualified context information restores full sensitivity at a calculable cost
+Now admit an episode-specific query that reveals the current source mode before t0 at complete cost c>0. The mode is a pre-cutoff configuration fact, not a future outcome label. Its source, version, authority, validity and timely return are part of the query contract. The mode may change between episodes; a free valid cached answer, if available, would instead belong in the common initial X and define a different instance.
+Querying C cannot improve the warning because it is safe under both modes. An optimal symmetric policy queries each A or B episode with probability q. If queried, it alerts exactly when the returned mode makes that cell a future failure. If not queried, it alerts with probability 1/2. In the joint-probability notation, q_A=q_B=q, u_A=u_B=(1−q)/2 and the matching queried branches have v=q.
+The resulting worst-mode sensitivity, load, false-positive mass and expected acquisition cost are
+r=(1+q)/2,     L=p,     S=p(1−q)/2,     C=2pcq.
+Consequently the exact robust recovery frontier for b=p and α≥p/[2(1−p)] is
+R_acq(B_obs)=min{1, 1/2+B_obs/(4pc)}.
+For a required target r_req∈[1/2,1], the least expected query budget is
+B_min(r_req)=4pc(r_req−1/2).
+Proof of the upper bound. Remove alerts in always-safe C and in queried branches known to be safe; this preserves detections and only reduces resource use. Write U=u_A+u_B and V=v_A+v_B for the remaining policy, without imposing symmetry. The two mode-specific load inequalities imply U+v_A≤1 and U+v_B≤1, hence 2U+V≤2. The two sensitivity inequalities give 2r≤U+V. Thus r≤1/2+V/4. The branch and acquisition constraints give V≤q_A+q_B≤B_obs/(pc). Together with r≤1 this proves the bound. The symmetric policy above attains it for q=min{1,B_obs/(2pc)}. □
+An equal-valued Theorem 4 dual makes the certificate independently inspectable. In the unsaturated range choose λ₁=λ₂=1/(2p), μ₁=μ₂=0, ν₁=ν₂=1/(4p), ξ₁=1/(4pc), ξ₂=0. Each A/B block has refined residuals +1/4 and −1/4, zero coarse residual and priced query cost 1/4. Its block contribution is zero. The dual value is therefore 1/2+B_obs/(4pc), exactly the policy value. In the saturated range, keeping λ₁=λ₂=1/(2p) and setting the resource prices to zero gives dual value 1.
+For p=0.01 and c=1, spending 0.01 query-cost units per episode raises the guaranteed sensitivity from 50% to 75%; 0.016 reaches 90%; 0.02 restores 100%. Full recovery queries only the 2% A/B episodes and retains the original 1% alert load. A source contract that narrows the possible context modes therefore has a direct, quantified warning value.
+This is a constructed recoverability result. In an implementation, an imperfect or uncertain context marker belongs in the joint-law set with its actual error and availability conditions; Theorem 4 then computes its value. Its claimed reliability is an input to establish, not an outcome inferred from the ideal example.
+
+Figure 2. Exact robust acquisition frontier for the context-switch construction, p=0.01 and c=1. The same 1% alert-load budget supports 50% guaranteed sensitivity without the marker, 75% at expected query cost 0.01 and 100% at 0.02. The full-recovery policy queries only the two potentially failure-bearing cells. The line and points are analytic construction values.
+```
+
+### R3-D04 — Keep illustration numbering in reading order after adding the robust frontier.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: Medium; risk: Low; effort: Low; priority: First. Benefit: Keep illustration numbering in reading order after adding the robust frontier. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Figure 2. A warning is qualified against the receiving opportunity: evidence arrives before the cutoff; the alert, qualified dispatch and completed response must precede the last effective intervention time. Outcome labels are available only to the later scorer.
+```
+
+Text after — complete applied replacement:
+
+```text
+Figure 3. A warning is qualified against the receiving opportunity: evidence arrives before the cutoff; the alert, qualified dispatch and completed response must precede the last effective intervention time. Outcome labels are available only to the later scorer.
+```
+
+### R3-D05 — Connect selected policies to simultaneous law-confidence sets and finite vertices.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Medium; effort: Medium; priority: First. Benefit: Connect selected policies to simultaneous law-confidence sets and finite vertices. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+These calculations make rare-event feasibility a research design parameter. A short demonstration can test timestamp integrity, interface behavior and reproducibility. It may have too few failures to resolve an operational sensitivity target. The experiment should state that distinction before sampling rather than turn a low event count into a broad performance claim.
+```
+
+Text after — complete applied replacement:
+
+```text
+These calculations make rare-event feasibility a research design parameter. A short demonstration can test timestamp integrity, interface behavior and reproducibility. It may have too few failures to resolve an operational sensitivity target. The experiment should state that distinction before sampling rather than turn a low event count into a broad performance claim.
+8.3 From a confidence set to a selected robust policy
+The law-set guarantee can be connected to estimated evidence without treating an estimated law as exact. Let D be a training/calibration record and let ℙ(D) be a simultaneous confidence set for the joint law, with P{P_true∈ℙ(D)}≥1−δ under the declared sampling assumptions. Suppose the selected warning/acquisition policy satisfies its sensitivity and resource constraints for every law in ℙ(D). Then, with the same confidence 1−δ, those population constraints hold for P_true. Policy selection using D does not require an additional policy-count adjustment here: the simultaneous event covers all laws used by the robust optimization.
+This statement concerns the population operating characteristics under the law inside that set; the episode-level response queue and future individual outcomes still have their own contracts. It does not certify an unmodelled later shift.
+For a finite observation alphabet, a concrete construction bounds each of d joint outcome cells using n independent scored episodes. With ε=sqrt(log(2d/δ)/(2n)), Hoeffding and a union bound simultaneously give |p_j−p̂_j|≤ε for all d cells with confidence at least 1−δ. Intersect these intervals with nonnegativity and Σ_jp_j=1. Any further prevalence bounds or structural restrictions must have their own simultaneous evidence coverage, or the confidence statement must include their failure allowance.
+For fixed query costs, every detection, false-positive and load inequality of Theorems 3 and 4 is affine in the joint-law entries when the candidate policy and r are fixed. Thus, for a bounded polytope of joint laws with prevalences bounded away from zero and one, checking all its vertices is necessary and sufficient for every law in the polytope. Proof: an affine inequality valid at every vertex is valid at every convex combination; necessity follows because each vertex is a law in the set. This preserves the π_ℓr denominator term exactly.
+A full-data confidence set can therefore be coupled to the finite law-set programme. Vertex enumeration can be large; the result gives an exact formulation, not a promise of inexpensive enumeration. Query costs that are jointly uncertain with the law need a corresponding valid finite representation of their resource coefficients.
+The data contract matters. If Z is measured only after an adaptively selected query, the complete (X,Z,F) table is not automatically an iid full-data sample. Use a qualified fully observed calibration sample, a randomized exploration design with an appropriate estimation argument, or a separately justified confidence procedure. The robust optimization consumes that evidence; it does not repair selection bias in its production.
+```
+
+### R3-D06 — Specify a decisive nominal, robust and qualified-query comparison.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Low; effort: Low; priority: First. Benefit: Specify a decisive nominal, robust and qualified-query comparison. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+A declared minimum gain Δ supports an informative decision. A selection-valid lower confidence bound above Δ establishes that gain for the tested contract; an upper bound below Δ rules out a gain of that size under those conditions. An interval crossing Δ leaves the target unresolved and identifies the additional event count needed. This makes an inconclusive trial useful without treating it as success.
+```
+
+Text after — complete applied replacement:
+
+```text
+A declared minimum gain Δ supports an informative decision. A selection-valid lower confidence bound above Δ establishes that gain for the tested contract; an upper bound below Δ rules out a gain of that size under those conditions. An interval crossing Δ leaves the target unresolved and identifies the additional event count needed. This makes an inconclusive trial useful without treating it as success.
+10.1 A decisive context-and-acquisition comparison
+Add the context-switch construction as a reproducible engineering fixture and, where real data support it, a prospective source-version contrast. Freeze the admitted modes, the initial evidence, query eligibility, error model, cutoff, complete query cost, false-positive ceiling and receiving budget before scoring. Publish the nominal policy, the strongest robust no-query policy, the selective-query policy and the fully informed reference.
+The model predicts different signatures. A nominal fixed-mode policy can score perfectly in one mode and miss the other. The robust no-query comparator covers both at its calculated lower level. A qualified current-mode query should move the acquisition frontier toward the fully informed reference at the predicted cost. Delaying that same query until after t0 must remove its prospective value; changing an irrelevant source field should not produce the recovery.
+Preserve the randomized query draw, the pre-query information set, source/return timestamps, charged cost, alert decision, qualified response and later scorer label for every episode. An audit can then distinguish genuine pre-cutoff context recovery from future-label leakage, nominal-mode overfitting or an uncharged cached-information advantage. Report mode-specific sensitivity and budgets as well as the pooled score: averaging can conceal the very failure the experiment is designed to reveal.
+A real application may use a dependency version, an authority state or a current capacity configuration as the queried fact. Those are candidate mechanisms to qualify in the receiving operation; the paper does not substitute their names for a measured signal. The preventive intervention comparison remains separate from this predictive and acquisition test.
+```
+
+### R3-D07 — Situate the strengthened result against primary robust-testing and optimization sources.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Low; effort: Low; priority: First. Benefit: Situate the strengthened result against primary robust-testing and optimization sources. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Neyman–Pearson testing and linear programming supply the exact classical detector and certificate. Blackwell's comparison of experiments explains refinement. Howard's information-value theory supplies a foundation for complementary measurements; controlled sensing, including Nitinawarat, Atia and Veeravalli, studies choosing observations for testing. Rare-event alarm trade-offs also have a substantial history, including Molchan's treatment of missed events and time under alarm. R3's finite contract joins eligible acquisition, calibrated alert budgets and an authorized receiving opportunity. It identifies a target that processing alone cannot meet, the measurement that can restore feasibility and the capacity needed to use the resulting warning.
+```
+
+Text after — complete applied replacement:
+
+```text
+Neyman–Pearson testing and linear programming supply the exact classical detector and certificate. Blackwell's comparison of experiments explains refinement. Howard's information-value theory supplies a foundation for complementary measurements; controlled sensing, including Nitinawarat, Atia and Veeravalli, studies choosing observations for testing. Rare-event alarm trade-offs also have a substantial history, including Molchan's treatment of missed events and time under alarm. R3's finite contract joins eligible acquisition, calibrated alert budgets and an authorized receiving opportunity. It identifies a target that processing alone cannot meet, the measurement that can restore feasibility and the capacity needed to use the resulting warning.
+Robust hypothesis testing and robust optimization provide established methods for protecting a decision against an admitted set of possible laws. Huber and Strassen's minimax-testing work and Ben-Tal and Nemirovski's robust-optimization methodology are the relevant neighbours. Theorems 3 and 4 give direct finite proofs for this paper's joint detection, selective-acquisition and response contract. The context-switch example identifies the specific architectural repair and its exact cost; it does not depend on attributing classical minimax or duality tools to this article.
+```
+
+### R3-D08 — Publish a reconstruction for every added model and certificate.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Low; effort: Low; priority: First. Benefit: Publish a reconstruction for every added model and certificate. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+The v0.2 companion verifier adds 75 exact base-interface LP cases, checking the common prefix and minimum-of-two formula; 82 acquisition LP cases with independently enumerated primal and dual vertices; 27 two-context dual-decomposition checks; 34 checks of the complete original investment curve; and 25 rare-precursor budget cases. It reconstructs the mixed-cell certificate 17/360 and the iid batch counts with rational arithmetic. The report has no failed check.
+```
+
+Text after — complete applied replacement:
+
+```text
+The v0.2 companion verifier adds 75 exact base-interface LP cases, checking the common prefix and minimum-of-two formula; 82 acquisition LP cases with independently enumerated primal and dual vertices; 27 two-context dual-decomposition checks; 34 checks of the complete original investment curve; and 25 rare-precursor budget cases. It reconstructs the mixed-cell certificate 17/360 and the iid batch counts with rational arithmetic. The report has no failed check.
+The v0.3 robust verifier independently enumerates primal vertices and nonnegative basis dual certificates for 27 robust-detector and six robust-query cases, including unequal prevalences and the single-law reduction to 17/90 sensitivity. It checks 81 convex-mixture law constraints and 30 explicit context-switch primal/dual certificates across three prevalences, two query costs and five query mixtures. The report reconstructs the complete five-point recovery curve and its inverse target costs. All checks pass. The general theorems are supported by the proofs above, separately from these finite checks.
+```
+
+### R3-D09 — Close on the complete constructive design sequence.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Low; effort: Low; priority: First. Benefit: Close on the complete constructive design sequence. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+The contract supplies a complete sequence of design decisions. Solve the fixed-interface detector by its common posterior prefix; compare a target with its exact frontier; select eligible pre-cutoff acquisition using its primal and dual value; then reserve and test the qualified receiving opportunity. Complementary observations can restore a target that every isolated sensor leaves impossible. Capacity concentration can consume much of a valid forecasting gain. The resulting certificates identify which change can improve the system and what evidence must establish its effect.
+```
+
+Text after — complete applied replacement:
+
+```text
+The contract supplies a complete sequence of design decisions. Solve the fixed-interface detector; preserve materially possible event laws and compare the required sensitivity with the robust attainable set; price eligible pre-cutoff acquisition with a matching primal and dual certificate; then reserve and test the qualified receiving opportunity. Theorems 3 and 4 keep one actual policy across uncertain laws rather than granting it the unobserved context. The constructed context repair raises a 50% robust warning to 100% at a precise acquisition cost while preserving the original alert budget. Complementary measurements and receiving repair address separate constraints. Together the results explain which change can improve the system, what it costs and what evidence can establish its effect.
+```
+
+### R3-D10 — Make the proved scope consistent with the new robust theorems.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: High; risk: Low; effort: Low; priority: First. Benefit: Make the proved scope consistent with the new robust theorems. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+A joint-law uncertainty set can extend the exact reference problem by requiring the budgets for every law in that set, or by reporting a set of attainable frontiers. With a finite law set, worst-case resource constraints remain linear for a fixed policy; max–min sensitivity requires care because prevalence can differ. This manuscript proves and checks the fixed-law frontier. Estimation and shift assumptions remain explicit in the calibration and prospective designs.
+```
+
+Text after — complete applied replacement:
+
+```text
+Sections 4.1–4.3 prove the fixed-law detector and query frontiers. Sections 4.4–4.5 prove the finite law-set robust sensitivity and selective-query programmes, retaining each law's prevalence in its detection constraint. Section 8.3 proves the finite-vertex reduction for joint-law polytopes with fixed query costs and gives a simultaneous-confidence transfer. All compared policies use the same available evidence and passive query contract. A law outside the admitted set, an unqualified marker or a query that changes the future event belongs to a different contract and triggers reassessment of the relevant result.
+```
+
+### R3-D11 — Reconcile the edition in the source appendix.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: Medium; risk: Low; effort: Low; priority: First. Benefit: Reconcile the edition in the source appendix. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Repository context: dakleyer/structural-awareness-contributions, source cutoff 4e58ed8f8797ea1a9cfe899614e01a68077bf98a. Public companion preprints are linked in PUBLICATIONS.md in the same directory. The manuscript is English, v0.2; the preceding four principal papers and UC21 supplement retain their Spanish editions. Publication is a research release for review.
+```
+
+Text after — complete applied replacement:
+
+```text
+Repository context: dakleyer/structural-awareness-contributions, source cutoff 4e58ed8f8797ea1a9cfe899614e01a68077bf98a. Public companion preprints are linked in PUBLICATIONS.md in the same directory. The manuscript is English, v0.3; the preceding four principal papers and UC21 supplement retain their Spanish editions. Publication is a research release for review.
+```
+
+### R3-D12 — Identify the two primary methodological neighbours.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: Medium; risk: Low; effort: Low; priority: First. Benefit: Identify the two primary methodological neighbours. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+[13] G. M. Molchan. “Strategies in Strong Earthquake Prediction.” Physics of the Earth and Planetary Interiors 61, nos. 1–2 (1990): 84–98. https://doi.org/10.1016/0031-9201(90)90097-H
+```
+
+Text after — complete applied replacement:
+
+```text
+[13] G. M. Molchan. “Strategies in Strong Earthquake Prediction.” Physics of the Earth and Planetary Interiors 61, nos. 1–2 (1990): 84–98. https://doi.org/10.1016/0031-9201(90)90097-H
+[14] Peter J. Huber and Volker Strassen. “Minimax Tests and the Neyman-Pearson Lemma for Capacities.” The Annals of Statistics 1, no. 2 (1973): 251–263. https://doi.org/10.1214/aos/1176342363
+[15] Aharon Ben-Tal and Arkadi Nemirovski. “Robust optimization – methodology and applications.” Mathematical Programming, Series B 92 (2002): 453–480. https://doi.org/10.1007/s101070100286
+```
+
+### R3-D13 — Identify the current complete edition.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: Medium; risk: Low; effort: Low; priority: First. Benefit: Identify the current complete edition. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Public preprint v0.2, 6 December 2026
+```
+
+Text after — complete applied replacement:
+
+```text
+Public preprint v0.3, 6 December 2026
+```
+
+### R3-D14 — Preserve the full provenance and identify the new development.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: Medium; risk: Low; effort: Low; priority: First. Benefit: Preserve the full provenance and identify the new development. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Original article and reproduction material: CC BY-SA 4.0, with source attribution retained. Original contribution QEA-C-P7-PUBLIC01, QEA-T068. Strengthened edition: QEA-C-R3-STRENGTH02, QEA-T070. Author: Iván Abril Palma. Draft assistance: AGENT-IVAN-CODEX-QEA-R2R3-STRENGTH-20261205. 6 December 2026. Predecessor v0.1: https://docs.google.com/document/d/1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE/edit . Review and applied pairs accompany the public edition.
+```
+
+Text after — complete applied replacement:
+
+```text
+Original article and reproduction material: CC BY-SA 4.0, with source attribution retained. Original contribution QEA-C-P7-PUBLIC01, QEA-T068. Strengthened edition: QEA-C-R3-STRENGTH02, QEA-T070. Author: Iván Abril Palma. Draft assistance: AGENT-IVAN-CODEX-QEA-R2R3-STRENGTH-20261205. 6 December 2026. Predecessor v0.1: https://docs.google.com/document/d/1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE/edit . Review and applied pairs accompany the public edition.
+Deep development v0.3: QEA-C-R3-DEEP03, QEA-T071; AGENT-IVAN-CODEX-QEA-R3-DEEP-20261206; Iván Abril Palma; 6 December 2026. Predecessor v0.2 preserved at https://docs.google.com/document/d/1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk/edit . The cumulative R3 VNext records complete old/applied passages for this development; no separate article or review space is introduced.
+```
+
+### R3-D15 — Connect the new results directly to their public code and report.
+
+Status: APPLIED in v0.3; exact source match and full-body readback verified. Expected impact: Medium; risk: Low; effort: Low; priority: First. Benefit: Connect the new results directly to their public code and report. Dependencies: proofs, scope, explanation, source references and companion reconstruction are updated in the same edition. Decision: incorporate under the author's instruction to develop and publish the third article.
+
+Text before — complete affected old passage:
+
+```text
+Exact strengthening report: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/R3/r3_strengthening_report.json
+```
+
+Text after — complete applied replacement:
+
+```text
+Exact strengthening report: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/R3/r3_strengthening_report.json
+Robust development verifier: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/R3/verify_r3_robust.py
+Exact robust report: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/R3/r3_robust_report.json
+```
+
+## Added illustration and source note
+
+Figure insertion: retain the existing 25-cell table and both original image objects. Insert the robust-frontier illustration as Figure 2 at the new empty paragraph before its complete caption in §6.7. Renumber the former response timeline caption from Figure 2 to Figure 3 through pair R3-D04; the underlying original illustration is unchanged. Figure data follow the proved function min(1,1/2+B_obs/0.04) for p=0.01,c=1. The source generator and editable SVG accompany the article.
+
+Source-note insertion: the exact new anchor is “Huber and Strassen's minimax-testing work and Ben-Tal and Nemirovski's robust-optimization methodology are the relevant neighbours.” It retains those words and adds a native footnote identifying both publications and their DOI URLs in full. All ten prior notes remain present.
+
+## v0.3 application receipt
+
+All fifteen exact pairs above are APPLIED in the complete v0.3 edition. The full body matches the v0.2 source plus those substitutions; the neighbor paragraph was extended by a location-based insertion to preserve its existing native citation. All ten prior footnotes and both prior image bytes are unchanged. The new edition has 24 rendered/reviewed pages, the original 25-cell table, three figures and eleven native footnotes. Its one added source note is:
+
+```text
+Peter J. Huber and Volker Strassen, “Minimax Tests and the Neyman-Pearson Lemma for Capacities,” The Annals of Statistics 1, no. 2 (1973): 251–263, https://doi.org/10.1214/aos/1176342363 . Aharon Ben-Tal and Arkadi Nemirovski, “Robust optimization – methodology and applications,” Mathematical Programming, Series B 92 (2002): 453–480, https://doi.org/10.1007/s101070100286 .
+```
+
+The new source code and exact report are published alongside the article. The predecessor v0.2 remains readable in its original Drive identity and public versioned files. The active cumulative review remains this R3 VNext; no second R3 review stream is opened. No ready editorial change from this development remains pending. Authenticated DOI deposit and external scientific review retain their separate status.

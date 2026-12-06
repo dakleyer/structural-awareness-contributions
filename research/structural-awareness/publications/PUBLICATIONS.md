@@ -13,15 +13,15 @@ This collection brings the publication programme into the existing Contributions
 | A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.3; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.3.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.3.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
 | P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.2; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.2.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.2.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
 | P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.2; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.2.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.2.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
-| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.2; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.2.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.2.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
+| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.3; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.3.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.3.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
 
-**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.2.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.2.md).
+**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.2.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.3.md).
 
 ## Revisions and reproducibility
 
 R1 v0.2 incorporates the ten reconciled improvements across twelve source passages. [The application record](REVISION_HISTORY.md) contains the literal previous and revised text, with every change marked applied. Previous Drive editions retain their original identities and content.
 
-[Reproduction instructions](reproduction/REPRODUCTION.md) link the R1, R2 and R3 verification programs, exact outputs and figures. R3 v0.2 has 18 pages; R2 v0.2 has 21. Their new companion programs check the added cost, evidence, acquisition and response results; the original verification reports remain preserved. R1's new signal result is checked on 12 parameter profiles and 48 target comparisons.
+[Reproduction instructions](reproduction/REPRODUCTION.md) link the R1, R2 and R3 verification programs, exact outputs and figures. R3 v0.3 has 24 pages; R2 v0.2 has 21. Their new companion programs check the added cost, evidence, acquisition and response results; the original verification reports remain preserved. R1's new signal result is checked on 12 parameter profiles and 48 target comparisons.
 
 [The file manifest](publication-manifest.json) records article editions, source identities and file hashes. The papers are preprints for scientific review; their proofs and finite constructions carry the scope stated in each manuscript. No DOI or journal acceptance is asserted by this repository publication.
 
@@ -42,3 +42,9 @@ The [32 editable figures and finite reconstruction programs for P1–P4 and A4-S
 The five-perspective author review is incorporated in both v0.2 editions. R2 adds least-cost complete qualified recovery with a cost dual, exact slot-loss reserve and sharp causal/oracle evidence results. R3 sharpens the fixed-interface detector to a common posterior prefix and adds a priced selective-acquisition theorem, rare-event signal complementarity and an exact receiving-capacity example.
 
 The cumulative [R2 review and applied before/after record](R2_VNext.md) and [R3 review and applied before/after record](R3_VNext.md) show each full old passage and applied replacement, benefit, risk, effort, sources and reconciliation. All ready changes in this strengthening batch are applied. The previous v0.1 article files remain available under their original names and hashes.
+
+## Third article — R3 v0.3 developed in depth
+
+R3 now proves robust detection and selective acquisition across possible event laws with their own prevalences, an attained dual certificate, a complete context-switch recovery curve and its inverse target cost. Its exact construction moves from 50% robust no-query sensitivity to 100% by querying 2% of episodes at unchanged 1% alert load. The complete 24-page edition has three figures, the original table and eleven native source notes.
+
+The [same cumulative R3 VNext](R3_VNext.md) contains fifteen complete applied before/after pairs, source/proof/engineering review and the application receipt. [The new verifier and exact output](reproduction/REPRODUCTION.md#r3-v03-robust-context-development) accompany the article. Its predecessor v0.2 is preserved under its original public file names. R2's version and text are unchanged.

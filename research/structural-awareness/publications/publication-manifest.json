@@ -71,13 +71,17 @@
     },
     {
       "id": "P7-R3",
-      "drive": "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
-      "version": "v0.2",
+      "drive": "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok",
+      "version": "v0.3",
       "slug": "Prospective_Warning_Frontiers",
       "title": "Prospective Warning of Systemic Failures from Partial Evidence",
-      "scope": "Common-prefix detection, selective pre-cutoff acquisition, complementary signals and qualified response.",
+      "scope": "Exact robust detection, selective context acquisition and actionable receiving contracts, with fixed-law and finite-law-set proofs.",
       "language": "en",
-      "predecessor_drive_id": "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE"
+      "predecessor_drive_id": "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
+      "preserved_predecessor_drive_ids": [
+        "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
+        "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk"
+      ]
     }
   ],
   "files": [
@@ -393,23 +397,23 @@
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 6302,
-      "sha256": "0dedd015cf74fadb7d334e0dcf1f28d78dbf4ff4ea2864ab0f711ac8fe1e48be"
+      "bytes": 7184,
+      "sha256": "cbbebaf11b5f3acc3f11fc18897594bb5e8332eb2b354a5cfb68aee506ec8397"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 31083,
-      "sha256": "2959b489b28d8f0e606af8804046fbcf5d68b696f21bc155fab198c4cd9a66f4"
+      "bytes": 32409,
+      "sha256": "c893e60468d1fb52bfa5d3a799082cfdb01afbe721cc266863a24141ec26011f"
     },
     {
       "file": "reproduction/REPRODUCTION.md",
-      "bytes": 3784,
-      "sha256": "927155a4701a96c46b0abfb01af0ffac6bf5c6b6c0f6778633dd6a0e3982f1be"
+      "bytes": 4713,
+      "sha256": "05bf2672ecfe989509d32c0251283f5049a4096fc9a1472790edec9e44317cd0"
     },
     {
       "file": "articles.bib",
       "bytes": 3693,
-      "sha256": "6ac5ee7ee3beb32e1970d2bb7f0f85336feb76fa34d73fd288a3dbb28eceb468"
+      "sha256": "85ed677b5ed4a26aabc60d738c94e602f50c706bec079b409b9d8ee124d918ea"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.2.md",
@@ -428,8 +432,8 @@
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 67807,
-      "sha256": "62d4e82fc81dfc69f9e5c6a16e30a233fca405dd0210a78194a05d4cf4a3bbe1"
+      "bytes": 113441,
+      "sha256": "24b26f5e28d2e7792aa6d419ef9eeeb7f3e3bdf1d41d4c6a7b8085f2c612ee4d"
     },
     {
       "file": "reproduction/R2/verify_r2_strengthening.py",
@@ -450,6 +454,46 @@
       "file": "reproduction/R3/r3_strengthening_report.json",
       "bytes": 1039,
       "sha256": "d6cc572380ca12a5e6990936cbd6edd639748479842b453d891ba4db60c46208"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.3.md",
+      "bytes": 70939,
+      "sha256": "23d456457f1672e196e55c0e4b914d8ae52410733a531e479f7c52597e9bd99b"
+    },
+    {
+      "file": "reproduction/R3/verify_r3_robust.py",
+      "bytes": 5765,
+      "sha256": "0fac49160447534ecb73452313981f608488b562a656cfa85c95c5ef935f0c2e"
+    },
+    {
+      "file": "reproduction/R3/r3_robust_report.json",
+      "bytes": 1069,
+      "sha256": "23bedbd685f1784cfbe1ef80e268f23d362736feee53be9ef988231dca99147b"
+    },
+    {
+      "file": "reproduction/R3/plot_r3_robust.py",
+      "bytes": 3263,
+      "sha256": "258fe189d82642ed193f8cee645355a2a8eedefb44d2f83741df358ce8b6f2f3"
+    },
+    {
+      "file": "reproduction/R3/robust_context_recovery.svg",
+      "bytes": 5058,
+      "sha256": "95f43c8b73ab757e0cc804c80f6130e9d469443d130315309368da50a94d28e3"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.3.pdf",
+      "bytes": 553072,
+      "sha256": "7f34cb2889433815cfecb757f9266a3b441ece423ebcc110387bb4304a45cbd3"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.3.docx",
+      "bytes": 2055722,
+      "sha256": "4960018216cef66ccaa1ca299847f011509181b21c3b08644a46e3c47faeda1f"
+    },
+    {
+      "file": "reproduction/R3/robust_context_recovery.png",
+      "bytes": 49008,
+      "sha256": "1eb52c5e4ab475a291c07296bea0f7e0c3af84530a08edf127b66eb71b135f87"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -603,5 +647,72 @@
       }
     },
     "publication_baseline_commit": "008387e1fb0735a13a6f413fbec683c6b3f8550a"
+  },
+  "r3_deep_development": {
+    "version": "v0.3",
+    "date": "2026-12-06",
+    "body_pairs_applied": 15,
+    "source_edition": "v0.2",
+    "source_commit": "8441de42bb5abdadc5db8145b13b0935dfd41fb2",
+    "exact_body_readback": true,
+    "source_table_cells": 25,
+    "source_footnotes_preserved": 10,
+    "source_image_bytes_preserved": true,
+    "current_figures": 3,
+    "current_native_footnotes": 11,
+    "rendered_pages": 24,
+    "independent_review_claimed": false,
+    "ready_editorial_pending": 0,
+    "checks": {
+      "article": "R3 v0.3",
+      "arithmetic": "fractions.Fraction",
+      "scope": "Finite mathematical constructions, not operational measurements",
+      "counts": {
+        "robust_detector_primal_dual_cases": 27,
+        "robust_query_primal_dual_cases": 6,
+        "mode_switch_certificate_cases": 30,
+        "convex_hull_policy_checks": 81
+      },
+      "robust_query_values": [
+        "1/5",
+        "1/10",
+        "1/4",
+        "1/5",
+        "13/40",
+        "17/90"
+      ],
+      "mode_switch_curve": [
+        {
+          "query_budget": "0",
+          "sensitivity": "1/2"
+        },
+        {
+          "query_budget": "1/200",
+          "sensitivity": "5/8"
+        },
+        {
+          "query_budget": "1/100",
+          "sensitivity": "3/4"
+        },
+        {
+          "query_budget": "3/200",
+          "sensitivity": "7/8"
+        },
+        {
+          "query_budget": "1/50",
+          "sensitivity": "1"
+        }
+      ],
+      "example": {
+        "prevalence": "1/100",
+        "alert_load": "1/100",
+        "nominal_policy_other_mode_sensitivity": "0",
+        "no_query_robust_sensitivity": "1/2",
+        "full_recovery_query_budget": "1/50",
+        "target_0.9_query_budget": "2/125"
+      },
+      "failures": []
+    },
+    "review": "R3_VNext.md"
   }
 }

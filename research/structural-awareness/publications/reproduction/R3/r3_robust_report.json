@@ -1,0 +1,50 @@
+{
+  "article": "R3 v0.3",
+  "arithmetic": "fractions.Fraction",
+  "scope": "Finite mathematical constructions, not operational measurements",
+  "counts": {
+    "robust_detector_primal_dual_cases": 27,
+    "robust_query_primal_dual_cases": 6,
+    "mode_switch_certificate_cases": 30,
+    "convex_hull_policy_checks": 81
+  },
+  "robust_query_values": [
+    "1/5",
+    "1/10",
+    "1/4",
+    "1/5",
+    "13/40",
+    "17/90"
+  ],
+  "mode_switch_curve": [
+    {
+      "query_budget": "0",
+      "sensitivity": "1/2"
+    },
+    {
+      "query_budget": "1/200",
+      "sensitivity": "5/8"
+    },
+    {
+      "query_budget": "1/100",
+      "sensitivity": "3/4"
+    },
+    {
+      "query_budget": "3/200",
+      "sensitivity": "7/8"
+    },
+    {
+      "query_budget": "1/50",
+      "sensitivity": "1"
+    }
+  ],
+  "example": {
+    "prevalence": "1/100",
+    "alert_load": "1/100",
+    "nominal_policy_other_mode_sensitivity": "0",
+    "no_query_robust_sensitivity": "1/2",
+    "full_recovery_query_budget": "1/50",
+    "target_0.9_query_budget": "2/125"
+  },
+  "failures": []
+}
