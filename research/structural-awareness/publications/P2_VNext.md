@@ -422,3 +422,7 @@ Iván Abril Palma · P2 · v0.14 · Preprint
 28 objetos/rangos de composición delimitados en el modelo nativo. Sus estilos anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. No se modifica la formulación, prueba, cifra, referencia ni interpretación de los resultados.
 
 AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206. QEA-T087. Iván Abril Palma. SYNC-20261206-QEA-PREMIUM-LAYOUT. Estado: preparado para aplicar y verificar bajo autorización vigente.
+
+### Ajuste de flujo encontrado en prueba de página
+
+El último párrafo del resumen estaba ligado a la figura siguiente mediante keepWithNext. Antes: resumen dividido entre páginas y espacio disponible en la primera. Después: el párrafo del resumen conserva todas sus palabras, se desliga de la figura y fluye en la primera página cuando cabe; figura y leyenda permanecen vinculadas. Párrafo: «La orientación cuántica exige mantener la correspondencia entre la decisión real y el modelo, certificado y artefacto de cálculo que la evalúa. El artículo desarrolla ocho diferenciales acumulativos, diez requisitos de interoperabilidad y cinco familias de prueba, con preparación prospectiva, coste completo y conservación de garantías aplicables. [1–8] Un certificado de testigo conjunto y de conflicto mínimo convierte la compatibilidad entre controles en un diagnóstico reproducible.». Propiedades exactas: keepWithNext true → false; espacio superior 8 → 0 puntos; inferior 3 → 6; alineación START conservada. Es una corrección de composición, sin sustitución científica.
