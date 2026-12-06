@@ -315,3 +315,43 @@ Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se
 ### Comprobación de preservación y cierre de esta incorporación
 
 Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.
+
+
+## Fuentes FG-TIDA incorporadas — v1.3
+
+#### P1 — v1.3
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Añade un ejemplo externo real y una operación receptora concreta al teorema de suficiencia, con recálculo de etiquetas publicadas. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g/edit . Sucesor: https://docs.google.com/document/d/1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Conclusión
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+Un ejemplo externo: mismas tasas aparentes, decisiones sobre casos diferentes. En el conjunto matched-v2 de CTGT, el análisis de Flores para FG-TIDA Theme 21 encuentra 1.638 respuestas válidas y cuatro jueces. Nuestra recomputación de las etiquetas publicadas confirma 1.400 acuerdos unánimes y κ de Fleiss = 0,722635. En las 818 respuestas de la condición sensible, GPT-5 mini asigna la etiqueta graduada a 161 casos (19,682%) y Sonnet a 162 (19,804%); coinciden en 125, con 198 en la unión y 73 señalados por uno solo. [FG1]
+Estos datos dan una instancia operativa del problema de la interfaz: comparar tasas puede servir para describir frecuencias, pero no identifica qué respuestas requieren revisión. Permutar los identificadores conservando los recuentos deja intacta la tasa y puede cambiar la respuesta correcta a «¿debe revisarse este caso?». Para esa pregunta receptora hacen falta la asociación caso–evaluador–etiqueta y la definición de la categoría, no sólo el agregado. El teorema especifica exactamente qué distinción debe recuperarse; el conjunto externo muestra por qué esa distinción importa en una evaluación publicada. El acuerdo medido describe coincidencia entre jueces, sin aportar por sí mismo una referencia de corrección. [FG1]
+[FG1] CTGT, lineage-eval, matched-v2, data/results/blog-v1/matched-v2-full-data.json, commit 82c5528b0edc381dc20a2dc52cd412698142fb53; datos y anotaciones CC BY 4.0, con derechos específicos de terceros descritos en data/README.md. Justin Philip Flores / Himalogic, judge-agreement, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586, análisis MIT: https://github.com/Himalogic/FG-TIDA-analysis/tree/dfd13f1716cc4a995e95e59963d36e1d46ef1586/judge-agreement . Datos: https://github.com/CTGT-Inc/lineage-eval/blob/82c5528b0edc381dc20a2dc52cd412698142fb53/data/results/blog-v1/README.md .
+
+11. Conclusión
+```
+
+**Identificación de edición — antes**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.2
+```
+
+**Identificación de edición — después**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.3
+```
+
+
+**Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.

@@ -143,3 +143,45 @@ R2 v0.4 §9.5 calcula el trabajo total que una coordinación declarada genera an
 
 
 Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.
+
+
+## Fuentes FG-TIDA incorporadas — v0.6
+
+#### P2 — v0.6
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Sitúa el testigo conjunto en la coexistencia de políticas y distingue ese test de la elección entre objetivos. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw/edit . Sucesor: https://docs.google.com/document/d/1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+Aplicación concreta en FG-TIDA: coexistencia de políticas antes de la acción. El borrador WG2 IBEA 0.4 toma como unidad la decisión en el punto de ejecución de una acción y pide tratar la colisión de políticas y la coexistencia entre políticas de intención y políticas heredadas. La propuesta de elección colectiva de Taddei aborda cómo declarar y examinar la agregación de objetivos. El testigo de §3.3 aporta un objeto complementario y directamente verificable: una misma ruta que satisface a la vez todos los controles obligatorios, o un núcleo mínimo que demuestra por qué ninguna ruta los satisface. No necesita trasladar sin sus hipótesis un teorema de elección social a toda composición de controles. [FG4–FG5]
+El producto receptor queda así delimitado: conservar las políticas y sus versiones, entregar la ruta conjunta o el conflicto con sus controles participantes y mantener la decisión operativa en el punto de ejecución. La distinción de Dixon entre lo que dice el registro de autoridad y hasta dónde llegó su consulta impide confundir una política bien identificada con una premisa actualmente comprobada. La evaluación conjunta usa esas entradas y puede señalar exactamente cuál falta, cuál caducó o cuáles son incompatibles. [FG7]
+[FG4] Artur Hecker y Cyril Gorlla, FG-TIDA WG2 IBEA Charter, borrador 0.4, 3 noviembre 2026, §§2–5, commit 7a5738fc0cdd4002b519d11183abc4e97354d203: https://github.com/fg-tida-wg2/wg2-ibea-charter/blob/7a5738fc0cdd4002b519d11183abc4e97354d203/src/doc/index.rst .
+[FG5] Arnaud Taddei, Trustworthiness of multi-objective agentic AI: a collective-choice formalism, propuesta Theme 18, cuerpo consultado 6 diciembre 2026: https://github.com/FG-TIDA/themes/issues/18 .
+[FG7] Pam Dixon, World Privacy Forum, Theme 60, separación entre el contenido del registro de autoridad y el alcance/recencia de su consulta, 6 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, tres casos de composición de referencias, 15 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .
+
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Identificación de edición — antes**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.5. 5 de diciembre de 2026.
+```
+
+**Identificación de edición — después**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.6. 5 de diciembre de 2026.
+```
+
+
+**Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.

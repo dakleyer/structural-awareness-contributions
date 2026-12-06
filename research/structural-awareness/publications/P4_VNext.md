@@ -316,3 +316,44 @@ Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se
 ### Comprobación de preservación y cierre de esta incorporación
 
 Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.
+
+
+## Fuentes FG-TIDA incorporadas — v0.7
+
+#### P4 — v0.7
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Da un encaje operativo concreto al horizonte del certificado y a la renovación bajo cambio de contexto. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg/edit . Sucesor: https://docs.google.com/document/d/1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+9. Integración del dossier y siguiente trabajo
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+Un uso concreto del horizonte de validez: attestation y autorización conservadas por separado. El borrador CDRA de Birkholz y Labiod pide resultados frescos ante cambios de componentes, delegación, llamadas a herramientas e intermitencia de conexión; también contempla credenciales para sistemas heredados cuya duración no exceda la del resultado de attestation que las sustenta. Ese contrato da una aplicación directa a §4.2: el certificado debe cubrir la duración completa del uso y la renovación debe comenzar con tiempo para terminar antes del límite calculado. El horizonte procede de la cota y del perfil declarados; el documento CDRA aporta el requisito de ciclo de vida, no una cota numérica intercambiable entre sistemas. [FG3]
+El caso de propósito cambiado discutido por Gao conserva la aprobación humana histórica y vuelve a comprobar su aplicabilidad al propósito nuevo antes de continuar. Es la misma disciplina de conservación que usa este artículo: mantener el certificado anterior y recalificar sólo las premisas afectadas. Una historia íntegra permite explicar qué sigue valiendo y qué cálculo debe renovarse, mientras la autoridad para continuar permanece en su dueño operativo. [FG10]
+[FG3] Henk Birkholz and Houda Labiod, FG-TIDA WG1 CDRA Charter, draft 0.5, 3 November 2026, §§2–5 and 8, commit 08bb699720e596c474d162b1bf79c01645824313: https://github.com/fg-tida-wg1/wg1-cdra-charter/blob/08bb699720e596c474d162b1bf79c01645824313/charter.md .
+[FG10] Lei Gao, Theme 16, applicability of an earlier approval after purpose change, 25 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7162116154 .
+
+9. Integración del dossier y siguiente trabajo
+```
+
+**Identificación de edición — antes**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.6
+```
+
+**Identificación de edición — después**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.7
+```
+
+
+**Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.

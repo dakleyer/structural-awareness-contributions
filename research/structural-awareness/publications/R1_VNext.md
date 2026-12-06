@@ -157,3 +157,55 @@ P3 v0.7 §6.2 conserva un menú pasivo suficiente tras pérdidas de raíces decl
 
 
 Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.
+
+
+## Fuentes FG-TIDA incorporadas — v0.4
+
+#### R1 — v0.4
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Resuelve un requisito metodológico externo relevante para usar adquisición selectiva sin orientar la medición hacia la conclusión deseada. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k/edit . Sucesor: https://docs.google.com/document/d/1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Related work and scientific positioning
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+A concrete FG-TIDA measurement contract. Flores distinguishes what a population of observations supports from whether that evidence suffices for a particular receiving decision. His Theme 21 response accepts reporting a sufficiency gap and rejects letting the receiver's desired conclusion direct the independent evaluation. This distinction makes an implemented acquisition frontier stronger: specify eligible queries, freeze the producer's scoring reference and measurement procedure, and let the receiver select among the resulting evidence products under its cost and deadline contract. The receiver chooses what to obtain; the producer does not change a label to satisfy the receiver. [FG8]
+The law used to price a query must describe that actual procedure, including selection and missingness. A purpose-tailored new experiment is a different observation contract and receives its own law and qualification. State-changing clarification in §9.6 likewise remains explicit: acquiring evidence of an existing grant and causing a competent party to establish a new grant are different actions with different transitions and costs. This gives the abstract frontier a practical interface between independent evidence production, receiving sufficiency and authorized state change. [FG8]
+[FG8] Justin Philip Flores, Theme 21, population evidence, receiving sufficiency and independence of measurement, 30 September 2026: https://github.com/FG-TIDA/themes/issues/21#issuecomment-5903046577 .
+
+11. Related work and scientific positioning
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.3 | 5 December 2026 | R01 / P5
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.4 | 5 December 2026 | R01 / P5
+```
+
+**Continuidad editorial — antes**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). This v0.3 edition adds a proved, priced state-changing clarification contract in Section 9.6.
+```
+
+**Continuidad editorial — después**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. This v0.4 edition adds the FG-TIDA independent-measurement contract in Section 10.
+```
+
+
+**Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.

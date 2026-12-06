@@ -1569,3 +1569,43 @@ P4 v0.6 §4.2 calcula el último inicio de renovación a partir de edad, margen 
 
 
 Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.
+
+
+## Fuentes FG-TIDA incorporadas — v0.6
+
+#### R3 — v0.6
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Añade una demostración externa con resultados verificables que distingue anomalía, corrección e información ausente. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I/edit . Sucesor: https://docs.google.com/document/d/1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. External neighbours and optional computational acceleration
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+An external FG-TIDA example with published run evidence. Flores' planted-judge demonstration separates generation, detection from verdicts alone and unblinding against a pinned fixture. Across six scripted runs with 1, 5 and 25 rounds in each of two variants, the gross planted judge is flagged in all three runs; the subtle judge is flagged at 5 and 25 rounds. In the subtle 5-round run, the justified dissenter is also flagged: 12 deviations and 14 for the planted judge exceed the threshold 10.592863. At 25 rounds the dissenter's 41 deviations are below 52.964316 while the planted judge's 67 exceed it. Every one of the 62 rounds retains the shared wrong majority verdict on UC17-02 without detecting it. [FG2]
+This example makes R3's distinction operational. More rounds can resolve a noisy deviation test while leaving a shared missing reference unresolved. An independently qualified reference check supplies a different observation; repeating the same majority comparison does not. The six runs are a scripted mechanism demonstration, and their specification 1.0 retains the reported AC-7 wording defect instead of retroactively passing it under correction 1.1. R3 adds the prospective question: was the distinguishing observation available before the cutoff, at what cost and sensitivity, and could a qualified receiver use it? Those are the acquisition and response contracts evaluated in §§6–10, not properties established by the audit demonstration itself. [FG2]
+[FG2] Justin Philip Flores / Himalogic Software, Planted-judge demonstration, specification 1.0, results §15 and correction 1.1 §16; scripted runs of 29 October 2026, MIT, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586: https://github.com/Himalogic/FG-TIDA-analysis/blob/dfd13f1716cc4a995e95e59963d36e1d46ef1586/planted-judge/README.md .
+
+11. External neighbours and optional computational acceleration
+```
+
+**Identificación de edición — antes**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.5, 6 December 2026P7 / R3
+```
+
+**Identificación de edición — después**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.6, 6 December 2026P7 / R3
+```
+
+
+**Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.

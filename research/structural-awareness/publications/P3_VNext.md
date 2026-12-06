@@ -320,3 +320,44 @@ Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se
 ### Comprobación de preservación y cierre de esta incorporación
 
 Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.
+
+
+## Fuentes FG-TIDA incorporadas — v0.8
+
+#### P3 — v0.8
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Conecta la reserva de fuentes con las tres relaciones de procedencia discutidas públicamente y hace comprobable la cualificación de cada consulta. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw/edit . Sucesor: https://docs.google.com/document/d/1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Trabajo conjunto y productos normalizables
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+De los objetos de FG-TIDA a una instancia de consultas verificable. La discusión de Theme 60 distingue referencias con independencia establecida, referencias con una raíz compartida conocida y referencias cuya relación material no se puede establecer. El primer planteamiento fue una comparación propuesta por el autor de este artículo, no un resultado de interoperabilidad ya ejecutado. El contraste da una entrada concreta para §6.2: cada consulta debe vincularse a la evidencia que entrega y a las dependencias de origen efectivamente establecidas; contar proveedores o réplicas no sustituye ese mapa. Una relación desconocida permanece como tal y no crea dos grupos de fallo independientes. [FG7]
+Banga añade una separación útil para el verificador: evidencia disponible, evidencia realmente presentada, estado medido/afirmado/no evaluado y decisión sobre la acción exacta. Aplicada aquí, una consulta seleccionada por el optimizador sólo cubre un par cuando el resultado autorizado y disponible en la ventana realmente permite separarlo. El perfil puede registrar esa cadena consulta–resultado–distinción–raíz; el verificador comprueba la cobertura y la reserva con esos objetos, sin exigir un formato universal nuevo. Esto vuelve implementable la reducción QUBO y permite comparar solvers sobre la misma instancia cualificada. [FG11]
+[FG7] Pam Dixon, World Privacy Forum, Theme 60, separación entre el contenido del registro de autoridad y el alcance/recencia de su consulta, 6 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, tres casos de composición de referencias, 15 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .
+[FG11] Rishabh Banga, Theme 16, source binding and separation of available authority/capacity, presented evidence, exact-action decision and operational effect, updated 30 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7291646574 .
+
+11. Trabajo conjunto y productos normalizables
+```
+
+**Identificación de edición — antes**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.7
+```
+
+**Identificación de edición — después**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.8
+```
+
+
+**Comprobado y aplicado.** La edición anterior se conserva íntegra; el cuerpo esperado coincide literalmente, y las figuras, tablas y notas anteriores se conservaron. Revisión conjunta: [fuentes, contraste y límites](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). Esta adición sale de la cola pendiente: ya está en la edición de lectura. Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; Iván Abril Palma; QEA-T077.

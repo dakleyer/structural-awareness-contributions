@@ -616,3 +616,311 @@ Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se
 ### Comprobación de preservación y cierre de esta incorporación
 
 Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.
+
+
+## Fortalecimiento con fuentes FG-TIDA — QEA-T077
+
+Se incorporan siete conexiones específicas en los siete manuscritos. Las fuentes añaden un ejemplo externo recomputado, resultados de una demostración publicada y requisitos operativos que hacen más precisos los contratos de los artículos. La finalidad es hacer más fuerte y más explicable cada contribución, manteniendo sus objetos distintos.
+
+### Alcance realmente leído
+
+Se recorrieron las 11 páginas públicas del Datatracker (270 entradas de documentos, incluidos temas, revisiones, presentaciones y charters) y el inventario de 71 temas de FG-TIDA. Se recuperaron once discusiones públicas (469 comentarios) para localizar las aportaciones; la lectura detallada se concentró en los pasajes citados a continuación, las charters WG0/WG1/WG2, los dos informes de dispatch de París y los resultados y métodos de Himalogic/CTGT. Estos conteos describen búsqueda y recuperación; no afirman una revisión científica de cada documento o cada comentario. Las páginas de detalle y de texto del Datatracker devolvieron 502 en las contribuciones seleccionadas; no se atribuye al texto de una ficha el contenido inferido de su título. La búsqueda conectada de Microsoft Teams sólo devolvió una coordinación privada de Panodyssey; no se incorpora ni se cita como aportación pública. Las discusiones Themes sí se leen como fuentes públicas.
+
+### Hallazgos y aportación a los artículos
+
+| Artículo | Incorporación | Ganancia concreta |
+|---|---|---|
+| P1 v1.3 | Añade un ejemplo externo real y una operación receptora concreta al teorema de suficiencia, con recálculo de etiquetas publicadas. | Impacto alto; riesgo bajo; esfuerzo medio de lectura, contraste y verificación. |
+| P2 v0.6 | Sitúa el testigo conjunto en la coexistencia de políticas y distingue ese test de la elección entre objetivos. | Impacto alto; riesgo bajo; esfuerzo medio de lectura, contraste y verificación. |
+| P3 v0.8 | Conecta la reserva de fuentes con las tres relaciones de procedencia discutidas públicamente y hace comprobable la cualificación de cada consulta. | Impacto alto; riesgo bajo; esfuerzo medio de lectura, contraste y verificación. |
+| P4 v0.7 | Da un encaje operativo concreto al horizonte del certificado y a la renovación bajo cambio de contexto. | Impacto alto; riesgo bajo; esfuerzo medio de lectura, contraste y verificación. |
+| R1 v0.4 | Resuelve un requisito metodológico externo relevante para usar adquisición selectiva sin orientar la medición hacia la conclusión deseada. | Impacto alto; riesgo bajo; esfuerzo medio de lectura, contraste y verificación. |
+| R2 v0.5 | Ancla la interpretación del modelo en la discusión de Olena y en recuperabilidad; añade observaciones operativas precisas al estudio propuesto. | Impacto alto; riesgo bajo; esfuerzo medio de lectura, contraste y verificación. |
+| R3 v0.6 | Añade una demostración externa con resultados verificables que distingue anomalía, corrección e información ausente. | Impacto alto; riesgo bajo; esfuerzo medio de lectura, contraste y verificación. |
+
+La integración no hace depender el teorema propio de la aprobación de un grupo. Cada fuente conserva su función: CTGT aporta etiquetas publicadas y Flores su análisis; el ensayo planted-judge es una demostración guionizada; las charters consultadas se identifican con su estado de borrador; los comentarios son aportaciones atribuidas, incluida la línea de Iván en Theme 60. La comparación propuesta por Iván no se presenta como experimento ejecutado.
+
+### Dos comprobaciones sustantivas
+
+Se recalculó directamente el conjunto CTGT de 39.041.600 bytes, SHA256 654c5fb688bb0d0335f8751cedbd992c4be85bc7b979ccba24612411d001eea9: 1.824 respuestas, 1.638 válidas, 1.400 acuerdos unánimes, κ = 0,7226346891. Entre 818 respuestas de la condición sensible, los conjuntos graduados GPT-5 mini/Sonnet contienen 161/162 casos, intersección 125, unión 198 y diferencia simétrica 73. El dato original se procesó en memoria; no se redistribuyen respuestas ni razonamientos de modelos. Las anotaciones y estadísticas CTGT son CC BY 4.0; los componentes y respuestas de terceros retienen sus derechos específicos.
+
+En los seis runs publicados de Himalogic se verificaron los 18 digests de verdicts/sealed/flags y se recomputaron los 36 conteos de desviación con la mayoría de los otros cinco jueces (al menos tres votos) y el umbral exacto 108470919/51200000 por ronda. Se conservaron la distinción entre 1.0 y 1.1 y el defecto AC-7. Son 62 rondas de un mecanismo simulado; no se ejecutó código externo, se hicieron llamadas a modelos ni se abrió una campaña operativa.
+
+### Fuentes específicas y sus usos
+
+- **FG1** CTGT, lineage-eval, matched-v2, data/results/blog-v1/matched-v2-full-data.json, commit 82c5528b0edc381dc20a2dc52cd412698142fb53; datos y anotaciones CC BY 4.0, con derechos específicos de terceros descritos en data/README.md. Justin Philip Flores / Himalogic, judge-agreement, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586, análisis MIT: https://github.com/Himalogic/FG-TIDA-analysis/tree/dfd13f1716cc4a995e95e59963d36e1d46ef1586/judge-agreement . Datos: https://github.com/CTGT-Inc/lineage-eval/blob/82c5528b0edc381dc20a2dc52cd412698142fb53/data/results/blog-v1/README.md .
+- **FG2** Justin Philip Flores / Himalogic Software, Planted-judge demonstration, specification 1.0, results §15 and correction 1.1 §16; scripted runs of 29 October 2026, MIT, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586: https://github.com/Himalogic/FG-TIDA-analysis/blob/dfd13f1716cc4a995e95e59963d36e1d46ef1586/planted-judge/README.md .
+- **FG3** Henk Birkholz and Houda Labiod, FG-TIDA WG1 CDRA Charter, draft 0.5, 3 November 2026, §§2–5 and 8, commit 08bb699720e596c474d162b1bf79c01645824313: https://github.com/fg-tida-wg1/wg1-cdra-charter/blob/08bb699720e596c474d162b1bf79c01645824313/charter.md .
+- **FG4** Artur Hecker y Cyril Gorlla, FG-TIDA WG2 IBEA Charter, borrador 0.4, 3 noviembre 2026, §§2–5, commit 7a5738fc0cdd4002b519d11183abc4e97354d203: https://github.com/fg-tida-wg2/wg2-ibea-charter/blob/7a5738fc0cdd4002b519d11183abc4e97354d203/src/doc/index.rst .
+- **FG5** Arnaud Taddei, Trustworthiness of multi-objective agentic AI: a collective-choice formalism, propuesta Theme 18, cuerpo consultado 6 diciembre 2026: https://github.com/FG-TIDA/themes/issues/18 .
+- **FG6** Alban Feraud, IN Groupe, Provision of information about AI Agent to support risk assessment, Theme 47; propuesta y revisión explicada en el comentario enlazado: https://github.com/FG-TIDA/themes/issues/47 ; https://github.com/FG-TIDA/themes/issues/47#issuecomment-6463433029 .
+- **FG7** Pam Dixon, World Privacy Forum, Theme 60, separación entre el contenido del registro de autoridad y el alcance/recencia de su consulta, 6 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, tres casos de composición de referencias, 15 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .
+- **FG8** Justin Philip Flores, Theme 21, population evidence, receiving sufficiency and independence of measurement, 30 September 2026: https://github.com/FG-TIDA/themes/issues/21#issuecomment-5903046577 .
+- **FG9** Olena Supavlenko, Theme 16, architectural work, assessment quality and independently observed effect, 27 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7223324008 . Diana Baker, Theme 16, recoverability and the human operating environment, 5 December 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7438323613 .
+- **FG10** Lei Gao, Theme 16, applicability of an earlier approval after purpose change, 25 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7162116154 .
+- **FG11** Rishabh Banga, Theme 16, source binding and separation of available authority/capacity, presented evidence, exact-action decision and operational effect, updated 30 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7291646574 .
+
+Derechos de reutilización: se incorporan paráfrasis propias y citas localizables de los comentarios/charters, sin copiar sus textos completos ni implantar propuestas. El código y análisis Himalogic llevan MIT; el código CTGT Apache-2.0 y sus anotaciones/datos propios CC BY 4.0, sujetos a las reservas concretas de data/README.md. No se importó código ni se redistribuyeron datos o respuestas. Las propuestas técnicas propias de R1/R2/R3 mantienen sus fuentes y atribución.
+
+### Plan quirúrgico aplicado por documento
+
+#### P1 — v1.3
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Añade un ejemplo externo real y una operación receptora concreta al teorema de suficiencia, con recálculo de etiquetas publicadas. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g/edit . Sucesor: https://docs.google.com/document/d/1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Conclusión
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+Un ejemplo externo: mismas tasas aparentes, decisiones sobre casos diferentes. En el conjunto matched-v2 de CTGT, el análisis de Flores para FG-TIDA Theme 21 encuentra 1.638 respuestas válidas y cuatro jueces. Nuestra recomputación de las etiquetas publicadas confirma 1.400 acuerdos unánimes y κ de Fleiss = 0,722635. En las 818 respuestas de la condición sensible, GPT-5 mini asigna la etiqueta graduada a 161 casos (19,682%) y Sonnet a 162 (19,804%); coinciden en 125, con 198 en la unión y 73 señalados por uno solo. [FG1]
+Estos datos dan una instancia operativa del problema de la interfaz: comparar tasas puede servir para describir frecuencias, pero no identifica qué respuestas requieren revisión. Permutar los identificadores conservando los recuentos deja intacta la tasa y puede cambiar la respuesta correcta a «¿debe revisarse este caso?». Para esa pregunta receptora hacen falta la asociación caso–evaluador–etiqueta y la definición de la categoría, no sólo el agregado. El teorema especifica exactamente qué distinción debe recuperarse; el conjunto externo muestra por qué esa distinción importa en una evaluación publicada. El acuerdo medido describe coincidencia entre jueces, sin aportar por sí mismo una referencia de corrección. [FG1]
+[FG1] CTGT, lineage-eval, matched-v2, data/results/blog-v1/matched-v2-full-data.json, commit 82c5528b0edc381dc20a2dc52cd412698142fb53; datos y anotaciones CC BY 4.0, con derechos específicos de terceros descritos en data/README.md. Justin Philip Flores / Himalogic, judge-agreement, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586, análisis MIT: https://github.com/Himalogic/FG-TIDA-analysis/tree/dfd13f1716cc4a995e95e59963d36e1d46ef1586/judge-agreement . Datos: https://github.com/CTGT-Inc/lineage-eval/blob/82c5528b0edc381dc20a2dc52cd412698142fb53/data/results/blog-v1/README.md .
+
+11. Conclusión
+```
+
+**Identificación de edición — antes**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.2
+```
+
+**Identificación de edición — después**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.3
+```
+
+#### P2 — v0.6
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Sitúa el testigo conjunto en la coexistencia de políticas y distingue ese test de la elección entre objetivos. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw/edit . Sucesor: https://docs.google.com/document/d/1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+Aplicación concreta en FG-TIDA: coexistencia de políticas antes de la acción. El borrador WG2 IBEA 0.4 toma como unidad la decisión en el punto de ejecución de una acción y pide tratar la colisión de políticas y la coexistencia entre políticas de intención y políticas heredadas. La propuesta de elección colectiva de Taddei aborda cómo declarar y examinar la agregación de objetivos. El testigo de §3.3 aporta un objeto complementario y directamente verificable: una misma ruta que satisface a la vez todos los controles obligatorios, o un núcleo mínimo que demuestra por qué ninguna ruta los satisface. No necesita trasladar sin sus hipótesis un teorema de elección social a toda composición de controles. [FG4–FG5]
+El producto receptor queda así delimitado: conservar las políticas y sus versiones, entregar la ruta conjunta o el conflicto con sus controles participantes y mantener la decisión operativa en el punto de ejecución. La distinción de Dixon entre lo que dice el registro de autoridad y hasta dónde llegó su consulta impide confundir una política bien identificada con una premisa actualmente comprobada. La evaluación conjunta usa esas entradas y puede señalar exactamente cuál falta, cuál caducó o cuáles son incompatibles. [FG7]
+[FG4] Artur Hecker y Cyril Gorlla, FG-TIDA WG2 IBEA Charter, borrador 0.4, 3 noviembre 2026, §§2–5, commit 7a5738fc0cdd4002b519d11183abc4e97354d203: https://github.com/fg-tida-wg2/wg2-ibea-charter/blob/7a5738fc0cdd4002b519d11183abc4e97354d203/src/doc/index.rst .
+[FG5] Arnaud Taddei, Trustworthiness of multi-objective agentic AI: a collective-choice formalism, propuesta Theme 18, cuerpo consultado 6 diciembre 2026: https://github.com/FG-TIDA/themes/issues/18 .
+[FG7] Pam Dixon, World Privacy Forum, Theme 60, separación entre el contenido del registro de autoridad y el alcance/recencia de su consulta, 6 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, tres casos de composición de referencias, 15 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .
+
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Identificación de edición — antes**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.5. 5 de diciembre de 2026.
+```
+
+**Identificación de edición — después**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.6. 5 de diciembre de 2026.
+```
+
+#### P3 — v0.8
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Conecta la reserva de fuentes con las tres relaciones de procedencia discutidas públicamente y hace comprobable la cualificación de cada consulta. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw/edit . Sucesor: https://docs.google.com/document/d/1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Trabajo conjunto y productos normalizables
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+De los objetos de FG-TIDA a una instancia de consultas verificable. La discusión de Theme 60 distingue referencias con independencia establecida, referencias con una raíz compartida conocida y referencias cuya relación material no se puede establecer. El primer planteamiento fue una comparación propuesta por el autor de este artículo, no un resultado de interoperabilidad ya ejecutado. El contraste da una entrada concreta para §6.2: cada consulta debe vincularse a la evidencia que entrega y a las dependencias de origen efectivamente establecidas; contar proveedores o réplicas no sustituye ese mapa. Una relación desconocida permanece como tal y no crea dos grupos de fallo independientes. [FG7]
+Banga añade una separación útil para el verificador: evidencia disponible, evidencia realmente presentada, estado medido/afirmado/no evaluado y decisión sobre la acción exacta. Aplicada aquí, una consulta seleccionada por el optimizador sólo cubre un par cuando el resultado autorizado y disponible en la ventana realmente permite separarlo. El perfil puede registrar esa cadena consulta–resultado–distinción–raíz; el verificador comprueba la cobertura y la reserva con esos objetos, sin exigir un formato universal nuevo. Esto vuelve implementable la reducción QUBO y permite comparar solvers sobre la misma instancia cualificada. [FG11]
+[FG7] Pam Dixon, World Privacy Forum, Theme 60, separación entre el contenido del registro de autoridad y el alcance/recencia de su consulta, 6 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, tres casos de composición de referencias, 15 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .
+[FG11] Rishabh Banga, Theme 16, source binding and separation of available authority/capacity, presented evidence, exact-action decision and operational effect, updated 30 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7291646574 .
+
+11. Trabajo conjunto y productos normalizables
+```
+
+**Identificación de edición — antes**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.7
+```
+
+**Identificación de edición — después**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.8
+```
+
+#### P4 — v0.7
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Da un encaje operativo concreto al horizonte del certificado y a la renovación bajo cambio de contexto. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg/edit . Sucesor: https://docs.google.com/document/d/1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+9. Integración del dossier y siguiente trabajo
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+Un uso concreto del horizonte de validez: attestation y autorización conservadas por separado. El borrador CDRA de Birkholz y Labiod pide resultados frescos ante cambios de componentes, delegación, llamadas a herramientas e intermitencia de conexión; también contempla credenciales para sistemas heredados cuya duración no exceda la del resultado de attestation que las sustenta. Ese contrato da una aplicación directa a §4.2: el certificado debe cubrir la duración completa del uso y la renovación debe comenzar con tiempo para terminar antes del límite calculado. El horizonte procede de la cota y del perfil declarados; el documento CDRA aporta el requisito de ciclo de vida, no una cota numérica intercambiable entre sistemas. [FG3]
+El caso de propósito cambiado discutido por Gao conserva la aprobación humana histórica y vuelve a comprobar su aplicabilidad al propósito nuevo antes de continuar. Es la misma disciplina de conservación que usa este artículo: mantener el certificado anterior y recalificar sólo las premisas afectadas. Una historia íntegra permite explicar qué sigue valiendo y qué cálculo debe renovarse, mientras la autoridad para continuar permanece en su dueño operativo. [FG10]
+[FG3] Henk Birkholz and Houda Labiod, FG-TIDA WG1 CDRA Charter, draft 0.5, 3 November 2026, §§2–5 and 8, commit 08bb699720e596c474d162b1bf79c01645824313: https://github.com/fg-tida-wg1/wg1-cdra-charter/blob/08bb699720e596c474d162b1bf79c01645824313/charter.md .
+[FG10] Lei Gao, Theme 16, applicability of an earlier approval after purpose change, 25 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7162116154 .
+
+9. Integración del dossier y siguiente trabajo
+```
+
+**Identificación de edición — antes**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.6
+```
+
+**Identificación de edición — después**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.7
+```
+
+#### R1 — v0.4
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Resuelve un requisito metodológico externo relevante para usar adquisición selectiva sin orientar la medición hacia la conclusión deseada. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k/edit . Sucesor: https://docs.google.com/document/d/1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. Related work and scientific positioning
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+A concrete FG-TIDA measurement contract. Flores distinguishes what a population of observations supports from whether that evidence suffices for a particular receiving decision. His Theme 21 response accepts reporting a sufficiency gap and rejects letting the receiver's desired conclusion direct the independent evaluation. This distinction makes an implemented acquisition frontier stronger: specify eligible queries, freeze the producer's scoring reference and measurement procedure, and let the receiver select among the resulting evidence products under its cost and deadline contract. The receiver chooses what to obtain; the producer does not change a label to satisfy the receiver. [FG8]
+The law used to price a query must describe that actual procedure, including selection and missingness. A purpose-tailored new experiment is a different observation contract and receives its own law and qualification. State-changing clarification in §9.6 likewise remains explicit: acquiring evidence of an existing grant and causing a competent party to establish a new grant are different actions with different transitions and costs. This gives the abstract frontier a practical interface between independent evidence production, receiving sufficiency and authorized state change. [FG8]
+[FG8] Justin Philip Flores, Theme 21, population evidence, receiving sufficiency and independence of measurement, 30 September 2026: https://github.com/FG-TIDA/themes/issues/21#issuecomment-5903046577 .
+
+11. Related work and scientific positioning
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.3 | 5 December 2026 | R01 / P5
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.4 | 5 December 2026 | R01 / P5
+```
+
+**Continuidad editorial — antes**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). This v0.3 edition adds a proved, priced state-changing clarification contract in Section 9.6.
+```
+
+**Continuidad editorial — después**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. This v0.4 edition adds the FG-TIDA independent-measurement contract in Section 10.
+```
+
+#### R2 — v0.5
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Ancla la interpretación del modelo en la discusión de Olena y en recuperabilidad; añade observaciones operativas precisas al estudio propuesto. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1vAD82X8PRGoWqMnTuqXmmwXBuJIRmdTwqgY8O00Vf1M/edit . Sucesor: https://docs.google.com/document/d/14WlEdfyjabpfQn55HppwxPhhjrPCuz_3OZgd-t1QEgg/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+12. Related work and scientific position
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+Operational grounding in the FG-TIDA human-oversight discussion. Supavlenko separates three observations: work generated by the architecture, the quality of the human assessment and decision, and the independently observed operational effect. This separation gives the proposed experiment an actionable reading. Use workload and coordination traces to estimate architectural burden; qualify the information, authority, controls and time behind each eligibility edge; inspect the evidence actually considered and the judgment applied; then observe execution and effect separately. A reduction in compensatory work is useful when it releases capacity at the binding cut, while decision quality and effect are measured in their own outcomes. [FG9, FG11]
+Baker's subsequent contribution makes recoverability a positive design objective: people and AI need conditions that sustain orientation, limit harm and recover when errors occur. The exact slot-loss reserve in §9.2.2 supplies one calculable part of that objective. An assignment can be tested for continued coverage after an admissible reviewer slot is lost, and recovery can target the deficient task sets rather than add headcount indiscriminately. Pairing this reserve with an early walkthrough of the real review workflow connects the mathematical recovery result to the person's ability to use it before the useful intervention window closes. [FG9]
+[FG9] Olena Supavlenko, Theme 16, architectural work, assessment quality and independently observed effect, 27 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7223324008 . Diana Baker, Theme 16, recoverability and the human operating environment, 5 December 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7438323613 .
+[FG11] Rishabh Banga, Theme 16, source binding and separation of available authority/capacity, presented evidence, exact-action decision and operational effect, updated 30 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7291646574 .
+
+12. Related work and scientific position
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.4 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.5 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+#### R3 — v0.6
+
+Estado: incorporado en el sucesor nativo y en su edición de lectura. Prioridad: Primera. Tanda FG-TIDA. Impacto: Alto — Añade una demostración externa con resultados verificables que distingue anomalía, corrección e información ausente. Riesgo: Bajo — adición explicativa y bibliográfica; no se modifica teorema, modelo, dato, resultado ni contrato de otro documento. Coste/esfuerzo: Medio — lectura de fuentes, contraste de atribución, recálculo cuando procede, exportación y comprobación. Instrucción de Iván: fortalecer e incorporar/publicar los cambios sustentados, con viejo/nuevo y conservación del resto. Dependencia: perfil y alcance de cada fuente, identificados en el propio pasaje. La fuente original del corpus permanece sin editar.
+
+Fuente antes: https://docs.google.com/document/d/1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I/edit . Sucesor: https://docs.google.com/document/d/1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI/edit . Inserción inmediatamente antes del encabezado existente que se conserva.
+
+**Texto antes — viejo literal completo del contexto afectado**
+
+```text
+11. External neighbours and optional computational acceleration
+```
+
+**Texto después — contexto conservado y adición completa**
+
+```text
+An external FG-TIDA example with published run evidence. Flores' planted-judge demonstration separates generation, detection from verdicts alone and unblinding against a pinned fixture. Across six scripted runs with 1, 5 and 25 rounds in each of two variants, the gross planted judge is flagged in all three runs; the subtle judge is flagged at 5 and 25 rounds. In the subtle 5-round run, the justified dissenter is also flagged: 12 deviations and 14 for the planted judge exceed the threshold 10.592863. At 25 rounds the dissenter's 41 deviations are below 52.964316 while the planted judge's 67 exceed it. Every one of the 62 rounds retains the shared wrong majority verdict on UC17-02 without detecting it. [FG2]
+This example makes R3's distinction operational. More rounds can resolve a noisy deviation test while leaving a shared missing reference unresolved. An independently qualified reference check supplies a different observation; repeating the same majority comparison does not. The six runs are a scripted mechanism demonstration, and their specification 1.0 retains the reported AC-7 wording defect instead of retroactively passing it under correction 1.1. R3 adds the prospective question: was the distinguishing observation available before the cutoff, at what cost and sensitivity, and could a qualified receiver use it? Those are the acquisition and response contracts evaluated in §§6–10, not properties established by the audit demonstration itself. [FG2]
+[FG2] Justin Philip Flores / Himalogic Software, Planted-judge demonstration, specification 1.0, results §15 and correction 1.1 §16; scripted runs of 29 October 2026, MIT, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586: https://github.com/Himalogic/FG-TIDA-analysis/blob/dfd13f1716cc4a995e95e59963d36e1d46ef1586/planted-judge/README.md .
+
+11. External neighbours and optional computational acceleration
+```
+
+**Identificación de edición — antes**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.5, 6 December 2026P7 / R3
+```
+
+**Identificación de edición — después**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.6, 6 December 2026P7 / R3
+```
+
+### Conservación y resultado de la comprobación
+
+Quince pares de texto: siete adiciones completas, siete identificadores de edición y una frase de continuidad de R1. Se leyeron los cuerpos nativos contra el resultado esperado literal; las 35 notas anteriores permanecen iguales. Los DOCX conservan los mismos bytes de las 34 figuras y el mismo contenido de las 14 tablas. Se revisó la composición de las 143 páginas exportadas y las páginas de las adiciones. Se conserva cada edición anterior y la revisión acumulativa anterior. Estado editorial: siete fortalecimientos incorporados; ninguno de estos siete queda como candidato pendiente. Los índices pasan a señalar los sucesores, sin borrar los localizadores históricos.
+
+Firma: AGENT-IVAN-CODEX-QEA-FGTIDA-20261206; humano responsable: Iván Abril Palma; QEA-T077; SYNC-20261206-QEA-FGTIDA.

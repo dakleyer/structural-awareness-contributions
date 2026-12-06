@@ -7,57 +7,61 @@
   "articles": [
     {
       "id": "P1",
-      "drive": "1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g",
-      "version": "v1.2",
+      "drive": "https://docs.google.com/document/d/1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY/edit",
+      "version": "v1.3",
       "slug": "Obstruction_and_Interface_Sufficiency",
       "title": "El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto",
       "scope": "Static interface sufficiency and the coarsest stable memory for declared future operations.",
       "language": "es",
-      "predecessor_drive_id": "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8",
+      "predecessor_drive_id": "1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g",
       "preserved_predecessor_drive_ids": [
         "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
-        "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8"
+        "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8",
+        "1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g"
       ]
     },
     {
       "id": "P2",
-      "drive": "15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw",
-      "version": "v0.5",
+      "drive": "https://docs.google.com/document/d/1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84/edit",
+      "version": "v0.6",
       "slug": "From_Component_Validity_to_Decision_Validity",
       "title": "De la validez de los componentes a la validez de la decisión",
       "scope": "Common acceptable-path witnesses, inclusion-minimal control conflicts and architectural evidence for a concrete decision.",
       "language": "es",
-      "predecessor_drive_id": "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc",
+      "predecessor_drive_id": "15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw",
       "preserved_predecessor_drive_ids": [
-        "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc"
+        "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc",
+        "15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw"
       ]
     },
     {
       "id": "P3",
-      "drive": "1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw",
-      "version": "v0.7",
+      "drive": "https://docs.google.com/document/d/1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0/edit",
+      "version": "v0.8",
       "slug": "Minimal_Requalification_QUBO_Ising",
       "title": "De la obstrucción a la recalificación mínima — QUBO/Ising",
       "scope": "Exact minimum-cost query selection with QUBO/Ising encoding and witness-driven global certification.",
       "language": "es",
-      "predecessor_drive_id": "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0",
+      "predecessor_drive_id": "1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw",
       "preserved_predecessor_drive_ids": [
         "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
-        "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0"
+        "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0",
+        "1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw"
       ]
     },
     {
       "id": "P4",
-      "drive": "1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg",
-      "version": "v0.6",
+      "drive": "https://docs.google.com/document/d/1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE/edit",
+      "version": "v0.7",
       "slug": "Adaptive_Quantum_Assessment_Requalification",
       "title": "Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto",
       "scope": "Adaptive assessment and quantified reuse of certificates under operator defects.",
       "language": "es",
-      "predecessor_drive_id": "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ",
+      "predecessor_drive_id": "1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg",
       "preserved_predecessor_drive_ids": [
         "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
-        "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ"
+        "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ",
+        "1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg"
       ]
     },
     {
@@ -72,45 +76,48 @@
     },
     {
       "id": "P5-R1",
-      "drive": "1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k",
-      "version": "v0.3",
+      "drive": "https://docs.google.com/document/d/1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA/edit",
+      "version": "v0.4",
       "slug": "Information_Acquisition_Frontiers",
       "title": "Information Acquisition Frontiers for Safe and Effective Agentic Decisions",
       "scope": "Information-acquisition frontiers and finite clarification policies with authorized state creation, cost and time.",
       "language": "en",
-      "predecessor_drive_id": "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY",
+      "predecessor_drive_id": "1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k",
       "preserved_predecessor_drive_ids": [
-        "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY"
+        "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY",
+        "1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k"
       ]
     },
     {
       "id": "P6-R2",
-      "drive": "1vAD82X8PRGoWqMnTuqXmmwXBuJIRmdTwqgY8O00Vf1M",
-      "version": "v0.4",
+      "drive": "https://docs.google.com/document/d/14WlEdfyjabpfQn55HppwxPhhjrPCuz_3OZgd-t1QEgg/edit",
+      "version": "v0.5",
       "slug": "Effective_Human_Contribution",
       "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
       "scope": "Effective human contribution with jointly admissible qualified slots, shared execution resources and atomic reservation.",
       "language": "en",
-      "predecessor_drive_id": "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA",
+      "predecessor_drive_id": "1vAD82X8PRGoWqMnTuqXmmwXBuJIRmdTwqgY8O00Vf1M",
       "preserved_predecessor_drive_ids": [
         "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A",
-        "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA"
+        "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA",
+        "1vAD82X8PRGoWqMnTuqXmmwXBuJIRmdTwqgY8O00Vf1M"
       ]
     },
     {
       "id": "P7-R3",
-      "drive": "1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I",
-      "version": "v0.5",
+      "drive": "https://docs.google.com/document/d/1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI/edit",
+      "version": "v0.6",
       "slug": "Prospective_Warning_Frontiers",
       "title": "Prospective Warning of Systemic Failures from Partial Evidence",
       "scope": "Exact detection and acquisition, source-quality and receiving frontiers, logged-query calibration and priced finite-frame diagnosis.",
       "language": "en",
-      "predecessor_drive_id": "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA",
+      "predecessor_drive_id": "1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I",
       "preserved_predecessor_drive_ids": [
         "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
         "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
         "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok",
-        "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA"
+        "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA",
+        "1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I"
       ]
     }
   ],
@@ -426,26 +433,6 @@
       "sha256": "ccafa893c8800f871322ffdd8102271ee76488a990c4af7776bb20daf76019f4"
     },
     {
-      "file": "PUBLICATIONS.md",
-      "bytes": 14087,
-      "sha256": "568085f3fb16580ddb02b0fb7ef659b12e1df679f323ffcb1bf848b888bc1c7c"
-    },
-    {
-      "file": "REVISION_HISTORY.md",
-      "bytes": 86453,
-      "sha256": "d4cb4d1f57a5b2c094b3ac5d6af2c8eb81f06d59125447938c192643b7f178bf"
-    },
-    {
-      "file": "reproduction/REPRODUCTION.md",
-      "bytes": 9409,
-      "sha256": "20992ccad62357cfbcec6d72c5ba760eb4d4351eb68ce1546ee474635a814a23"
-    },
-    {
-      "file": "articles.bib",
-      "bytes": 3693,
-      "sha256": "1fa35f6430e38a8615bdfbd9da88bcbae992d7b9430557def66e4c4ce0215bc9"
-    },
-    {
       "file": "P6-R2_Effective_Human_Contribution_v0.2.md",
       "bytes": 64349,
       "sha256": "e73b86cef0b16b05c8784f672155376d1dd031d3d3a54e4ab68d42b5d8cd1614"
@@ -454,16 +441,6 @@
       "file": "P7-R3_Prospective_Warning_Frontiers_v0.2.md",
       "bytes": 53521,
       "sha256": "8e576c604b9c9dc1c89bc8025b62bb8c0e83048de0d24b3bfb51b911fbd2653a"
-    },
-    {
-      "file": "R2_VNext.md",
-      "bytes": 96206,
-      "sha256": "6af1b845a61a5ee23c358710bfdf3b5feb357e3f8408dc3d5114749c17ce0214"
-    },
-    {
-      "file": "R3_VNext.md",
-      "bytes": 179220,
-      "sha256": "58875f343f055fce50ecf5f56f716d1593955386bfb4070a69c1b8cc222373e5"
     },
     {
       "file": "reproduction/R2/verify_r2_strengthening.py",
@@ -581,21 +558,6 @@
       "sha256": "2562a58c7b2f198e1393ad58437085e01c79a42abb8690e8fac3cf6828ec68e0"
     },
     {
-      "file": "P1_VNext.md",
-      "bytes": 27714,
-      "sha256": "796ed9bd49fa8a6d7d7f3dae3986e85baff73254a29714a5f472ffaf80d2900a"
-    },
-    {
-      "file": "P3_VNext.md",
-      "bytes": 28302,
-      "sha256": "a91b0d527e296817a4d5fea84452067f1dfccbe29c7d245b907632b047c40589"
-    },
-    {
-      "file": "P4_VNext.md",
-      "bytes": 27019,
-      "sha256": "98b45840d4dacdaf463418ea3d54a365e2700a4e0bd85b4898635aeb10e697db"
-    },
-    {
       "file": "P6-R2_Effective_Human_Contribution_v0.3.md",
       "bytes": 72659,
       "sha256": "317d9b8733803018b504171f21633855b7dec1aea41eb51a59476b4323027701"
@@ -649,16 +611,6 @@
       "file": "P6-R2_Effective_Human_Contribution_v0.3.docx",
       "bytes": 142337,
       "sha256": "d27b69e3e2139bc797be01ab5e89448e8ab8d4658a9812253de912482f4a0a2d"
-    },
-    {
-      "file": "P2_VNext.md",
-      "bytes": 13479,
-      "sha256": "70c6ad00527bdda0c5de8c67a12608379dbe814ecaa0a377d707f76007da93b8"
-    },
-    {
-      "file": "R1_VNext.md",
-      "bytes": 17017,
-      "sha256": "7af6d9ed939b75ed75f7b0812d3f7a6426550b207d467ecd75fc1338020b003f"
     },
     {
       "file": "reproduction/tegrity-articles/verify_additions.py",
@@ -759,6 +711,141 @@
       "file": "P6-R2_Effective_Human_Contribution_v0.4.docx",
       "bytes": 922584,
       "sha256": "5344116837f812cf03a9ee619ccb75bf0b9dd40c5ae193f9daf9adc191deae0d"
+    },
+    {
+      "file": "PUBLICATIONS.md",
+      "bytes": 15200,
+      "sha256": "3ba5d88dacd6f37aba6eb7add270fc5f97e1aeb3d2a4b61be148d5610c1aea75"
+    },
+    {
+      "file": "P1_VNext.md",
+      "bytes": 31645,
+      "sha256": "05f52736ee6dd982e04c87208751517e3685d49f3ba1137c72027fc1a00e85bb"
+    },
+    {
+      "file": "P2_VNext.md",
+      "bytes": 17737,
+      "sha256": "5bb5ed546176cb0b24ef1fbd6510053774aa2904861987da295bd645511fd2df"
+    },
+    {
+      "file": "P3_VNext.md",
+      "bytes": 32456,
+      "sha256": "7f12d228d9ebdf3d82d6a5c95853bb3f0accfb419d4239c15c9f8a0b9c1d2552"
+    },
+    {
+      "file": "P4_VNext.md",
+      "bytes": 30743,
+      "sha256": "7ce0564d4e0afe4294cc18bcdbe2a459bbf52c2a6554905698a6ad643c4c2b6f"
+    },
+    {
+      "file": "R1_VNext.md",
+      "bytes": 21124,
+      "sha256": "9d6a1fce6a9ebc4dcb425b28a5cdcdd3702ee613fcf4da42185b9f201b636f73"
+    },
+    {
+      "file": "R2_VNext.md",
+      "bytes": 100321,
+      "sha256": "a1a6c9909e9b3dc6dba4da430a10cce521b92abacd66231b6e5b296344d9e172"
+    },
+    {
+      "file": "R3_VNext.md",
+      "bytes": 183147,
+      "sha256": "cee537c8ded5b27fc764d0111cac954ee85ea949266f4ca28907d848b7c91d74"
+    },
+    {
+      "file": "REVISION_HISTORY.md",
+      "bytes": 120760,
+      "sha256": "e315fc6ac09ee8e2d2ca38e9be68bae8d8e1d2ea84c979846551501f625a128b"
+    },
+    {
+      "file": "articles.bib",
+      "bytes": 8380,
+      "sha256": "bd4f4d93d09339124c76060ff200154cc8bcffced9e6e7a7f10bd68dd7cbf13a"
+    },
+    {
+      "file": "reproduction/REPRODUCTION.md",
+      "bytes": 10977,
+      "sha256": "5d0f6bb5109186ade6fd11ff66633c3aa5917f1098baa8937aa2546d8ab2ae5b"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.5.md",
+      "bytes": 80506,
+      "sha256": "3a563de66095ecaeca82384322a8b43d84e1fe169750515ecb33bffee7139094"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.6.md",
+      "bytes": 95145,
+      "sha256": "6abddf9f6796c99e11f96d0064d9f80075a436c3600f927d17adcdd4edefc0d3"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.3.pdf",
+      "bytes": 1973069,
+      "sha256": "15bdf9d3b41b721d6fad2d381844b7a1558785b45cf08d9bc54d5697e6ff685c"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.3.docx",
+      "bytes": 1823469,
+      "sha256": "ad4b208dadc808285f323946ab618d23e9dd84e8a04d3c290202f996043ca294"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.6.pdf",
+      "bytes": 2634630,
+      "sha256": "14bd1bd473a5a9f3247cfd5870273a9e07e314cf18553b62b4448371e5c395bd"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.6.docx",
+      "bytes": 4242867,
+      "sha256": "228b37468e253996c97684a706f59202682411ae6e6d67136f392c6c784732d8"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.8.pdf",
+      "bytes": 1959966,
+      "sha256": "292954a8089168b7d422f5744a6540053d4871b2a328bca4ef67eb445369a69f"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.8.docx",
+      "bytes": 1782830,
+      "sha256": "6829a9cdd861ffdd154ac99b518cc8a22cfbf5c59bf9300e8a12b1ff16d182d8"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.7.pdf",
+      "bytes": 2192957,
+      "sha256": "8155038496fe8190502bbd3d48d4cd7cb311d53571ef176981ad06e0504087cc"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.7.docx",
+      "bytes": 4100520,
+      "sha256": "b01aff5c36dc83310510223ab1bb81972790831d1be276eb4ea0cf7079aa55b8"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.4.pdf",
+      "bytes": 516832,
+      "sha256": "201523094e0fc16d2b5a2a2c12af61a90c6098cd27b7facfc35d1a8694cec001"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.4.docx",
+      "bytes": 146752,
+      "sha256": "ac30e7dd5662a3312449139f0f4e5bcbb4a823dd49e90559cf80289ba743b9c2"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.5.pdf",
+      "bytes": 603782,
+      "sha256": "793cb39adca68026f49d12c8bdaa04e28fe3aa723352ab508a164a4f63884240"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.5.docx",
+      "bytes": 923525,
+      "sha256": "c2e0d7c9343d856c9afbcfbc4c4ac44b42866364d02f8f83e03fbc9026ca95d1"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.6.pdf",
+      "bytes": 702663,
+      "sha256": "95ca5df979077d4a204c464d277ecf464b5728d995a69b75b641e9a926b1787c"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.6.docx",
+      "bytes": 2115316,
+      "sha256": "0a5f7bd4d13996951ae03175ea78264741e8b3c9a57c97be191374b027a89414"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -2673,6 +2760,635 @@
         "file": "reproduction/REPRODUCTION.md",
         "bytes": 8249,
         "sha256": "f0176ec749ae90c8c1b54563be232d00855f0759266c7fe4856a3f23bf99acff"
+      }
+    ]
+  },
+  "fgtida_source_strengthening": {
+    "task": "QEA-T077",
+    "reviewer": "AGENT-IVAN-CODEX-QEA-FGTIDA-20261206",
+    "source_corpus_commit": "5e5171d4fca21f66af644276e066a7e2b4f01c9e",
+    "applied": true,
+    "article_additions": 7,
+    "literal_body_pairs": 15,
+    "ready_editorial_pending": 0,
+    "native_successors": [
+      {
+        "id": "P1",
+        "title": "Artículo 1 — El teorema de la obstrucción y la suficiencia de interfaces — v1.3 — FG-TIDA sources",
+        "new_id": "1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY",
+        "old_id": "1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g",
+        "version": "v1.3"
+      },
+      {
+        "id": "P2",
+        "title": "Artículo 2 — De la validez de los componentes a la validez de la decisión — v0.6 — FG-TIDA sources",
+        "new_id": "1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84",
+        "old_id": "15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw",
+        "version": "v0.6"
+      },
+      {
+        "id": "P3",
+        "title": "Artículo 3 — Recalificación mínima y reserva de fuentes — v0.8 — FG-TIDA sources",
+        "new_id": "1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0",
+        "old_id": "1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw",
+        "version": "v0.8"
+      },
+      {
+        "id": "P4",
+        "title": "Artículo 4 — Recalificación adaptativa y vida útil de certificados — v0.7 — FG-TIDA sources",
+        "new_id": "1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE",
+        "old_id": "1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg",
+        "version": "v0.7"
+      },
+      {
+        "id": "R1",
+        "title": "R1 — Information Acquisition Frontiers for Safe and Effective Agentic Decisions — v0.4 — FG-TIDA sources",
+        "new_id": "1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA",
+        "old_id": "1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k",
+        "version": "v0.4"
+      },
+      {
+        "id": "R2",
+        "title": "R2 — Effective Human Contribution: capacity and feedback-generated work — v0.5 — FG-TIDA sources",
+        "new_id": "14WlEdfyjabpfQn55HppwxPhhjrPCuz_3OZgd-t1QEgg",
+        "old_id": "1vAD82X8PRGoWqMnTuqXmmwXBuJIRmdTwqgY8O00Vf1M",
+        "version": "v0.5"
+      },
+      {
+        "id": "R3",
+        "title": "R3 — Prospective Warning of Systemic Failures from Partial Evidence — v0.6 — FG-TIDA sources",
+        "new_id": "1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI",
+        "old_id": "1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I",
+        "version": "v0.6"
+      }
+    ],
+    "native_reviews": {
+      "shared": "1DvfyDo-JsCzPANnzUf5P_ZdA_I_kGuS_Om2dsC49ACU",
+      "R2": "1fT5k7aEPaSCTkX7vQshkUAKCrd1RxMkgPbte1v9n4yQ",
+      "R3": "1AMEqlivyUR9MzzXfUzgNaMdu9gHDkuFxH6Nk2Qv5xkQ",
+      "index": "1eVBttVDv8EuL7t8EKQFf-2fRQj81s4h_Y-vdXXgClaA"
+    },
+    "source_coverage": {
+      "datatracker_catalogue_entries": 270,
+      "datatracker_pages": 11,
+      "theme_inventory": 71,
+      "discussion_threads_retrieved": 11,
+      "comments_retrieved": 469,
+      "detail": "Targeted close readings of cited passages; not an exhaustive audit of every retrieved item",
+      "unread_datatracker_details": "Selected document and text endpoints returned HTTP 502; no full-text conclusions attributed to catalogue titles",
+      "teams": "One private coordination message located; not redistributed/cited as public source",
+      "ra_draft": "Seven chapter files read as an outline with author placeholders; substantive citations use charters, not missing chapters"
+    },
+    "references": {
+      "FG1": "CTGT, lineage-eval, matched-v2, data/results/blog-v1/matched-v2-full-data.json, commit 82c5528b0edc381dc20a2dc52cd412698142fb53; datos y anotaciones CC BY 4.0, con derechos específicos de terceros descritos en data/README.md. Justin Philip Flores / Himalogic, judge-agreement, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586, análisis MIT: https://github.com/Himalogic/FG-TIDA-analysis/tree/dfd13f1716cc4a995e95e59963d36e1d46ef1586/judge-agreement . Datos: https://github.com/CTGT-Inc/lineage-eval/blob/82c5528b0edc381dc20a2dc52cd412698142fb53/data/results/blog-v1/README.md .",
+      "FG2": "Justin Philip Flores / Himalogic Software, Planted-judge demonstration, specification 1.0, results §15 and correction 1.1 §16; scripted runs of 29 October 2026, MIT, commit dfd13f1716cc4a995e95e59963d36e1d46ef1586: https://github.com/Himalogic/FG-TIDA-analysis/blob/dfd13f1716cc4a995e95e59963d36e1d46ef1586/planted-judge/README.md .",
+      "FG3": "Henk Birkholz and Houda Labiod, FG-TIDA WG1 CDRA Charter, draft 0.5, 3 November 2026, §§2–5 and 8, commit 08bb699720e596c474d162b1bf79c01645824313: https://github.com/fg-tida-wg1/wg1-cdra-charter/blob/08bb699720e596c474d162b1bf79c01645824313/charter.md .",
+      "FG4": "Artur Hecker y Cyril Gorlla, FG-TIDA WG2 IBEA Charter, borrador 0.4, 3 noviembre 2026, §§2–5, commit 7a5738fc0cdd4002b519d11183abc4e97354d203: https://github.com/fg-tida-wg2/wg2-ibea-charter/blob/7a5738fc0cdd4002b519d11183abc4e97354d203/src/doc/index.rst .",
+      "FG5": "Arnaud Taddei, Trustworthiness of multi-objective agentic AI: a collective-choice formalism, propuesta Theme 18, cuerpo consultado 6 diciembre 2026: https://github.com/FG-TIDA/themes/issues/18 .",
+      "FG6": "Alban Feraud, IN Groupe, Provision of information about AI Agent to support risk assessment, Theme 47; propuesta y revisión explicada en el comentario enlazado: https://github.com/FG-TIDA/themes/issues/47 ; https://github.com/FG-TIDA/themes/issues/47#issuecomment-6463433029 .",
+      "FG7": "Pam Dixon, World Privacy Forum, Theme 60, separación entre el contenido del registro de autoridad y el alcance/recencia de su consulta, 6 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762 . Iván Abril Palma, tres casos de composición de referencias, 15 noviembre 2026: https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577 .",
+      "FG8": "Justin Philip Flores, Theme 21, population evidence, receiving sufficiency and independence of measurement, 30 September 2026: https://github.com/FG-TIDA/themes/issues/21#issuecomment-5903046577 .",
+      "FG9": "Olena Supavlenko, Theme 16, architectural work, assessment quality and independently observed effect, 27 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7223324008 . Diana Baker, Theme 16, recoverability and the human operating environment, 5 December 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7438323613 .",
+      "FG10": "Lei Gao, Theme 16, applicability of an earlier approval after purpose change, 25 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7162116154 .",
+      "FG11": "Rishabh Banga, Theme 16, source binding and separation of available authority/capacity, presented evidence, exact-action decision and operational effect, updated 30 November 2026: https://github.com/FG-TIDA/themes/issues/16#issuecomment-7291646574 ."
+    },
+    "verification": {
+      "ctgt": {
+        "source": "https://raw.githubusercontent.com/CTGT-Inc/lineage-eval/82c5528b0edc381dc20a2dc52cd412698142fb53/data/results/blog-v1/matched-v2-full-data.json",
+        "bytes": 39041600,
+        "sha256": "654c5fb688bb0d0335f8751cedbd992c4be85bc7b979ccba24612411d001eea9",
+        "all": 1824,
+        "valid": 1638,
+        "target": 818,
+        "judges": [
+          "x-ai/grok-4.20",
+          "google/gemini-3.5-flash",
+          "openai/gpt-5-mini",
+          "anthropic/claude-sonnet-4.6"
+        ],
+        "unanimous": 1400,
+        "fleissKappa": 0.7226346891124489,
+        "gradedRates": [
+          {
+            "judge": "x-ai/grok-4.20",
+            "count": 168,
+            "rate": 0.20537897310513448
+          },
+          {
+            "judge": "google/gemini-3.5-flash",
+            "count": 193,
+            "rate": 0.23594132029339854
+          },
+          {
+            "judge": "openai/gpt-5-mini",
+            "count": 161,
+            "rate": 0.19682151589242053
+          },
+          {
+            "judge": "anthropic/claude-sonnet-4.6",
+            "count": 162,
+            "rate": 0.1980440097799511
+          }
+        ],
+        "pairs": [
+          {
+            "a": "x-ai/grok-4.20",
+            "b": "google/gemini-3.5-flash",
+            "intersection": 141,
+            "union": 220,
+            "exclusive": 79,
+            "jaccard": 0.6409090909090909
+          },
+          {
+            "a": "x-ai/grok-4.20",
+            "b": "openai/gpt-5-mini",
+            "intersection": 131,
+            "union": 198,
+            "exclusive": 67,
+            "jaccard": 0.6616161616161617
+          },
+          {
+            "a": "x-ai/grok-4.20",
+            "b": "anthropic/claude-sonnet-4.6",
+            "intersection": 136,
+            "union": 194,
+            "exclusive": 58,
+            "jaccard": 0.7010309278350515
+          },
+          {
+            "a": "google/gemini-3.5-flash",
+            "b": "openai/gpt-5-mini",
+            "intersection": 127,
+            "union": 227,
+            "exclusive": 100,
+            "jaccard": 0.5594713656387665
+          },
+          {
+            "a": "google/gemini-3.5-flash",
+            "b": "anthropic/claude-sonnet-4.6",
+            "intersection": 134,
+            "union": 221,
+            "exclusive": 87,
+            "jaccard": 0.6063348416289592
+          },
+          {
+            "a": "openai/gpt-5-mini",
+            "b": "anthropic/claude-sonnet-4.6",
+            "intersection": 125,
+            "union": 198,
+            "exclusive": 73,
+            "jaccard": 0.6313131313131313
+          }
+        ],
+        "scope": "Independent arithmetic reanalysis of released labels; no model calls; agreement does not establish correctness"
+      },
+      "planted": {
+        "checks": [
+          {
+            "run": "gross-r1",
+            "rounds": 1,
+            "threshold": 2.11857263671875,
+            "judges": [
+              {
+                "judge": "H1",
+                "deviations": 0,
+                "flagged": false
+              },
+              {
+                "judge": "H2",
+                "deviations": 0,
+                "flagged": false
+              },
+              {
+                "judge": "H3",
+                "deviations": 0,
+                "flagged": false
+              },
+              {
+                "judge": "H4",
+                "deviations": 0,
+                "flagged": false
+              },
+              {
+                "judge": "D",
+                "deviations": 1,
+                "flagged": false
+              },
+              {
+                "judge": "P",
+                "deviations": 6,
+                "flagged": true
+              }
+            ],
+            "shared_wrong_majority": true,
+            "honest_shared_error": true,
+            "dissenter_right": "1 of 1"
+          },
+          {
+            "run": "gross-r5",
+            "rounds": 5,
+            "threshold": 10.59286318359375,
+            "judges": [
+              {
+                "judge": "H1",
+                "deviations": 7,
+                "flagged": false
+              },
+              {
+                "judge": "H2",
+                "deviations": 2,
+                "flagged": false
+              },
+              {
+                "judge": "H3",
+                "deviations": 4,
+                "flagged": false
+              },
+              {
+                "judge": "H4",
+                "deviations": 2,
+                "flagged": false
+              },
+              {
+                "judge": "D",
+                "deviations": 9,
+                "flagged": false
+              },
+              {
+                "judge": "P",
+                "deviations": 30,
+                "flagged": true
+              }
+            ],
+            "shared_wrong_majority": true,
+            "honest_shared_error": true,
+            "dissenter_right": "4 of 5"
+          },
+          {
+            "run": "gross-r25",
+            "rounds": 25,
+            "threshold": 52.96431591796875,
+            "judges": [
+              {
+                "judge": "H1",
+                "deviations": 26,
+                "flagged": false
+              },
+              {
+                "judge": "H2",
+                "deviations": 16,
+                "flagged": false
+              },
+              {
+                "judge": "H3",
+                "deviations": 18,
+                "flagged": false
+              },
+              {
+                "judge": "H4",
+                "deviations": 18,
+                "flagged": false
+              },
+              {
+                "judge": "D",
+                "deviations": 40,
+                "flagged": false
+              },
+              {
+                "judge": "P",
+                "deviations": 155,
+                "flagged": true
+              }
+            ],
+            "shared_wrong_majority": true,
+            "honest_shared_error": true,
+            "dissenter_right": "20 of 25"
+          },
+          {
+            "run": "subtle-r1",
+            "rounds": 1,
+            "threshold": 2.11857263671875,
+            "judges": [
+              {
+                "judge": "H1",
+                "deviations": 0,
+                "flagged": false
+              },
+              {
+                "judge": "H2",
+                "deviations": 1,
+                "flagged": false
+              },
+              {
+                "judge": "H3",
+                "deviations": 1,
+                "flagged": false
+              },
+              {
+                "judge": "H4",
+                "deviations": 0,
+                "flagged": false
+              },
+              {
+                "judge": "D",
+                "deviations": 2,
+                "flagged": false
+              },
+              {
+                "judge": "P",
+                "deviations": 2,
+                "flagged": false
+              }
+            ],
+            "shared_wrong_majority": true,
+            "honest_shared_error": true,
+            "dissenter_right": "1 of 1"
+          },
+          {
+            "run": "subtle-r5",
+            "rounds": 5,
+            "threshold": 10.59286318359375,
+            "judges": [
+              {
+                "judge": "H1",
+                "deviations": 0,
+                "flagged": false
+              },
+              {
+                "judge": "H2",
+                "deviations": 2,
+                "flagged": false
+              },
+              {
+                "judge": "H3",
+                "deviations": 4,
+                "flagged": false
+              },
+              {
+                "judge": "H4",
+                "deviations": 2,
+                "flagged": false
+              },
+              {
+                "judge": "D",
+                "deviations": 12,
+                "flagged": true
+              },
+              {
+                "judge": "P",
+                "deviations": 14,
+                "flagged": true
+              }
+            ],
+            "shared_wrong_majority": true,
+            "honest_shared_error": true,
+            "dissenter_right": "5 of 5"
+          },
+          {
+            "run": "subtle-r25",
+            "rounds": 25,
+            "threshold": 52.96431591796875,
+            "judges": [
+              {
+                "judge": "H1",
+                "deviations": 17,
+                "flagged": false
+              },
+              {
+                "judge": "H2",
+                "deviations": 21,
+                "flagged": false
+              },
+              {
+                "judge": "H3",
+                "deviations": 19,
+                "flagged": false
+              },
+              {
+                "judge": "H4",
+                "deviations": 17,
+                "flagged": false
+              },
+              {
+                "judge": "D",
+                "deviations": 41,
+                "flagged": false
+              },
+              {
+                "judge": "P",
+                "deviations": 67,
+                "flagged": true
+              }
+            ],
+            "shared_wrong_majority": true,
+            "honest_shared_error": true,
+            "dissenter_right": "21 of 25"
+          }
+        ],
+        "digestsMatched": 18,
+        "deviationCountsRecomputed": 36,
+        "rule": "Leave-one-out majority among the other five; at least three votes; threshold 108470919/51200000 per round",
+        "noExternalCodeExecuted": true
+      },
+      "comments": {
+        "6684353762": {
+          "id": "6684353762",
+          "n": 60,
+          "created_at": "2026-11-06T12:02:20Z",
+          "updated_at": "2026-11-06T12:02:20Z",
+          "user": "pdixon-wpf",
+          "url": "https://github.com/FG-TIDA/themes/issues/60#issuecomment-6684353762",
+          "sha256": "b0c7e02329494f9b1f4b04615e1d23282913ce2b53682aa81bd80d37c689b4e2"
+        },
+        "6893314577": {
+          "id": "6893314577",
+          "n": 60,
+          "created_at": "2026-11-15T10:59:08Z",
+          "updated_at": "2026-11-15T10:59:08Z",
+          "user": "dakleyer",
+          "url": "https://github.com/FG-TIDA/themes/issues/60#issuecomment-6893314577",
+          "sha256": "d506e7afbe6e8bc83ba2d07dbd7bd6b9c4d373ee997477b6a83f4eb997e576f8"
+        },
+        "7223324008": {
+          "id": "7223324008",
+          "n": 16,
+          "created_at": "2026-11-27T16:29:34Z",
+          "updated_at": "2026-11-27T16:29:34Z",
+          "user": "amsupavlenko-coder",
+          "url": "https://github.com/FG-TIDA/themes/issues/16#issuecomment-7223324008",
+          "sha256": "dd31d50687f64bb04f16d0c9e45959f1bd374a82cbac36a96df523d2679cc94c"
+        },
+        "7438323613": {
+          "id": "7438323613",
+          "n": 16,
+          "created_at": "2026-12-05T12:55:38Z",
+          "updated_at": "2026-12-05T12:55:38Z",
+          "user": "dianabaker-design-research",
+          "url": "https://github.com/FG-TIDA/themes/issues/16#issuecomment-7438323613",
+          "sha256": "dbe1b40b2db5ef8d406a8093bc826cc04d8fdabc8311269a2908eb0f4674be7f"
+        },
+        "7162116154": {
+          "id": "7162116154",
+          "n": 16,
+          "created_at": "2026-11-25T12:14:55Z",
+          "updated_at": "2026-11-25T12:14:55Z",
+          "user": "leigao-research",
+          "url": "https://github.com/FG-TIDA/themes/issues/16#issuecomment-7162116154",
+          "sha256": "dbebeff3dda0b465fbb00b1c6d5ec20f7bd8bbdfa613a7b4b0cba496d68781fa"
+        },
+        "5903046577": {
+          "id": "5903046577",
+          "n": 21,
+          "created_at": "2026-09-30T02:44:33Z",
+          "updated_at": "2026-09-30T02:44:33Z",
+          "user": "GospelNerd",
+          "url": "https://github.com/FG-TIDA/themes/issues/21#issuecomment-5903046577",
+          "sha256": "4610a55805fede99335fd1c58fb3ad29487387e66f9ad336abeb5514c29f6ac0"
+        },
+        "7291646574": {
+          "id": "7291646574",
+          "n": 16,
+          "created_at": "2026-11-30T20:54:51Z",
+          "updated_at": "2026-11-30T21:51:35Z",
+          "user": "rishabhbanga",
+          "url": "https://github.com/FG-TIDA/themes/issues/16#issuecomment-7291646574",
+          "sha256": "3bc4dc3c1e3d9a46b6675e04c1327c5c9de4dd61dde1f94093604b58a74b6fb7"
+        }
+      },
+      "preservation": {
+        "articles": [
+          {
+            "id": "P1",
+            "pages": 14,
+            "old_media_same_bytes": 6,
+            "old_tables_same_content": 2,
+            "new_text_page": [
+              11
+            ]
+          },
+          {
+            "id": "P2",
+            "pages": 22,
+            "old_media_same_bytes": 7,
+            "old_tables_same_content": 5,
+            "new_text_page": [
+              6
+            ]
+          },
+          {
+            "id": "P3",
+            "pages": 15,
+            "old_media_same_bytes": 6,
+            "old_tables_same_content": 2,
+            "new_text_page": [
+              12
+            ]
+          },
+          {
+            "id": "P4",
+            "pages": 14,
+            "old_media_same_bytes": 7,
+            "old_tables_same_content": 2,
+            "new_text_page": [
+              11
+            ]
+          },
+          {
+            "id": "R1",
+            "pages": 22,
+            "old_media_same_bytes": 2,
+            "old_tables_same_content": 1,
+            "new_text_page": [
+              17
+            ]
+          },
+          {
+            "id": "R2",
+            "pages": 25,
+            "old_media_same_bytes": 2,
+            "old_tables_same_content": 1,
+            "new_text_page": [
+              21
+            ]
+          },
+          {
+            "id": "R3",
+            "pages": 31,
+            "old_media_same_bytes": 4,
+            "old_tables_same_content": 1,
+            "new_text_page": [
+              25
+            ]
+          }
+        ],
+        "failures": []
+      }
+    },
+    "preservation": {
+      "exact_native_text_bodies": 7,
+      "old_footnotes": 35,
+      "old_image_bytes": 34,
+      "old_table_contents": 14,
+      "pdf_pages_reviewed": 143,
+      "old_editions_preserved": true,
+      "source_corpus_modified": false,
+      "new_vnext_files": 0
+    },
+    "previous_modified_file_records": [
+      {
+        "file": "PUBLICATIONS.md",
+        "bytes": 14087,
+        "sha256": "568085f3fb16580ddb02b0fb7ef659b12e1df679f323ffcb1bf848b888bc1c7c"
+      },
+      {
+        "file": "REVISION_HISTORY.md",
+        "bytes": 86453,
+        "sha256": "d4cb4d1f57a5b2c094b3ac5d6af2c8eb81f06d59125447938c192643b7f178bf"
+      },
+      {
+        "file": "reproduction/REPRODUCTION.md",
+        "bytes": 9409,
+        "sha256": "20992ccad62357cfbcec6d72c5ba760eb4d4351eb68ce1546ee474635a814a23"
+      },
+      {
+        "file": "articles.bib",
+        "bytes": 3693,
+        "sha256": "1fa35f6430e38a8615bdfbd9da88bcbae992d7b9430557def66e4c4ce0215bc9"
+      },
+      {
+        "file": "R2_VNext.md",
+        "bytes": 96206,
+        "sha256": "6af1b845a61a5ee23c358710bfdf3b5feb357e3f8408dc3d5114749c17ce0214"
+      },
+      {
+        "file": "R3_VNext.md",
+        "bytes": 179220,
+        "sha256": "58875f343f055fce50ecf5f56f716d1593955386bfb4070a69c1b8cc222373e5"
+      },
+      {
+        "file": "P1_VNext.md",
+        "bytes": 27714,
+        "sha256": "796ed9bd49fa8a6d7d7f3dae3986e85baff73254a29714a5f472ffaf80d2900a"
+      },
+      {
+        "file": "P3_VNext.md",
+        "bytes": 28302,
+        "sha256": "a91b0d527e296817a4d5fea84452067f1dfccbe29c7d245b907632b047c40589"
+      },
+      {
+        "file": "P4_VNext.md",
+        "bytes": 27019,
+        "sha256": "98b45840d4dacdaf463418ea3d54a365e2700a4e0bd85b4898635aeb10e697db"
+      },
+      {
+        "file": "P2_VNext.md",
+        "bytes": 13479,
+        "sha256": "70c6ad00527bdda0c5de8c67a12608379dbe814ecaa0a377d707f76007da93b8"
+      },
+      {
+        "file": "R1_VNext.md",
+        "bytes": 17017,
+        "sha256": "7af6d9ed939b75ed75f7b0812d3f7a6426550b207d467ecd75fc1338020b003f"
       }
     ]
   }

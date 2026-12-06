@@ -1,6 +1,6 @@
 # Research articles
 
-**Iván Abril Palma — IMSV / Tegrity.AI. Public preprints; current editions incorporate the corpus results and three Tegrity.AI-derived mathematical additions documented below.**
+**Iván Abril Palma — IMSV / Tegrity.AI. Public preprints; current editions incorporate the corpus results, the Tegrity.AI-derived additions and the FG-TIDA source-based strengthening documented below.**
 
 This collection brings the publication programme into the existing Contributions repository. Each PDF is the complete reading edition, including its figures, tables and references; the adjacent DOCX is its editable export. The papers address different questions, from interface sufficiency to optimization, assessment, information acquisition and human contribution.
 
@@ -12,22 +12,22 @@ This collection brings the publication programme into the existing Contributions
 
 | Article | Complete paper | Editable source | Focus |
 |---|---|---|---|
-| P1: El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto (v1.2; es) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.2.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.2.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
-| P2: De la validez de los componentes a la validez de la decisión (v0.5; es) | [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.5.pdf) | [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.5.docx) | Positioning: how component evidence supports a concrete decision. |
-| P3: De la obstrucción a la recalificación mínima — QUBO/Ising (v0.7; es) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.7.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.7.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
-| P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.6; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.6.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.6.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
+| P1: El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto (v1.3; es) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.3.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.3.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
+| P2: De la validez de los componentes a la validez de la decisión (v0.6; es) | [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.6.pdf) | [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.6.docx) | Positioning: how component evidence supports a concrete decision. |
+| P3: De la obstrucción a la recalificación mínima — QUBO/Ising (v0.8; es) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.8.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.8.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
+| P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.7; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.7.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.7.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
 | A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.4; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
-| P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.3; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.3.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.3.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
-| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.4; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.4.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.4.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
-| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.5; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.5.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.5.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
+| P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.4; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.4.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.4.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
+| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.5; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.5.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.5.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
+| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.6; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.6.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.6.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
 
-**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.4.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.5.md).
+**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.5.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.6.md).
 
 ## Revisions and reproducibility
 
 R1 v0.2 incorporates the ten reconciled improvements across twelve source passages. [The application record](REVISION_HISTORY.md) contains the literal previous and revised text, with every change marked applied. Previous Drive editions retain their original identities and content.
 
-[Reproduction instructions](reproduction/REPRODUCTION.md) link the R1, R2 and R3 verification programs, exact outputs and figures. Current R3 v0.5 has 31 pages, R1 v0.3 has 21, P2 v0.5 has 22, and R2 v0.4 has 24. Their new companion programs check the added cost, evidence, acquisition and response results; the original verification reports remain preserved. R1's new signal result is checked on 12 parameter profiles and 48 target comparisons.
+[Reproduction instructions](reproduction/REPRODUCTION.md) link the R1, R2 and R3 verification programs, exact outputs and figures. Current reading editions: P1 v1.3, 14 pages; P2 v0.6, 22; P3 v0.8, 15; P4 v0.7, 14; R1 v0.4, 22; R2 v0.5, 25; R3 v0.6, 31. Their new companion programs check the added cost, evidence, acquisition and response results; the original verification reports remain preserved. R1's new signal result is checked on 12 parameter profiles and 48 target comparisons.
 
 [The file manifest](publication-manifest.json) records article editions, source identities and file hashes. The papers are preprints for scientific review; their proofs and finite constructions carry the scope stated in each manuscript. No DOI or journal acceptance is asserted by this repository publication.
 
@@ -93,3 +93,10 @@ Complete applied before/after records are in the single [P2](P2_VNext.md), [R1](
 - **P6/R2 v0.4:** an exact generated-workload threshold; reducing service-preserving coordination feedback changes required work from 1.2 to 0.75 hours per type at unchanged staffing.
 
 [The second-pass source and incorporation report](REVISION_HISTORY.md#segunda-pasada-de-fortalecimiento--tegrity-y-corpus) distinguishes screening 72 corpus files from detailed reading of the selected mechanisms and retains the historical Tegrity source cuts. The [four proofs and finite reconstruction](reproduction/REPRODUCTION.md#second-source-pass--interfaces-source-loss-expiry-and-generated-work) accompany the complete papers. Full applied before/after cards are in the single [P1](P1_VNext.md), [P3](P3_VNext.md), [P4](P4_VNext.md) and [R2](R2_VNext.md) reviews; P2, R1 and R3 receive the corresponding cross-comments without article-body changes. Earlier reading editions, source figures, tables and native notes are preserved. No ready editorial change from this batch remains pending.
+
+
+## FG-TIDA sources incorporated
+
+All seven current papers incorporate a specific source-based strengthening, with [full references, source states and applied before/after pairs](REVISION_HISTORY.md#fortalecimiento-con-fuentes-fg-tida--qea-t077). P1 uses independently recomputed CTGT/Himalogic item-level agreement; P2 connects joint feasibility to policy coexistence; P3 makes source qualification operational; P4 connects renewal to CDRA and changed-purpose review; R1 preserves independent measurement; R2 connects capacity recovery to human-operability and effect evidence; R3 uses the six published planted-judge runs. Existing proofs, examples, figures and results remain preserved.
+
+[Current native working index](https://docs.google.com/document/d/1eVBttVDv8EuL7t8EKQFf-2fRQj81s4h_Y-vdXXgClaA/edit). The Datatracker catalogue was screened, while selected detail/text routes returned server errors; unread document contents are not claimed as reviewed. Public Themes discussions and pinned repository texts provide the sources used here.
