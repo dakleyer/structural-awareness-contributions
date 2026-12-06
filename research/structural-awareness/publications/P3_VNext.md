@@ -758,3 +758,48 @@ Fuente completa y comprobación conjunta: p3.py y run_all.py en el paquete repro
 El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
 
 Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Ajuste final de continuidad de lectura — encabezados con su primer párrafo
+
+Se conserva el texto completo. La única propiedad nueva es «mantener con el siguiente párrafo», para que un encabezado no quede solo al pie de página. Impacto Medio; riesgo Bajo; esfuerzo Bajo.
+
+**Encabezado y localización literal:** Del menú óptimo a una adquisición ejecutable
+
+**Antes — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "lineSpacing": 112,
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": false,
+  "pageBreakBefore": false
+}
+```
+
+**Después — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "lineSpacing": 112,
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": true,
+  "pageBreakBefore": false
+}
+```
+
+La comprobación de conservación detectó subíndices perdidos al expandir QAOA. Se restaura en su posición original la propiedad de subíndice de los siete tramos de la fórmula y su continuación; no cambia ninguna letra ni expresión matemática. La comparación posterior exige igualdad de todos los subíndices del predecessor.
