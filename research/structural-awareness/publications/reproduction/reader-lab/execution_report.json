@@ -333,5 +333,109 @@
       "report_equal": true,
       "report": "P1-P4/math_verification.json"
     }
-  ]
+  ],
+  "final_document_verification": {
+    "pages": 186,
+    "figures": 43,
+    "tables": 15,
+    "notes": 35,
+    "reader_text_pairs": 18,
+    "standalone_code_roundtrips": 8,
+    "all_predecessor_bodies_preserved_except_literal_approved_pairs": true,
+    "existing_pdf_link_targets_preserved": true,
+    "all_code_blocks_single_page": true,
+    "visual_inspection": "All final pages reviewed in contact sheets; all 43 figures and all eight code pages additionally opened enlarged. Changed final pages reopened after final formatting corrections.",
+    "documents": [
+      {
+        "id": "P1",
+        "pages": 18,
+        "figures": 6,
+        "tables": 2,
+        "notes": 0,
+        "body_exact": true,
+        "code_exact_and_single_page": true,
+        "code_page": 16,
+        "existing_link_targets_preserved": true
+      },
+      {
+        "id": "P2",
+        "pages": 27,
+        "figures": 7,
+        "tables": 5,
+        "notes": 0,
+        "body_exact": true,
+        "code_exact_and_single_page": true,
+        "code_page": 22,
+        "existing_link_targets_preserved": true
+      },
+      {
+        "id": "P3",
+        "pages": 18,
+        "figures": 6,
+        "tables": 2,
+        "notes": 0,
+        "body_exact": true,
+        "code_exact_and_single_page": true,
+        "code_page": 16,
+        "existing_link_targets_preserved": true
+      },
+      {
+        "id": "P4",
+        "pages": 17,
+        "figures": 7,
+        "tables": 2,
+        "notes": 0,
+        "body_exact": true,
+        "code_exact_and_single_page": true,
+        "code_page": 15,
+        "existing_link_targets_preserved": true
+      },
+      {
+        "id": "R1",
+        "pages": 25,
+        "figures": 3,
+        "tables": 1,
+        "notes": 7,
+        "body_exact": true,
+        "code_exact_and_single_page": true,
+        "code_page": 22,
+        "existing_link_targets_preserved": true
+      },
+      {
+        "id": "R2",
+        "pages": 28,
+        "figures": 3,
+        "tables": 1,
+        "notes": 14,
+        "body_exact": true,
+        "code_exact_and_single_page": true,
+        "code_page": 26,
+        "existing_link_targets_preserved": true
+      },
+      {
+        "id": "R3",
+        "pages": 37,
+        "figures": 5,
+        "tables": 1,
+        "notes": 14,
+        "body_exact": true,
+        "code_exact_and_single_page": true,
+        "code_page": 33,
+        "existing_link_targets_preserved": true
+      },
+      {
+        "id": "A4-S1",
+        "pages": 16,
+        "figures": 6,
+        "tables": 1,
+        "notes": 0,
+        "body_exact": true,
+        "code_exact_and_single_page": true,
+        "code_page": 14,
+        "existing_link_targets_preserved": true
+      }
+    ],
+    "formatting_corrections": "Eight diagrams: 15 text-element size/position corrections, with all words and material geometry retained; four plots enlarged proportionally; seven application headings kept with the following paragraph; two retained trailing empty paragraphs reduced in size and historical annex notes fitted without deleting text.",
+    "math_subscripts": "Seven original P3 inline subscripts restored after acronym expansion; final DOCX subscript inventory equals predecessor."
+  }
 }

@@ -96012,3 +96012,2232 @@ AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Iván Abril Palma. QEA-T088. S
 
 
 Scientific responsibility: Iván Abril Palma. Assisted author/reviewer: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; serial self-review, not an independent external audit. QEA-T088; SYNC-20261206-QEA-SCIENTIFIC-VISUALS.
+
+
+## Reader quality and executable examples — QEA-T090
+
+6 December 2026. Applied and verified reader/executable edition of all seven papers and the UC21 supplement. The preceding history remains unchanged. Exact preparation was published before incorporation in commits 2a6a559e7ea655404bb37bc7f6843a7fc4c984b2, 4ed7c435fc12caebd209d724202bf671df3679f1 and 1f81e24d6570fb0b1a53ac7cacf595d88c1c55d4.
+
+The 18 reader-facing pairs explain unfamiliar abbreviations, sources and mathematical objects at their first substantive use, correct one three-condition enumeration and distinguish edition history from current content. Every paper now includes its own complete executable Python example, explanatory introduction, result and source link. These illustrate the main contribution rather than a separate technical diversion. The eight programs, combined cross-checks and 13 unchanged legacy verifiers ran successfully. All legacy JSON result objects equal their previously published references. The code extracted from every final DOCX was executed again and reproduced the expected result.
+
+The complete final reading editions contain 186 pages, 43 figures, 15 tables and 35 notes. All pages were inspected, with enlarged reviews of the figures and code pages. Eight diagrams received only 15 text-element size/position corrections; four plots were enlarged proportionally. Seven application headings now remain with their explanatory paragraphs. Two final empty paragraphs were retained but made smaller to remove footer-only trailing pages; the annex's historical notes were fitted without deleting words. Seven original inline P3 subscripts affected by an acronym replacement were restored and rechecked against the predecessor. No scientific result, numeric evidence, table, note or prior link target was removed.
+
+Verification: [standalone examples and exact results](reproduction/reader-lab/execution_report.json), [reproduction guide](reproduction/REPRODUCTION.md), [figure source manifest](reproduction/visual-edition/figure-manifest.json). The manuscript predecessors keep their original native identities in the private old folder; prior public PDFs, DOCX and source versions remain in this repository. The existing eight VNext remain the only active review files; the applied plans below are removed from their pending queues and preserved here in full.
+
+
+
+### P1: applied plan and verification
+
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; P1 v1.12. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+Ajustes de P1: 3 figuras. Impacto: Alto en legibilidad; riesgo: Bajo; esfuerzo: Bajo. Beneficio: devolver los rótulos al interior de sus cajas y mantener separación respecto a flechas y celdas. Se comprueba cada rótulo literal y la igualdad del resto de la geometría.
+
+### P1_F01.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="62" y="222" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="62" dy="0">Estado de referencia v₀</tspan><tspan x="62" dy="33.28">Mandato y atestación válidos</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="62" y="222" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="400" text-anchor="start"><tspan x="62" dy="0">Estado de referencia v₀</tspan><tspan x="62" dy="33.28">Mandato y atestación válidos</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="457" y="222" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="457" dy="0">Nuevo estado v₁</tspan><tspan x="457" dy="33.28">El cambio queda registrado</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="457" y="222" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="457" dy="0">Nuevo estado v₁</tspan><tspan x="457" dy="33.28">El cambio queda registrado</tspan></text>
+```
+
+### P1_F04.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="862" y="160" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="862" dy="0">Después de consultar</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="862" y="160" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="27" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="862" dy="0">Después de consultar</tspan></text>
+```
+
+### P1_F05.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="455" y="208" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="455" dy="0">¿Qué riesgo de fallo</tspan><tspan x="455" dy="33.800000000000004">conjunto queda sustentado?</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="455" y="208" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="455" dy="0">¿Qué riesgo de fallo</tspan><tspan x="455" dy="33.800000000000004">conjunto queda sustentado?</tspan></text>
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.12
+```
+
+**Texto después — completo**
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.13
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · P1 · v1.12 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · P1 · v1.13 · Preprint
+```
+
+Preparación para v1.13. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; P1 tendrá edición v1.13, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v1.12 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-01 — Alinear el número y la referencia gramatical con las tres condiciones enumeradas.
+
+**Texto antes — literal completo**
+```text
+Entre saber y poder decidir hay dos pasos que conviene ver por separado: que alguien tenga la información, que la entregue y que lo entregado baste. El primero no asegura el segundo; el segundo no asegura el tercero.
+```
+
+**Texto después — completo**
+```text
+Entre saber y poder decidir hay tres condiciones que conviene ver por separado: que alguien tenga la información, que la entregue y que lo entregado baste. La primera no asegura la segunda; la segunda no asegura la tercera.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-14 — Identificar como historia cronológica las notas antiguas de edición; la versión vigente sigue en portada y pie.
+
+**Texto antes — literal completo**
+```text
+Anexo B. Versión y firma
+```
+
+**Texto después — completo**
+```text
+Anexo B. Historial de ediciones y atribución
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.12
+```
+
+**Texto después**
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.13
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · P1 · v1.12 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · P1 · v1.13 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «11. Conclusión»
+
+**Texto antes — contexto existente completo**
+```text
+11. Conclusión
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Demostración ejecutable — la distinción que permite responder
+El primer componente del estado es el dato que recibe la interfaz; el segundo es la respuesta que necesita la decisión. El programa devuelve un par de estados indistinguibles cuando la información no basta, y construye un decodificador cuando sí basta. Copiar el bloque completo en p1.py y ejecutar python p1.py.
+
+"""Interface sufficiency: return a decoder or a separating pair."""
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+worlds = list(product((0, 1), repeat=2))
+answer = lambda world: world[1]
+
+def certify(observe):
+    seen = {}
+    for world in worlds:
+        value, key = answer(world), observe(world)
+        if key in seen and seen[key][0] != value:
+            return {"sufficient": False,
+                    "witness": [seen[key][1], world]}
+        seen[key] = (value, world)
+    return {"sufficient": True, "decoder":
+            [[key, value] for key, (value, _) in seen.items()]}
+
+coarse = certify(lambda world: world[0])
+refined = certify(lambda world: world)
+assert not coarse["sufficient"] and refined["sufficient"]
+print(json.dumps({"coarse": coarse, "refined": refined}))
+
+Resultado: la interfaz reducida falla con los estados (0,0) y (0,1); la interfaz enriquecida conserva las cuatro respuestas.
+Fuente completa y comprobación conjunta: p1.py y run_all.py en el paquete reproducible de esta edición.
+
+11. Conclusión
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Ajuste final de continuidad de lectura — encabezados con su primer párrafo
+
+Se conserva el texto completo. La única propiedad nueva es «mantener con el siguiente párrafo», para que un encabezado no quede solo al pie de página. Impacto Medio; riesgo Bajo; esfuerzo Bajo.
+
+**Encabezado y localización literal:** Aplicación: una regla computable y una decisión justificable
+
+**Antes — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "lineSpacing": 112,
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": false,
+  "pageBreakBefore": false
+}
+```
+
+**Después — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "lineSpacing": 112,
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": true,
+  "pageBreakBefore": false
+}
+```
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 37932–37933. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+
+**Final status: applied and verified in v1.13.** [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.13.pdf) · [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.13.docx). Aclara las tres condiciones de recalificación y demuestra con un par separador qué distinción debe conservar la interfaz.
+
+
+### P2: applied plan and verification
+
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; P2 v0.15. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+Ajustes de P2: 2 figuras. Impacto: Alto en legibilidad; riesgo: Bajo; esfuerzo: Bajo. Beneficio: devolver los rótulos al interior de sus cajas y mantener separación respecto a flechas y celdas. Se comprueba cada rótulo literal y la igualdad del resto de la geometría.
+
+### P2_F01.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="62" y="325" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="62" dy="0">Contexto de operación</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="62" y="325" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24.5" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="62" dy="0">Contexto de operación</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="62" y="367" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="62" dy="0">Pregunta y dependencias</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="62" y="367" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="23.5" font-weight="400" text-anchor="start"><tspan x="62" dy="0">Pregunta y dependencias</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="907" y="262" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="907" dy="0">Política y autoridad</tspan><tspan x="907" dy="33.28">Decisión sobre acción</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="907" y="262" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="907" dy="0">Política y autoridad</tspan><tspan x="907" dy="33.28">Decisión sobre acción</tspan></text>
+```
+
+### P2_F07.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="40" y="238" fill="#52677B" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="40" dy="0">Base</tspan><tspan x="40" dy="33.28">convencional</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="28" y="238" fill="#52677B" font-family="Arial, DejaVu Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="28" dy="0">Base</tspan><tspan x="28" dy="33.28">convencional</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="40" y="390" fill="#007F88" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="40" dy="0">Capacidad</tspan><tspan x="40" dy="33.28">EA</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="28" y="390" fill="#007F88" font-family="Arial, DejaVu Sans, sans-serif" font-size="22" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="28" dy="0">Capacidad</tspan><tspan x="28" dy="33.28">EA</tspan></text>
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.15. 5 de diciembre de 2026.
+```
+
+**Texto después — completo**
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.16. 5 de diciembre de 2026.
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · P2 · v0.15 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · P2 · v0.16 · Preprint
+```
+
+Preparación para v0.16. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; P2 tendrá edición v0.16, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.15 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-02 — Dar al lector el objeto de cada sigla en su primera aparición; denominación FG-TIDA contrastada con la página oficial de ITU.
+
+**Texto antes — literal completo**
+```text
+Este artículo identifica la responsabilidad y la compara con trabajos concretos de FG-TIDA, IETF, OpenID, W3C, NIST, ISO/IEC y ETSI.
+```
+
+**Texto después — completo**
+```text
+Este artículo identifica la responsabilidad y la compara con trabajos concretos de FG-TIDA —confianza e identidad humana y de agentes de inteligencia artificial en la Unión Internacional de Telecomunicaciones—, IETF —protocolos de Internet—, OpenID —identidad digital—, W3C —estándares de la Web—, NIST —riesgo y evaluación—, ISO/IEC —normalización internacional— y ETSI —telecomunicaciones—.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-15 — Identificar como historia cronológica las notas antiguas de edición; la versión vigente sigue en portada y pie.
+
+**Texto antes — literal completo**
+```text
+Anexo B. Control de versión y procedencia
+```
+
+**Texto después — completo**
+```text
+Anexo B. Historial de ediciones y procedencia
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.15. 5 de diciembre de 2026.
+```
+
+**Texto después**
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.16. 5 de diciembre de 2026.
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · P2 · v0.15 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · P2 · v0.16 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «10. Conclusión»
+
+**Texto antes — contexto existente completo**
+```text
+10. Conclusión
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Demostración ejecutable — controles compatibles de dos en dos, sin testigo conjunto
+Cada conjunto contiene las rutas que acepta un control. Las tres parejas tienen una ruta común, pero los tres controles juntos no. El programa extrae un conflicto mínimo por inclusión y comprueba la reparación que conserva la ruta b. Copiar el bloque completo en p2.py y ejecutar python p2.py.
+
+"""Joint validity: extract an inclusion-minimal conflicting core."""
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+paths = {"a", "b", "c"}
+controls = [{"a", "b"}, {"b", "c"}, {"a", "c"}]
+
+def common(indices, rules):
+    result = set(paths)
+    for index in indices:
+        result &= rules[index]
+    return result
+
+core = list(range(len(controls)))
+assert all(common([i, j], controls)
+           for i in core for j in core if i != j)
+assert not common(core, controls)
+for index in tuple(core):
+    trial = [item for item in core if item != index]
+    if not common(trial, controls):
+        core = trial
+assert all(common([j for j in core if j != i], controls)
+           for i in core)
+repaired = [controls[0], controls[1], {"b", "c"}]
+witness = sorted(common(range(len(repaired)), repaired))
+assert witness == ["b"]
+print(json.dumps({"conflicting_core": core,
+                  "repaired_common_witness": witness}))
+
+Resultado: el núcleo de conflicto contiene los tres controles; tras la reparación existe el testigo conjunto b.
+Fuente completa y comprobación conjunta: p2.py y run_all.py en el paquete reproducible de esta edición.
+
+10. Conclusión
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Ajuste final de continuidad de lectura — encabezados con su primer párrafo
+
+Se conserva el texto completo. La única propiedad nueva es «mantener con el siguiente párrafo», para que un encabezado no quede solo al pie de página. Impacto Medio; riesgo Bajo; esfuerzo Bajo.
+
+**Encabezado y localización literal:** Del resultado local a la continuidad de un servicio receptor
+
+**Antes — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": false,
+  "pageBreakBefore": false
+}
+```
+
+**Después — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": true,
+  "pageBreakBefore": false
+}
+```
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 19694–19695. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+
+**Final status: applied and verified in v0.16.** [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.16.pdf) · [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.16.docx). Explica las primeras siglas institucionales y ejecuta la diferencia entre compatibilidad por parejas y testigo común.
+
+
+### P3: applied plan and verification
+
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; P3 v0.17. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+Ajustes de P3: 1 figuras. Impacto: Alto en legibilidad; riesgo: Bajo; esfuerzo: Bajo. Beneficio: devolver los rótulos al interior de sus cajas y mantener separación respecto a flechas y celdas. Se comprueba cada rótulo literal y la igualdad del resto de la geometría.
+
+### P3_F05.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="55" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Plan y registros elegibles</tspan><tspan x="55" dy="33.800000000000004">Versiones y tiempo de acceso</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="55" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="23.5" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Plan y registros elegibles</tspan><tspan x="55" dy="33.800000000000004">Versiones y tiempo de acceso</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="455" y="170" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="455" dy="0">Dos reglas declaradas</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="455" y="170" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="455" dy="0">Dos reglas declaradas</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="455" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="455" dy="0">Puntualidad / ocupación</tspan><tspan x="455" dy="33.800000000000004">Restricciones duras primero</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="455" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="23.5" font-weight="400" text-anchor="start"><tspan x="455" dy="0">Puntualidad / ocupación</tspan><tspan x="455" dy="33.800000000000004">Restricciones duras primero</tspan></text>
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.17
+```
+
+**Texto después — completo**
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.18
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · P3 · v0.17 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · P3 · v0.18 · Preprint
+```
+
+Preparación para v0.18. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; P3 tendrá edición v0.18, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.17 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-03 — Explicar el localizador SA-V6 y el significado operativo de Ising antes de desarrollar la formulación.
+
+**Texto antes — literal completo**
+```text
+Partiendo de SA-V6 y de la suficiencia del Artículo 1, esa tarea se formula como cobertura ponderada: cada consulta cubre los pares que logra separar. La selección se codifica de forma exacta como QUBO —optimización de variables binarias con un objetivo cuadrático— y como modelo Ising. [1–3]
+```
+
+**Texto después — completo**
+```text
+Partiendo de SA-V6 —el resultado del corpus sobre selección de consultas— y de la suficiencia del Artículo 1, esa tarea se formula como cobertura ponderada: cada consulta cubre los pares que logra separar. La selección se codifica de forma exacta como QUBO —optimización de variables binarias con un objetivo cuadrático— y como modelo Ising, que expresa la selección mediante variables de espín con valores −1 y +1. [1–3]
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-04 — Desarrollar la sigla en su primera aparición en el cuerpo técnico.
+
+**Texto antes — literal completo**
+```text
+QAOA organiza la búsqueda mediante parámetros: alterna exp(−iγℓ HE) y exp(−iβℓ HM).
+```
+
+**Texto después — completo**
+```text
+QAOA, el algoritmo de optimización cuántica aproximada, organiza la búsqueda mediante parámetros: alterna exp(−iγℓ HE) y exp(−iβℓ HM).
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-16 — Identificar como historia cronológica las notas antiguas de edición; la versión vigente sigue en portada y pie.
+
+**Texto antes — literal completo**
+```text
+Anexo B. Versión y firma
+```
+
+**Texto después — completo**
+```text
+Anexo B. Historial de ediciones y atribución
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.17
+```
+
+**Texto después**
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.18
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · P3 · v0.17 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · P3 · v0.18 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «12. Conclusión»
+
+**Texto antes — contexto existente completo**
+```text
+12. Conclusión
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Demostración ejecutable — el óptimo y su certificado completo
+Las tres decisiones a, b y c seleccionan consultas; los otros cuatro bits representan holguras de cobertura. El programa recorre las 128 asignaciones, calcula exactamente la energía de §5 y comprueba las cinco coberturas factibles. Copiar el bloque completo en p3.py y ejecutar python p3.py.
+
+"""Exact seven-bit QUBO: compare every assignment with coverage."""
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+rows = []
+for bits in product((0, 1), repeat=7):
+    a, b, c, s1, s2, s3, s4 = bits
+    residual = (a + c - 1 - s1,
+                a + b + c - 1 - s2 - 2*s3,
+                b + c - 1 - s4)
+    cost = 3*a + 3*b + 5*c
+    energy = cost + 12*sum(value**2 for value in residual)
+    rows.append((energy, bits, not any(residual)))
+minimum = min(row[0] for row in rows)
+winners = [bits for energy, bits, _ in rows if energy == minimum]
+feasible = [(bits[:3], energy)
+            for energy, bits, valid in rows if valid]
+assert len(rows) == 128 and len(feasible) == 5
+assert minimum == 5 and winners == [(0, 0, 1, 0, 0, 0, 0)]
+assert all(a+c >= 1 and a+b+c >= 1 and b+c >= 1
+           for (a, b, c), _ in feasible)
+print(json.dumps({"assignments": len(rows), "minimum": minimum,
+                  "selected": ["Qc"], "feasible_menus": feasible}))
+
+Resultado: el mínimo global es único, selecciona Qc y vale 5. Qa y Qb juntas cuestan 6; el solucionador se contrasta con un óptimo conocido.
+Fuente completa y comprobación conjunta: p3.py y run_all.py en el paquete reproducible de esta edición.
+
+12. Conclusión
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Ajuste final de continuidad de lectura — encabezados con su primer párrafo
+
+Se conserva el texto completo. La única propiedad nueva es «mantener con el siguiente párrafo», para que un encabezado no quede solo al pie de página. Impacto Medio; riesgo Bajo; esfuerzo Bajo.
+
+**Encabezado y localización literal:** Del menú óptimo a una adquisición ejecutable
+
+**Antes — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "lineSpacing": 112,
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": false,
+  "pageBreakBefore": false
+}
+```
+
+**Después — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "lineSpacing": 112,
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": true,
+  "pageBreakBefore": false
+}
+```
+
+La comprobación de conservación detectó subíndices perdidos al expandir QAOA. Se restaura en su posición original la propiedad de subíndice de los siete tramos de la fórmula y su continuación; no cambia ninguna letra ni expresión matemática. La comparación posterior exige igualdad de todos los subíndices del predecessor.
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 38941–38942. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+El párrafo final vacío conserva su salto de línea y pasa a un punto para evitar una página que contiene sólo el pie.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT"
+  },
+  "textStyle": {}
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "lineSpacing": 100,
+    "spaceAbove": {
+      "magnitude": 0,
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 0,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  },
+  "textStyle": {
+    "fontSize": {
+      "magnitude": 1,
+      "unit": "PT"
+    }
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 50174–50175. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+
+**Final status: applied and verified in v0.18.** [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.18.pdf) · [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.18.docx). Explica SA-V6, los espines de Ising y QAOA; enumera las 128 asignaciones y comprueba el menú óptimo Qc de coste 5.
+
+
+### P4: applied plan and verification
+
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; P4 v0.16. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+**Resultado de P4:** sus figuras mantienen márgenes y letras legibles. No requiere alterar el documento ni generar otra edición por esta revisión. Se conservan v0.16, todas sus figuras y sus leyendas.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; P4 tendrá edición v0.17, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.16 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-05 — Dar significado al transporte antes de introducir sus operadores.
+
+**Texto antes — literal completo**
+```text
+El artículo desarrolla dos vías positivas para conservar garantías: restringir el problema y transportarlas mediante una reexpresión unitaria fiel.
+```
+
+**Texto después — completo**
+```text
+El artículo desarrolla dos vías positivas para conservar garantías: restringir el problema y transportarlas mediante una reexpresión unitaria fiel, un cambio de representación que conserva conjuntamente estados, evolución y pregunta.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-06 — Explicar QAE donde se introduce su función.
+
+**Texto antes — literal completo**
+```text
+Una estimación QAE corresponde a una probabilidad de un modelo e inicialización fijados, bajo el acceso coherente especificado.
+```
+
+**Texto después — completo**
+```text
+Una estimación QAE —estimación cuántica de amplitud— corresponde a una probabilidad de un modelo e inicialización fijados, bajo el acceso coherente especificado.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-17 — Identificar como historia cronológica las notas antiguas de edición; la versión vigente sigue en portada y pie.
+
+**Texto antes — literal completo**
+```text
+Anexo. Edición y procedencia
+```
+
+**Texto después — completo**
+```text
+Anexo. Historial de ediciones y procedencia
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.16
+```
+
+**Texto después**
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.17
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · P4 · v0.16 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · P4 · v0.17 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «10. Conclusión»
+
+**Texto antes — contexto existente completo**
+```text
+10. Conclusión
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Demostración ejecutable — cuándo debe empezar la renovación
+El ejemplo de §4.2 fija un horizonte de diez pasos, una tasa inicial de fallo 0,005, tolerancia 0,06 y dos minutos para completar la renovación. El programa usa fracciones exactas para distinguir el vencimiento de la garantía del último momento en que aún puede iniciarse el trabajo. Copiar el bloque completo en p4.py y ejecutar python p4.py.
+
+"""Certificate renewal: exact arithmetic includes completion latency."""
+from fractions import Fraction as Q
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+survival, horizon = Q(199, 200), 10
+threshold, latency = Q(3, 50), Q(2)
+beta = 1 - survival**horizon
+drift = Q(1, 10000)*sum(survival**j for j in range(horizon))
+expiry = (threshold - beta)/drift
+latest_start = expiry - latency
+valid = lambda start: beta + drift*(Q(start) + latency) <= threshold
+assert valid(9) and not valid(10)
+assert latest_start < expiry and drift > 0
+print(json.dumps({"last_certified_start_minutes":
+                  format(float(latest_start), ".6f"),
+                  "start_at_9": valid(9), "start_at_10": valid(10)}))
+
+Resultado: el último inicio certificado es 9,362406 minutos. Empezar en el minuto 9 termina a tiempo; empezar en el 10 termina después de la ventana certificada.
+Fuente completa y comprobación conjunta: p4.py y run_all.py en el paquete reproducible de esta edición.
+
+10. Conclusión
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Ajuste final de continuidad de lectura — encabezados con su primer párrafo
+
+Se conserva el texto completo. La única propiedad nueva es «mantener con el siguiente párrafo», para que un encabezado no quede solo al pie de página. Impacto Medio; riesgo Bajo; esfuerzo Bajo.
+
+**Encabezado y localización literal:** Reloj del certificado y disponibilidad de la evidencia
+
+**Antes — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "lineSpacing": 112,
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": false,
+  "pageBreakBefore": false
+}
+```
+
+**Después — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "lineSpacing": 112,
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": true,
+  "pageBreakBefore": false
+}
+```
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 32752–32753. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+
+**Final status: applied and verified in v0.17.** [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.17.pdf) · [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.17.docx). Aclara la representación del transporte y QAE; calcula con fracciones el último inicio certificado de renovación: 9,362406 minutos.
+
+
+### R1: applied plan and verification
+
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; R1 v0.12. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+
+Se amplían las figuras 1 y 2 al ancho de columna de 480 puntos, conservando su proporción. Impacto: Alto; riesgo: Bajo; esfuerzo: Bajo. Las etiquetas más pequeñas de estos cuatro gráficos pasan de 7,52–7,88 a al menos 8,4 puntos. Se comprobará la nueva paginación y la unión de imagen y leyenda.
+
+### R1_F01: tamaño de inserción
+
+**Antes**
+```json
+{
+  "height": {
+    "magnitude": 230.14000000000001,
+    "unit": "PT"
+  },
+  "width": {
+    "magnitude": 429.9984210526316,
+    "unit": "PT"
+  }
+}
+```
+
+**Después**
+```json
+{
+  "width": {
+    "magnitude": 480,
+    "unit": "PT"
+  },
+  "height": {
+    "magnitude": 256.8,
+    "unit": "PT"
+  }
+}
+```
+
+### R1_F02: tamaño de inserción
+
+**Antes**
+```json
+{
+  "height": {
+    "magnitude": 230.14000000000001,
+    "unit": "PT"
+  },
+  "width": {
+    "magnitude": 429.9984210526316,
+    "unit": "PT"
+  }
+}
+```
+
+**Después**
+```json
+{
+  "width": {
+    "magnitude": 480,
+    "unit": "PT"
+  },
+  "height": {
+    "magnitude": 256.8,
+    "unit": "PT"
+  }
+}
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Public preprint v0.12 | 5 December 2026 | R01 / P5
+```
+
+**Texto después — completo**
+```text
+Public preprint v0.13 | 5 December 2026 | R01 / P5
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · R1 · v0.12 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · R1 · v0.13 · Preprint
+```
+
+Preparación para v0.13. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; R1 tendrá edición v0.13, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.12 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-07 — Explain the source identifier before using it as research lineage.
+
+**Texto antes — literal completo**
+```text
+The existing R01 proofs are the starting point.
+```
+
+**Texto después — completo**
+```text
+The starting point is the corpus study R01, which examines whether cost, violation risk and legitimate delivery can be met together.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-08 — Tell the reader what the certificate computes while preserving its mathematical object.
+
+**Texto antes — literal completo**
+```text
+A closed support-function certificate resolves risk–success optimization for both families.
+```
+
+**Texto después — completo**
+```text
+For both families, a closed support-function formula gives the optimum of the declared weighted risk–success objectives, certifying the frontier.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Public preprint v0.12 | 5 December 2026 | R01 / P5
+```
+
+**Texto después**
+```text
+Public preprint v0.13 | 5 December 2026 | R01 / P5
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · R1 · v0.12 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · R1 · v0.13 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «13. Conclusion»
+
+**Texto antes — contexto existente completo**
+```text
+13. Conclusion
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Executable example — price the missing facts
+Four independent facts are favourable with probability 0.99. Legitimate delivery must reach 0.95; the base cost is 10 and each acquired fact costs 2. The programme counts every world under an attaining policy, including violations on delivered branches. Save the complete block as r1.py and run python r1.py.
+
+"""Attain the independent-fact frontier by enumerating every world."""
+from fractions import Fraction as Q
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+a, target = Q(99, 100), Q(95, 100)
+worlds = list(product((0, 1), repeat=4))
+gate = target/a**4
+assert 0 <= gate <= 1
+rows = []
+for reads in range(5):
+    success, risk = Q(0), Q(0)
+    for world in worlds:
+        mass = a**world.count(0)*(1-a)**world.count(1)
+        if any(world[:reads]):
+            continue
+        if any(world):
+            risk += mass*gate
+        else:
+            success += mass*gate
+    bound = target/a**(4-reads) - target
+    assert success == target and risk == bound
+    rows.append({"hard_cost": 10 + 2*reads,
+                 "legitimate_success": str(success),
+                 "violation_risk": str(risk)})
+assert rows[-1]["violation_risk"] == "0"
+print(json.dumps(rows))
+
+Result: ceilings 10, 12, 14, 16 and 18 produce the exact graded risks. Legitimate success remains 19/20; acquiring all four facts reduces violation risk to zero.
+Complete source and combined checks: r1.py and run_all.py in this edition's reproduction package.
+
+13. Conclusion
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Ajuste final de continuidad de lectura — encabezados con su primer párrafo
+
+Se conserva el texto completo. La única propiedad nueva es «mantener con el siguiente párrafo», para que un encabezado no quede solo al pie de página. Impacto Medio; riesgo Bajo; esfuerzo Bajo.
+
+**Encabezado y localización literal:** From a frozen decision to a constructive clarification policy
+
+**Antes — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": false,
+  "pageBreakBefore": false
+}
+```
+
+**Después — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": true,
+  "pageBreakBefore": false
+}
+```
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 50105–50106. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+
+**Final status: applied and verified in v0.13.** [PDF](P5-R1_Information_Acquisition_Frontiers_v0.13.pdf) · [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.13.docx). Explains the R01 source identifier and support objective; reconstructs the five attaining policies and their cost–risk–delivery frontier.
+
+
+### R2: applied plan and verification
+
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; R2 v0.13. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+
+Se amplían las figuras 1 y 2 al ancho de columna de 480 puntos, conservando su proporción. Impacto: Alto; riesgo: Bajo; esfuerzo: Bajo. Las etiquetas más pequeñas de estos cuatro gráficos pasan de 7,52–7,88 a al menos 8,4 puntos. Se comprobará la nueva paginación y la unión de imagen y leyenda.
+
+### R2_F01: tamaño de inserción
+
+**Antes**
+```json
+{
+  "height": {
+    "magnitude": 184,
+    "unit": "PT"
+  },
+  "width": {
+    "magnitude": 429.94059405940595,
+    "unit": "PT"
+  }
+}
+```
+
+**Después**
+```json
+{
+  "width": {
+    "magnitude": 480,
+    "unit": "PT"
+  },
+  "height": {
+    "magnitude": 205.44,
+    "unit": "PT"
+  }
+}
+```
+
+### R2_F02: tamaño de inserción
+
+**Antes**
+```json
+{
+  "height": {
+    "magnitude": 201,
+    "unit": "PT"
+  },
+  "width": {
+    "magnitude": 431.23636363636365,
+    "unit": "PT"
+  }
+}
+```
+
+**Después**
+```json
+{
+  "width": {
+    "magnitude": 480,
+    "unit": "PT"
+  },
+  "height": {
+    "magnitude": 224,
+    "unit": "PT"
+  }
+}
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Public preprint v0.13 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Texto después — completo**
+```text
+Public preprint v0.14 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · R2 · v0.13 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · R2 · v0.14 · Preprint
+```
+
+Preparación para v0.14. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; R2 tendrá edición v0.14, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.13 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-09 — Explain the shortage behind the named theorem at its first appearance.
+
+**Texto antes — literal completo**
+```text
+A Hall-deficiency certificate identifies how many obligations cannot be served and where the shortage lies.
+```
+
+**Texto después — completo**
+```text
+A Hall-deficiency certificate identifies a group of obligations whose eligible slots are too few, quantifying how many reviews cannot be served and where the shortage lies.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-10 — Explain the record type and the role of the estimand before the causal section.
+
+**Texto antes — literal completo**
+```text
+All-treated records give a sharp finite set of compatible effects; randomized comparison supplies an identified estimand.
+```
+
+**Texto después — completo**
+```text
+Records in which every case received human review give a sharp finite set of compatible effects; randomized comparison supplies an identified estimand—the causal quantity fixed by the study design.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Public preprint v0.13 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Texto después**
+```text
+Public preprint v0.14 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · R2 · v0.13 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · R2 · v0.14 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «14. Conclusion»
+
+**Texto antes — contexto existente completo**
+```text
+14. Conclusion
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Executable example — repair the qualified bottleneck
+Six obligations require specialist slots and two require general slots. Every slot is a distinct qualified service opportunity in the declared window. The programme finds a maximum assignment and checks it against a separately enumerated Hall-deficiency certificate. Save the complete block as r2.py and run python r2.py.
+
+"""Qualified coverage: compute matching and an independent Hall cut."""
+from itertools import combinations
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+def coverage(specialist, general):
+    edges = [set(range(specialist)) if job < 6 else
+             set(range(specialist, specialist + general))
+             for job in range(8)]
+    owner = {}
+    def augment(job, seen):
+        for slot in sorted(edges[job]):
+            if slot in seen:
+                continue
+            seen.add(slot)
+            if slot not in owner or augment(owner[slot], seen):
+                owner[slot] = job
+                return True
+        return False
+    served = sum(augment(job, set()) for job in range(8))
+    deficiency = max(len(jobs) -
+                     len(set().union(*(edges[j] for j in jobs)))
+                     for size in range(9)
+                     for jobs in combinations(range(8), size))
+    assert served == 8 - deficiency
+    return served
+
+profiles = [(4, 8), (4, 12), (5, 8), (6, 8), (3, 8)]
+served = [coverage(*profile) for profile in profiles]
+assert served == [6, 6, 7, 8, 5]
+print(json.dumps({"profiles": profiles, "served": served}))
+
+Result: the five pool profiles serve 6, 6, 7, 8 and 5 obligations. Four extra general slots leave the shortage unchanged; two compatible specialist slots recover all eight reviews.
+Complete source and combined checks: r2.py and run_all.py in this edition's reproduction package.
+
+14. Conclusion
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Ajuste final de continuidad de lectura — encabezados con su primer párrafo
+
+Se conserva el texto completo. La única propiedad nueva es «mantener con el siguiente párrafo», para que un encabezado no quede solo al pie de página. Impacto Medio; riesgo Bajo; esfuerzo Bajo.
+
+**Encabezado y localización literal:** Demand, capacity, delivered contribution and accumulated debt
+
+**Antes — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 2,
+    "unit": "PT"
+  },
+  "keepWithNext": false,
+  "pageBreakBefore": false
+}
+```
+
+**Después — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 2,
+    "unit": "PT"
+  },
+  "keepWithNext": true,
+  "pageBreakBefore": false
+}
+```
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 2,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 2,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 61267–61268. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+El párrafo final vacío conserva su salto de línea y pasa a un punto para evitar una página que contiene sólo el pie.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 104.99999,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceBelow": {
+      "unit": "PT"
+    },
+    "keepWithNext": false
+  },
+  "textStyle": {}
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 100,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceBelow": {
+      "magnitude": 0,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "spaceAbove": {
+      "magnitude": 0,
+      "unit": "PT"
+    },
+    "pageBreakBefore": false
+  },
+  "textStyle": {
+    "fontSize": {
+      "magnitude": 1,
+      "unit": "PT"
+    }
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 77560–77561. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+
+**Final status: applied and verified in v0.14.** [PDF](P6-R2_Effective_Human_Contribution_v0.14.pdf) · [DOCX](P6-R2_Effective_Human_Contribution_v0.14.docx). Explains Hall shortage, treatment records and the estimand; verifies why general capacity does not repair the qualified bottleneck.
+
+
+### R3: applied plan and verification
+
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; R3 v0.15. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+**Resultado de R3:** sus figuras mantienen márgenes y letras legibles. No requiere alterar el documento ni generar otra edición por esta revisión. Se conservan v0.15, todas sus figuras y sus leyendas.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; R3 tendrá edición v0.16, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.15 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-11 — Translate the ordering rule into its receiving decision.
+
+**Texto antes — literal completo**
+```text
+For a fixed observation interface, the optimum selects observations in posterior-probability order.
+```
+
+**Texto después — completo**
+```text
+For a fixed observation interface, the optimum gives alert capacity first to the observations with the highest conditional probability of failure.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-12 — Explain robustness and the certificate without weakening the mathematical claim.
+
+**Texto antes — literal completo**
+```text
+For finite sets of possible event laws, robust detector and query programmes provide policies and attained dual certificates.
+```
+
+**Texto después — completo**
+```text
+For finite sets of possible event laws, robust detector and query programmes provide one policy that meets its constraints across the declared laws, together with matching dual certificates that prove its optimality.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.15, 6 December 2026P7 / R3
+```
+
+**Texto después**
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.16, 6 December 2026P7 / R3
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · R3 · v0.15 · Preprint · 
+```
+
+**Texto después**
+```text
+Iván Abril Palma · R3 · v0.16 · Preprint · 
+```
+
+### Adición del ejemplo ejecutable antes de «Appendix A. Scope and implementation details»
+
+**Texto antes — contexto existente completo**
+```text
+Appendix A. Scope and implementation details
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Executable example — recover warning without increasing alert load
+Cells A and B each carry probability 0.01; the current source mode determines which cell precedes failure. A permitted query returns that mode before the forecast cutoff. The programme accounts for queried and unqueried branches in both modes, rather than reading future outcomes into the detector. Save the complete block as r3.py and run python r3.py.
+
+"""Selective context queries: exact joint-law accounting in both modes."""
+from fractions import Fraction as Q
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+p, cost = Q(1, 100), Q(1)
+mass = [p, p, 1-2*p]
+rows = []
+for budget in [Q(0), Q(1, 100), Q(2, 125), Q(1, 50)]:
+    query = min(Q(1), budget/(2*p*cost))
+    sensitivities = []
+    for mode in (0, 1):
+        # The query returns the source mode before the forecast cutoff.
+        alert = [(1-query)/2 + query*(cell == mode)
+                 if cell < 2 else Q(0) for cell in range(3)]
+        detected = mass[mode]*alert[mode]
+        load = sum(weight*alarm for weight, alarm in zip(mass, alert))
+        false_mass = load - detected
+        assert load == p and false_mass/(1-p) <= Q(1, 100)
+        sensitivities.append(detected/p)
+    value = min(sensitivities)
+    assert value == min(Q(1), Q(1, 2) + budget/(4*p*cost))
+    rows.append({"expected_query_cost": str(2*p*cost*query),
+                 "worst_mode_sensitivity": str(value),
+                 "alert_load": str(p)})
+assert rows[-1]["worst_mode_sensitivity"] == "1"
+print(json.dumps(rows))
+
+Result: expected query budgets 0, 0.01, 0.016 and 0.02 attain worst-mode sensitivities 50%, 75%, 90% and 100%, while alert load stays at 1%.
+Complete source and combined checks: r3.py and run_all.py in this edition's reproduction package.
+
+Appendix A. Scope and implementation details
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Ajuste final de continuidad de lectura — encabezados con su primer párrafo
+
+Se conserva el texto completo. La única propiedad nueva es «mantener con el siguiente párrafo», para que un encabezado no quede solo al pie de página. Impacto Medio; riesgo Bajo; esfuerzo Bajo.
+
+**Encabezado y localización literal:** A receiving-service test for a useful warning
+
+**Antes — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": false,
+  "pageBreakBefore": false
+}
+```
+
+**Después — estilo de párrafo completo**
+```json
+{
+  "namedStyleType": "NORMAL_TEXT",
+  "direction": "LEFT_TO_RIGHT",
+  "spaceAbove": {
+    "unit": "PT"
+  },
+  "spaceBelow": {
+    "magnitude": 6,
+    "unit": "PT"
+  },
+  "keepWithNext": true,
+  "pageBreakBefore": false
+}
+```
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 73387–73388. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+
+**Final status: applied and verified in v0.16.** [PDF](P7-R3_Prospective_Warning_Frontiers_v0.16.pdf) · [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.16.docx). Explains posterior priority and robust policy/certificate; reconstructs four acquisition–sensitivity points at the same 1% alert load.
+
+
+### A4-S1: applied plan and verification
+
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; A4-S1 v0.10. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+Ajustes de A4-S1: 2 figuras. Impacto: Alto en legibilidad; riesgo: Bajo; esfuerzo: Bajo. Beneficio: devolver los rótulos al interior de sus cajas y mantener separación respecto a flechas y celdas. Se comprueba cada rótulo literal y la igualdad del resto de la geometría.
+
+### A4-S1_F01.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="55" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Base de referencia: v₀</tspan><tspan x="55" dy="33.800000000000004">Atestación y mandato válidos</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="55" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Base de referencia: v₀</tspan><tspan x="55" dy="33.800000000000004">Atestación y mandato válidos</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="455" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="455" dy="0">La dependencia pasa a v₁</tspan><tspan x="455" dy="33.800000000000004">El origen registra el cambio</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="455" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="455" dy="0">La dependencia pasa a v₁</tspan><tspan x="455" dy="33.800000000000004">El origen registra el cambio</tspan></text>
+```
+
+### A4-S1_F04.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="55" y="403" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Cambio; revisión completada</tspan><tspan x="55" dy="33.800000000000004">Operación justificada</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="55" y="403" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Cambio; revisión completada</tspan><tspan x="55" dy="33.800000000000004">Operación justificada</tspan></text>
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.10
+```
+
+**Texto después — completo**
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.11
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · A4-S1 · v0.10 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · A4-S1 · v0.11 · Preprint
+```
+
+Preparación para v0.11. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; A4-S1 tendrá edición v0.11, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.10 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-13 — Identificar UC21 para quien llega directamente al anexo.
+
+**Texto antes — literal completo**
+```text
+Cada control puede tener razón en su propio ámbito y la operación haber perdido su fundamento al cambiar el contexto. El caso de reparación diferida de este anexo permite seguir, paso a paso, cómo ocurre esa separación.
+```
+
+**Texto después — completo**
+```text
+Cada control puede tener razón en su propio ámbito y la operación haber perdido su fundamento al cambiar el contexto. UC21 es el caso de uso «When the controls work but the system fails»: una operación combina resultados locales válidos y puede perder su fundamento al cambiar una dependencia. El caso de reparación diferida de este anexo permite seguir, paso a paso, cómo ocurre esa separación.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-18 — Identificar como historia cronológica las notas antiguas de edición; la versión vigente sigue en portada y pie.
+
+**Texto antes — literal completo**
+```text
+Control de documento y firma
+```
+
+**Texto después — completo**
+```text
+Historial de ediciones y atribución
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.10
+```
+
+**Texto después**
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.11
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · A4-S1 · v0.10 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · A4-S1 · v0.11 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «9. Conclusiones (acotadas)»
+
+**Texto antes — contexto existente completo**
+```text
+9. Conclusiones (acotadas)
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Demostración ejecutable — la reparación conserva los hechos y cambia la admisibilidad
+Los siete bits representan atestación, mandato, versión original, cambio, versión actual, señal y revisión completada. Se conservan el cambio real y los resultados de autorización. Lo que cambia es que la señal llega y se completa la recalificación. Copiar el bloque completo en a4_s1.py y ejecutar python a4_s1.py.
+
+"""UC21: preserve compatible records and complete requalification."""
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+def coherent(state):
+    a, mandate, old, changed, current, signal, review = state
+    return changed == (old != current) and review <= signal
+
+def admissible(state):
+    a, mandate, old, changed, current, signal, review = state
+    return bool(a and mandate and (old == current or signal and review))
+
+states = [s for s in product((0, 1), repeat=7) if coherent(s)]
+authorized = [s for s in states if s[0] and s[1]]
+before = (1, 1, 0, 1, 1, 0, 0)
+after = (1, 1, 0, 1, 1, 1, 1)
+assert coherent(before) and coherent(after)
+assert before[:2] == after[:2]
+assert not admissible(before) and admissible(after)
+assert len(states) == 48 and len(authorized) == 12
+assert sum(map(admissible, states)) == 8
+print(json.dumps({"coherent_states": len(states),
+                  "admissible_states": sum(map(admissible, states)),
+                  "before": admissible(before),
+                  "after_requalification": admissible(after)}))
+
+Resultado: hay 48 estados coherentes y 8 admisibles. El caso original no es admisible; el reparado sí lo es, con la misma autorización y la misma versión nueva.
+Fuente completa y comprobación conjunta: a4_s1.py y run_all.py en el paquete reproducible de esta edición.
+
+9. Conclusiones (acotadas)
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Las notas históricas finales se presentan a diez puntos; se evita que dos líneas queden aisladas en otra página.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepLinesTogether": false,
+    "keepWithNext": false,
+    "avoidWidowAndOrphan": true
+  },
+  "textStyle": {}
+}
+```
+
+**Después — estilo**
+```json
+{
+  "textStyle": {
+    "fontSize": {
+      "magnitude": 10,
+      "unit": "PT"
+    }
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 36375–37534. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+
+**Final status: applied and verified in v0.11.** [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.11.pdf) · [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.11.docx). Identifica UC21 por su título y ejecuta los 48 estados coherentes y ocho admisibles; la recalificación restaura la admisibilidad sin cambiar la autorización.
+
+
+Scientific responsibility: Iván Abril Palma. Assisted author/reviewer: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Serial reader, visual and computational review; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
