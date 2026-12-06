@@ -7547,3 +7547,1615 @@ Los ocho cuerpos nativos y los ocho DOCX coinciden exactamente con las sustituci
 Los PDF finales suman 178 páginas. Se renderizó el conjunto, se inspeccionaron las ocho vistas generales de todas sus páginas y se comprobaron en detalle los lugares donde el render detectó separación de encabezado o tipografía heredada. El ajuste de R1 restablece el cierre como cuerpo de texto; los separadores mantienen los encabezados junto al contenido. Los PDF proceden de la exportación nativa de Google Docs; el DOCX se comprueba por texto y objetos, sin atribuir una segunda renderización a Word o LibreOffice.
 
 Las ediciones Markdown existentes de R2/R3 se actualizan por los mismos pares, conservando las notas y enlaces de sus versiones anteriores. Las propuestas aplicadas salen de las VNext activas y permanecen completas en este historial.
+
+
+## Pasada narrativa incorporada — QEA-T084
+
+Estado: incorporada en los siete artículos y el suplemento de P4. Las propuestas siguientes son el registro literal de lo aplicado; no quedan en la cola pendiente.
+
+La revisión trabaja el interés y el ritmo del mismo argumento: una situación que abre la pregunta,una progresión legible y un cierre que vuelve a ella con el resultado. Son 64 pasajes de prosa y8 identificadores de edición. Ocho párrafos de procedencia/preparación de R1/R2/R3 se trasladan completos a sus anexos existentes,sin cambiar caracteres,enlaces o atribución. No hay un documento o anexo nuevo.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Instrucción de Iván: una pasada literaria que enganche diciendo exactamente lo mismo. Autorización de edición y publicación vigente. Plan de prosa: 55af10c3aeaa3425dc348484c3d0531b3987d441; plan exacto de reubicación: 9a2f4204e626775786f3ae5165f60d22f4d554f0. Los predecesores auténticos se conservaron en old antes de crear las ediciones sucesoras.
+
+| Documento | Edición incorporada | Pasajes | Predecesor íntegro |
+|---|---|---:|---|
+| P1 | [v1.9](https://docs.google.com/document/d/1_2vkxt5AJTw34RDwS-oqTJjf_a6E02xKu6YXSQs07tw/edit) | 8 | [v1.8](https://docs.google.com/document/d/1DqOnI0mhvGeM-G5vBcRZR_L7XNOnjUc2FTgPbIly2oE/edit) |
+| P2 | [v0.12](https://docs.google.com/document/d/1uN0QkTgQxkj8I5e0Z1gXpjRroJkxSryv-K0dXOkdoss/edit) | 8 | [v0.11](https://docs.google.com/document/d/1uYBSay7KXBXl-Z7jJlQJMLRxKjLQquRY30gBdTqsKjk/edit) |
+| P3 | [v0.14](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg/edit) | 8 | [v0.13](https://docs.google.com/document/d/1CmZ5A789s26BEeYi--XClNc-YCoyvsaeN-Vio7JGZ5M/edit) |
+| P4 | [v0.13](https://docs.google.com/document/d/1D_QmWBTr2kCEc86LyGxScOH57UfAM55pUyjGx3km7Ho/edit) | 8 | [v0.12](https://docs.google.com/document/d/1guI7_C5b4xHFWKJh3pCqZgml8tPh9ujaXRbqYI7L1ng/edit) |
+| R1 | [v0.9](https://docs.google.com/document/d/1i54C5pXt8H8lc4QAHM_B_OXJQMiOUrc_XpfFvopw7TQ/edit) | 8 | [v0.8](https://docs.google.com/document/d/1iFonk3oW8RqRc1Au5I_6e5d7K1SCG0ZIyXGgCUcVoE0/edit) |
+| R2 | [v0.10](https://docs.google.com/document/d/1SpZ77-M7SG5CPIRsp06olF-5Wvf-IIKd5GhCrRdBdZY/edit) | 8 | [v0.9](https://docs.google.com/document/d/170I60AynhqQ6WSRPEV3USmqLzmWQ3A91JjFvtMrJNhg/edit) |
+| R3 | [v0.12](https://docs.google.com/document/d/1xJtl0W8uxvF-B7RkM6VW5f20ZtMnGiqI63AI6X22BZs/edit) | 8 | [v0.11](https://docs.google.com/document/d/1MDAEYcsnelG4epoYhshPJD2F3dqgSR8oHUUycTJKvXY/edit) |
+| A4-S1 | [v0.7](https://docs.google.com/document/d/15CWteCtXgxXfRXVOEsZN2_xlCOt0iGejOMgYCQroD9k/edit) | 8 | [v0.6](https://docs.google.com/document/d/1GdIsf4rrR4g2WJtFQIBazLFw3fnszqXazpox245YUSw/edit) |
+
+
+### P1 — registro de incorporación narrativa
+
+La reparación v₀→v₁ abre una pregunta visible: todo puede seguir siendo correcto localmente y faltar la distinción que permite decidir. El cierre vuelve a esa pregunta sin cambiar el criterio de suficiencia.
+
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v1.8](https://docs.google.com/document/d/1DqOnI0mhvGeM-G5vBcRZR_L7XNOnjUc2FTgPbIly2oE/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v1.9. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** Se conserva la suficiencia relativa a la pregunta y la separación entre dato disponible,entrega y decisión. El episodio v₀→v₁ no se convierte en fallo general de toda autorización.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-P1-01
+
+Ubicación: párrafo fuente 6,índices nativos 311–539.
+
+Texto antes — viejo literal completo:
+
+```text
+Tesis central. Una interfaz permite responder exactamente a una pregunta cuando conserva todas las distinciones que esa respuesta exige. La corrección de los datos adquiere valor para la decisión al conservar esas distinciones.
+```
+
+Texto después — propuesto completo:
+
+```text
+Tesis central. Tener datos correctos no asegura que baste con ellos para decidir. Una interfaz permite responder exactamente a una pregunta cuando conserva todas las distinciones que esa respuesta exige. Ahí adquiere la corrección de los datos su valor para la decisión.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P1-02
+
+Ubicación: párrafo fuente 10,índices nativos 861–1026.
+
+Texto antes — viejo literal completo:
+
+```text
+Idea que debe quedar. Identificar qué diferencia necesita el receptor permite decidir qué información conseguir, qué prueba conservar y qué uso volver a justificar.
+```
+
+Texto después — propuesto completo:
+
+```text
+Idea que debe quedar. La pregunta del receptor marca la diferencia que hay que conservar. Identificarla permite saber qué información conseguir, qué prueba guardar y qué uso volver a justificar.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P1-03
+
+Ubicación: párrafo fuente 19,índices nativos 2519–2959.
+
+Texto antes — viejo literal completo:
+
+```text
+A las diez se autoriza una reparación sobre una dependencia en estado v₀. Antes de ejecutarla, otro participante modifica esa dependencia a v₁. La identidad del ejecutor sigue siendo válida, el mandato permanece en vigor y el control local del participante que cambió la dependencia registra correctamente su cambio. La pregunta del receptor es ahora: «¿La autorización anterior sigue justificando esta reparación sobre el estado actual?».
+```
+
+Texto después — propuesto completo:
+
+```text
+A las diez, la reparación está autorizada: la dependencia se encuentra en v₀. Antes de ejecutarla, otro participante la cambia a v₁. La identidad del ejecutor sigue siendo válida. El mandato continúa en vigor. El control local registra correctamente el cambio.
+Todo eso puede seguir siendo cierto y dejar al receptor ante una pregunta nueva: «¿La autorización anterior sigue justificando esta reparación sobre el estado actual?».
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P1-04
+
+Ubicación: párrafo fuente 20,índices nativos 2959–3273.
+
+Texto antes — viejo literal completo:
+
+```text
+La pregunta relaciona la autorización con la premisa de la que dependía, el cambio ocurrido y la ejecución prevista. Quien produjo el dato puede conocer el cambio y seguir dando una respuesta correcta para su tarea. Para justificar la operación, ese conocimiento debe llegar a quien revisa la conclusión afectada.
+```
+
+Texto después — propuesto completo:
+
+```text
+El cambio no borra los datos correctos; cambia la relación que la operación necesita entre ellos. La autorización se apoyaba en una premisa, esa premisa ha cambiado y la ejecución sigue pendiente. Quien produjo el dato puede conocer el cambio y responder correctamente a su propia tarea. Para justificar la operación, ese conocimiento tiene que llegar a quien revisa la conclusión afectada.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P1-05
+
+Ubicación: párrafo fuente 21,índices nativos 3273–3437.
+
+Texto antes — viejo literal completo:
+
+```text
+Conviene distinguir tres hechos: que alguien tenga la información, que la entregue y que lo entregado baste para decidir. Ninguno implica por sí solo el siguiente.
+```
+
+Texto después — propuesto completo:
+
+```text
+Entre saber y poder decidir hay dos pasos que conviene ver por separado: que alguien tenga la información, que la entregue y que lo entregado baste. El primero no asegura el segundo; el segundo no asegura el tercero.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P1-06
+
+Ubicación: párrafo fuente 22,índices nativos 3437–3803.
+
+Texto antes — viejo literal completo:
+
+```text
+El artículo estudia esa separación. Los controles que siguen siendo válidos se conservan. El trabajo adicional consiste en identificar qué conclusión perdió su base, qué información necesita y qué parte continúa justificada. La recalificación es la revisión de esa justificación para el uso actual. Un agregado de semáforos no establece por sí solo esas relaciones.
+```
+
+Texto después — propuesto completo:
+
+```text
+Ésa es la separación que estudia el artículo. Se conserva lo que sigue siendo válido y se dirige el trabajo hacia la conclusión que perdió su base: qué información necesita y qué parte continúa justificada. Revisar esa justificación para el uso actual es recalificar. Un conjunto de semáforos, por sí solo, no cuenta la relación entre las piezas.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P1-07
+
+Ubicación: párrafo fuente 204,índices nativos 39238–39573.
+
+Texto antes — viejo literal completo:
+
+```text
+La condición exacta es preservar las distinciones que exige la operación receptora. Cuando una premisa material deja de sostenerse y su recalificación no está completada, la composición pierde admisibilidad aunque sobrevivan resultados locales correctos. Cuando cambia la pregunta, también puede cambiar qué información es suficiente.
+```
+
+Texto después — propuesto completo:
+
+```text
+La pregunta del receptor da unidad al resultado: hay que preservar las distinciones que su operación exige. Si una premisa material deja de sostenerse y su recalificación no está completada, la composición pierde admisibilidad aunque los resultados locales sigan siendo correctos. Si cambia la pregunta, también puede cambiar la información que basta para responderla.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P1-08
+
+Ubicación: párrafo fuente 205,índices nativos 39573–39879.
+
+Texto antes — viejo literal completo:
+
+```text
+Ecosystem Awareness permite conservar fronteras y evidencias revisables, reconocer cuándo una conclusión pierde su base, obtener la distinción pertinente y mantener las pruebas aplicables. El corpus sustenta ese trabajo con clases positivas de información, reducción de esfuerzo y plasticidad operacional.
+```
+
+Texto después — propuesto completo:
+
+```text
+Ecosystem Awareness convierte esa separación en trabajo concreto: conservar fronteras y evidencias revisables, reconocer la conclusión que pierde su base, conseguir la distinción pertinente y mantener las pruebas aplicables. Las clases positivas de información, la reducción de esfuerzo y la plasticidad operacional del corpus sustentan ese recorrido.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P1-VERSION
+
+Ubicación: párrafo fuente 2,índices nativos 111–209.
+
+Texto antes — viejo literal completo:
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.8
+```
+
+Texto después — propuesto completo:
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.9
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+
+
+**Estado de ejecución:** aplicado en v1.9. Se conserva el lenguaje histórico de preparación dentro de los pares para no reescribirlos; este estado confirma la incorporación. La reubicación,cuando existe,conserva íntegros los párrafos de origen y los destinos de enlace.
+
+
+### P2 — registro de incorporación narrativa
+
+Dos referencias correctas descubren una raíz común. El relato conduce desde esa tensión a la responsabilidad receptora,con propiedad de fuente y autoridad de acción conservadas.
+
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.11](https://docs.google.com/document/d/1uYBSay7KXBXl-Z7jJlQJMLRxKjLQquRY30gBdTqsKjk/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.12. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** La coincidencia de origen revisa la corroboración,sin volver falsas las referencias. La fuente conserva propiedad del resultado; receptor y autoridad mantienen sus responsabilidades distintas.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-P2-01
+
+Ubicación: párrafo fuente 7,índices nativos 384–583.
+
+Texto antes — viejo literal completo:
+
+```text
+Tesis central. Justificar una decisión compuesta exige comprobar el uso conjunto de sus resultados, las relaciones materiales entre ellos y las condiciones bajo las que la decisión puede ejecutarse.
+```
+
+Texto después — propuesto completo:
+
+```text
+Tesis central. Las piezas pueden ser correctas y la decisión seguir sin justificar. Justificarla exige comprobar qué permiten concluir juntas, qué relaciones materiales las unen y bajo qué condiciones puede ejecutarse.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P2-02
+
+Ubicación: párrafo fuente 11,índices nativos 965–1136.
+
+Texto antes — viejo literal completo:
+
+```text
+Idea que debe quedar. Ecosystem Awareness cualifica cómo la evidencia disponible sostiene esta decisión y cómo mantener esa justificación cuando cambian sus dependencias.
+```
+
+Texto después — propuesto completo:
+
+```text
+Idea que debe quedar. La evidencia cobra su significado al sostener una decisión concreta. Ecosystem Awareness cualifica ese uso y cómo mantener su justificación cuando cambian las dependencias.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P2-03
+
+Ubicación: párrafo fuente 19,índices nativos 2280–2539.
+
+Texto antes — viejo literal completo:
+
+```text
+Dos referencias pueden ser auténticas, actuales y correctas. Si después se descubre que proceden de una misma fuente, dejan de aportar corroboración independiente. No hay que declararlas falsas: hay que revisar la conclusión que se apoyaba en su combinación.
+```
+
+Texto después — propuesto completo:
+
+```text
+Dos referencias son auténticas, actuales y correctas. Parecen corroborarse. Después se descubre que las dos proceden de una misma fuente: ya no pueden contarse como corroboración independiente.
+Las referencias no se han vuelto falsas. Lo que hay que revisar es la conclusión que descansaba en su combinación.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P2-04
+
+Ubicación: párrafo fuente 20,índices nativos 2539–2775.
+
+Texto antes — viejo literal completo:
+
+```text
+Algo parecido ocurre cuando una evaluación conserva su resultado histórico, pero cambian la finalidad, una dependencia externa o la capacidad de respuesta. La cualificación receptora comprueba qué uso permite ese resultado ahora. [1,8]
+```
+
+Texto después — propuesto completo:
+
+```text
+La misma pregunta reaparece cuando el resultado histórico de una evaluación permanece, pero cambian su finalidad, una dependencia externa o la capacidad de respuesta. El resultado sigue ahí; la cualificación receptora examina qué uso permite ahora. [1,8]
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P2-05
+
+Ubicación: párrafo fuente 21,índices nativos 2775–3152.
+
+Texto antes — viejo literal completo:
+
+```text
+El producto propuesto por EA es una posición receptora cualificada: una declaración atribuida que permite entender y revisar la decisión. Identifica la operación y la pregunta, los resultados utilizados y su alcance, las relaciones materiales entre ellos y las condiciones que sostienen la conclusión. También registra lo no establecido, la ventana útil y la ruta de revisión.
+```
+
+Texto después — propuesto completo:
+
+```text
+El producto propuesto por EA hace visible ese paso: una posición receptora cualificada, expresada en una declaración atribuida que permite entender y revisar la decisión. Dice qué operación y qué pregunta están en juego, qué resultados se usan y hasta dónde llegan, qué relaciones materiales los conectan y qué condiciones sostienen la conclusión. Deja también a la vista lo no establecido, la ventana útil y la ruta para volver a revisar.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P2-06
+
+Ubicación: párrafo fuente 22,índices nativos 3152–3348.
+
+Texto antes — viejo literal completo:
+
+```text
+Las responsabilidades quedan separadas: la fuente conserva la propiedad de su resultado; el receptor responde del significado de su uso conjunto; y la autoridad competente decide sobre la acción.
+```
+
+Texto después — propuesto completo:
+
+```text
+Cada responsabilidad conserva su dueño. La fuente conserva la propiedad de su resultado; el receptor responde del significado de su uso conjunto; la autoridad competente decide sobre la acción.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P2-07
+
+Ubicación: párrafo fuente 316,índices nativos 54965–55228.
+
+Texto antes — viejo literal completo:
+
+```text
+Ecosystem Awareness estudia el paso en que resultados de contratos independientes se convierten en el fundamento de una decisión. Su producto cualifica ese uso conjunto y establece cómo revisarlo cuando cambian dependencias, pregunta, representación o capacidad.
+```
+
+Texto después — propuesto completo:
+
+```text
+El paso decisivo ocurre cuando los resultados de contratos independientes se convierten en fundamento de una decisión. Ahí sitúa Ecosystem Awareness su trabajo: cualificar el uso conjunto y establecer cómo revisarlo cuando cambian las dependencias, la pregunta, la representación o la capacidad.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P2-08
+
+Ubicación: párrafo fuente 317,índices nativos 55228–55518.
+
+Texto antes — viejo literal completo:
+
+```text
+Los trabajos próximos ya ofrecen varias piezas e interfaces. La propuesta es hacerlas interoperables, completas para un perfil y verificables. El testigo conjunto concreta la comprobación: si no existe, el receptor entrega un núcleo de conflicto con evidencia para coordinar la reparación.
+```
+
+Texto después — propuesto completo:
+
+```text
+Muchas de las piezas y las interfaces ya existen en trabajos próximos. La propuesta es hacerlas interoperables, completas para un perfil y verificables. El testigo conjunto vuelve concreta la comprobación. Cuando no existe, el receptor entrega un núcleo de conflicto con evidencia: un punto desde el que coordinar la reparación.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P2-VERSION
+
+Ubicación: párrafo fuente 3,índices nativos 186–282.
+
+Texto antes — viejo literal completo:
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.11. 5 de diciembre de 2026.
+```
+
+Texto después — propuesto completo:
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.12. 5 de diciembre de 2026.
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+
+
+**Estado de ejecución:** aplicado en v0.12. Se conserva el lenguaje histórico de preparación dentro de los pares para no reescribirlos; este estado confirma la incorporación. La reubicación,cuando existe,conserva íntegros los párrafos de origen y los destinos de enlace.
+
+
+### P3 — registro de incorporación narrativa
+
+La decisión se atasca en una diferencia precisa; la búsqueda se organiza para resolverla al menor coste legítimo. El cierre conecta esa pregunta con la reducción y el certificado ya demostrados.
+
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.13](https://docs.google.com/document/d/1CmZ5A789s26BEeYi--XClNc-YCoyvsaeN-Vio7JGZ5M/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.14. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** La búsqueda sigue siendo selección de consultas de menor coste legítimo. No se convierte la ruta variacional en una ventaja medida ni se altera la equivalencia del óptimo.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-P3-01
+
+Ubicación: párrafo fuente 6,índices nativos 266–455.
+
+Texto antes — viejo literal completo:
+
+```text
+Tesis central. La recalificación puede dirigirse a las distinciones exactas que faltan para responder a una pregunta, con un coste de adquisición explícito y un certificado de suficiencia.
+```
+
+Texto después — propuesto completo:
+
+```text
+Tesis central. La pregunta permite dirigir la búsqueda. La recalificación puede concentrarse en las distinciones exactas que faltan para responderla, con un coste de adquisición explícito y un certificado de que la información basta.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-02
+
+Ubicación: párrafo fuente 10,índices nativos 822–1006.
+
+Texto antes — viejo literal completo:
+
+```text
+Idea que debe quedar. El producto es un plan de información suficiente y de coste certificado para la decisión concreta: qué adquirir, cuánto cuesta y qué testigo demuestra que basta.
+```
+
+Texto después — propuesto completo:
+
+```text
+Idea que debe quedar. Al final debe haber un plan de información que permita decidir: qué adquirir, cuánto cuesta y qué testigo demuestra que basta. Suficiencia y coste quedan certificados para esa decisión concreta.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-03
+
+Ubicación: párrafo fuente 21,índices nativos 2747–3196.
+
+Texto antes — viejo literal completo:
+
+```text
+El Artículo 1 caracteriza cuándo una premisa material ha dejado de estar preservada y cuándo la información entregada permite decidirlo. Una operación puede quedar bloqueada por una diferencia precisa: origen compartido de evidencias, cambio de alcance, versión de una dependencia o capacidad de respuesta que ya no llega a tiempo. El trabajo siguiente es encontrar la combinación de fuentes que resuelve esa diferencia con el menor coste legítimo.
+```
+
+Texto después — propuesto completo:
+
+```text
+Una decisión puede atascarse en una diferencia muy precisa: dos evidencias comparten origen, cambió un alcance, una dependencia tiene otra versión o la respuesta ya no llega a tiempo. El Artículo 1 caracteriza cuándo la premisa material deja de estar preservada y cuándo la información entregada permite reconocerlo.
+Aquí damos el paso siguiente: encontrar la combinación de fuentes que resuelve esa diferencia con el menor coste legítimo.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-04
+
+Ubicación: párrafo fuente 22,índices nativos 3196–3375.
+
+Texto antes — viejo literal completo:
+
+```text
+La pregunta principal es: «¿Qué conjunto de consultas o pruebas basta para recuperar la suficiencia de esta decisión, y qué parte de la base anterior sigue siendo reutilizable?».
+```
+
+Texto después — propuesto completo:
+
+```text
+La pregunta que guía la búsqueda es concreta: «¿Qué conjunto de consultas o pruebas basta para recuperar la suficiencia de esta decisión, y qué parte de la base anterior sigue siendo reutilizable?».
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-05
+
+Ubicación: párrafo fuente 23,índices nativos 3375–3619.
+
+Texto antes — viejo literal completo:
+
+```text
+Aquí hay que elegir qué fuentes consultar. Aunque todas las condiciones de un estado sean evaluables, distintas fuentes pueden cubrir obligaciones diferentes y compartir costes. Encontrar la mejor selección puede exigir explorar combinaciones.
+```
+
+Texto después — propuesto completo:
+
+```text
+No basta con disponer de fuentes: hay que elegir cuáles consultar. Todas las condiciones de un estado pueden ser evaluables y, aun así, distintas fuentes cubrir obligaciones diferentes y compartir costes. La mejor selección puede encontrarse sólo después de explorar combinaciones.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-06
+
+Ubicación: párrafo fuente 24,índices nativos 3619–3813.
+
+Texto antes — viejo literal completo:
+
+```text
+La formulación especifica exactamente qué combinaciones estudia. La dificultad no se atribuye al mero hecho de tener más premisas, sino al problema de selección que éstas y las fuentes definen.
+```
+
+Texto después — propuesto completo:
+
+```text
+La formulación dice exactamente qué combinaciones se estudian. La dificultad nace del problema de selección que definen las premisas y las fuentes; acumular más premisas, por sí solo, no la explica.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-07
+
+Ubicación: párrafo fuente 217,índices nativos 41359–41733.
+
+Texto antes — viejo literal completo:
+
+```text
+La unión de EA y cuántica se vuelve técnicamente concreta al elegir la recalificación que falta para una decisión. El corpus ya contenía el criterio de suficiencia, los pares conflictivos y la ruta de selección de consultas. Esta versión los conecta mediante una reducción QUBO/Ising explícita, una prueba de conservación del óptimo y una instancia enumerada completamente.
+```
+
+Texto después — propuesto completo:
+
+```text
+Elegir la recalificación que falta para una decisión da una forma técnica concreta al encuentro entre EA y cuántica. El corpus ya contenía el criterio de suficiencia, los pares conflictivos y la selección de consultas. La reducción QUBO/Ising explícita, la prueba de conservación del óptimo y la instancia completamente enumerada conectan ahora esas piezas.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-08
+
+Ubicación: párrafo fuente 218,índices nativos 41733–42094.
+
+Texto antes — viejo literal completo:
+
+```text
+El beneficio arquitectónico es recuperar y mantener una base suficiente mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar cómo obtener candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión se vinculan en un contrato que sigue siendo aplicable bajo cambio cuando sus condiciones continúan establecidas.
+```
+
+Texto después — propuesto completo:
+
+```text
+El resultado arquitectónico es volver a disponer de una base suficiente y mantenerla mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar la búsqueda de candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan unidos por un contrato: bajo cambio, sigue siendo aplicable mientras sus condiciones continúen establecidas.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P3-VERSION
+
+Ubicación: párrafo fuente 2,índices nativos 59–164.
+
+Texto antes — viejo literal completo:
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.13
+```
+
+Texto después — propuesto completo:
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.14
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+
+
+**Estado de ejecución:** aplicado en v0.14. Se conserva el lenguaje histórico de preparación dentro de los pares para no reescribirlos; este estado confirma la incorporación. La reubicación,cuando existe,conserva íntegros los párrafos de origen y los destinos de enlace.
+
+
+### P4 — registro de incorporación narrativa
+
+La precisión puede sobrevivir a la pertinencia. El ejemplo de las marginales conduce a la pregunta conjunta y al trabajo de conservar o renovar la garantía con sus mismas condiciones.
+
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.12](https://docs.google.com/document/d/1guI7_C5b4xHFWKJh3pCqZgml8tPh9ujaXRbqYI7L1ng/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.13. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** La conservación de garantía sigue condicionada a la aplicabilidad demostrada. Se preservan exactamente marginales,independencia justificada,cota y umbral del ejemplo.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-P4-01
+
+Ubicación: párrafo fuente 6,índices nativos 273–455.
+
+Texto antes — viejo literal completo:
+
+```text
+Tesis central. Una garantía puede conservarse a través del cambio cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que el nuevo uso requiere.
+```
+
+Texto después — propuesto completo:
+
+```text
+Tesis central. Un cambio no obliga por sí solo a empezar de cero. Una garantía puede conservarse cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que requiere el nuevo uso.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-02
+
+Ubicación: párrafo fuente 10,índices nativos 792–971.
+
+Texto antes — viejo literal completo:
+
+```text
+Idea que debe quedar. La continuidad se construye conservando prueba válida, identificando el cambio material y completando a tiempo la garantía que necesita la decisión vigente.
+```
+
+Texto después — propuesto completo:
+
+```text
+Idea que debe quedar. La continuidad se construye: conservar la prueba válida, reconocer el cambio material y completar a tiempo la garantía que necesita la decisión de ahora.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-03
+
+Ubicación: párrafo fuente 13,índices nativos 980–1271.
+
+Texto antes — viejo literal completo:
+
+```text
+Una evaluación cuántica puede seguir calculando con precisión una cantidad que ya no responde a la decisión actual. El problema aparece cuando cambia el contexto: hay que comprobar que la operación, la pregunta, la evidencia, el modelo, el certificado y el cálculo siguen correspondiéndose.
+```
+
+Texto después — propuesto completo:
+
+```text
+El cálculo puede seguir siendo preciso y haber dejado de responder a la pregunta que importa. Eso puede ocurrir en una evaluación cuántica cuando cambia el contexto. Entonces hay que volver a comprobar la correspondencia entre la operación, la pregunta, la evidencia, el modelo, el certificado y el cálculo.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-04
+
+Ubicación: párrafo fuente 14,índices nativos 1271–1482.
+
+Texto antes — viejo literal completo:
+
+```text
+Este artículo ofrece un protocolo para mantener esa correspondencia. Identifica el cambio material, conserva las garantías que siguen siendo aplicables y reconstruye la parte afectada dentro de la ventana útil.
+```
+
+Texto después — propuesto completo:
+
+```text
+El protocolo de este artículo sigue ese hilo. Localiza el cambio material, conserva las garantías que todavía se aplican y reconstruye la parte afectada antes de que termine la ventana útil.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-05
+
+Ubicación: párrafo fuente 20,índices nativos 2518–2764.
+
+Texto antes — viejo literal completo:
+
+```text
+Dos agentes tienen, cada uno, una probabilidad de fallo de 0,1. Esos dos valores no determinan por sí solos la probabilidad de que fallen juntos: ésta puede estar entre cero y 0,1. Si la independencia está justificada, el valor conjunto es 0,01.
+```
+
+Texto después — propuesto completo:
+
+```text
+Cada uno de dos agentes tiene una probabilidad de fallo de 0,1. La cifra parece sencilla; la pregunta conjunta es otra: ¿qué probabilidad hay de que fallen los dos? Con esos dos valores, puede estar entre cero y 0,1. Si la independencia está justificada, es 0,01.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-06
+
+Ubicación: párrafo fuente 21,índices nativos 2764–3215.
+
+Texto antes — viejo literal completo:
+
+```text
+Supongamos que una decisión requiere un riesgo conjunto robusto menor o igual que 0,05. Las probabilidades individuales no bastan para justificarla. Tampoco basta calcular con gran precisión el caso independiente si esa independencia no está establecida. El borrador QAVA presenta el ejemplo mediante distribuciones diagonales clásicas: muestra qué distinción debe conservar el modelo, sin atribuir coherencia física a los agentes. [5, proposición 1]
+```
+
+Texto después — propuesto completo:
+
+```text
+Ahora la decisión pide un riesgo conjunto robusto menor o igual que 0,05. Las probabilidades individuales no resuelven esa pregunta. Calcular con enorme precisión el caso independiente tampoco la resuelve si la independencia no está establecida. El ejemplo de QAVA usa distribuciones diagonales clásicas para mostrar la distinción que debe conservar el modelo, sin atribuir coherencia física a los agentes. [5, proposición 1]
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-07
+
+Ubicación: párrafo fuente 202,índices nativos 36004–36314.
+
+Texto antes — viejo literal completo:
+
+```text
+La cualificación adaptativa vincula una decisión real con el modelo y la garantía que la sostienen durante una secuencia de contextos. Su resultado positivo es conservar pruebas aplicables, transportarlas cuando existe una correspondencia demostrada y dirigir la reconstrucción hacia la obligación que cambió.
+```
+
+Texto después — propuesto completo:
+
+```text
+El hilo que se conserva es el que une una decisión real con su modelo y su garantía a través de distintos contextos. La cualificación adaptativa permite mantener pruebas aplicables, transportarlas cuando hay una correspondencia demostrada y concentrar la reconstrucción en la obligación que cambió.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-08
+
+Ubicación: párrafo fuente 204,índices nativos 36637–37061.
+
+Texto antes — viejo literal completo:
+
+```text
+Un cálculo puede seguir siendo preciso después de un cambio. El contrato establece cuándo esa precisión sigue siendo pertinente para la decisión. La cota con holguras verificadas conserva una secuencia de prueba cuando su defecto medido aún cabe en el margen de política. La ventana de continuidad convierte ese margen y su deriva en una fecha límite de renovación que incluye el tiempo necesario para completar el trabajo.
+```
+
+Texto después — propuesto completo:
+
+```text
+La precisión del cálculo puede sobrevivir al cambio; el contrato establece cuándo sigue siendo pertinente para decidir. Si el defecto medido aún cabe en el margen de política, la cota con holguras verificadas conserva una secuencia de prueba. El margen y su deriva se convierten entonces, mediante la ventana de continuidad, en una fecha límite de renovación que incluye el tiempo necesario para terminar el trabajo.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-P4-VERSION
+
+Ubicación: párrafo fuente 2,índices nativos 90–171.
+
+Texto antes — viejo literal completo:
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.12
+```
+
+Texto después — propuesto completo:
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.13
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+
+
+**Estado de ejecución:** aplicado en v0.13. Se conserva el lenguaje histórico de preparación dentro de los pares para no reescribirlos; este estado confirma la incorporación. La reubicación,cuando existe,conserva íntegros los párrafos de origen y los destinos de enlace.
+
+
+### R1 — registro de incorporación narrativa
+
+The opening follows a route,a shared dependency and a recommendation that arrives too late. The result returns as a priced route from the missing distinction to feasible legitimate delivery.
+
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.8](https://docs.google.com/document/d/1iFonk3oW8RqRc1Au5I_6e5d7K1SCG0ZIyXGgCUcVoE0/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.9. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** Process-wide risk and legitimate delivery remain distinct from technical completion. A delivery preceded by a violation remains illegitimate; authorized state creation is not rewritten as passive retrieval.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-R1-01
+
+Ubicación: párrafo fuente 7,índices nativos 299–477.
+
+Texto antes — viejo literal completo:
+
+```text
+Core claim. The information available before an irreversible effect determines a calculable frontier between cost, process-wide violation risk and legitimate completed delivery.
+```
+
+Texto después — propuesto completo:
+
+```text
+Core claim. Before an irreversible effect, the available information sets a calculable frontier: how much the process can cost, how much process-wide violation risk it can carry and how much legitimate delivery it can complete.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-02
+
+Ubicación: párrafo fuente 11,índices nativos 792–1022.
+
+Texto antes — viejo literal completo:
+
+```text
+Reader takeaway. A useful frontier identifies the obstruction and the information or authorized operation that restores feasibility at a certified cost. This turns an impossibility statement into a constructive resource decision.
+```
+
+Texto después — propuesto completo:
+
+```text
+Reader takeaway. A useful frontier does more than locate the obstruction. It identifies the information or authorized operation that restores feasibility, at a certified cost. Impossibility becomes a concrete resource decision.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-03
+
+Ubicación: párrafo fuente 24,índices nativos 3871–4450.
+
+Texto antes — viejo literal completo:
+
+```text
+A distributed service may have enough computation to assemble a high-quality answer and still lack the information that makes the resulting action admissible. A planner can find an attractive route without establishing a current permission; a collective evaluator can combine locally correct results without resolving a shared dependency; and an escalation service can produce a recommendation after the useful intervention window has closed. These are different mechanisms, but they share an engineering question: what must be acquired, verified and paid for before the effect?
+```
+
+Texto después — propuesto completo:
+
+```text
+A planner finds an attractive route, but has not established the current permission to use it. A collective evaluator combines locally correct results, but leaves a shared dependency unresolved. An escalation service delivers its recommendation after the useful intervention window has closed.
+Each service may have enough computation to assemble a high-quality answer and still lack what makes the resulting action admissible. The mechanisms differ; the engineering question is shared: what must be acquired, verified and paid for before the effect?
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-04
+
+Ubicación: párrafo fuente 25,índices nativos 4450–4700.
+
+Texto antes — viejo literal completo:
+
+```text
+The object of study is a feasible region: all combinations of targets achievable by policies admitted under a specified information contract. A policy may acquire information adaptively, remember it, coordinate, reuse evidence, randomize or abstain.
+```
+
+Texto después — propuesto completo:
+
+```text
+That question leads to a feasible region: the combinations of targets that policies can achieve under a specified information contract. The policies may acquire information adaptively, remember it, coordinate, reuse evidence, randomize or abstain. All these possibilities belong to the object we study.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-05
+
+Ubicación: párrafo fuente 27,índices nativos 5121–5464.
+
+Texto antes — viejo literal completo:
+
+```text
+This article develops the programme from the existing R01 proofs. Its primary efficacy measure is legitimate delivery: a result preceded by an inadmissible effect does not become legitimate merely because it later meets a technical target. We record technical delivery separately so that the reader can see exactly what a controller achieved.
+```
+
+Texto después — propuesto completo:
+
+```text
+The existing R01 proofs are the starting point. The article makes legitimate delivery its primary efficacy measure: a delivery preceded by an inadmissible effect does not become legitimate merely because the process later reaches a technical target. Technical delivery stays in the record as a separate outcome, showing exactly what the controller achieved.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-06
+
+Ubicación: párrafo fuente 279,índices nativos 57047–57310.
+
+Texto antes — viejo literal completo:
+
+```text
+The models locate the exact point at which three requirements become jointly achievable: a hard cost ceiling, a process-wide violation bound and a legitimate-success target. Under its assumptions, the causal information cut bounds every admitted adaptive policy.
+```
+
+Texto después — propuesto completo:
+
+```text
+The three requirements can now be read together: a hard cost ceiling, a process-wide violation bound and a legitimate-success target. The models locate the exact point where all three become achievable. Under its assumptions, the causal information cut bounds every admitted adaptive policy.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-07
+
+Ubicación: párrafo fuente 281,índices nativos 57712–57995.
+
+Texto antes — viejo literal completo:
+
+```text
+The engineering consequence is a precise resource question: which distinctions must be resolved before an irreversible effect, and at what fully accounted cost? A frontier supported by both a universal lower bound and attaining controls answers that question for the declared model.
+```
+
+Texto después — propuesto completo:
+
+```text
+The engineering question returns with a precise answer: which distinctions must be resolved before an irreversible effect, and at what fully accounted cost? For the declared model, the universal lower bound marks the limit and the attaining controls show how to reach it.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-08
+
+Ubicación: párrafo fuente 283,índices nativos 58315–58560.
+
+Texto antes — viejo literal completo:
+
+```text
+When a required institutional state has not been created, the clarification programme also prices its authorized creation and absorption; Section 9.6 constructs the complete safe policy rather than treating that change as another retrieved bit.
+```
+
+Texto después — propuesto completo:
+
+```text
+Sometimes the missing item is not a fact waiting to be retrieved: the required institutional state has not yet been created. The clarification programme prices its authorized creation and absorption. Section 9.6 constructs the complete safe policy for that change.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R1-VERSION
+
+Ubicación: párrafo fuente 4,índices nativos 209–259.
+
+Texto antes — viejo literal completo:
+
+```text
+Public preprint v0.8 | 5 December 2026 | R01 / P5
+```
+
+Texto después — propuesto completo:
+
+```text
+Public preprint v0.9 | 5 December 2026 | R01 / P5
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+
+
+### Continuidad de lectura: procedencia completa en el anexo existente
+
+Fuente: revisión nativa AHj4eMScNimEWYyAmnLkI96z5F8z8YMQxs0SGYti0GqYhMO_okDWV-y_ahPacpXTvdly0GDbYrbrKEbkgyr-IRnn0NGOmKyjl_6vX_D1Les de la edición sucesora v0.9. Se trasladan 4 párrafos completos,sin cambiar ni un carácter,sus enlaces o su atribución. No se crea un anexo ni un documento nuevo. El comienzo conserva título,autoría,edición,tesis y aportación; el historial y la preparación permanecen íntegros bajo el anexo de procedencia existente.
+
+#### NAR-R1-MOVE-OUT
+
+Ubicación antes: inmediatamente antes de Abstract; índices 1071–2020.
+
+Texto antes — bloque íntegro:
+
+```text
+Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. The preserved v0.5 edition added the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10. This v0.6 edition adds the frozen-decision and constructive clarification transfer from the OECD Law as Code and TG4.2 work.
+Prepared for mathematical and author review. Drafting, proof reconstruction and finite exact-arithmetic checks assisted by OpenAI Codex.
+Working programme and companion articles: https://docs.google.com/document/d/1CQTP1dWb7jpabWNTUi1nhONnrLTwOWO4pcAhwprUAxM/edit?usp=drivesdk
+```
+
+Texto después — en esta ubicación: bloque trasladado íntegramente al destino del siguiente par; no permanece aquí.
+
+#### NAR-R1-MOVE-IN
+
+Texto antes — contexto literal del destino:
+
+```text
+Appendix C. Source lineage and review agenda
+```
+
+Texto después — contexto y bloque completo:
+
+```text
+Appendix C. Source lineage and review agenda
+Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. The preserved v0.5 edition added the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10. This v0.6 edition adds the frozen-decision and constructive clarification transfer from the OECD Law as Code and TG4.2 work.
+Prepared for mathematical and author review. Drafting, proof reconstruction and finite exact-arithmetic checks assisted by OpenAI Codex.
+Working programme and companion articles: https://docs.google.com/document/d/1CQTP1dWb7jpabWNTUi1nhONnrLTwOWO4pcAhwprUAxM/edit?usp=drivesdk
+```
+
+Razón: evitar que el historial de elaboración interrumpa la entrada al argumento,conservar trazabilidad donde el lector la busca. Prioridad Primera; impacto Alto en ritmo de entrada; riesgo Bajo de contenido y Medio de formato/enlaces,verificado mediante texto completo y destinos de enlace; esfuerzo Medio de validación. Condición de ejecución: inserción en destino antes de retirar la ubicación anterior; conservar exactamente las ocho notas de preparación entre los tres artículos. Decisión: edición y reestructuración de lectura autorizadas por Iván.
+
+
+**Estado de ejecución:** aplicado en v0.9. Se conserva el lenguaje histórico de preparación dentro de los pares para no reescribirlos; este estado confirma la incorporación. La reubicación,cuando existe,conserva íntegros los párrafos de origen y los destinos de enlace.
+
+
+### R2 — registro de incorporación narrativa
+
+The opening distinguishes a recorded approval,a valuable review that leaves the answer unchanged,and time spent rebuilding context. The reader follows qualified judgment into the receiving decision.
+
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.9](https://docs.google.com/document/d/170I60AynhqQ6WSRPEV3USmqLzmWQ3A91JjFvtMrJNhg/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.10. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** Qualified delivery remains necessary,not sufficient evidence of causal benefit. The valuable unchanged answer remains in the opening; review,uptake and causal effect retain separate records.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-R2-01
+
+Ubicación: párrafo fuente 7,índices nativos 258–431.
+
+Texto antes — viejo literal completo:
+
+```text
+Core claim. Effective human contribution requires an executable, qualified route from the judgment a decision needs to an intervention completed before its useful deadline.
+```
+
+Texto después — propuesto completo:
+
+```text
+Core claim. Effective human contribution has to reach the decision. It requires an executable, qualified route from the judgment needed to an intervention completed before its useful deadline.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-02
+
+Ubicación: párrafo fuente 11,índices nativos 753–1004.
+
+Texto antes — viejo literal completo:
+
+```text
+Reader takeaway. Recover the qualified capacity that serves the binding obligations, reserve the resources needed to use it and follow its contribution into the decision. Generic free time and approval counts do not measure that delivered capability.
+```
+
+Texto después — propuesto completo:
+
+```text
+Reader takeaway. Put qualified capacity where the binding obligations are, reserve the resources needed to use it and follow its contribution into the decision. Free time in general and counts of approvals do not measure that delivered capability.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-03
+
+Ubicación: párrafo fuente 23,índices nativos 3483–4063.
+
+Texto antes — viejo literal completo:
+
+```text
+An agentic service may record a human approval while the relevant person lacks current information, cannot interrupt the affected action, or shares a deadline with several other commitments. Another service may have a qualified reviewer who performs a valuable examination yet leaves exactly the same final answer as the machine. A third may spend substantial human time reconstructing context that a coherent interface should already supply. These situations call for different engineering responses. They cannot be diagnosed from a human-in-the-loop label or an approval count.
+```
+
+Texto después — propuesto completo:
+
+```text
+A human approval appears in the record. Yet the person may lack current information, be unable to interrupt the action, or face several commitments with the same deadline. Elsewhere, a qualified reviewer examines the case carefully and leaves the machine's final answer unchanged. In a third service, people spend substantial time rebuilding context that a coherent interface should already provide.
+These are different situations, calling for different repairs. A human-in-the-loop label or an approval count cannot tell them apart.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-04
+
+Ubicación: párrafo fuente 24,índices nativos 4063–4337.
+
+Texto antes — viejo literal completo:
+
+```text
+This article studies effective human contribution to a specified decision process. It connects three questions. Can the required intervention be delivered? What work and information did the review contribute? How can the architecture recover capacity for that contribution?
+```
+
+Texto después — propuesto completo:
+
+```text
+The article follows effective human contribution into a specified decision process. Can the required intervention actually be delivered? What work and information does the review contribute? How can the architecture recover the capacity that contribution needs? These three questions guide the investigation.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-05
+
+Ubicación: párrafo fuente 25,índices nativos 4337–4596.
+
+Texto antes — viejo literal completo:
+
+```text
+The first question concerns feasibility. The second needs a review record and, for claims of causal benefit, a defensible comparison. The third concerns how human work is produced and allocated, including avoidable burden introduced by fragmented interfaces.
+```
+
+Texto después — propuesto completo:
+
+```text
+First comes feasibility. Then comes the review record and, for claims of causal benefit, a defensible comparison. Finally comes the way the architecture produces and allocates human work, including the avoidable burden of fragmented interfaces. Each question needs its own evidence.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-06
+
+Ubicación: párrafo fuente 308,índices nativos 68418–68735.
+
+Texto antes — viejo literal completo:
+
+```text
+Effective human contribution has an engineering structure. First, the required judgment needs a qualified route to the decision before its useful deadline. Second, the review needs to leave evidence of what it examined and supplied. Third, the receiving process needs to show how it used that contribution in action.
+```
+
+Texto después — propuesto completo:
+
+```text
+Follow the judgment all the way to the decision. It needs a qualified route that arrives before the useful deadline. The review needs to show what it examined and supplied. The receiving process needs to show how it used that contribution in action. Together, these steps give effective human contribution its engineering structure.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-07
+
+Ubicación: párrafo fuente 309,índices nativos 68735–68843.
+
+Texto antes — viejo literal completo:
+
+```text
+A causal comparison then answers a further question: what difference did the specified review process make?
+```
+
+Texto después — propuesto completo:
+
+```text
+Then ask the causal question: what difference did this specified review process make? A causal comparison supplies the way to answer it.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-08
+
+Ubicación: párrafo fuente 312,índices nativos 69326–69585.
+
+Texto antes — viejo literal completo:
+
+```text
+Together these results support a concrete design objective: preserve scarce qualified judgment for the decisions that require it, choose a complete repair with a matching cost certificate, and demonstrate the delivered contribution at the receiving decision.
+```
+
+Texto después — propuesto completo:
+
+```text
+The design objective is concrete: keep scarce qualified judgment available for the decisions that need it, choose a complete repair backed by a matching cost certificate, and show the contribution delivered to the receiving decision. The results above support that sequence.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R2-VERSION
+
+Ubicación: párrafo fuente 4,índices nativos 132–218.
+
+Texto antes — viejo literal completo:
+
+```text
+Public preprint v0.9 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Texto después — propuesto completo:
+
+```text
+Public preprint v0.10 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+
+
+### Continuidad de lectura: procedencia completa en el anexo existente
+
+Fuente: revisión nativa AHj4eMSavV0HNhUmZXY7K1ruV4xemdc5S6mIP6MSzzFsfIXjzjSQ-e0LSSkzhNDPvRGqriIdRbPre_ExDiQgjqv_KU8ab8Tt4qYi0H7_FCY de la edición sucesora v0.10. Se trasladan 3 párrafos completos,sin cambiar ni un carácter,sus enlaces o su atribución. No se crea un anexo ni un documento nuevo. El comienzo conserva título,autoría,edición,tesis y aportación; el historial y la preparación permanecen íntegros bajo el anexo de procedencia existente.
+
+#### NAR-R2-MOVE-OUT
+
+Ubicación antes: inmediatamente antes de Abstract; índices 1023–1500.
+
+Texto antes — bloque íntegro:
+
+```text
+Strengthening review: five agent perspectives; applied changes and exact checks published with this edition. Predecessor v0.1 preserved under its original Drive identity.
+Prepared for scientific and author review. Drafting, formal reconstruction and exact finite checks assisted by OpenAI Codex.
+Publication programme and companion manuscripts: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md
+```
+
+Texto después — en esta ubicación: bloque trasladado íntegramente al destino del siguiente par; no permanece aquí.
+
+#### NAR-R2-MOVE-IN
+
+Texto antes — contexto literal del destino:
+
+```text
+Appendix B. Reproduction, sources and review agenda
+```
+
+Texto después — contexto y bloque completo:
+
+```text
+Appendix B. Reproduction, sources and review agenda
+Strengthening review: five agent perspectives; applied changes and exact checks published with this edition. Predecessor v0.1 preserved under its original Drive identity.
+Prepared for scientific and author review. Drafting, formal reconstruction and exact finite checks assisted by OpenAI Codex.
+Publication programme and companion manuscripts: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md
+```
+
+Razón: evitar que el historial de elaboración interrumpa la entrada al argumento,conservar trazabilidad donde el lector la busca. Prioridad Primera; impacto Alto en ritmo de entrada; riesgo Bajo de contenido y Medio de formato/enlaces,verificado mediante texto completo y destinos de enlace; esfuerzo Medio de validación. Condición de ejecución: inserción en destino antes de retirar la ubicación anterior; conservar exactamente las ocho notas de preparación entre los tres artículos. Decisión: edición y reestructuración de lectura autorizadas por Iván.
+
+
+**Estado de ejecución:** aplicado en v0.10. Se conserva el lenguaje histórico de preparación dentro de los pares para no reescribirlos; este estado confirma la incorporación. La reubicación,cuando existe,conserva íntegros los párrafos de origen y los destinos de enlace.
+
+
+### R3 — registro de incorporación narrativa
+
+Valid credentials,correct local executions and current versions lead into the changed dependency. The narrative connects seeing the failure coming with the information and qualified response that make the warning usable.
+
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.11](https://docs.google.com/document/d/1MDAEYcsnelG4epoYhshPJD2F3dqgSR8oHUUycTJKvXY/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.12. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** The observation cutoff,alert burden,timely availability,conditional error and qualified response remain explicit. Constructed recovery and the next prospective empirical test retain their distinct status.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-R3-01
+
+Ubicación: párrafo fuente 6,índices nativos 261–403.
+
+Texto antes — viejo literal completo:
+
+```text
+Core claim. Prospective warning is determined by the evidence available before the cutoff and the qualified response that can use it in time.
+```
+
+Texto después — propuesto completo:
+
+```text
+Core claim. A prospective warning depends on what the evidence can reveal before the cutoff and on a qualified response able to use it in time.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-02
+
+Ubicación: párrafo fuente 10,índices nativos 707–962.
+
+Texto antes — viejo literal completo:
+
+```text
+Reader takeaway. The result identifies what limits the warning, which observation can recover it and which receiving capacity makes it actionable. Prediction, timely information and completed response become linked parts of a verifiable warning contract.
+```
+
+Texto después — propuesto completo:
+
+```text
+Reader takeaway. Find what limits the warning, identify the observation that can recover it, and establish the receiving capacity that makes it actionable. Prediction, timely information and completed response form one verifiable warning contract.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-03
+
+Ubicación: párrafo fuente 20,índices nativos 3229–3780.
+
+Texto antes — viejo literal completo:
+
+```text
+A failed interaction may be predictable even when each participating service passes its own checks. Consider an agent ecosystem whose services report valid credentials, correct local executions and current interface versions. A receiving decision can still combine those observations under a dependency that has changed. A useful warning identifies that future problem early enough, with few enough false alarms, for a qualified receiver to respond. Adding another score to the same observations does not automatically supply the missing distinction.
+```
+
+Texto después — propuesto completo:
+
+```text
+The credentials are valid. Local executions are correct. Interface versions are current. Yet the receiving decision may combine those observations under a dependency that has changed, and the interaction can fail.
+That failure may be predictable. A useful warning must identify it early enough, with few enough false alarms, for a qualified receiver to respond. Another score over the same observations does not automatically reveal the missing distinction.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-04
+
+Ubicación: párrafo fuente 21,índices nativos 3780–4041.
+
+Texto antes — viejo literal completo:
+
+```text
+The design question is direct: which failures can be detected from the information available before a declared cutoff, under a declared burden on the receiver? The answer is a feasible set—a range of achievable combinations—rather than a single accuracy score.
+```
+
+Texto después — propuesto completo:
+
+```text
+What can the system see coming? More precisely, which failures can it detect from the information available before a declared cutoff, under a declared burden on the receiver? The answer is a feasible set—a range of achievable combinations—rather than a single accuracy score.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-05
+
+Ubicación: párrafo fuente 22,índices nativos 4041–4319.
+
+Texto antes — viejo literal completo:
+
+```text
+High sensitivity alone may still produce an unusable warning: too many alerts, the wrong receiver, or arrival after the last useful intervention. Even a finely calibrated probability can carry no useful distinction if all relevant worlds produce the same permitted observation.
+```
+
+Texto después — propuesto completo:
+
+```text
+A warning can detect many failures and still be unusable. It may raise too many alerts, reach the wrong receiver or arrive after the last useful intervention. Even a finely calibrated probability cannot supply a useful distinction when all relevant worlds produce the same permitted observation.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-06
+
+Ubicación: párrafo fuente 23,índices nativos 4319–4703.
+
+Texto antes — viejo literal completo:
+
+```text
+The certificate guides three engineering choices. If a policy lies below the current frontier, better processing of the available evidence may improve it. If the target lies outside that frontier, meeting it requires an eligible observation change or a declared budget change. If a statistically attainable warning misses its receiving opportunity, dispatch or response needs repair.
+```
+
+Texto después — propuesto completo:
+
+```text
+The certificate tells the engineer where to look next. Below the current frontier, better processing of the available evidence may help. Outside it, the target requires an eligible observation change or a declared budget change. When a statistically attainable warning misses its receiving opportunity, the repair belongs in dispatch or response.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-07
+
+Ubicación: párrafo fuente 373,índices nativos 79717–80165.
+
+Texto antes — viejo literal completo:
+
+```text
+The contract supplies an end-to-end design sequence. First, reconstruct the operating law from qualified observations or logged randomized acquisition. Next, solve the strongest permitted detector or robust query policy. Qualify the information service's timely availability and conditional error, allocate receiving slots using an explicit value and matching certificate, and verify actual completion. Evaluate the intervention effect separately.
+```
+
+Texto después — propuesto completo:
+
+```text
+Follow the warning from evidence to completed response. Reconstruct the operating law from qualified observations or logged randomized acquisition. Solve the strongest permitted detector or robust query policy. Establish the information service's timely availability and conditional error. Allocate receiving slots with an explicit value and matching certificate, then verify completion. The intervention effect is evaluated separately.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-08
+
+Ubicación: párrafo fuente 376,índices nativos 80765–81197.
+
+Texto antes — viejo literal completo:
+
+```text
+The constructed strict recovery demonstrates the method with a substantial, exact change in attainable sensitivity. The next empirical question is whether a real pre-cutoff dependency signal creates a comparable refinement under realistic acquisition costs and response constraints. That question has a concrete prospective test in Section 10 and a classical reference optimum against which any proposed acceleration can be judged.
+```
+
+Texto después — propuesto completo:
+
+```text
+The constructed recovery makes the change in attainable sensitivity substantial and exact. It also gives the next empirical question a precise shape: can a real dependency signal, available before the cutoff, create a comparable refinement at realistic acquisition costs and under response constraints? Section 10 provides the prospective test. The classical reference optimum provides the standard against which to judge any proposed acceleration.
+```
+
+Razón: Give the existing problem a visible human stake and a connected narrative; retain the decision contract, distinctions and scientific result. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-R3-VERSION
+
+Ubicación: párrafo fuente 3,índices nativos 139–221.
+
+Texto antes — viejo literal completo:
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.11, 6 December 2026P7 / R3
+```
+
+Texto después — propuesto completo:
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.12, 6 December 2026P7 / R3
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+
+
+### Continuidad de lectura: procedencia completa en el anexo existente
+
+Fuente: revisión nativa AHj4eMQsg181Rr1viTy0KnBkFRMMlV6x5QDMhkoTcTaEvfoFtrsUykQBQWm-FWWsKzAybTMPE1TwxuDFA4W3Jx93zWyYuHFsZ1FNoDeXOjQ de la edición sucesora v0.12. Se trasladan 1 párrafos completos,sin cambiar ni un carácter,sus enlaces o su atribución. No se crea un anexo ni un documento nuevo. El comienzo conserva título,autoría,edición,tesis y aportación; el historial y la preparación permanecen íntegros bajo el anexo de procedencia existente.
+
+#### NAR-R3-MOVE-OUT
+
+Ubicación antes: inmediatamente antes de Abstract; índices 958–1219.
+
+Texto antes — bloque íntegro:
+
+```text
+OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
+```
+
+Texto después — en esta ubicación: bloque trasladado íntegramente al destino del siguiente par; no permanece aquí.
+
+#### NAR-R3-MOVE-IN
+
+Texto antes — contexto literal del destino:
+
+```text
+Appendix B. Sources, attribution and rights
+```
+
+Texto después — contexto y bloque completo:
+
+```text
+Appendix B. Sources, attribution and rights
+OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
+```
+
+Razón: evitar que el historial de elaboración interrumpa la entrada al argumento,conservar trazabilidad donde el lector la busca. Prioridad Primera; impacto Alto en ritmo de entrada; riesgo Bajo de contenido y Medio de formato/enlaces,verificado mediante texto completo y destinos de enlace; esfuerzo Medio de validación. Condición de ejecución: inserción en destino antes de retirar la ubicación anterior; conservar exactamente las ocho notas de preparación entre los tres artículos. Decisión: edición y reestructuración de lectura autorizadas por Iván.
+
+
+**Estado de ejecución:** aplicado en v0.12. Se conserva el lenguaje histórico de preparación dentro de los pares para no reescribirlos; este estado confirma la incorporación. La reubicación,cuando existe,conserva íntegros los párrafos de origen y los destinos de enlace.
+
+
+### A4-S1 — registro de incorporación narrativa
+
+La identidad y el mandato siguen válidos mientras cambia la premisa. El caso mantiene visible la diferencia entre encajar los datos,recibir una señal y completar la recalificación.
+
+
+
+## Pasada narrativa y fuerza de lectura — QEA-T084
+
+La edición hace visible el interés que ya está en el argumento: una situación concreta,la tensión que abre la pregunta y el resultado que permite resolverla. Se trabaja la cadencia y el hilo entre apertura y cierre. No añade ejemplos,factores,validaciones o promesas nuevas. El desarrollo formal y el idioma se conservan.
+
+Fuente exacta: [v0.6](https://docs.google.com/document/d/1GdIsf4rrR4g2WJtFQIBazLFw3fnszqXazpox245YUSw/edit), commit 4aefa1d04916e44acd8ecda23d2f6dc6ae8e1b8b. Edición sucesora: v0.7. Instrucción de Iván: una lectura que enganche y sea literaria,diciendo exactamente lo mismo. Incorporación y publicación autorizadas.
+
+**Contraste de fidelidad:** Las secciones compatibles tienen pegado; ese pegado incumple A. Recibir señal sin revisión sigue fallando, y sólo la recalificación completada restaura el caso definido.
+
+Revisor: AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206,mismo agente,lectura serial. Prioridad Primera; impacto Alto en interés y continuidad de lectura; riesgo Bajo limitado a formulaciones de prosa,contrastadas en ambos sentidos con las afirmaciones fuente; esfuerzo Medio de edición y Alto de cotejo y exportación completa. Estado: pares preparados,incorporación autorizada en curso.
+
+### NAR-A4-S1-01
+
+Ubicación: párrafo fuente 6,índices nativos 276–458.
+
+Texto antes — viejo literal completo:
+
+```text
+Tesis central. En UC21 pueden seguir siendo válidos la identidad, el mandato y los registros locales mientras una dependencia modificada deja sin justificar la ejecución autorizada.
+```
+
+Texto después — propuesto completo:
+
+```text
+Tesis central. La identidad sigue siendo válida. El mandato también. Los registros locales son correctos. En UC21, todo eso puede convivir con una dependencia modificada que deja sin justificar la ejecución autorizada.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-02
+
+Ubicación: párrafo fuente 10,índices nativos 795–1019.
+
+Texto antes — viejo literal completo:
+
+```text
+Idea que debe quedar. La continuidad de la autorización requiere llevar el cambio hasta la decisión afectada y completar su recalificación. El caso muestra exactamente qué información y qué trabajo deben llegar al receptor.
+```
+
+Texto después — propuesto completo:
+
+```text
+Idea que debe quedar. El cambio tiene que llegar hasta la decisión que afecta, y su recalificación tiene que completarse para mantener la continuidad de la autorización. El caso precisa la información y el trabajo que deben llegar al receptor.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-03
+
+Ubicación: párrafo fuente 13,índices nativos 1028–1230.
+
+Texto antes — viejo literal completo:
+
+```text
+Varios controles pueden ser correctos por separado y, aun así, componer una operación que perdió su fundamento tras un cambio de contexto. Este anexo lo muestra mediante un caso de reparación diferida.
+```
+
+Texto después — propuesto completo:
+
+```text
+Cada control puede tener razón en su propio ámbito y la operación haber perdido su fundamento al cambiar el contexto. El caso de reparación diferida de este anexo permite seguir, paso a paso, cómo ocurre esa separación.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-04
+
+Ubicación: párrafo fuente 14,índices nativos 1230–1508.
+
+Texto antes — viejo literal completo:
+
+```text
+Las secciones locales coinciden y pueden reunirse en una sola asignación, llamada pegado. El problema es que ese pegado incumple la condición material exigida para ejecutar. La prueba directa identifica la premisa comprometida y la recalificación que restaura la admisibilidad.
+```
+
+Texto después — propuesto completo:
+
+```text
+Los datos locales encajan: se pueden reunir en una sola asignación, el pegado. Pero encajar no basta para ejecutar. Ese pegado incumple la condición material de la operación. La prueba directa localiza la premisa comprometida y la recalificación que devuelve la admisibilidad.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-05
+
+Ubicación: párrafo fuente 21,índices nativos 2636–2963.
+
+Texto antes — viejo literal completo:
+
+```text
+Un participante receptor debe decidir una operación a partir de varios resultados entregados por fuentes distintas: identidad, atestación, mandato, estado del plano de control y observaciones operativas. Cada resultado puede ser válido dentro de su propio contrato. La pregunta de este artículo es exclusivamente la siguiente:
+```
+
+Texto después — propuesto completo:
+
+```text
+El receptor reúne resultados de varias fuentes para decidir una operación: identidad, atestación, mandato, estado del plano de control y observaciones operativas. Cada fuente puede entregar un resultado válido dentro de su contrato. La pregunta formal empieza justo donde esas piezas se encuentran:
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-06
+
+Ubicación: párrafo fuente 25,índices nativos 3338–3584.
+
+Texto antes — viejo literal completo:
+
+```text
+La respuesta se establece mediante una construcción y una prueba completa. El lenguaje de contextos, restricciones y pegado permite separar dos preguntas: ¿coinciden los datos locales?, y ¿satisface la operación resultante su condición material?
+```
+
+Texto después — propuesto completo:
+
+```text
+La construcción y la prueba completa permiten separar dos preguntas que el caso vuelve visibles: ¿coinciden los datos locales?, y ¿cumple la operación resultante su condición material? Con ellas se establece la respuesta.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-07
+
+Ubicación: párrafo fuente 47,índices nativos 7483–7709.
+
+Texto antes — viejo literal completo:
+
+```text
+Escenario construido (CONSTRUIDO): reparación diferida de UC21. En t₀, un autorizador aprueba la reparación r contra el estado observado de una dependencia compartida δ. Antes de ejecutar, en t₁, otro participante modifica δ.
+```
+
+Texto después — propuesto completo:
+
+```text
+Escenario construido (CONSTRUIDO): reparación diferida de UC21. En t₀, un autorizador aprueba la reparación r contra el estado observado de la dependencia compartida δ. El cambio decisivo llega antes de ejecutar: en t₁, otro participante modifica δ.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-08
+
+Ubicación: párrafo fuente 199,índices nativos 28721–29098.
+
+Texto antes — viejo literal completo:
+
+```text
+La pregunta (P) tiene respuesta afirmativa dentro del modelo: las secciones de UC21-R son compatibles y su pegado único incumple A, mientras completar la recalificación restaura la admisibilidad. El control intermedio de señal recibida sin revisión conserva el fallo. La caracterización distingue obligación material, conocimiento entregado y proceso efectivamente completado.
+```
+
+Texto después — propuesto completo:
+
+```text
+Dentro del modelo, la respuesta a (P) es afirmativa. Las secciones de UC21-R son compatibles: encajan, y su pegado único incumple A. Completar la recalificación restaura la admisibilidad; recibir la señal sin completar la revisión deja el fallo en pie.
+Así se distinguen la obligación material, el conocimiento entregado y el proceso que efectivamente se ha terminado.
+```
+
+Razón: Dar tensión y ritmo a la misma pregunta científica, conservando el argumento, sus condiciones y su consecuencia. Impacto Alto; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+### NAR-A4-S1-VERSION
+
+Ubicación: párrafo fuente 2,índices nativos 89–174.
+
+Texto antes — viejo literal completo:
+
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.6
+```
+
+Texto después — propuesto completo:
+
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.7
+```
+
+Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
+
+
+
+**Estado de ejecución:** aplicado en v0.7. Se conserva el lenguaje histórico de preparación dentro de los pares para no reescribirlos; este estado confirma la incorporación. La reubicación,cuando existe,conserva íntegros los párrafos de origen y los destinos de enlace.
+
+
+### Verificación de fidelidad y entrega narrativa
+
+Se contrastó cada reformulación con la afirmación fuente,prestando atención a necesidad frente a suficiencia,alcance del modelo,riesgo de proceso,entrega legítima,propiedad/autoridad,efecto causal y disponibilidad antes del corte. Los ocho cuerpos nativos y ocho DOCX coinciden exactamente con las sustituciones y reubicaciones descritas. Los ocho predecesores conservan su cuerpo íntegro. Las pruebas,fórmulas,datos numéricos,citas y objetos científicos fuera de los pasajes registrados no se reescriben.
+
+Se preservan 40 archivos de figura con idénticos bytes,15 tablas y el texto de35 notas. Los destinos de enlace se conservan,incluidos los8 párrafos de procedencia trasladados. Los PDF finales suman 179 páginas; se renderizó el conjunto,se inspeccionaron8 vistas de todas sus páginas y se revisaron las entradas y la continuidad en las reubicaciones. Los énfasis de tesis e idea final se conservan en16 etiquetas. La exportación PDF es nativa de Google Docs; el DOCX se comprueba por texto y objetos.
+
+La edición conserva el idioma de cada artículo. No se crea ninguna VNext nueva ni se modifica programa,resultado o fuente del corpus. Los pares aplicados salen de la cola activa y permanecen completos en este historial. Las versiones anteriores siguen disponibles.
