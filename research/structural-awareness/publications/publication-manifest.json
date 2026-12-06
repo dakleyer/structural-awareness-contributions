@@ -958,48 +958,48 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 42787,
-      "sha256": "3828b103fc9602b5124c7fd56abbb8e02d2516929432cdf2d17753398095e70c"
+      "bytes": 49962,
+      "sha256": "6dfba3598d89dc7cf205d4b000317733af5b4bc5880f16ef067a7fb8b8e075cb"
     },
     {
       "file": "P2_VNext.md",
-      "bytes": 28966,
-      "sha256": "588fe57a773ea5d276e2f03e7a2b3600b3f40fac625952e71986203a2c9c5304"
+      "bytes": 34940,
+      "sha256": "3e0ffb54e6b66de3b8e62f0121090e74765d440ebf901181a1a60be052dea583"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 43323,
-      "sha256": "c69c49bbec44ee52379518b5da78a78b045d40481aeeb0a605ac6fa5c83748e4"
+      "bytes": 58171,
+      "sha256": "cbae88440612adb7aa12029e9b770083e8a7b0eb6444875c49660d390d680ecd"
     },
     {
       "file": "P4_VNext.md",
-      "bytes": 41013,
-      "sha256": "3a648c3e385946dfc48e6068f0e0f7fad343653c6e3db544cfd6b300d86ecba1"
+      "bytes": 48369,
+      "sha256": "12ca57e91c520a0b83ae3a416b4f21d6c1e7d38900a4c7b40ab816c23112181a"
     },
     {
       "file": "R1_VNext.md",
-      "bytes": 34409,
-      "sha256": "6e7b128706a64d49665ef883f870d8d5580bfb4d68209438ead3ce86f96b27eb"
+      "bytes": 37920,
+      "sha256": "c863dc76a3b7fe5b8e55eb392c9f7e7603aacb68aaf8b8b3749cbc204d32aa8b"
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 113866,
-      "sha256": "37ed6dc7dd2bff8b25a3efa7dcb902e5557a6f5b6f6aed83ef60c5d98b381ac2"
+      "bytes": 118444,
+      "sha256": "4e408a4663338d8d6518fa3bd9fb93c0bd7d6ca7699f502d990fdca427f4b791"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 195128,
-      "sha256": "904ed15f9880bc2422bb36ce2f569861227dcabf84d8060dc8bcadfebfc4f9f6"
+      "bytes": 201202,
+      "sha256": "c798f8b9792f67a94517efb76633c510a76d764dbe1ce12153a18e7198d58723"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 218876,
-      "sha256": "6072ba7d1e30c89b7b954db74de40daac9c6defe22e62e6e7eb2d26b5899d698"
+      "bytes": 266406,
+      "sha256": "059cd8466875b33e40c68d5a17b7f4a9667e130d2e1ee21906174841a44fd0bc"
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 18051,
-      "sha256": "53c8eb1fb11e6e708cf3f213b8538c3e270d21c745290c411ec85190718d45d7"
+      "bytes": 18858,
+      "sha256": "10c79975beb739f2606684628a93dd342463d9b2cc6e3f5c8897b950989296c0"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.7.md",
@@ -1013,13 +1013,23 @@
     },
     {
       "file": "reproduction/REPRODUCTION.md",
-      "bytes": 12867,
-      "sha256": "d8acf415bff8af274d9da0bb2a6e2b4c0d4d1e9e4d9fd8d2f787214780cd1ab9"
+      "bytes": 14250,
+      "sha256": "f03c4f900f4408631391cc6a979a5e52e235352f425fcec8e803b8c295b67df7"
     },
     {
       "file": "articles.bib",
       "bytes": 16154,
       "sha256": "bf045d516cd49829a9779efc2fb25baf5a37320728e67fdc61b0b1cfbc0fe60b"
+    },
+    {
+      "file": "reproduction/researchgate/verify_context_and_maintenance.py",
+      "bytes": 4998,
+      "sha256": "544917a6f7d6be9aa46fc06f496b6fdc516d3f26511e8413d469d644369e96fd"
+    },
+    {
+      "file": "reproduction/researchgate/researchgate_reuse_report.json",
+      "bytes": 2191,
+      "sha256": "ce1dc2d77fc1f8a5c91397d6c50e3d68192004009ea2aa9ddb012a2511de8fd1"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -4383,5 +4393,187 @@
         "sha256": "d027cce155d7944194ad4e09fdae8fdad0b7e64fdf0cfc9d65e200b6b5b869a3"
       }
     ]
+  },
+  "researchgate_source_review": {
+    "task": "QEA-T080",
+    "author": "Iván Abril Palma",
+    "reviewer": "AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206",
+    "profile": "https://www.researchgate.net/profile/Ivan-Abril-Palma-2",
+    "record_count": 22,
+    "pdf_url_count": 27,
+    "nominal_pages_including_variants": 388,
+    "coverage": "all visible records identified; source-specific focal readings and seven-current-manuscript reconciliation; not validation of every historical proof",
+    "base_commit": "d60c012f534b93bb11cdd89c157d56dc8ca03bfb",
+    "active_vnext_added": 0,
+    "manuscripts_modified": 0,
+    "proposal_pairs": [
+      {
+        "id": "RG-P1-01",
+        "owner": "P1",
+        "impact": "Alto",
+        "risk": "Bajo",
+        "effort": "Bajo",
+        "status": "propuesta publicada; no incorporada al manuscrito"
+      },
+      {
+        "id": "RG-P2-01",
+        "owner": "P2",
+        "impact": "Alto",
+        "risk": "Bajo",
+        "effort": "Bajo",
+        "status": "propuesta publicada; no incorporada al manuscrito"
+      },
+      {
+        "id": "RG-P3-01",
+        "owner": "P3",
+        "impact": "Alto",
+        "risk": "Medio",
+        "effort": "Medio",
+        "status": "propuesta publicada; no incorporada al manuscrito"
+      },
+      {
+        "id": "RG-P4-01",
+        "owner": "P4",
+        "impact": "Alto",
+        "risk": "Bajo",
+        "effort": "Medio",
+        "status": "propuesta publicada; no incorporada al manuscrito"
+      },
+      {
+        "id": "RG-R3-01",
+        "owner": "R3",
+        "impact": "Alto",
+        "risk": "Bajo",
+        "effort": "Bajo",
+        "status": "propuesta publicada; no incorporada al manuscrito"
+      },
+      {
+        "id": "RG-P3-02",
+        "owner": "P3",
+        "impact": "Alto",
+        "risk": "Bajo",
+        "effort": "Bajo",
+        "status": "propuesta publicada; depende de RG-P3-01"
+      },
+      {
+        "id": "RG-P3-03",
+        "owner": "P3",
+        "impact": "Alto",
+        "risk": "Bajo",
+        "effort": "Bajo",
+        "status": "propuesta publicada; depende de RG-P3-01"
+      }
+    ],
+    "source_identity_findings": [
+      "407105025 labelled Given Universe Axiom serves Measuring Human Intelligence Debt",
+      "393884759 has six PDFs with differing actual titles including Projection Mechanism",
+      "407509729 serves The Attribution Gap v8"
+    ],
+    "mathematical_reconstruction": {
+      "source_checks": {
+        "empty_record_witness": {
+          "records": [
+            [],
+            []
+          ],
+          "required_response": [
+            0,
+            1
+          ]
+        },
+        "typed_reports": {
+          "A_reports_phi": true,
+          "B_reports_not_phi": true,
+          "both_reports_can_be_true": true
+        },
+        "strict_pointwise_counterexample": {
+          "no_harm_inaction_utility": 0,
+          "no_harm_response_utility": -1
+        },
+        "fixed_C_bookkeeping": {
+          "initial_C": 10,
+          "initial_Ks": 1,
+          "initial_Kb": 1,
+          "final_Ks": 2,
+          "final_Kb": 2,
+          "initial_Etot": 8,
+          "final_Etot": 6
+        },
+        "partition_identity": {
+          "initial_H_omega": 1,
+          "initial_H": 1,
+          "initial_E": 0,
+          "final_H": 0,
+          "final_E": 1,
+          "delta_E_plus_delta_H": 0
+        },
+        "finite_reindexing": {
+          "constructive_inverse": "j = 2m; m = j//2 on positive even integers",
+          "max_tested_m": 1000
+        },
+        "total_decider": {
+          "predicate": "parity of string length",
+          "halts_on_every_finite_string": true,
+          "nonconstant": true
+        }
+      },
+      "context_prefix": {
+        "profiles": 187240,
+        "no_sufficient_window": 7998,
+        "cost_profile_comparisons": 537726,
+        "max_oracle_calls": 4,
+        "domain": "three admitted worlds; five initial partitions; all binary responses and binary histories through four lags",
+        "independent_reference": "exhaustive grouping of observed tuples versus witness-oracle binary search",
+        "example": {
+          "histories_most_recent_first": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              1,
+              0
+            ],
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "response": [
+            0,
+            0,
+            1
+          ],
+          "minimum_prefix": 3,
+          "minimum_free_queries": 1
+        }
+      },
+      "renewal_scheduling": {
+        "deadline": 10,
+        "duration": 2,
+        "available_late": [
+          8,
+          9
+        ],
+        "late_feasible_schedules": 0,
+        "available_early": [
+          6,
+          7,
+          8,
+          9
+        ],
+        "early_witness": [
+          6,
+          8
+        ]
+      },
+      "scope": "finite mathematical reconstruction; no operational experiment or external code"
+    },
+    "proof_location": "P3_VNext.md#investigación-de-researchgate--qea-t080",
+    "report_location": "REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos",
+    "state": "review and exact proposals published; T079 manuscript editions unchanged"
   }
 }

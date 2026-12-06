@@ -1,0 +1,103 @@
+{
+  "source_checks": {
+    "empty_record_witness": {
+      "records": [
+        [],
+        []
+      ],
+      "required_response": [
+        0,
+        1
+      ]
+    },
+    "typed_reports": {
+      "A_reports_phi": true,
+      "B_reports_not_phi": true,
+      "both_reports_can_be_true": true
+    },
+    "strict_pointwise_counterexample": {
+      "no_harm_inaction_utility": 0,
+      "no_harm_response_utility": -1
+    },
+    "fixed_C_bookkeeping": {
+      "initial_C": 10,
+      "initial_Ks": 1,
+      "initial_Kb": 1,
+      "final_Ks": 2,
+      "final_Kb": 2,
+      "initial_Etot": 8,
+      "final_Etot": 6
+    },
+    "partition_identity": {
+      "initial_H_omega": 1,
+      "initial_H": 1,
+      "initial_E": 0,
+      "final_H": 0,
+      "final_E": 1,
+      "delta_E_plus_delta_H": 0
+    },
+    "finite_reindexing": {
+      "constructive_inverse": "j = 2m; m = j//2 on positive even integers",
+      "max_tested_m": 1000
+    },
+    "total_decider": {
+      "predicate": "parity of string length",
+      "halts_on_every_finite_string": true,
+      "nonconstant": true
+    }
+  },
+  "context_prefix": {
+    "profiles": 187240,
+    "no_sufficient_window": 7998,
+    "cost_profile_comparisons": 537726,
+    "max_oracle_calls": 4,
+    "domain": "three admitted worlds; five initial partitions; all binary responses and binary histories through four lags",
+    "independent_reference": "exhaustive grouping of observed tuples versus witness-oracle binary search",
+    "example": {
+      "histories_most_recent_first": [
+        [
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "response": [
+        0,
+        0,
+        1
+      ],
+      "minimum_prefix": 3,
+      "minimum_free_queries": 1
+    }
+  },
+  "renewal_scheduling": {
+    "deadline": 10,
+    "duration": 2,
+    "available_late": [
+      8,
+      9
+    ],
+    "late_feasible_schedules": 0,
+    "available_early": [
+      6,
+      7,
+      8,
+      9
+    ],
+    "early_witness": [
+      6,
+      8
+    ]
+  },
+  "scope": "finite mathematical reconstruction; no operational experiment or external code"
+}

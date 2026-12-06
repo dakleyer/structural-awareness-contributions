@@ -349,3 +349,26 @@ The preserved v0.2 edition incorporated the ten reconciled review improvements (
 Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
 
 Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+
+## Investigación de ResearchGate — QEA-T080
+
+La lectura encuentra reutilización ya incorporada. Se documenta el encaje y no se fabrica una nueva edición ni un par redundante.
+
+**Lectura y relación:** La fuente The Minimal Information a Transformation Needs y The Map and the Flow ya están materialmente desarrolladas por §9.6: información fija, aclaración con cambio autorizado, coste duro, plazo y capacidad física. No se añade otra proposición para cobrar una preparación obligatoria: puede representarse como una operación inicial de la misma recurrencia. Frente a V5 de P3, la diferencia importa: su historia es pasiva; la operación de R1 puede crear el estado de nombramiento que el contrato exige. No hay un nuevo par de edición porque no falta ese resultado.
+
+**Fuentes contrastadas y juicio específico**
+
+- [The Map and the Flow](https://www.researchgate.net/publication/407973135_The_Map_and_the_Flow): R1 ya tiene transiciones autorizadas y Bellman exacto. No duplicar el desarrollo. El punto nuevo para P1 es inspeccionar la captura que precede al mapa, con un par vacío explícito.
+- [The Minimal Information a Transformation Needs](https://www.researchgate.net/publication/407307834_The_Minimal_Information_a_Transformation_Needs): R1 ya distingue consultas pasivas y nombramientos con efecto. Añadir una tarifa fija a la misma recurrencia sería una consecuencia inmediata, no otro resultado diferencial. Se registra esta reutilización ya incorporada sin generar una edición redundante.
+- [The Magic Sphere Paradox](https://www.researchgate.net/publication/393884587_The_Magic_Sphere_Paradox_The_Physical_Necessity_of_Infinite_Mathematics_and_the_Finitude_of_Physical_Law_in_any_Universe): No importar el salto E_count=E_total: un coste positivo de contar no prueba que contar agote todo el presupuesto. La compactness de primer orden tampoco prueba esa identidad física. El ejemplo de calendario aporta una obstrucción constructiva sin depender de ese salto.
+- [Computational Exergy](https://www.researchgate.net/publication/393842421_Computational_Exergy_A_Unified_Framework_of_Kolmogorov_Complexity_and_Shannon_Entropy): No sustituir suficiencia decisional por compresión. K no es en general computable; una longitud de código no demuestra utilidad para r. No convertir bits a energía, minutos o causalidad sin modelo adicional. La contabilidad propuesta se hace en unidades del recurso real.
+
+[Inventario y revisión de las 22 entradas y 27 enlaces PDF](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Los números cuentan registros y versiones, no auditorías independientes. Las fuentes y sus límites se explican con nombre, pasaje y receptor.
+
+
+### Comprobación y atribución de esta revisión
+
+Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
+
+No hay otro teorema por cambiar el nombre a un coste ya incluido en J. Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.

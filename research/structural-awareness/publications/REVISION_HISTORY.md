@@ -1785,3 +1785,466 @@ Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079;
 ### Balance y cierre de esta incorporación
 
 Siete adiciones y ocho pares de edición/continuidad,15 pares literales en total. Seis cambios de riesgo bajo y uno de riesgo medio por la correspondencia semántica Gap/deuda deR2; todos con impacto esperado alto y esfuerzo medio de lectura, validación y mantenimiento. Los argumentos, pruebas, datos, figuras, tablas, notas y ediciones anteriores se preservan. No se fabrica una nueva prueba matemática a partir de participación institucional. No queda una mejora editorial preparada sin publicar dentro de esta tanda; otras investigaciones y ensayos siguen sus contratos y autorización propios.
+
+
+## Investigación de ResearchGate — reutilización concreta para los siete artículos
+
+**Resultado de QEA-T080.** El perfil público comprobado de Iván Abril Palma contiene 22 entradas y 27 enlaces PDF distintos. La suma de sus paginaciones es 388 e incluye anexos, variantes y contenido repetido: no son 27 artículos independientes ni 388 páginas nuevas de evidencia. Se identificaron todas las entradas visibles y se contrastaron los pasajes pertinentes con las siete ediciones actuales. La lectura y la contraauditoría son seriales del mismo agente; no se atribuye independencia a una segunda lectura propia.
+
+La revisión produce siete pares literales para cinco manuscritos: seis de riesgo bajo y uno de riesgo medio. El resultado matemático nuevo es la frontera finita de contexto de P3; los demás concretan admisión, procedencia, renovación compartida y contrato de respuesta. R1 y R2 ya incorporan las transferencias principales y reciben una conciliación explícita, sin fabricar otro cambio.
+
+**Estado documental.** Investigación, demostración derivada, reproducción y propuestas están publicadas en las VNext únicas y este historial. Los siete manuscritos conservan sus ediciones de T079: P1 v1.5, P2 v0.8, P3 v0.10, P4 v0.9, R1 v0.6, R2 v0.7 y R3 v0.8. Los pares de T080 se identifican como propuestas, no como aplicados. No se creó una VNext nueva ni se editó una fuente de ResearchGate.
+
+### Qué aporta de verdad
+
+| Artículo | Transferencia específica | Relación con la edición actual | Impacto / riesgo / esfuerzo |
+|---|---|---|---|
+| P1 | Dos mundos con el mismo registro vacío y respuestas distintas; reparación por cobertura o canal independiente | Nuevo ejemplo de la condición de suficiencia, antes de §4 | Alto / Bajo / Bajo |
+| P2 | Desacuerdo entre informes conservados con fuente frente a contradicción entre obligaciones simultáneas | Nueva §3.4, complemento del testigo conjunto | Alto / Bajo / Bajo |
+| P3 | Menor ventana histórica suficiente, certificado de minimalidad o testigo de imposibilidad dentro del horizonte | Nueva V5; resumen y conclusión ligados a su incorporación | Alto / Medio en V5, Bajo en exposición / Medio |
+| P4 | Dos renovaciones aisladas factibles que no caben juntas; calendario cualificado que sí las completa | Nueva §4.3, aplicación explícita del contrato de R2 | Alto / Bajo / Medio |
+| R1 | Información producida mediante aclaración autorizada y coste completo | Ya incorporada en §9.6; mantener la demostración existente | Sin cambio adicional |
+| R2 | Reparación del corte cualificado, preservación de capacidad y validación previa del instrumento HID | Ya incorporadas en §§9 y 11; mantener los estados de evidencia | Sin cambio adicional |
+| R3 | Separar detección de régimen, evento futuro y admisibilidad de la respuesta | Nueva §5.2, sin sustituir el objetivo de Theorem 5 | Alto / Bajo / Bajo |
+
+### Identidades y versiones que afectan a las citas
+
+1. La ficha 407105025, titulada **The Given Universe Axiom**, sirve un PDF de diez páginas titulado **Measuring Human Intelligence Debt**. Para el argumento de formalización se usa el PDF real de **The Given Universe** en 407045450; para el programa HID se identifica el título efectivo, versión y contenido del PDF de 407105025.
+2. **Projected Infinite** agrupa seis adjuntos. El de 39 páginas se titula **The Paradox of Regularity**; el de 38 se titula **The Projection Mechanism**; los de 11/10/10/8 se titulan **The Projected Infinite Paradox**. La primera identificación provisional de todos como variantes de Regularity quedó corregida al leer sus frontispicios. El de 38 coincide en título y estructura con el otro registro Projection; no se afirma identidad binaria sin sus bytes.
+3. **capability-and-collapse-v8(1)** es **The Attribution Gap**, v8. Varias fichas usan el resumen como título. Algunos originales térmicos conservan “Author Name”; se conserva la discrepancia con la atribución del perfil.
+
+No se sustituyó una fuente antigua por una posterior de nombre parecido. Las copias retenidas por el autor en Drive se usaron para leer el texto cuando la descarga directa de ResearchGate devolvió403. Se cotejaron títulos y pasajes con el lector público PDF; esa concordancia no se llama identidad de bytes. El registro histórico de linaje matemático y sus revisiones previas se consultaron para no repetir como nuevo lo ya incorporado ni reintroducir afirmaciones retiradas.
+
+### Alcance real de lectura y criterio de reutilización
+
+Cada entrada tiene a continuación el alcance leído, la pieza reutilizable, el receptor y la decisión. Se examinaron los núcleos pertinentes para los siete artículos, no se declara revalidada cada demostración de las 388 páginas nominales. En las seis variantes de Projected Infinite se hizo control de identidad y lectura focal de construcción/índices; no seis auditorías integrales independientes.
+
+El autor de las fuentes y de los artículos es Iván Abril Palma, con las atribuciones originales de colaboradores conservadas. Un registro ResearchGate, un DOI de depósito y una participación institucional no equivalen a revisión por pares ni adopción. Se reutilizan argumentos atribuidos y nueva redacción; no se importó código, datos ni material de terceros. La licencia se registra donde consta y no se presume para piezas separadas.
+
+### RG01 — Outlook de Informational Friction
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407836905_INFORMATIONAL_FRICTION_-A_SYSTEMS_THEORY_THE_OUTLOOK).
+
+**Lectura:** Resumen, previsión central y condiciones de lectura del documento de 2 páginas.
+
+**Qué reutilizar:** Ofrece hipótesis contrastables sobre trabajo generado antes de reducción de puestos; sirve para diseñar medidas prospectivas de R2, no para afirmar un efecto ya medido.
+
+**Dónde ayuda:** R2 §9.5 y §11; R1 §9.
+
+**Decisión:** Ya cubierto por la distinción entre umbral de carga, hipótesis y comparación causal. No añadir una segunda predicción al artículo ni usar el Outlook como réplica independiente.
+
+**Versión y estado:** Documento complementario de programa, no resultado de una campaña realizada.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 2 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407836905_INFORMATIONAL_FRICTION_-A_SYSTEMS_THEORY_THE_OUTLOOK/links/6a3bea4468552924bb01f732/INFORMATIONAL-FRICTION-A-SYSTEMS-THEORY-THE-OUTLOOK.pdf).
+
+### RG02 — Optimization, Coherence, and the Frame
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407933843_Optimization_Coherence_and_the_Frame).
+
+**Lectura:** Definición de optimización sobre el mapa, rol, contribución/atribución y detector de marco; PDF de 4 páginas y texto retenido.
+
+**Qué reutilizar:** La optimización de una representación fijada y la revisión de su suficiencia son trabajos diferentes. Es útil conservar esa pregunta en P1/P2 y para el diagnóstico de R2.
+
+**Dónde ayuda:** P1 §§3 y 5; P2 §3; R2 §§6–7.
+
+**Decisión:** La interfaz y la decisión receptora ya hacen la separación. No convertir una descripción de agentes que maximizan atribución en imposibilidad de todos los agentes racionales. No introducir una razón numérica entre magnitudes de unidades distintas.
+
+**Versión y estado:** ResearchGate etiqueta el registro Article; el PDF pertenece a una serie de trabajo de autor. La etiqueta no demuestra revisión por pares.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download full-text PDF, 4 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407933843_Optimization_Coherence_and_the_Frame/links/6a3be943d551e312d7217710/Optimization-Coherence-and-the-Frame.pdf).
+
+### RG03 — Why Selection Cannot See It
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407933846_Why_Selection_Cannot_See_It).
+
+**Lectura:** Argumento de selección, densidad de controles, condiciones de frontera y ejemplo Nokia; texto de 6 páginas.
+
+**Qué reutilizar:** La viabilidad de una ruta conjunta no resulta de aprobar controles individualmente. Es un apoyo conceptual directo al testigo y núcleo de conflicto de P2.
+
+**Dónde ayuda:** P2 §3.3; R2 §9.2.
+
+**Decisión:** El testigo conjunto ya se incorporó en T075. Repetirlo como nuevo hallazgo inflaría el artículo. Se conserva la fuente y se propone ahora un ejemplo complementario sobre desacuerdo tipado en P2, no otro relato de selección.
+
+**Versión y estado:** Caso motivador y argumento arquitectónico; el relato Nokia no identifica por sí solo un efecto causal general.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download full-text PDF, 6 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407933846_Why_Selection_Cannot_See_It/links/6a3be9a5acb3fc46368dedaf/Why-Selection-Cannot-See-It.pdf).
+
+### RG04 — The Map and the Flow
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407973135_The_Map_and_the_Flow).
+
+**Lectura:** Objeto mapa/flujo, dos retroacciones, condiciones de fricción y ancla falsable; PDF de 4 páginas y texto retenido.
+
+**Qué reutilizar:** Distingue aprender una situación de cambiarla al solicitar una declaración o al actuar sobre el mapa. Es el puente natural hacia la aclaración con cambio de estado de R1.
+
+**Dónde ayuda:** R1 §9.6; P1 §3.1.
+
+**Decisión:** R1 ya tiene transiciones autorizadas y Bellman exacto. No duplicar el desarrollo. El punto nuevo para P1 es inspeccionar la captura que precede al mapa, con un par vacío explícito.
+
+**Versión y estado:** Serie de teoría de sistemas; las aplicaciones propuestas no son mediciones propias de los siete artículos.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 4 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407973135_The_Map_and_the_Flow/links/6a3be900ab275459110b3fa0/The-Map-and-the-Flow.pdf).
+
+### RG05 — The Attribution Gap, v8
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407509729_capability-and-collapse-v8_1).
+
+**Lectura:** Título real, §§2–11, preservación de capacidad en sombra y revalorización antes de claridad; texto retenido de 38 páginas.
+
+**Qué reutilizar:** Da una intervención concreta: reconstruir qué capacidad sostiene una obligación antes de eliminar un componente por baja atribución. Refuerza la lectura de la reparación cualificada en R2.
+
+**Dónde ayuda:** R2 §§9.2–9.3; P2 §§3.2–3.3.
+
+**Decisión:** La formalización actual ya evalúa qué corte se repara, no cuántas horas genéricas se liberan. Se conserva como interpretación del modelo y fuente de diseño. No añadir un caso anonimizado como nueva validación de κ.
+
+**Versión y estado:** La ficha usa capability-and-collapse-v8(1), mientras el PDF se titula The Attribution Gap. Versión v8; casos anonimizados.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [capability-and-collapse-v8.md, 38 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407509729_capability-and-collapse-v8_1/links/6a3a13a5ab275459110af938/capability-and-collapse-v8-1.pdf).
+
+### RG06 — The Minimal Information a Transformation Needs
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407307834_The_Minimal_Information_a_Transformation_Needs).
+
+**Lectura:** Requisito de información, producción de declaraciones, integración y coste previo a transformación; PDF de 5 páginas y texto retenido.
+
+**Qué reutilizar:** Hace visible el precio de obtener una respuesta utilizable, incluida la acción autorizada que la produce. La preparación obligatoria puede cargarse en J, con tiempo y capacidad separados.
+
+**Dónde ayuda:** R1 §§9.5–9.6; P3 §9.
+
+**Decisión:** R1 ya distingue consultas pasivas y nombramientos con efecto. Añadir una tarifa fija a la misma recurrencia sería una consecuencia inmediata, no otro resultado diferencial. Se registra esta reutilización ya incorporada sin generar una edición redundante.
+
+**Versión y estado:** Field account / working paper, junio de 2026; no estimación universal de coste.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [The Minimal Information a Transformation Needs, 5 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407307834_The_Minimal_Information_a_Transformation_Needs/links/6a35680f8ab2ac2a70980701/The-Minimal-Information-a-Transformation-Needs.pdf).
+
+### RG07 — Public Signatures of Architectural Disorder
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407092294_Evidence_Notes_for_Human_Intelligence_Debt_Studypdf).
+
+**Lectura:** Tres indicadores, mapa de evidencia, snapshot frente a dinámica y veredicto; nota de 6 páginas y texto retenido.
+
+**Qué reutilizar:** La recuperabilidad de respuestas y la multiplicidad por capacidad ayudan a seleccionar trazas para el estudio de R2 y a diseñar una búsqueda de piezas omitidas.
+
+**Dónde ayuda:** R2 §11.1–11.2; P2 §2.
+
+**Decisión:** Los indicadores apoyan el diseño y la pregunta; no prueban una trayectoria de deuda acumulada ni el beneficio causal de una reparación. R2 ya conserva esa separación. No importar estadísticas del mapa como medidas nuevas del artículo.
+
+**Versión y estado:** Adjunto de evidencia, v1.0, junio de 2026. Las fuentes secundarias que compila requieren su propia cita primaria si se usan.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Public Signatures of Architectural Disorder: Capability Multiplicity, Portfolio Answerability and Non-Convergence, 6 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407092294_Evidence_Notes_for_Human_Intelligence_Debt_Studypdf/data/6a306b54ab275459110a1e8c/Evidence-Notes-for-Human-Intelligence-Debt-Study.pdf).
+
+### RG08 — Measuring Human Intelligence Debt, v1.0
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407105025).
+
+**Lectura:** PDF real de 10 páginas; arquitectura de medición, Study 0 y Study 2; contraste con R2 §11.
+
+**Qué reutilizar:** Instrumentación previa, fiabilidad entre evaluadores y comparación arquitectura sola frente a reparación más recuperación de capacidad. Es reutilización sustantiva ya presente en el estudio de R2.
+
+**Dónde ayuda:** R2 §§9.4,11.1,11.2.
+
+**Decisión:** No agregar un segundo protocolo casi idéntico. Corregir la identificación bibliográfica en el expediente de investigación: esta descarga no es The Given Universe Axiom, aunque ese sea el nombre de la ficha y del archivo.
+
+**Versión y estado:** Desajuste confirmado entre ficha 407105025 y contenido. PDF v1.0, junio de 2026. Los umbrales y estudios son programa propuesto, no resultados observados.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Measuring Human Intelligence Debt: Architectural Entropy, the Indicators of Disorder, and a Programme for Verifying the Debt, 10 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407105025_The_Given_Universe_Axiom/links/6a306ac7ab275459110a1e88/The-Given-Universe-Axiom.pdf).
+
+### RG09 — The Given Universe — Field Notes
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407044212_the_given_universe_field_notes_previewpdf).
+
+**Lectura:** A1/A4, C1 y F1/F2; texto de acompañamiento y PDF de 11 páginas.
+
+**Qué reutilizar:** A1 separa ambigüedad relativa al registro de indecidibilidad. C1 conserva informes incompatibles como hechos tipados. A4 ayuda a preguntar por la frontera de admisión.
+
+**Dónde ayuda:** P1 RG-P1-01; P2 RG-P2-01.
+
+**Decisión:** Reutilizar C1 como ejemplo de procedencia que evita una contradicción fabricada y conservar el conflicto verdadero cuando ambas condiciones sí son obligaciones simultáneas. F1/F2 preservan hipótesis históricas sin volverlas premisas de los artículos.
+
+**Versión y estado:** Companion explícito; no es el artículo central ni una validación independiente de éste.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 11 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407044212_the_given_universe_field_notes_previewpdf/data/6a2f045d83a9957d732c9eff/the-given-universe-field-notes-preview.pdf).
+
+### RG10 — The Limits of AI Oversight
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407045198_Enterprise_AI_relies_on_guardrails_audits_and_human_review_to_govern_statistical_systems_This_paper_argues_that_oversight_has_a_structural_floor_guardrails_act_on_formalized_records_not_the_world_and_).
+
+**Lectura:** Nodo entre formalización y trabajo humano; mapa de entrada, supervisión y cola; PDF de 9 páginas y texto retenido.
+
+**Qué reutilizar:** Los validadores comparten lo que reciben y la carga residual puede llegar a un receptor finito. Refuerza el ejemplo de captura de P1 y la modelización explícita de carga de R2.
+
+**Dónde ayuda:** P1 RG-P1-01; R2 §9.5.
+
+**Decisión:** La acumulación depende de demanda, capacidad y retroacción; no se convierte en deuda inevitable por añadir un guardrail. El artículo R2 ya publica la condición exacta del modelo. No multiplicar disclaimers; usar esas condiciones en la explicación.
+
+**Versión y estado:** Working paper de enlace, no prueba de que todo trabajo residual sólo pueda hacerlo una persona.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [The Limits of AI Oversight, 9 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407045198_Enterprise_AI_relies_on_guardrails_audits_and_human_review_to_govern_statistical_systems_This_paper_argues_that_oversight_has_a_structural_floor_guardrails_act_on_formalized_records_not_the_world_and_/links/6a2f0e763a0dbb76335c1436/Enterprise-AI-relies-on-guardrails-audits-and-human-review-to-govern-statistical-systems-This-paper-argues-that-oversight-has-a-structural-floor-guardrails-act-on-formalized-records-not-the-world.pdf).
+
+### RG11 — The Given Universe — The formalization event
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A).
+
+**Lectura:** Núcleo §§3–4, proyección §7 y ledger §8; PDF de 10 páginas y Markdown de autor.
+
+**Qué reutilizar:** Una captura que fusiona estados con respuestas diferentes impide decidir desde ese registro. Es la fuente más limpia para construir el testigo de registro vacío y su reparación.
+
+**Dónde ayuda:** P1 RG-P1-01; P3 V1 como fundamento ya presente.
+
+**Decisión:** Usar el núcleo de factorización. §8 retira expresamente varias pretensiones universales anteriores: ese control de versión evita devolver errores a los artículos al reutilizar fuentes históricas.
+
+**Versión y estado:** Registro 407045450; el título de la ficha es un resumen largo. El PDF correcto se titula The Given Universe, junio de 2026.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 10 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A/links/6a2f02ad3a0dbb76335c1343/Every-formal-system-begins-after-an-event-it-cannot-perform-on-itself-the-world-becoming-its-own-elements-This-paper-isolates-that-formalization-event-and-defines-the-given-universe-as-forgetting-it-A.pdf).
+
+### RG12 — The Given Universe — A Dialogue
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407048435_The_Given_Universe_dialoguepdf).
+
+**Lectura:** Movimientos sobre recepción del argumento, evento de entrada, reversos y alcance; texto de acompañamiento y PDF de 9 páginas.
+
+**Qué reutilizar:** Ofrece una secuencia pedagógica: mostrar primero el par que el lector no puede distinguir y después el criterio formal. Permite explicar con fuerza el resultado sin añadir jerga.
+
+**Dónde ayuda:** P1 RG-P1-01; estrategia de exposición de P3.
+
+**Decisión:** Reutilizar la estructura explicativa, no insertar el diálogo completo ni presentarlo como prueba adicional. Los dos estados, el fallo y la reparación bastan para el párrafo de P1.
+
+**Versión y estado:** Companion dialéctico; conserva posiciones exploradas y no constituye una segunda demostración.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 9 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407048435_The_Given_Universe_dialoguepdf/data/6a2f045cd551e312d7203817/The-Given-Universe-dialogue.pdf).
+
+### RG13 — Minimalistic Regime-Aware Early Warning Systems
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector).
+
+**Lectura:** Teoremas 1 y 3, seguridad de acciones y §§8.2–8.4; fuente de 40 páginas.
+
+**Qué reutilizar:** Motiva el problema de contexto y la admisibilidad de respuesta; se derivan V5 en P3 y la conexión de contratos en R3.
+
+**Dónde ayuda:** P3 RG-P3-01/02/03; R3 RG-R3-01.
+
+**Decisión:** La búsqueda finita propuesta se demuestra y reconstruye aquí. Se distingue régimen, evento futuro y utilidad de respuesta. Una media que sustituye datos no es una refinación de información retenida.
+
+**Versión y estado:** Preprint de autor. La lectura focal no valida todos sus ejemplos ni establece una ventana universal. P3/P4/R3 registran las consecuencias recíprocas.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 40 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector/links/6a2ed7b768552924bb00b041/Minimalistic-Regime-Aware-Early-Warning-Systems-Existence-Constructive-Realizability-Operational-Maximality-Safety-Governance-and-the-Contextual-Boundary-Problem-of-a-Suciently-Good-Detector.pdf).
+
+### RG14 — The Magic Sphere Paradox
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393884587_The_Magic_Sphere_Paradox_The_Physical_Necessity_of_Infinite_Mathematics_and_the_Finitude_of_Physical_Law_in_any_Universe).
+
+**Lectura:** Modelo §§2–3, prueba de autototalización, uso de compactness y comparación entre máquinas; PDF de 28 páginas.
+
+**Qué reutilizar:** La pregunta por el coste de observar y mantener la frontera puede ayudar a R1/P4 cuando se convierte en contabilidad finita explícita.
+
+**Dónde ayuda:** P4 RG-P4-01 como ejemplo de calendario; R1 coste ya declarado.
+
+**Decisión:** No importar el salto E_count=E_total: un coste positivo de contar no prueba que contar agote todo el presupuesto. La compactness de primer orden tampoco prueba esa identidad física. El ejemplo de calendario aporta una obstrucción constructiva sin depender de ese salto.
+
+**Versión y estado:** Línea físico-fundacional histórica. Falta una justificación física específica para sus afirmaciones de necesidad universal; no se la usa como garantía de ingeniería.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 28 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393884587_The_Magic_Sphere_Paradox_The_Physical_Necessity_of_Infinite_Mathematics_and_the_Finitude_of_Physical_Law_in_any_Universe/links/687eaa944f72461c714fb34f/The-Magic-Sphere-Paradox-The-Physical-Necessity-of-Infinite-Mathematics-and-the-Finitude-of-Physical-Law-in-any-Universe.pdf).
+
+### RG15 — Projected Infinite / Paradox of Regularity: seis adjuntos
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393884759_The_Projected_Infinite_Paradox_Unifying_Constructivism_and_Platonism).
+
+**Lectura:** Seis identidades/frontispicios; construcción, índices y metadominio de la versión de 39 páginas; variantes de 11/10/10/8 páginas y adjunto Projection de 38.
+
+**Qué reutilizar:** La procedencia de un índice y la diferencia entre un registro actual y su generador son preguntas útiles para explicar captura y reconstrucción.
+
+**Dónde ayuda:** P1/P3: mapa de procedencia, sin nuevo axioma.
+
+**Decisión:** La versión de 39 páginas define transformaciones explícitas de índices; eso no demuestra por sí solo que sus imágenes sean sintácticamente inalcanzables. Por ejemplo, una enumeración desplazada i+k−1 tiene inversa elemental para i fijado. Las variantes no son seis verificaciones de un resultado. No cargar sobre V5 una conclusión de inconsistencia de toda construcción.
+
+**Versión y estado:** Adjuntos:39,38,11,10,10,8 páginas. El de 38 es The Projection Mechanism; los de 11/10/10/8 se titulan Projected Infinite, no todos Paradox of Regularity. No se afirma identidad binaria entre URLs distintas.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [The Paradox of Regularity: A Constructive Reification of Foundational Limits, 39 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393884759_The_Projected_Infinite_Paradox_Unifying_Constructivism_and_Platonism/links/6889cd03253dcb78df892a61/The-Projected-Infinite-Paradox-Unifying-Constructivism-and-Platonism.pdf); [The Projection Mechanism: How Practical Incompleteness Infiltrates Formal Systems, 38 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393884759_The_Projected_Infinite_Paradox_Unifying_Constructivism_and_Platonism/links/6889cb97f8031739e6099ca8/The-Projected-Infinite-Paradox-Unifying-Constructivism-and-Platonism.pdf); [The Projected Infinite Paradox: Unifying Constructivism and Platonism, 11 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393884759_The_Projected_Infinite_Paradox_Unifying_Constructivism_and_Platonism/links/687f4d7dba8eac4f172820da/The-Projected-Infinite-Paradox-Unifying-Constructivism-and-Platonism.pdf); [The Projected Infinite Paradox: Unifying Constructivism and Platonism, 10 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393884759_The_Projected_Infinite_Paradox_Unifying_Constructivism_and_Platonism/links/687ebf1f7d202419e84dd1c5/The-Projected-Infinite-Paradox-Unifying-Constructivism-and-Platonism.pdf); [The Projected Infinite Paradox: Unifying Constructivism and Platonism, 10 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393884759_The_Projected_Infinite_Paradox_Unifying_Constructivism_and_Platonism/links/687eba757d202419e84dd156/The-Projected-Infinite-Paradox-Unifying-Constructivism-and-Platonism.pdf); [The Projected Infinite Paradox: Unifying Constructivism and Platonism, 8 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393884759_The_Projected_Infinite_Paradox_Unifying_Constructivism_and_Platonism/links/687eb2df4f72461c714fb421/The-Projected-Infinite-Paradox-Unifying-Constructivism-and-Platonism.pdf).
+
+### RG16 — Computational Exergy
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393842421_Computational_Exergy_A_Unified_Framework_of_Kolmogorov_Complexity_and_Shannon_Entropy).
+
+**Lectura:** Definición C−K, proxies y discusión de sistemas abiertos; PDF de 6 páginas y texto retenido.
+
+**Qué reutilizar:** Motiva contabilizar por separado orden descrito, trabajo de conocer y coste de mantener una frontera. Puede inspirar magnitudes operativas observables.
+
+**Dónde ayuda:** P4 RG-P4-01; R1 contabilidad existente.
+
+**Decisión:** No sustituir suficiencia decisional por compresión. K no es en general computable; una longitud de código no demuestra utilidad para r. No convertir bits a energía, minutos o causalidad sin modelo adicional. La contabilidad propuesta se hace en unidades del recurso real.
+
+**Versión y estado:** Registro DOI 10.13140/RG.2.2.10394.76484. El frontispicio de la extracción conserva Author Name: la atribución se toma del registro de autor, manteniendo visible esa discrepancia.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 6 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393842421_Computational_Exergy_A_Unified_Framework_of_Kolmogorov_Complexity_and_Shannon_Entropy/links/687c93b01a77b36b5b043353/Computational-Exergy-A-Unified-Framework-of-Kolmogorov-Complexity-and-Shannon-Entropy.pdf).
+
+### RG17 — Dual Arrows of Time in Computational Thermodynamics
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393842484_Dual_Arrows_of_Time_in_Computational_Thermodynamics_A_Framework_for_Measured_and_Unmeasured_Universes).
+
+**Lectura:** Separación medido/no medido, evolución y discusión; PDF de 7 páginas y texto retenido.
+
+**Qué reutilizar:** La distinción entre lo observado y el dominio del que se observa puede mejorar la exposición del alcance de un certificado.
+
+**Dónde ayuda:** P1 contrato observado; P4 costes de cualificación.
+
+**Decisión:** No aporta una nueva condición necesaria al resultado actual. No importar una segunda flecha física del tiempo o una ley inversa de entropía como validación de decisiones. Mantenerla como programa vecino y usar la pregunta operativa verificable.
+
+**Versión y estado:** DOI 10.13140/RG.2.2.34341.61923; línea térmica separada también por Given Universe Field Notes F2.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 7 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393842484_Dual_Arrows_of_Time_in_Computational_Thermodynamics_A_Framework_for_Measured_and_Unmeasured_Universes/links/687cad294f72461c714f7c18/Dual-Arrows-of-Time-in-Computational-Thermodynamics-A-Framework-for-Measured-and-Unmeasured-Universes.pdf).
+
+### RG18 — Structural Conservation of Computational Exergy in Open Systems
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics).
+
+**Lectura:** Definición total, compensación y conclusión; PDF de 4 páginas y texto retenido.
+
+**Qué reutilizar:** Pone el mantenimiento de la frontera en primer plano. Se traduce en reservas simultáneas de personal/instrumentos para la renovación de certificados.
+
+**Dónde ayuda:** P4 RG-P4-01 y receptor R2 §3.3.
+
+**Decisión:** La ecuación E_tot=C−K_s−K_b no se conserva sólo porque K_s y K_b aumenten juntos: con C fijo, ambos aumentos reducen E_tot. Se conserva la pregunta de investigación y se usa un nuevo ejemplo de calendario, no una identidad energética no establecida.
+
+**Versión y estado:** DOI 10.13140/RG.2.2.20880.52489; el test aritmético es reconstrucción de la fórmula, no experimento físico.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 4 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics/links/687ca46d7d202419e84d759b/Structural-Conservation-of-Computational-Exergy-in-Open-Systems-An-Information-Theroretic-Extension-of-Thermodynamics.pdf).
+
+### RG19 — The Logic Fields Approach — Addressing Criticisms
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393843743_The_Logic_Fields_Approach_Addressing_Criticisms_and_Clarifying_Conceptspdf).
+
+**Lectura:** Respuesta a críticas, noción de campo e interpretación de operaciones; PDF de 6 páginas y texto retenido.
+
+**Qué reutilizar:** Ayuda a distinguir niveles de descripción y unidades antes de comparar complejidad, energía y decisión. Es útil para evitar una explicación críptica.
+
+**Dónde ayuda:** P1 y P2, disciplina de tipos ya presente.
+
+**Decisión:** No incorporar terminología de campos lógicos que el lector de los siete artículos no necesita. Conservarla como contexto de la línea térmica. El identificador de exergía que cita no crea por sí solo un DOI independiente para este adjunto.
+
+**Versión y estado:** Adjunto/FAQ; no otra validación del trabajo al que responde. Separar derechos del texto de cualquier fuente citada.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 6 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393843743_The_Logic_Fields_Approach_Addressing_Criticisms_and_Clarifying_Conceptspdf/data/687cc8e81a77b36b5b043719/The-Logic-Fields-Approach-Addressing-Criticisms-and-Clarifying-Concepts.pdf).
+
+### RG20 — The Conservation of Consistency
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393844737_The_Conservation_of_Consistency_An_Equivalence_Theorem_for_Logical_Non-Contradiction_and_Informational_Energy_Conservation).
+
+**Lectura:** Definiciones §2 y prueba §§3.1–3.2; PDF de 13 páginas.
+
+**Qué reutilizar:** El ejemplo de pasar de información tipada a una partición distinta invita a verificar qué estructura se preserva; P2 lo hace directamente con procedencia y obligaciones.
+
+**Dónde ayuda:** P2 RG-P2-01, usando Field Notes C1 para la formulación receptora.
+
+**Decisión:** Con E=H(Ω)−H(P), la suma ΔE+ΔH es cero por definición para Ω fijo; la transición descrita calcula precisamente ese cero. Eso no demuestra equivalencia bidireccional entre PNC y conservación física. Además ¬PNC⇒¬PCE y su contraposición no son dos direcciones diferentes. Se evita usar esta equivalencia como soporte de P2.
+
+**Versión y estado:** DOI 10.13140/RG.2.2.29413.31201. Se identifica el paso concreto; no se modifica ni retira el trabajo histórico.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 13 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393844737_The_Conservation_of_Consistency_An_Equivalence_Theorem_for_Logical_Non-Contradiction_and_Informational_Energy_Conservation/links/687d0b274f72461c714f8150/The-Conservation-of-Consistency-An-Equivalence-Theorem-for-Logical-Non-Contradiction-and-Informational-Energy-Conservation.pdf).
+
+### RG21 — The Projection Mechanism
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393802750_The_Projection_Mechanism_How_Practical_Incompleteness_Infiltrates_Formal_Systems).
+
+**Lectura:** Título real, separación, relabeling, correspondencia y jerarquías; PDF original de 38 páginas, distinguido del retenido v7.
+
+**Qué reutilizar:** Admitir un símbolo no aporta el dato o la evidencia que ese símbolo pretende representar. Esta pregunta reaparece de forma constructiva en la suficiencia de P1 y adquisición de P3.
+
+**Dónde ayuda:** P1 RG-P1-01; P3 V1 y V5.
+
+**Decisión:** Usar la pregunta de admisión y una factorización demostrable. No reimportar que Separation presuponga decidibilidad ni el colapso universal del primer validador: Given Universe §8 los retira. La copia de 38 páginas dentro de RG15 pertenece a esta línea, no es otro resultado.
+
+**Versión y estado:** DOI 10.13140/RG.2.2.17918.29766 corresponde a Practical, no se reasigna aquí. El original38p declara CC BY 4.0 en su primera página; la licencia no valida sus teoremas.
+
+**Derechos:** Texto original38p: CC BY 4.0 declarado; atribuir autor y versión. No importar código ni datos externos.
+
+**Adjuntos identificados:** [Download file PDF, 38 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393802750_The_Projection_Mechanism_How_Practical_Incompleteness_Infiltrates_Formal_Systems/links/68863ed4253dcb78df88a0b8/The-Projection-Mechanism-How-Practical-Incompleteness-Infiltrates-Formal-Systems.pdf).
+
+### RG22 — Practical Incompleteness
+
+**Fuente:** [registro de autor](https://www.researchgate.net/publication/393799525_Practical_Incompleteness_A_Set-Theoretic_Framework_for_Concrete_Decision_Procedures).
+
+**Lectura:** §§3–5, especialmente definición y comentario §5.3; PDF de 16 páginas y texto retenido.
+
+**Qué reutilizar:** Conserva el problema práctico de entrada admitida frente a comportamiento efectivo. El resultado actual de P1 usa un par explícito, sin pedir una imposibilidad universal.
+
+**Dónde ayuda:** P1/P3 como historia del programa.
+
+**Decisión:** §5.3 interpreta no trivial como no decidir todos los inputs: bajo esa premisa el dominio propio es una conclusión condicional inmediata. No generalizar a toda máquina no constante; decidir la paridad de la longitud es total. Esta lectura evita criticar al autor por una definición que sí explica y evita promoverla a teorema universal.
+
+**Versión y estado:** DOI 10.13140/RG.2.2.17918.29766. La fuente es antecedente histórico; Given Universe §8 fija la revisión posterior del alcance.
+
+**Derechos:** Obra de autor consultada para reutilización autorizada; no se ha verificado una licencia general separada de código/datos. Se usa análisis y redacción nuevos con atribución; no se importan paquetes ni datos de terceros.
+
+**Adjuntos identificados:** [Download file PDF, 16 páginas](https://www.researchgate.net/profile/Ivan-Abril-Palma-2/publication/393799525_Practical_Incompleteness_A_Set-Theoretic_Framework_for_Concrete_Decision_Procedures/links/687b57b47d202419e84d5e35/Practical-Incompleteness-A-Set-Theoretic-Framework-for-Concrete-Decision-Procedures.pdf).
+
+### Auditoría y contraauditoría de las nuevas transferencias
+
+**P1.** Objeción: el sensor podría comunicar su fallo. Respuesta: el par sólo persiste si esa señal no llega o no lo distingue. Si llega una señal cualificada que separa el par, se añade al registro y se vuelve a comprobar suficiencia. La propuesta no inventa un oráculo de fallos.
+
+**P2.** Objeción: conservar dos fuentes no vuelve compatibles φ y ¬φ. Respuesta: se separan dos hechos sobre informes de dos obligaciones simultáneas sobre el objeto. Si ambas obligaciones gobiernan el mismo uso, el núcleo incompatible continúa visible; no se resuelve eliminando procedencia.
+
+**P3.** Objeción: más historia puede empeorar el detector. Respuesta: V5 retiene el registro y sus distinciones; una media sustitutiva puede perderlas. El coste y el plazo se contabilizan aparte. Objeción: la mejor consulta puede ser más barata que la ventana mínima. Respuesta: el ejemplo de tres mundos alcanza costes1 y3 para esos contratos distintos. Objeción: las instancias finitas no prueban una ventana universal. Respuesta: el resultado fija W y M y devuelve un testigo de insuficiencia al llegar a M. Ninguna de esas condiciones se esconde en una etiqueta.
+
+**P4 y R2.** Objeción: A4-R4 ya incluye una cota de latencia. Respuesta: se conserva. El calendario conjunto establece cuándo esa cota puede cumplirse simultáneamente; no refuta el resultado ni promete que renovar cambie el riesgo físico. Los dos trabajos, de dos minutos, sólo pueden terminar ambos si existen cuatro minutos compatibles de la misma cualificación.
+
+**R3.** Objeción: Pointwise Non-Inferiority puede ser demasiado exigente para una alerta útil. Respuesta: es un contrato opcional de admisibilidad, separado del valor esperado y de la calidad predictiva. Se muestra el coste de una falsa respuesta y se conserva la alternativa de utilidad esperada como otro contrato. El objetivo del matching sigue siendo alertas verdaderas completadas, no reducción causal de daño.
+
+**R1 y R2.** Objeción: no hay párrafo nuevo para cada fuente. Respuesta: el cambio de estado y el protocolo prospective HID ya aparecen con más precisión en sus ediciones actuales. Atribuir y conciliar fortalece su posición; repetir el mismo resultado con otra etiqueta aumenta solapamiento.
+
+### Dos resultados verificables y controles de las fuentes históricas
+
+La nueva derivación de P3 se compara con una referencia que agrupa observaciones explícitas, distinta de la búsqueda por pares. Se examinan 187.240 perfiles de tres mundos, cinco particiones iniciales, respuestas e historias binarias hasta cuatro retardos. Hay 7.998 perfiles sin ventana suficiente; en 537.726 comparaciones con tres familias de coste no decreciente, la ventana mínima alcanza el menor coste de su clase. El máximo observado es cuatro llamadas al separador. La prueba general está en [P3_VNext](P3_VNext.md#investigación-de-researchgate--qea-t080).
+
+La búsqueda conserva también el par inferior que certifica minimalidad. El calendario de renovación devuelve cero planes conjuntos con disponibilidad[8,10) y un testigo con inicios 6 y 8 al disponer de[6,10). Se usan plazos inclusivos, coherentes con A4-R4. Son reconstrucciones matemáticas finitas, no experimentos operacionales.
+
+Las comprobaciones de fuentes históricas son explícitas: para C fijo, aumentar K_s y K_b no conserva C−K_s−K_b; para E=H(Ω)−H(P), ΔE+ΔH=0 no demuestra por sí solo una ley física; un desplazamiento finito de índices tiene inversa; y la paridad de la longitud es una decisión total no constante. Practical Incompleteness §5.3 sí explica su premisa de no totalidad: se conserva su lectura condicional, sin atribuirle una definición ausente. Given Universe §8 retira las generalizaciones pertinentes. Estos controles permiten recuperar la pregunta buena sin trasladar el salto no demostrado.
+
+[Programa propio](reproduction/researchgate/verify_context_and_maintenance.py) · [Resultados exactos](reproduction/researchgate/researchgate_reuse_report.json) · [Guía de reproducción](reproduction/REPRODUCTION.md#researchgate--contexto-y-mantenimiento).
+
+### Orden y estado de los cambios
+
+Primero P1 y P2, porque aclaran qué registro y qué obligación se evalúan. P3-V5 necesita su prueba completa, contrato de prefijos y reproducción; sólo después se incorporan sus dos frases de resumen/conclusión. P4 se revisa junto al receptor R2; R3 conserva la separación entre ley del evento y cualificación de respuesta. Todos los antes se comprobaron literales y únicos contra las siete fuentes nativas actuales, sin modificar esos originales.
+
+El beneficio es esperado y concreto, no eficacia ya medida. La propuesta formal V5 lleva riesgo medio por añadir una afirmación nueva y requerir separador completo; los otros seis pares tienen riesgo bajo. El coste de P3/P4 incluye lectura de prueba y mantenimiento del perfil/calendario. No hay una decisión de ejecución de campo, nueva campaña o adopción normativa en esta revisión.
+
+Firmado: AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206 · QEA-T080 · SYNC-20261206-QEA-RESEARCHGATE. Autor y responsable humano: Iván Abril Palma. Corte de manuscritos: T079, commit d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas de este bloque están publicadas y pendientes de incorporación; las auditorías y aplicaciones anteriores conservan sus estados.

@@ -470,3 +470,59 @@ Contrato operativo, conservación de certificados y protocolo prospectivo — v0
 Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
 
 Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+
+## Investigación de ResearchGate — QEA-T080
+
+Se publican 1 pares literales para incorporar la transferencia descrita. Son propuestas; la edición actual sigue intacta.
+
+**Lectura y relación:** Receptor R2: las renovaciones consumen los recursos conjuntos de §3.3; el calendario permite verificar si la latencia ℓ de A4-R4 cubre realmente ambas. La renovación necesita un certificado sucesor que sostenga el uso, además de finalizar en plazo. La motivación térmica no sustituye este contrato operativo.
+
+**Fuentes contrastadas y juicio específico**
+
+- [The Magic Sphere Paradox](https://www.researchgate.net/publication/393884587_The_Magic_Sphere_Paradox_The_Physical_Necessity_of_Infinite_Mathematics_and_the_Finitude_of_Physical_Law_in_any_Universe): No importar el salto E_count=E_total: un coste positivo de contar no prueba que contar agote todo el presupuesto. La compactness de primer orden tampoco prueba esa identidad física. El ejemplo de calendario aporta una obstrucción constructiva sin depender de ese salto.
+- [Computational Exergy](https://www.researchgate.net/publication/393842421_Computational_Exergy_A_Unified_Framework_of_Kolmogorov_Complexity_and_Shannon_Entropy): No sustituir suficiencia decisional por compresión. K no es en general computable; una longitud de código no demuestra utilidad para r. No convertir bits a energía, minutos o causalidad sin modelo adicional. La contabilidad propuesta se hace en unidades del recurso real.
+- [Dual Arrows of Time in Computational Thermodynamics](https://www.researchgate.net/publication/393842484_Dual_Arrows_of_Time_in_Computational_Thermodynamics_A_Framework_for_Measured_and_Unmeasured_Universes): No aporta una nueva condición necesaria al resultado actual. No importar una segunda flecha física del tiempo o una ley inversa de entropía como validación de decisiones. Mantenerla como programa vecino y usar la pregunta operativa verificable.
+- [Structural Conservation of Computational Exergy in Open Systems](https://www.researchgate.net/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics): La ecuación E_tot=C−K_s−K_b no se conserva sólo porque K_s y K_b aumenten juntos: con C fijo, ambos aumentos reducen E_tot. Se conserva la pregunta de investigación y se usa un nuevo ejemplo de calendario, no una identidad energética no establecida.
+- [The Logic Fields Approach — Addressing Criticisms](https://www.researchgate.net/publication/393843743_The_Logic_Fields_Approach_Addressing_Criticisms_and_Clarifying_Conceptspdf): No incorporar terminología de campos lógicos que el lector de los siete artículos no necesita. Conservarla como contexto de la línea térmica. El identificador de exergía que cita no crea por sí solo un DOI independiente para este adjunto.
+
+[Inventario y revisión de las 22 entradas y 27 enlaces PDF](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Los números cuentan registros y versiones, no auditorías independientes. Las fuentes y sus límites se explican con nombre, pasaje y receptor.
+
+### RG-P4-01 — Detecta renovaciones que pasan controles aislados pero fallan en su calendario compartido.
+
+Estado: **propuesta publicada; no incorporada al manuscrito**. Impacto positivo esperado **Alto**; riesgo **Bajo**; esfuerzo **Medio**; prioridad **Primera**. Fuente vigente: v0.9; corte T079. Ubicación: Antes del encabezado 5. Actualización selectiva y cálculo variacional. Coincidencia literal única comprobada en la fuente nativa. El después conserva el pasaje previo completo; no hay retirada de información.
+
+**Texto antes — viejo literal completo**
+
+```text
+5. Actualización selectiva y cálculo variacional
+```
+
+**Texto después — propuesto completo**
+
+```text
+4.3. Renovaciones simultáneas y capacidad cualificada
+
+La cota H−ℓ de §4.2 tiene una consecuencia de planificación: ℓ debe cubrir el tiempo real de completar la renovación, incluida su espera por recursos compartidos. Dos renovaciones individualmente ejecutables pueden competir por la misma persona, instrumento o permiso y carecer de un calendario conjunto. La cualificación temporal se comprueba sobre ese calendario.
+
+Ejemplo. Dos certificados caducan en el instante 10. Cada renovación requiere dos minutos continuos de una misma persona cualificada. Si ésta sólo está disponible en [8,10), cada renovación aislada puede comenzar en 8; las dos juntas no pueden terminar. Si la disponibilidad es [6,10), los inicios 6 y 8 permiten completar ambas. La previsión de dos minutos por expediente no equivale a una cota conjunta de entrega de dos minutos.
+
+La comprobación reutiliza el modelo de recursos conjuntos de R2, §3.3: cada renovación es una obligación con fecha límite H_i, cualificación y consumo por intervalo; el plan reserva todos los recursos de cada tarea sin superponer usos incompatibles. En el modelo finito, una asignación completa que satisface esos consumos y termina a más tardar en cada H_i es el testigo de renovación conjunta. El resultado R4 conserva su condición: iniciar a tiempo y completar el sucesor antes de agotar el margen certificado. El nuevo testigo establece cuándo la capacidad permite cumplirla.
+
+Structural Conservation of Computational Exergy in Open Systems motiva contabilizar el trabajo de mantener la frontera; aquí se concreta en tiempo y recursos observables, sin equiparar bits con minutos o energía física. Fuente de autor: https://www.researchgate.net/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics . El puente operativo es una derivación de esta revisión y del contrato de R2. El calendario de dos renovaciones se reconstruye en reproduction/researchgate/verify_context_and_maintenance.py.
+
+5. Actualización selectiva y cálculo variacional
+```
+
+**Justificación y dependencias:** Detecta renovaciones que pasan controles aislados pero fallan en su calendario compartido. Se revisa también en R2_VNext; ℓ debe incluir espera y uso de recursos, con plazo inclusivo.
+
+**Riesgo a controlar:** No confundir duración aislada con latencia garantizada ni crear capacidad por cambiar el calendario del texto.
+
+**Instrucciones de Iván:** fortalecer con claridad y resultados propios, conservar información, una sola VNext por unidad y texto viejo/propuesto visible. Esta ficha publica la propuesta de investigación; no marca una aplicación inexistente. Los siete manuscritos actuales y todas las fuentes permanecen intactos.
+
+
+### Comprobación y atribución de esta revisión
+
+Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
+
+Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.

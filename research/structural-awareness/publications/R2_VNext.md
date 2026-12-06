@@ -1029,3 +1029,29 @@ Public preprint v0.7 | 6 December 2026 | R2, second additional article / program
 Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
 
 Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+
+## Investigación de ResearchGate — QEA-T080
+
+La lectura encuentra reutilización ya incorporada. Se documenta el encaje y no se fabrica una nueva edición ni un par redundante.
+
+**Lectura y relación:** La lectura de The Attribution Gap y Measuring Human Intelligence Debt concuerda con la reparación de cortes de §9.2, la carga/retroacción de §9.5 y el estudio prospective de §11. No se duplica ese protocolo como resultado nuevo. P4 aporta ahora un ejemplo útil de la infraestructura compartida de §3.3: dos renovaciones aisladas factibles no garantizan la compatibilidad conjunta. Su ficha y su calendario están en P4_VNext. La ficha de ResearchGate titulada Given Universe Axiom sirve el texto de Measuring HID: se conserva título efectivo y estado de programa propuesto.
+
+**Fuentes contrastadas y juicio específico**
+
+- [Outlook de Informational Friction](https://www.researchgate.net/publication/407836905_INFORMATIONAL_FRICTION_-A_SYSTEMS_THEORY_THE_OUTLOOK): Ya cubierto por la distinción entre umbral de carga, hipótesis y comparación causal. No añadir una segunda predicción al artículo ni usar el Outlook como réplica independiente.
+- [Optimization, Coherence, and the Frame](https://www.researchgate.net/publication/407933843_Optimization_Coherence_and_the_Frame): La interfaz y la decisión receptora ya hacen la separación. No convertir una descripción de agentes que maximizan atribución en imposibilidad de todos los agentes racionales. No introducir una razón numérica entre magnitudes de unidades distintas.
+- [Why Selection Cannot See It](https://www.researchgate.net/publication/407933846_Why_Selection_Cannot_See_It): El testigo conjunto ya se incorporó en T075. Repetirlo como nuevo hallazgo inflaría el artículo. Se conserva la fuente y se propone ahora un ejemplo complementario sobre desacuerdo tipado en P2, no otro relato de selección.
+- [The Attribution Gap, v8](https://www.researchgate.net/publication/407509729_capability-and-collapse-v8_1): La formalización actual ya evalúa qué corte se repara, no cuántas horas genéricas se liberan. Se conserva como interpretación del modelo y fuente de diseño. No añadir un caso anonimizado como nueva validación de κ.
+- [Public Signatures of Architectural Disorder](https://www.researchgate.net/publication/407092294_Evidence_Notes_for_Human_Intelligence_Debt_Studypdf): Los indicadores apoyan el diseño y la pregunta; no prueban una trayectoria de deuda acumulada ni el beneficio causal de una reparación. R2 ya conserva esa separación. No importar estadísticas del mapa como medidas nuevas del artículo.
+- [Measuring Human Intelligence Debt, v1.0](https://www.researchgate.net/publication/407105025): No agregar un segundo protocolo casi idéntico. Corregir la identificación bibliográfica en el expediente de investigación: esta descarga no es The Given Universe Axiom, aunque ese sea el nombre de la ficha y del archivo.
+- [The Limits of AI Oversight](https://www.researchgate.net/publication/407045198_Enterprise_AI_relies_on_guardrails_audits_and_human_review_to_govern_statistical_systems_This_paper_argues_that_oversight_has_a_structural_floor_guardrails_act_on_formalized_records_not_the_world_and_): La acumulación depende de demanda, capacidad y retroacción; no se convierte en deuda inevitable por añadir un guardrail. El artículo R2 ya publica la condición exacta del modelo. No multiplicar disclaimers; usar esas condiciones en la explicación.
+
+[Inventario y revisión de las 22 entradas y 27 enlaces PDF](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Los números cuentan registros y versiones, no auditorías independientes. Las fuentes y sus límites se explican con nombre, pasaje y receptor.
+
+
+### Comprobación y atribución de esta revisión
+
+Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
+
+No hay un protocolo HID nuevo aplicado: §11 ya contiene el estudio y su estado de propuesta. Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.

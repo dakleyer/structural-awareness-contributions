@@ -118,3 +118,8 @@ The [integrated review](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079
 The seven additions connect the proofs to actual receiving decisions: Law as Code applicability; a jointly feasible water-service notice; a verifiable acquisition certificate; available-time and certificate renewal; an attaining clarification policy; demand/capacity/applied contribution/Gap/cumulative debt; and a timely qualified warning response. Relevant OECD, WG4/TG4.1/TG4.2 and IEEE preparation evidence is classified by its own state and scientific use. Participation and submission records are not substituted for technical evidence.
 
 All seven reading editions total150 pages. Earlier editions,34 figures,14 tables and35 native notes remain preserved. [Current native working index](https://docs.google.com/document/d/1Gwp4gsvZB8E93uLDU0VVJ-xlQg30JazHT3jEutYJeJs/edit). All ready changes in this batch are incorporated and published.
+
+
+## ResearchGate: resultados que pueden fortalecer el dossier
+
+La revisión de las 22 entradas visibles y 27 enlaces PDF de autor encontró una ampliación matemática concreta —ventana histórica mínima con testigo— y cuatro mejoras de admisión, procedencia, renovación y respuesta. [Lectura por fuente y decisiones](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Hay siete pares literales publicados en las VNext de P1/P2/P3/P4/R3; R1/R2 ya incorporan las transferencias principales y explican su conciliación. Se mantienen las siete ediciones actuales. [Reproducción propia](reproduction/REPRODUCTION.md#researchgate--contexto-y-mantenimiento). Investigación QEA-T080; propuestas publicadas, todavía no incorporadas a los manuscritos.

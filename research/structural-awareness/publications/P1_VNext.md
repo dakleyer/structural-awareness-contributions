@@ -471,3 +471,56 @@ Consistencia local, conservación de distinciones y recalificación de la decisi
 Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
 
 Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+
+## Investigación de ResearchGate — QEA-T080
+
+Se publican 1 pares literales para incorporar la transferencia descrita. Son propuestas; la edición actual sigue intacta.
+
+**Lectura y relación:** P2 conserva quién afirma qué y para qué uso; P1 establece si el registro recibido conserva la distinción de r. Conservar dos informes puede reparar procedencia sin resolver todavía el mundo. P3 transforma la distinción pendiente en adquisición o ventana suficiente. Comentarios de recepción registrados en P2_VNext y P3_VNext.
+
+**Fuentes contrastadas y juicio específico**
+
+- [The Given Universe — Field Notes](https://www.researchgate.net/publication/407044212_the_given_universe_field_notes_previewpdf): Reutilizar C1 como ejemplo de procedencia que evita una contradicción fabricada y conservar el conflicto verdadero cuando ambas condiciones sí son obligaciones simultáneas. F1/F2 preservan hipótesis históricas sin volverlas premisas de los artículos.
+- [The Limits of AI Oversight](https://www.researchgate.net/publication/407045198_Enterprise_AI_relies_on_guardrails_audits_and_human_review_to_govern_statistical_systems_This_paper_argues_that_oversight_has_a_structural_floor_guardrails_act_on_formalized_records_not_the_world_and_): La acumulación depende de demanda, capacidad y retroacción; no se convierte en deuda inevitable por añadir un guardrail. El artículo R2 ya publica la condición exacta del modelo. No multiplicar disclaimers; usar esas condiciones en la explicación.
+- [The Given Universe — The formalization event](https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A): Usar el núcleo de factorización. §8 retira expresamente varias pretensiones universales anteriores: ese control de versión evita devolver errores a los artículos al reutilizar fuentes históricas.
+- [The Given Universe — A Dialogue](https://www.researchgate.net/publication/407048435_The_Given_Universe_dialoguepdf): Reutilizar la estructura explicativa, no insertar el diálogo completo ni presentarlo como prueba adicional. Los dos estados, el fallo y la reparación bastan para el párrafo de P1.
+- [The Projection Mechanism](https://www.researchgate.net/publication/393802750_The_Projection_Mechanism_How_Practical_Incompleteness_Infiltrates_Formal_Systems): Usar la pregunta de admisión y una factorización demostrable. No reimportar que Separation presuponga decidibilidad ni el colapso universal del primer validador: Given Universe §8 los retira. La copia de 38 páginas dentro de RG15 pertenece a esta línea, no es otro resultado.
+- [Practical Incompleteness](https://www.researchgate.net/publication/393799525_Practical_Incompleteness_A_Set-Theoretic_Framework_for_Concrete_Decision_Procedures): §5.3 interpreta no trivial como no decidir todos los inputs: bajo esa premisa el dominio propio es una conclusión condicional inmediata. No generalizar a toda máquina no constante; decidir la paridad de la longitud es total. Esta lectura evita criticar al autor por una definición que sí explica y evita promoverla a teorema universal.
+
+[Inventario y revisión de las 22 entradas y 27 enlaces PDF](REVISION_HISTORY.md#investigación-de-researchgate--reutilización-concreta-para-los-siete-artículos). Los números cuentan registros y versiones, no auditorías independientes. Las fuentes y sus límites se explican con nombre, pasaje y receptor.
+
+### RG-P1-01 — Hace comprobable la pérdida en admisión con un testigo de dos estados y una reparación precisa.
+
+Estado: **propuesta publicada; no incorporada al manuscrito**. Impacto positivo esperado **Alto**; riesgo **Bajo**; esfuerzo **Bajo**; prioridad **Primera**. Fuente vigente: v1.5; corte T079. Ubicación: Antes del encabezado 4. El teorema de la obstrucción, con dos instancias. Coincidencia literal única comprobada en la fuente nativa. El después conserva el pasaje previo completo; no hay retirada de información.
+
+**Texto antes — viejo literal completo**
+
+```text
+4. El teorema de la obstrucción, con dos instancias
+```
+
+**Texto después — propuesto completo**
+
+```text
+3.3. La formación de la entrada: por qué un registro vacío no resuelve la decisión
+
+La suficiencia se comprueba sobre la observación que efectivamente recibe el decisor. Consideremos dos estados: en w₀ no ocurre el evento material y la captura funciona; en w₁ ocurre el evento, pero la captura lo omite. Ambos producen el mismo registro vacío, o(w₀)=o(w₁)=∅, mientras que la respuesta requerida difiere. D3-S1 da un testigo inmediato de insuficiencia. Repetir validadores sobre ese registro no separa el par.
+
+La reparación puede ser pequeña: una observación independiente que establezca la cobertura de captura, o un segundo canal que distinga esos estados. Una señal de fallo sólo ayuda si llega realmente al receptor y separa el par pertinente; no se supone disponible por escribirla en el modelo. Así, ausencia de registro, negativo comprobado y captura no cualificada conservan significados distintos. Esta es la traducción operativa del evento de formalización de The Given Universe, §4, y de sus Field Notes, A4: localizar qué distinción faltó al entrar y qué evidencia permite recuperarla. Fuente de autor: https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A . La construcción de dos estados es la instancia explicativa desarrollada aquí.
+
+4. El teorema de la obstrucción, con dos instancias
+```
+
+**Justificación y dependencias:** Hace comprobable la pérdida en admisión con un testigo de dos estados y una reparación precisa. Se mantienen operación, alcance, evidencia y objetivo receptor de la fuente vigente.
+
+**Riesgo a controlar:** No cambiar el significado de las fuentes ni elevar un informe no resuelto a un hecho cualificado.
+
+**Instrucciones de Iván:** fortalecer con claridad y resultados propios, conservar información, una sola VNext por unidad y texto viejo/propuesto visible. Esta ficha publica la propuesta de investigación; no marca una aplicación inexistente. Los siete manuscritos actuales y todas las fuentes permanecen intactos.
+
+
+### Comprobación y atribución de esta revisión
+
+Antes literal y localización comprobados contra la fuente nativa vigente de T079, que coincide íntegra con el cuerpo verificado de la publicación d60c012f534b93bb11cdd89c157d56dc8ca03bfb. Las propuestas mantienen el texto anterior completo, son adiciones y no modifican fuentes, ecuaciones, resultados, figuras, notas ni programas existentes. Se conserva el predecesor exacto de esta VNext en el commit anterior; la nueva sección se añade al final.
+
+Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nueva auditoría de otro agente. Autor y responsable: Iván Abril Palma. SYNC-20261206-QEA-RESEARCHGATE.

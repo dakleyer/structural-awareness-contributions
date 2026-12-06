@@ -94,3 +94,18 @@ The new additions check four bounded mathematical examples without executing ext
 ## IMSV evidence and audit reconciliation — QEA-T079
 
 The [three-part review](../REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079) rechecks14 prior findings and14 adversarial acceptance conditions against the current manuscripts and relevant IMSV source contributions. Seven engineering/source additions preserve all mathematical results and prior programmes. This batch adds no new experiment or claimed independent operational replication. The same owner VNext files contain exact applied passages; the source records identify observed states, authorized state changes, certificate availability and actual receiving effects.
+
+
+## ResearchGate — contexto y mantenimiento
+
+[Programa](researchgate/verify_context_and_maintenance.py) · [Informe exacto](researchgate/researchgate_reuse_report.json).
+
+Ejecutar con Python 3 y biblioteca estándar:
+
+```text
+python researchgate/verify_context_and_maintenance.py
+```
+
+El programa escribe researchgate_reuse_report.json junto a su propio archivo. Compara dos construcciones diferentes: agrupación exhaustiva de observaciones para encontrar la ventana mínima y búsqueda binaria mediante un separador que devuelve pares. Guarda el testigo inferior de minimalidad. Enumera187.240 perfiles de tres estados, cinco particiones, respuestas e historias binarias de hasta cuatro retardos; verifica 7.998 casos sin ventana suficiente y 537.726 comparaciones de coste no decreciente. Comprueba también un calendario de dos renovaciones con un recurso cualificado compartido. Los ejemplos algebraicos finales explicitan qué inferencias históricas no se transportan.
+
+Alcance: reconstrucción matemática finita, no experimento de campo ni importación de código externo. No mide eficacia de un detector real, no prueba ventana universal y no ejecuta una campaña DDS. La prueba general y los pares candidatos están en las VNext de P3/P4; el resto de los siete artículos y los programas anteriores permanecen intactos. T080 no marca esos candidatos como incorporados.
