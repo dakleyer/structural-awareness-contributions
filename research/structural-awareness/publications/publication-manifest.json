@@ -1282,53 +1282,53 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 58838,
-      "sha256": "b35edc4cd080b4e74d66e650b04e1a557d91ff648d89768948636fb9f35a28d2"
+      "bytes": 60775,
+      "sha256": "fb50968ad9d1234761053e861bba9376cc64220bf6ddef5ef5cae5689fd9ecb5"
     },
     {
       "file": "P2_VNext.md",
-      "bytes": 44005,
-      "sha256": "39379a33705aa4b8dab5cd4e27ea70d6c7f9f27448250c75e572ba0571b3231d"
+      "bytes": 45956,
+      "sha256": "d1421257d28e415cdce3d3e7544877a95d284dbf03996e0a0111bda9c5446612"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 58961,
-      "sha256": "03c5274e8de9e4bab218299509ac3d50c64362d6dcaf2da81fb376d95521755e"
+      "bytes": 60892,
+      "sha256": "10f235e36a7b04817be2a26ad1680a0d7fb65c5536416376b34a021b98b60746"
     },
     {
       "file": "P4_VNext.md",
-      "bytes": 56645,
-      "sha256": "5ff6293a0726bc5712d3e835bf69c9106deae0d0682566246e96ed2505a9b750"
+      "bytes": 58594,
+      "sha256": "b0501dd13b163941a3723825fbede9a56ebd7a637625f7d5db955ceeaffa32fa"
     },
     {
       "file": "R1_VNext.md",
-      "bytes": 49720,
-      "sha256": "48ab5002b7aa53a702b50e51bd3041996d2cab005d8e01421808400aef62caaa"
+      "bytes": 51655,
+      "sha256": "1d049bb69fb73e2cf1856e13612ffbcb0af5df85a98a92ea7eb064d240a1ca17"
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 130225,
-      "sha256": "7c65a223f39434081ad6430633a39a7be566bb1b957a6e0ed58738b0f79910d9"
+      "bytes": 132150,
+      "sha256": "aeb2bcacf3a6add73c90561d0d5f98b4998f211bcacd2445a8a211c0670e933c"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 209846,
-      "sha256": "9ecf30292048866797fd886e8231866c657aef6c223083fc6c63ad543e985b14"
+      "bytes": 211773,
+      "sha256": "4c2d937caca51794f56d31fa8f969956f93b49ecbabc2884f81dbd6f5d8568f4"
     },
     {
       "file": "A4-S1_VNext.md",
-      "bytes": 28967,
-      "sha256": "7ee4846aaf29526a039c2aba65fa78878bba09b95a4a9f8df581a87ef1a7780f"
+      "bytes": 30926,
+      "sha256": "20da04bcbb8b3c8870994618af5c804e893e2e11f6ccee6088dfee5c17bee36c"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 3439149,
-      "sha256": "ac365941a9ff0e363f7ca40026f82d2e8c072a50ed2a65c439af8108fcf61647"
+      "bytes": 3868358,
+      "sha256": "c8ee0fda7d080a8bf6faa22850f3787c61d46b45fe059bc9f4d60c3565388e4e"
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 28633,
-      "sha256": "90c95bef399a6a9f9d0f732b28f9398684abc75e5f2c14ee1f626b7c29d6b6c6"
+      "bytes": 29422,
+      "sha256": "703cd11faebccb06e73b7e63ab02824f41e46854d0034b875e81be8886facac6"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.10.md",
@@ -2202,83 +2202,83 @@
     },
     {
       "file": "P1_Obstruction_and_Interface_Sufficiency_v1.13.pdf",
-      "bytes": 2050081,
-      "sha256": "3fb508c3710d0ca43627df5cb1769eeb64495bc3e555799eea6a87c8913bbe74"
+      "bytes": 2057618,
+      "sha256": "62018f471addb1149d736f633b23b8e0fb13be2319e6a07b07defb3a8e68ffde"
     },
     {
       "file": "P1_Obstruction_and_Interface_Sufficiency_v1.13.docx",
-      "bytes": 1806933,
-      "sha256": "e6ab3caeda834e2da1e643a7e9a807e9500355de0def2f55df204ebf97e18444"
+      "bytes": 1808432,
+      "sha256": "5450252ac4c8d0bc2a98cece5d89f3befc6cdf087b9887e8ce136a406c6762ee"
     },
     {
       "file": "P2_From_Component_Validity_to_Decision_Validity_v0.16.pdf",
-      "bytes": 2711054,
-      "sha256": "ce08291df86759041dda0bd0c967ea35efce33f4daa363b7a7dd072dfe28245c"
+      "bytes": 2721886,
+      "sha256": "c0c5ac32003441d831802687df949a14122331cbe600e9f2a0369cff3ed97b44"
     },
     {
       "file": "P2_From_Component_Validity_to_Decision_Validity_v0.16.docx",
-      "bytes": 4223650,
-      "sha256": "88a34e20ca4c0208608e8ea8bc5c0bb377b9368ea26a3d76e5f6e6e2c4eb2708"
+      "bytes": 4225160,
+      "sha256": "b2c051b36b6c998c3c4ebd273c948e6ed097765a4ee16592c7cbf9798ae582f7"
     },
     {
       "file": "P3_Minimal_Requalification_QUBO_Ising_v0.18.pdf",
-      "bytes": 2058177,
-      "sha256": "4d5e1aa3eade6d20f81505512b6bdd8c3cd032b7470d1c0321614105b7afb458"
+      "bytes": 2065199,
+      "sha256": "1518a39c16ab20f77fafde538be67361d953b3c0b36450b5d6484fe096a44943"
     },
     {
       "file": "P3_Minimal_Requalification_QUBO_Ising_v0.18.docx",
-      "bytes": 1777812,
-      "sha256": "ddcff7dc2eb31a2770e4eecc4b45008b77f0fc47e1cd19eeb520de3b0ba5ecef"
+      "bytes": 1779560,
+      "sha256": "d2353e714d2461ea211c7c09da0224757bfbae9a7f5d8802f9f977bcc062ce79"
     },
     {
       "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.17.pdf",
-      "bytes": 2290087,
-      "sha256": "c503f7f1cfcac80221c6f30f6d43e6f2487f89fef0c4f6fea0ca00ec1546939a"
+      "bytes": 2297044,
+      "sha256": "ec25b11beae9179df13a3dac7937f5b5104260b95725ea6fb11e5adfae1f46b6"
     },
     {
       "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.17.docx",
-      "bytes": 4095647,
-      "sha256": "05176d22cb8bf26a59e0a555b2e7c7e979bd2255bd79e26ece907b0a11b98aa1"
+      "bytes": 4097244,
+      "sha256": "fb559ce76ea38fa0510fe8d08a09f2a9aa0d7b87ab04f0894b49f492cbb34b6b"
     },
     {
       "file": "P5-R1_Information_Acquisition_Frontiers_v0.13.pdf",
-      "bytes": 1280865,
-      "sha256": "0cef72711032d333054ab5a4f27e48f6b59bed55a0d209904c63a024bbc898a1"
+      "bytes": 1290075,
+      "sha256": "fe520f78d9a872047a7bd42ade441eae986f880853dbf6a1d7f4855b95481d16"
     },
     {
       "file": "P5-R1_Information_Acquisition_Frontiers_v0.13.docx",
-      "bytes": 867064,
-      "sha256": "b6f6b90303c5e9a2becdcfd8d88676db629a7a3b3f93eec31bf8c614bd30dc4c"
+      "bytes": 868637,
+      "sha256": "eb598c545ec4215a7e848e7707fe4c0e064f8ac6a25ca65159dcf845aa56833f"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.14.pdf",
-      "bytes": 1463961,
-      "sha256": "b8f85267a885a5e5c0df0d05e0602bf6d3eb5f43e3afb846fd4d6d59bcec8eb7"
+      "bytes": 1474466,
+      "sha256": "8a5c8ed2b94fe8a6a9df6e92affd4c6f4ea5f1e85c278fb9253a8096fb09361e"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.14.docx",
-      "bytes": 1769719,
-      "sha256": "e118d7a1b7aa8e744e3a437153eb5f11bbc0357b5a3034e53ed3a9a10dbad6b9"
+      "bytes": 1771300,
+      "sha256": "c5f38acb65aec630c1c340b3659b2b4427d063b15a7a427ee93bc3b1cb312176"
     },
     {
       "file": "P7-R3_Prospective_Warning_Frontiers_v0.16.pdf",
-      "bytes": 2224251,
-      "sha256": "e73adb93ebeba98a1c7e7bb95e75cf4aa57c0ddcff29ca7f80b87694b5e497b3"
+      "bytes": 2239693,
+      "sha256": "736e07e9652c5f94e4fee75deccea5b84ae78ddb87c00edb682f368e4942e152"
     },
     {
       "file": "P7-R3_Prospective_Warning_Frontiers_v0.16.docx",
-      "bytes": 3717747,
-      "sha256": "047c554782ec254163da7799cfe3cb59619d0c91c26d6e625f0209a53eaec01c"
+      "bytes": 3719378,
+      "sha256": "8dcaced46f1bbebdfb71cba26e15281d42b9673f5f5e5d880c21fa53eb6283df"
     },
     {
       "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.11.pdf",
-      "bytes": 2054870,
-      "sha256": "8d2838b6b12fa85126d190745bad6f80a67ef7dc7d1b63251928a44f5ca689be"
+      "bytes": 2061545,
+      "sha256": "39d85642b5fbeb8adb31a89d6795482cd5b3f6ad30d7eafd8b754336e3885201"
     },
     {
       "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.11.docx",
-      "bytes": 2402822,
-      "sha256": "e8b3392273de74c51adfd11344def44d6f80d11585fdae95f83e7fc54fac1d0f"
+      "bytes": 2404405,
+      "sha256": "cee370a6173ef66c5a5442d48af971cbc191dac69d3d03d426b6f4dec3396db7"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -6824,8 +6824,214 @@
   "production_finish": {
     "task": "QEA-T091",
     "source_commit": "32a5052f1c0929db519ae3e7520f40624cbfd130",
-    "status": "prepared; presentation only",
+    "preparation_commit": "05d100446aeddf30241daba79c03b627c8c2e67f",
+    "status": "applied and verified",
     "same_versions_and_native_identities": true,
-    "scope": "Eight running headers, code styling, bibliographic continuation alignment; no body wording changes."
+    "scope": "Eight running headers, code styling, bibliographic continuation alignment; no body wording changes.",
+    "pages": 186,
+    "figures": 43,
+    "tables": 15,
+    "notes": 35,
+    "body_page_pixels_unchanged": 125,
+    "changed_body_pages_visually_reviewed": 61,
+    "all_eight_embedded_examples_reexecuted": true,
+    "source_programs_and_scientific_results_unchanged": true,
+    "applied_plans": "REVISION_HISTORY.md#final-production-finish--qea-t091",
+    "previous_exports": [
+      {
+        "file": "P1_Obstruction_and_Interface_Sufficiency_v1.13.pdf",
+        "bytes": 2050081,
+        "sha256": "3fb508c3710d0ca43627df5cb1769eeb64495bc3e555799eea6a87c8913bbe74"
+      },
+      {
+        "file": "P1_Obstruction_and_Interface_Sufficiency_v1.13.docx",
+        "bytes": 1806933,
+        "sha256": "e6ab3caeda834e2da1e643a7e9a807e9500355de0def2f55df204ebf97e18444"
+      },
+      {
+        "file": "P2_From_Component_Validity_to_Decision_Validity_v0.16.pdf",
+        "bytes": 2711054,
+        "sha256": "ce08291df86759041dda0bd0c967ea35efce33f4daa363b7a7dd072dfe28245c"
+      },
+      {
+        "file": "P2_From_Component_Validity_to_Decision_Validity_v0.16.docx",
+        "bytes": 4223650,
+        "sha256": "88a34e20ca4c0208608e8ea8bc5c0bb377b9368ea26a3d76e5f6e6e2c4eb2708"
+      },
+      {
+        "file": "P3_Minimal_Requalification_QUBO_Ising_v0.18.pdf",
+        "bytes": 2058177,
+        "sha256": "4d5e1aa3eade6d20f81505512b6bdd8c3cd032b7470d1c0321614105b7afb458"
+      },
+      {
+        "file": "P3_Minimal_Requalification_QUBO_Ising_v0.18.docx",
+        "bytes": 1777812,
+        "sha256": "ddcff7dc2eb31a2770e4eecc4b45008b77f0fc47e1cd19eeb520de3b0ba5ecef"
+      },
+      {
+        "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.17.pdf",
+        "bytes": 2290087,
+        "sha256": "c503f7f1cfcac80221c6f30f6d43e6f2487f89fef0c4f6fea0ca00ec1546939a"
+      },
+      {
+        "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.17.docx",
+        "bytes": 4095647,
+        "sha256": "05176d22cb8bf26a59e0a555b2e7c7e979bd2255bd79e26ece907b0a11b98aa1"
+      },
+      {
+        "file": "P5-R1_Information_Acquisition_Frontiers_v0.13.pdf",
+        "bytes": 1280865,
+        "sha256": "0cef72711032d333054ab5a4f27e48f6b59bed55a0d209904c63a024bbc898a1"
+      },
+      {
+        "file": "P5-R1_Information_Acquisition_Frontiers_v0.13.docx",
+        "bytes": 867064,
+        "sha256": "b6f6b90303c5e9a2becdcfd8d88676db629a7a3b3f93eec31bf8c614bd30dc4c"
+      },
+      {
+        "file": "P6-R2_Effective_Human_Contribution_v0.14.pdf",
+        "bytes": 1463961,
+        "sha256": "b8f85267a885a5e5c0df0d05e0602bf6d3eb5f43e3afb846fd4d6d59bcec8eb7"
+      },
+      {
+        "file": "P6-R2_Effective_Human_Contribution_v0.14.docx",
+        "bytes": 1769719,
+        "sha256": "e118d7a1b7aa8e744e3a437153eb5f11bbc0357b5a3034e53ed3a9a10dbad6b9"
+      },
+      {
+        "file": "P7-R3_Prospective_Warning_Frontiers_v0.16.pdf",
+        "bytes": 2224251,
+        "sha256": "e73adb93ebeba98a1c7e7bb95e75cf4aa57c0ddcff29ca7f80b87694b5e497b3"
+      },
+      {
+        "file": "P7-R3_Prospective_Warning_Frontiers_v0.16.docx",
+        "bytes": 3717747,
+        "sha256": "047c554782ec254163da7799cfe3cb59619d0c91c26d6e625f0209a53eaec01c"
+      },
+      {
+        "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.11.pdf",
+        "bytes": 2054870,
+        "sha256": "8d2838b6b12fa85126d190745bad6f80a67ef7dc7d1b63251928a44f5ca689be"
+      },
+      {
+        "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.11.docx",
+        "bytes": 2402822,
+        "sha256": "e8b3392273de74c51adfd11344def44d6f80d11585fdae95f83e7fc54fac1d0f"
+      }
+    ],
+    "verification": [
+      {
+        "id": "P1",
+        "pages": 18,
+        "source_pages": 18,
+        "figures": 6,
+        "tables": 2,
+        "notes": 0,
+        "body_exact": true,
+        "code_executed": true,
+        "code_page": 16,
+        "figure_pixels_exact": true,
+        "footers_and_links_exact": true,
+        "header_exact_on_every_page": true
+      },
+      {
+        "id": "P2",
+        "pages": 27,
+        "source_pages": 27,
+        "figures": 7,
+        "tables": 5,
+        "notes": 0,
+        "body_exact": true,
+        "code_executed": true,
+        "code_page": 22,
+        "figure_pixels_exact": true,
+        "footers_and_links_exact": true,
+        "header_exact_on_every_page": true
+      },
+      {
+        "id": "P3",
+        "pages": 18,
+        "source_pages": 18,
+        "figures": 6,
+        "tables": 2,
+        "notes": 0,
+        "body_exact": true,
+        "code_executed": true,
+        "code_page": 16,
+        "figure_pixels_exact": true,
+        "footers_and_links_exact": true,
+        "header_exact_on_every_page": true
+      },
+      {
+        "id": "P4",
+        "pages": 17,
+        "source_pages": 17,
+        "figures": 7,
+        "tables": 2,
+        "notes": 0,
+        "body_exact": true,
+        "code_executed": true,
+        "code_page": 15,
+        "figure_pixels_exact": true,
+        "footers_and_links_exact": true,
+        "header_exact_on_every_page": true
+      },
+      {
+        "id": "R1",
+        "pages": 25,
+        "source_pages": 25,
+        "figures": 3,
+        "tables": 1,
+        "notes": 7,
+        "body_exact": true,
+        "code_executed": true,
+        "code_page": 22,
+        "figure_pixels_exact": true,
+        "footers_and_links_exact": true,
+        "header_exact_on_every_page": true
+      },
+      {
+        "id": "R2",
+        "pages": 28,
+        "source_pages": 28,
+        "figures": 3,
+        "tables": 1,
+        "notes": 14,
+        "body_exact": true,
+        "code_executed": true,
+        "code_page": 26,
+        "figure_pixels_exact": true,
+        "footers_and_links_exact": true,
+        "header_exact_on_every_page": true
+      },
+      {
+        "id": "R3",
+        "pages": 37,
+        "source_pages": 37,
+        "figures": 5,
+        "tables": 1,
+        "notes": 14,
+        "body_exact": true,
+        "code_executed": true,
+        "code_page": 33,
+        "figure_pixels_exact": true,
+        "footers_and_links_exact": true,
+        "header_exact_on_every_page": true
+      },
+      {
+        "id": "A4-S1",
+        "pages": 16,
+        "source_pages": 16,
+        "figures": 6,
+        "tables": 1,
+        "notes": 0,
+        "body_exact": true,
+        "code_executed": true,
+        "code_page": 14,
+        "figure_pixels_exact": true,
+        "footers_and_links_exact": true,
+        "header_exact_on_every_page": true
+      }
+    ]
   }
 }

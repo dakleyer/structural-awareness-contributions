@@ -194,3 +194,10 @@ The complete visual review covered 178 PDF pages. Existing scientific passages, 
 The eight current editions above include a complete runnable example in each paper, with the input model, code, expected result and link to its standalone source. [Start with the reproduction guide](reproduction/REPRODUCTION.md), or inspect the [eight programs and combined checks](reproduction/reader-lab/run_all.py) and their [exact results](reproduction/reader-lab/execution_report.json).
 
 The final reader review clarifies unfamiliar terms on first substantive use and keeps the central point visible. The 186 final pages, 43 figures, 15 tables and 35 notes were checked against the preceding editions. All eight embedded programs were extracted from the delivered DOCX and executed; the 13 previous verifiers reproduce their published results. Eight diagrams received small typography corrections, four plots were enlarged, and local heading/page-flow issues were resolved. Existing scientific results, formula notation, tables, notes and link targets are retained. The [complete literal applied plans](REVISION_HISTORY.md#reader-quality-and-executable-examples--qea-t090) preserve the before/after record; the eight single VNext record completion.
+
+
+## Final production finish — 6 December 2026
+
+The current PDFs and editable DOCX now carry short running heads, carefully styled runnable code and clearer bibliography/footnote alignment. The eight versions and file names stay the same: this is a presentation finish, with identical scientific body text, figures, tables, notes and results. All 186 pages retain their previous pagination. The eight examples extracted from the delivered DOCX reproduce their expected results.
+
+[Exact before/after record and verification](REVISION_HISTORY.md#final-production-finish--qea-t091). [Previous exports, preserved exactly in Git history](https://github.com/dakleyer/structural-awareness-contributions/tree/32a5052f1c0929db519ae3e7520f40624cbfd130/research/structural-awareness/publications).
