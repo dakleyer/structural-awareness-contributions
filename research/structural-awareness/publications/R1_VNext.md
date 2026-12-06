@@ -448,3 +448,7 @@ Después: título Georgia 22, subtítulo Arial 12,5, identificación Arial 9,5; 
 56 rangos de formato delimitados por sus párrafos nativos; estados anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. Dependencia: estos 13 pares y el formato se aplican contra las versiones identificadas, no contra otra revisión concurrente. La versión anterior nativa se conserva en old y la VNext en el commit predecesor; no se crea otro expediente.
 
 SYNC-20261206-QEA-PREMIUM. Estado: preparado para aplicar y verificar bajo la autorización vigente de Iván.
+
+### Ajuste de jerarquía identificado en el cotejo visual
+
+Los siguientes títulos conservaban todas sus palabras pero habían quedado como párrafo normal al editar sus vecinos. Se recupera su condición de encabezado de nivel 1 y el formato de sección ya descrito, sin sustituir texto: «10. Transfer to an implemented system». Antes: párrafo normal heredado. Después: HEADING_1, Georgia 13, negrita, tinta oscura, 14/6 puntos de espacio, bloque conservado con el siguiente. Los estados de estilo completos se registran en el historial acumulativo. Prioridad Primera, impacto Alto en navegación y lectura, riesgo Bajo de contenido y sujeto al mismo control de paginación.
