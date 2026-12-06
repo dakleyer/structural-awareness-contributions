@@ -1,5 +1,7 @@
 # Ecosystem Awareness and UC21 Integration with WG2
 
+> **Filing update — 26 November 2026:** P2 was filed as [FG-TIDA-WG2-010 revision 0.8](https://tida-datatracker.org/doc/fg-tida-contribution-99/revision/0.8/), workflow state **Submitted**. The 24 November preparation notes below remain historical; their “no filing” language describes that earlier cut. The [D2 record](../ECOSYSTEM_AWARENESS_D2_WORK_COMMUNITY_ATTRIBUTION_v0.2.md) carries the consolidated history and claim limits. Submission is not acceptance or adoption.
+
 This package supports the proposed P2 contribution on the relationship between the existing UC21 case, Ecosystem Awareness and the FG-TIDA WG2 Least Agency requirements.
 
 ## Current repaired review copy r1 - 24 November 2026

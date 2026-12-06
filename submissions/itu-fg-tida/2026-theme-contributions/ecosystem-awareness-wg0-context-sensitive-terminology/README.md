@@ -1,5 +1,7 @@
 # Ecosystem Awareness context-sensitive terminology for WG0
 
+> **Filing update — 26 November 2026:** P5 was filed as [FG-TIDA-WG0-058 revision 0.7](https://tida-datatracker.org/doc/fg-tida-contribution-102/revision/0.7/), workflow state **Submitted**. The 24 November preparation notes below remain historical; their “no filing” language describes that earlier cut. The [D2 record](../ECOSYSTEM_AWARENESS_D2_WORK_COMMUNITY_ATTRIBUTION_v0.2.md) carries the consolidated history and claim limits. Submission is not acceptance or adoption.
+
 This package supports the proposed P5 contribution on nine terminology entries in six related families for WG0 review.
 
 ## Current repaired review copy r1 - 24 November 2026

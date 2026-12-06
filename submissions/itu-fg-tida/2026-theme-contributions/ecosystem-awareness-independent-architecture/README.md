@@ -1,5 +1,7 @@
 # Ecosystem Awareness Independent Architecture and Functional Interfaces
 
+> **Filing update — 26 November 2026:** P1 was filed as [FG-TIDA-INCUBATION-020 revision 0.5](https://tida-datatracker.org/doc/fg-tida-contribution-98/revision/0.5/), workflow state **Submitted**. The 24 November preparation notes below remain historical; their “no filing” language describes that earlier cut. The [D2 record](../ECOSYSTEM_AWARENESS_D2_WORK_COMMUNITY_ATTRIBUTION_v0.2.md) carries the consolidated history and claim limits. Submission is not acceptance or adoption.
+
 This package supports the proposed P1 contribution that presents Ecosystem Awareness as a programme-independent architecture for technical review by FG-TIDA.
 
 ## Current repaired review copy r1 - 24 November 2026
