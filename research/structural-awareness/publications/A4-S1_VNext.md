@@ -275,3 +275,1603 @@ Revisión completa de 16 páginas y 6 figuras. El código incluido en el artícu
 Los pares completos de texto, código y formato aplicados están en el [historial acumulativo](REVISION_HISTORY.md#reader-quality-and-executable-examples--qea-t090); los resultados comunes y las comprobaciones están en el [informe reproducible](reproduction/reader-lab/execution_report.json). Las propuestas de esta tanda han salido de la cola pendiente: no queda una aplicación T090 por realizar. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Prioridad Primera; impacto Alto en comprensión y reproducibilidad; riesgo Bajo de contenido y Medio de paginación, comprobado; esfuerzo Alto de validación.
 
 Iván Abril Palma. AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Revisión serial del mismo agente. QEA-T090. SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Acabado de producción editorial — QEA-T091 — preparado
+
+6 de diciembre de 2026. Edición v0.11; fuente actual [documento nativo](https://docs.google.com/document/d/1KgtPfvzi6u-pxG038RC8OqbUpxsueHC4lIkXD2Cb6jA/edit), revisión AHj4eMR2DqZdo7Zwq4qL6_4fvhL4mA06OBAqE6xAGVaIJNu7cDUh5JQ7LUaxR-dcr6LThw_1JVuYK1rYsj-sG08jo0aSzB31CugRPrGrOQQ. Instrucción de Iván: acabado hiper premium, legible y profesional. Cambios sólo de presentación; la edición y todos los cuerpos científicos conservan su texto. Prioridad Primera; impacto Alto en orientación y lectura; riesgo Bajo de contenido y Medio de composición, con comprobación PDF/DOCX; esfuerzo Medio de validación. Publicación e incorporación autorizadas. El commit 32a5052f1c0929db519ae3e7520f40624cbfd130 preserva exactamente los PDF/DOCX y esta VNext anteriores. Se trabaja en las mismas identidades y nombres, sin nuevas versiones ni copias de artículos.
+
+### Cabecera breve
+
+**Antes:** no hay cabecera predeterminada. El cuerpo y el pie existentes no se sustituyen.
+
+**Después — texto completo añadido a la cabecera:**
+
+```text
+Anexo UC21: Compatibilidad y admisibilidad
+```
+
+Formato: 8,5 pt, color gris azulado, una regla inferior fina. Margen de cabecera 24 pt; márgenes de cuerpo intactos. Es orientación de lectura, sin marca de revista o credencial añadida.
+
+### Código: mismo texto, nueva presentación
+
+**Texto antes — completo**
+
+```python
+"""UC21: preserve compatible records and complete requalification."""
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+def coherent(state):
+    a, mandate, old, changed, current, signal, review = state
+    return changed == (old != current) and review <= signal
+
+def admissible(state):
+    a, mandate, old, changed, current, signal, review = state
+    return bool(a and mandate and (old == current or signal and review))
+
+states = [s for s in product((0, 1), repeat=7) if coherent(s)]
+authorized = [s for s in states if s[0] and s[1]]
+before = (1, 1, 0, 1, 1, 0, 0)
+after = (1, 1, 0, 1, 1, 1, 1)
+assert coherent(before) and coherent(after)
+assert before[:2] == after[:2]
+assert not admissible(before) and admissible(after)
+assert len(states) == 48 and len(authorized) == 12
+assert sum(map(admissible, states)) == 8
+print(json.dumps({"coherent_states": len(states),
+                  "admissible_states": sum(map(admissible, states)),
+                  "before": admissible(before),
+                  "after_requalification": admissible(after)}))
+```
+
+**Texto después — completo, idéntico**
+
+```python
+"""UC21: preserve compatible records and complete requalification."""
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+def coherent(state):
+    a, mandate, old, changed, current, signal, review = state
+    return changed == (old != current) and review <= signal
+
+def admissible(state):
+    a, mandate, old, changed, current, signal, review = state
+    return bool(a and mandate and (old == current or signal and review))
+
+states = [s for s in product((0, 1), repeat=7) if coherent(s)]
+authorized = [s for s in states if s[0] and s[1]]
+before = (1, 1, 0, 1, 1, 0, 0)
+after = (1, 1, 0, 1, 1, 1, 1)
+assert coherent(before) and coherent(after)
+assert before[:2] == after[:2]
+assert not admissible(before) and admissible(after)
+assert len(states) == 48 and len(authorized) == 12
+assert sum(map(admissible, states)) == 8
+print(json.dumps({"coherent_states": len(states),
+                  "admissible_states": sum(map(admissible, states)),
+                  "before": admissible(before),
+                  "after_requalification": admissible(after)}))
+```
+
+Formato posterior: fondo claro, regla lateral de 1,5 pt y colores discretos para palabras reservadas, cadenas, comentarios y números; Consolas 9 pt, espacios e interlineado actuales intactos. Los rangos se calculan con el tokenizador de Python y posiciones UTF-16.
+
+### Referencias y notas: sangría de continuidad
+
+Se alinean las continuaciones de 0 párrafos bibliográficos manuales y 0 párrafos de notas; las listas nativas ya sangradas mantienen su formato. Autores, títulos, años, DOI, vínculos y números permanecen literalmente iguales.
+
+**Antes y después completos de cada pasaje y formato (el campo text es idéntico en ambos):**
+
+```json
+{
+  "header": {
+    "before": null,
+    "after": "Anexo UC21: Compatibilidad y admisibilidad",
+    "margin_before": {
+      "magnitude": 36,
+      "unit": "PT"
+    },
+    "margin_after": {
+      "magnitude": 24,
+      "unit": "PT"
+    }
+  },
+  "references": [],
+  "footnotes": [],
+  "code_format_before": [
+    {
+      "start": 29320,
+      "end": 29390,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29390,
+      "end": 29420,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29420,
+      "end": 29432,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29432,
+      "end": 29433,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29433,
+      "end": 29451,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29451,
+      "end": 29518,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29518,
+      "end": 29519,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29519,
+      "end": 29540,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29540,
+      "end": 29602,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29602,
+      "end": 29662,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29662,
+      "end": 29663,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29663,
+      "end": 29686,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29686,
+      "end": 29748,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29748,
+      "end": 29821,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29821,
+      "end": 29822,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29822,
+      "end": 29885,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29885,
+      "end": 29935,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29935,
+      "end": 29966,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29966,
+      "end": 29996,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 29996,
+      "end": 30040,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 30040,
+      "end": 30071,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 30071,
+      "end": 30123,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 30123,
+      "end": 30174,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 30174,
+      "end": 30215,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 30215,
+      "end": 30265,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 30265,
+      "end": 30334,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 30334,
+      "end": 30382,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 30382,
+      "end": 30446,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    }
+  ],
+  "code_text_styles_before": [
+    {
+      "start": 29320,
+      "end": 29390,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29390,
+      "end": 29420,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29420,
+      "end": 29432,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29432,
+      "end": 29433,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29433,
+      "end": 29451,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29451,
+      "end": 29518,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29518,
+      "end": 29519,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29519,
+      "end": 29540,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29540,
+      "end": 29602,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29602,
+      "end": 29662,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29662,
+      "end": 29663,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29663,
+      "end": 29686,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29686,
+      "end": 29748,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29748,
+      "end": 29821,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29821,
+      "end": 29822,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29822,
+      "end": 29885,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29885,
+      "end": 29935,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29935,
+      "end": 29966,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29966,
+      "end": 29996,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 29996,
+      "end": 30040,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 30040,
+      "end": 30071,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 30071,
+      "end": 30123,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 30123,
+      "end": 30174,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 30174,
+      "end": 30215,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 30215,
+      "end": 30265,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 30265,
+      "end": 30334,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 30334,
+      "end": 30382,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 30382,
+      "end": 30446,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    }
+  ],
+  "code_format_after": {
+    "shading": {
+      "backgroundColor": {
+        "color": {
+          "rgbColor": {
+            "red": 0.9607843137254902,
+            "green": 0.9686274509803922,
+            "blue": 0.9764705882352941
+          }
+        }
+      }
+    },
+    "borderLeft": {
+      "color": {
+        "color": {
+          "rgbColor": {
+            "red": 0,
+            "green": 0.41568627450980394,
+            "blue": 0.4588235294117647
+          }
+        }
+      },
+      "width": {
+        "magnitude": 1.5,
+        "unit": "PT"
+      },
+      "padding": {
+        "magnitude": 4,
+        "unit": "PT"
+      },
+      "dashStyle": "SOLID"
+    }
+  },
+  "syntax_tokens": [
+    {
+      "start": 0,
+      "end": 69,
+      "kind": "string"
+    },
+    {
+      "start": 70,
+      "end": 74,
+      "kind": "keyword"
+    },
+    {
+      "start": 85,
+      "end": 91,
+      "kind": "keyword"
+    },
+    {
+      "start": 100,
+      "end": 106,
+      "kind": "keyword"
+    },
+    {
+      "start": 113,
+      "end": 115,
+      "kind": "keyword"
+    },
+    {
+      "start": 116,
+      "end": 119,
+      "kind": "keyword"
+    },
+    {
+      "start": 135,
+      "end": 140,
+      "kind": "keyword"
+    },
+    {
+      "start": 154,
+      "end": 196,
+      "kind": "string"
+    },
+    {
+      "start": 199,
+      "end": 202,
+      "kind": "keyword"
+    },
+    {
+      "start": 286,
+      "end": 292,
+      "kind": "keyword"
+    },
+    {
+      "start": 321,
+      "end": 324,
+      "kind": "keyword"
+    },
+    {
+      "start": 343,
+      "end": 346,
+      "kind": "keyword"
+    },
+    {
+      "start": 432,
+      "end": 438,
+      "kind": "keyword"
+    },
+    {
+      "start": 446,
+      "end": 449,
+      "kind": "keyword"
+    },
+    {
+      "start": 458,
+      "end": 461,
+      "kind": "keyword"
+    },
+    {
+      "start": 478,
+      "end": 480,
+      "kind": "keyword"
+    },
+    {
+      "start": 488,
+      "end": 491,
+      "kind": "keyword"
+    },
+    {
+      "start": 514,
+      "end": 517,
+      "kind": "keyword"
+    },
+    {
+      "start": 520,
+      "end": 522,
+      "kind": "keyword"
+    },
+    {
+      "start": 532,
+      "end": 533,
+      "kind": "number"
+    },
+    {
+      "start": 535,
+      "end": 536,
+      "kind": "number"
+    },
+    {
+      "start": 546,
+      "end": 547,
+      "kind": "number"
+    },
+    {
+      "start": 549,
+      "end": 551,
+      "kind": "keyword"
+    },
+    {
+      "start": 581,
+      "end": 584,
+      "kind": "keyword"
+    },
+    {
+      "start": 587,
+      "end": 589,
+      "kind": "keyword"
+    },
+    {
+      "start": 597,
+      "end": 599,
+      "kind": "keyword"
+    },
+    {
+      "start": 602,
+      "end": 603,
+      "kind": "number"
+    },
+    {
+      "start": 605,
+      "end": 608,
+      "kind": "keyword"
+    },
+    {
+      "start": 611,
+      "end": 612,
+      "kind": "number"
+    },
+    {
+      "start": 625,
+      "end": 626,
+      "kind": "number"
+    },
+    {
+      "start": 628,
+      "end": 629,
+      "kind": "number"
+    },
+    {
+      "start": 631,
+      "end": 632,
+      "kind": "number"
+    },
+    {
+      "start": 634,
+      "end": 635,
+      "kind": "number"
+    },
+    {
+      "start": 637,
+      "end": 638,
+      "kind": "number"
+    },
+    {
+      "start": 640,
+      "end": 641,
+      "kind": "number"
+    },
+    {
+      "start": 643,
+      "end": 644,
+      "kind": "number"
+    },
+    {
+      "start": 655,
+      "end": 656,
+      "kind": "number"
+    },
+    {
+      "start": 658,
+      "end": 659,
+      "kind": "number"
+    },
+    {
+      "start": 661,
+      "end": 662,
+      "kind": "number"
+    },
+    {
+      "start": 664,
+      "end": 665,
+      "kind": "number"
+    },
+    {
+      "start": 667,
+      "end": 668,
+      "kind": "number"
+    },
+    {
+      "start": 670,
+      "end": 671,
+      "kind": "number"
+    },
+    {
+      "start": 673,
+      "end": 674,
+      "kind": "number"
+    },
+    {
+      "start": 676,
+      "end": 682,
+      "kind": "keyword"
+    },
+    {
+      "start": 700,
+      "end": 703,
+      "kind": "keyword"
+    },
+    {
+      "start": 720,
+      "end": 726,
+      "kind": "keyword"
+    },
+    {
+      "start": 735,
+      "end": 736,
+      "kind": "number"
+    },
+    {
+      "start": 748,
+      "end": 749,
+      "kind": "number"
+    },
+    {
+      "start": 751,
+      "end": 757,
+      "kind": "keyword"
+    },
+    {
+      "start": 758,
+      "end": 761,
+      "kind": "keyword"
+    },
+    {
+      "start": 781,
+      "end": 784,
+      "kind": "keyword"
+    },
+    {
+      "start": 803,
+      "end": 809,
+      "kind": "keyword"
+    },
+    {
+      "start": 825,
+      "end": 827,
+      "kind": "number"
+    },
+    {
+      "start": 828,
+      "end": 831,
+      "kind": "keyword"
+    },
+    {
+      "start": 851,
+      "end": 853,
+      "kind": "number"
+    },
+    {
+      "start": 854,
+      "end": 860,
+      "kind": "keyword"
+    },
+    {
+      "start": 893,
+      "end": 894,
+      "kind": "number"
+    },
+    {
+      "start": 913,
+      "end": 930,
+      "kind": "string"
+    },
+    {
+      "start": 963,
+      "end": 982,
+      "kind": "string"
+    },
+    {
+      "start": 1032,
+      "end": 1040,
+      "kind": "string"
+    },
+    {
+      "start": 1080,
+      "end": 1103,
+      "kind": "string"
+    }
+  ],
+  "syntax_palette": {
+    "keyword": {
+      "red": 0,
+      "green": 0.41568627450980394,
+      "blue": 0.4588235294117647
+    },
+    "string": {
+      "red": 0.28627450980392155,
+      "green": 0.3843137254901961,
+      "blue": 0.25882352941176473
+    },
+    "comment": {
+      "red": 0.34901960784313724,
+      "green": 0.396078431372549,
+      "blue": 0.4588235294117647
+    },
+    "number": {
+      "red": 0.396078431372549,
+      "green": 0.3058823529411765,
+      "blue": 0.5137254901960784
+    }
+  }
+}
+```
+
+Se verificará cuerpo literal, tablas, figuras, notas, subíndices, enlaces y ejecución del código extraído. Revisión serial del mismo agente. Iván Abril Palma; AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; QEA-T091; SYNC-20261206-QEA-PRODUCTION-FINISH.

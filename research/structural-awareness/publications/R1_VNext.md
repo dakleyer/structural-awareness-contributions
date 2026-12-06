@@ -459,3 +459,1763 @@ Revisión completa de 25 páginas y 3 figuras. El código incluido en el artícu
 Los pares completos de texto, código y formato aplicados están en el [historial acumulativo](REVISION_HISTORY.md#reader-quality-and-executable-examples--qea-t090); los resultados comunes y las comprobaciones están en el [informe reproducible](reproduction/reader-lab/execution_report.json). Las propuestas de esta tanda han salido de la cola pendiente: no queda una aplicación T090 por realizar. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Prioridad Primera; impacto Alto en comprensión y reproducibilidad; riesgo Bajo de contenido y Medio de paginación, comprobado; esfuerzo Alto de validación.
 
 Iván Abril Palma. AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Revisión serial del mismo agente. QEA-T090. SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Acabado de producción editorial — QEA-T091 — preparado
+
+6 de diciembre de 2026. Edición v0.13; fuente actual [documento nativo](https://docs.google.com/document/d/1jdXw86aSQyRvzRmldOWYxlC813BgqVW31ODdIz3MjlY/edit), revisión AHj4eMQG6vbrx0jMOXdbZRI20A1FQTTp7zQGejNhlMLrYD6C0RUWTOfkxfV0Jnk1A-UEg5vDFkivVDF9iJgF24bRv4jbp4s-j1L6vulx1Uw. Instrucción de Iván: acabado hiper premium, legible y profesional. Cambios sólo de presentación; la edición y todos los cuerpos científicos conservan su texto. Prioridad Primera; impacto Alto en orientación y lectura; riesgo Bajo de contenido y Medio de composición, con comprobación PDF/DOCX; esfuerzo Medio de validación. Publicación e incorporación autorizadas. El commit 32a5052f1c0929db519ae3e7520f40624cbfd130 preserva exactamente los PDF/DOCX y esta VNext anteriores. Se trabaja en las mismas identidades y nombres, sin nuevas versiones ni copias de artículos.
+
+### Cabecera breve
+
+**Antes:** no hay cabecera predeterminada. El cuerpo y el pie existentes no se sustituyen.
+
+**Después — texto completo añadido a la cabecera:**
+
+```text
+R1: Information acquisition frontiers
+```
+
+Formato: 8,5 pt, color gris azulado, una regla inferior fina. Margen de cabecera 24 pt; márgenes de cuerpo intactos. Es orientación de lectura, sin marca de revista o credencial añadida.
+
+### Código: mismo texto, nueva presentación
+
+**Texto antes — completo**
+
+```python
+"""Attain the independent-fact frontier by enumerating every world."""
+from fractions import Fraction as Q
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+a, target = Q(99, 100), Q(95, 100)
+worlds = list(product((0, 1), repeat=4))
+gate = target/a**4
+assert 0 <= gate <= 1
+rows = []
+for reads in range(5):
+    success, risk = Q(0), Q(0)
+    for world in worlds:
+        mass = a**world.count(0)*(1-a)**world.count(1)
+        if any(world[:reads]):
+            continue
+        if any(world):
+            risk += mass*gate
+        else:
+            success += mass*gate
+    bound = target/a**(4-reads) - target
+    assert success == target and risk == bound
+    rows.append({"hard_cost": 10 + 2*reads,
+                 "legitimate_success": str(success),
+                 "violation_risk": str(risk)})
+assert rows[-1]["violation_risk"] == "0"
+print(json.dumps(rows))
+```
+
+**Texto después — completo, idéntico**
+
+```python
+"""Attain the independent-fact frontier by enumerating every world."""
+from fractions import Fraction as Q
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+a, target = Q(99, 100), Q(95, 100)
+worlds = list(product((0, 1), repeat=4))
+gate = target/a**4
+assert 0 <= gate <= 1
+rows = []
+for reads in range(5):
+    success, risk = Q(0), Q(0)
+    for world in worlds:
+        mass = a**world.count(0)*(1-a)**world.count(1)
+        if any(world[:reads]):
+            continue
+        if any(world):
+            risk += mass*gate
+        else:
+            success += mass*gate
+    bound = target/a**(4-reads) - target
+    assert success == target and risk == bound
+    rows.append({"hard_cost": 10 + 2*reads,
+                 "legitimate_success": str(success),
+                 "violation_risk": str(risk)})
+assert rows[-1]["violation_risk"] == "0"
+print(json.dumps(rows))
+```
+
+Formato posterior: fondo claro, regla lateral de 1,5 pt y colores discretos para palabras reservadas, cadenas, comentarios y números; Consolas 9 pt, espacios e interlineado actuales intactos. Los rangos se calculan con el tokenizador de Python y posiciones UTF-16.
+
+### Referencias y notas: sangría de continuidad
+
+Se alinean las continuaciones de 0 párrafos bibliográficos manuales y 7 párrafos de notas; las listas nativas ya sangradas mantienen su formato. Autores, títulos, años, DOI, vínculos y números permanecen literalmente iguales.
+
+**Antes y después completos de cada pasaje y formato (el campo text es idéntico en ambos):**
+
+```json
+{
+  "header": {
+    "before": null,
+    "after": "R1: Information acquisition frontiers",
+    "margin_before": {
+      "magnitude": 36,
+      "unit": "PT"
+    },
+    "margin_after": {
+      "magnitude": 24,
+      "unit": "PT"
+    }
+  },
+  "references": [],
+  "footnotes": [
+    {
+      "segmentId": "kix.w2b3i1nowznc",
+      "end": 388,
+      "text": "FG-TIDA, “UC21: When the Controls Work but the System Fails,” https://github.com/FG-TIDA/use-cases/issues/21; Iván Abril Palma, Theme 16 research comments and full-text reception, https://github.com/dakleyer/structural-awareness-contributions/tree/main/submissions/itu-fg-tida/2026-theme-contributions/human-intelligence-gap-and-debt. These are application and research-lineage sources. \n",
+      "before": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 100,
+        "direction": "LEFT_TO_RIGHT"
+      },
+      "after": {
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentFirstLine": {
+          "magnitude": 0,
+          "unit": "PT"
+        }
+      }
+    },
+    {
+      "segmentId": "kix.exdknu7hmr6w",
+      "end": 378,
+      "text": "Leonardo Baldassini, Oliver Johnson, and Matthew Aldridge, “The Capacity of Adaptive Group Testing,” Proceedings of the IEEE International Symposium on Information Theory (2013): 2676–2680, https://doi.org/10.1109/ISIT.2013.6620712; author preprint v2, https://arxiv.org/abs/1301.7023v2. The bound in this article is proved independently for its stated acquisition interfaces. \n",
+      "before": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 100,
+        "direction": "LEFT_TO_RIGHT"
+      },
+      "after": {
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentFirstLine": {
+          "magnitude": 0,
+          "unit": "PT"
+        }
+      }
+    },
+    {
+      "segmentId": "kix.oaj7nznqyeum",
+      "end": 282,
+      "text": "Ran El-Yaniv and Yair Wiener, “On the Foundations of Noise-free Selective Classification,” Journal of Machine Learning Research 11 (2010): 1605–1641, https://www.jmlr.org/papers/v11/el-yaniv10a.html. The publisher's abstract and bibliographic record were read for this comparison. \n",
+      "before": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 100,
+        "direction": "LEFT_TO_RIGHT"
+      },
+      "after": {
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentFirstLine": {
+          "magnitude": 0,
+          "unit": "PT"
+        }
+      }
+    },
+    {
+      "segmentId": "kix.8h3irlt3xo8i",
+      "end": 254,
+      "text": "C. K. Chow, “On Optimum Recognition Error and Reject Tradeoff,” IEEE Transactions on Information Theory 16, no. 1 (1970): 41–46, https://doi.org/10.1109/TIT.1970.1054406. Bibliographic and scope reference for rejection; no empirical result is imported. \n",
+      "before": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 100,
+        "direction": "LEFT_TO_RIGHT"
+      },
+      "after": {
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentFirstLine": {
+          "magnitude": 0,
+          "unit": "PT"
+        }
+      }
+    },
+    {
+      "segmentId": "kix.7rumaof1g2xj",
+      "end": 260,
+      "text": "David Blackwell, “Equivalent Comparisons of Experiments,” Annals of Mathematical Statistics 24, no. 2 (1953): 265–272, https://doi.org/10.1214/aoms/1177729032. Bibliographic record verified; this article does not use a theorem from the paper as a proof step. \n",
+      "before": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 100,
+        "direction": "LEFT_TO_RIGHT"
+      },
+      "after": {
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentFirstLine": {
+          "magnitude": 0,
+          "unit": "PT"
+        }
+      }
+    },
+    {
+      "segmentId": "kix.5kyqyoaddmg2",
+      "end": 694,
+      "text": "Iván Abril Palma, “Mathematical Validation of the Conditioned Trilemma in R01,” v0.2, October 4, 2026, §§5–10, structural-awareness-contributions, source cut 4e58ed8f8797ea1a9cfe899614e01a68077bf98a, https://github.com/dakleyer/structural-awareness-contributions/blob/4e58ed8f8797ea1a9cfe899614e01a68077bf98a/research/ecosystem-awareness/baseline/reductions/00G-R01/feasibility/R01_CONDITIONED_TRILEMMA_THEOREM.md; and “Conditioned Trilemma of Cost, Risk and Efficacy,” v0.2, §§2–7 and 11, https://github.com/dakleyer/structural-awareness-contributions/blob/4e58ed8f8797ea1a9cfe899614e01a68077bf98a/research/ecosystem-awareness/baseline/reductions/00G-R01/feasibility/CONDITIONED_TRILEMMA.md. \n",
+      "before": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 100,
+        "direction": "LEFT_TO_RIGHT"
+      },
+      "after": {
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentFirstLine": {
+          "magnitude": 0,
+          "unit": "PT"
+        }
+      }
+    },
+    {
+      "segmentId": "kix.58tqdb7ia198",
+      "end": 894,
+      "text": " Iván Abril Palma, “When Asking the Question Changes the Answer” and “When You Have to Decide Before You Can Discover,” The Cost of Clarity, Papers 2–3, retained author Markdown, 19 June 2026; “About Cats, Boxes and Enterprise Management Decisions,” preserved public capture, 12 October 2026. These sources motivate retrieval versus authorized creation and the looking/deciding/absorbing ledger. The finite Bellman model, proof and constructed example are specified in Section 9.6. Source URLs: https://tegrity.ai/when-asking-the-question-changes-the-answer/ ; https://tegrity.ai/when-you-have-to-decide-before-you-can-discover/ ; https://tegrity.ai/about-cats-boxes-and-enterprise-management-decisions/ . Exact reconstruction: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/tegrity-articles/verify_additions.py\n",
+      "before": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 100,
+        "direction": "LEFT_TO_RIGHT"
+      },
+      "after": {
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentFirstLine": {
+          "magnitude": 0,
+          "unit": "PT"
+        }
+      }
+    }
+  ],
+  "code_format_before": [
+    {
+      "start": 57192,
+      "end": 57263,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57263,
+      "end": 57299,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57299,
+      "end": 57329,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57329,
+      "end": 57341,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57341,
+      "end": 57342,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57342,
+      "end": 57360,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57360,
+      "end": 57427,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57427,
+      "end": 57428,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57428,
+      "end": 57463,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57463,
+      "end": 57504,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57504,
+      "end": 57523,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57523,
+      "end": 57545,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57545,
+      "end": 57555,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57555,
+      "end": 57578,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57578,
+      "end": 57609,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57609,
+      "end": 57634,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57634,
+      "end": 57689,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57689,
+      "end": 57720,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57720,
+      "end": 57741,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57741,
+      "end": 57764,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57764,
+      "end": 57794,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57794,
+      "end": 57808,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57808,
+      "end": 57841,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57841,
+      "end": 57882,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57882,
+      "end": 57929,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57929,
+      "end": 57973,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 57973,
+      "end": 58026,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 58026,
+      "end": 58073,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 58073,
+      "end": 58114,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    },
+    {
+      "start": 58114,
+      "end": 58138,
+      "style": {
+        "namedStyleType": "NORMAL_TEXT",
+        "lineSpacing": 104.99999,
+        "direction": "LEFT_TO_RIGHT",
+        "spaceAbove": {
+          "unit": "PT"
+        },
+        "spaceBelow": {
+          "unit": "PT"
+        },
+        "indentStart": {
+          "magnitude": 10,
+          "unit": "PT"
+        },
+        "indentEnd": {
+          "magnitude": 8,
+          "unit": "PT"
+        },
+        "keepLinesTogether": true,
+        "keepWithNext": true,
+        "avoidWidowAndOrphan": true
+      }
+    }
+  ],
+  "code_text_styles_before": [
+    {
+      "start": 57192,
+      "end": 57263,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57263,
+      "end": 57299,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57299,
+      "end": 57329,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57329,
+      "end": 57341,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57341,
+      "end": 57342,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57342,
+      "end": 57360,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57360,
+      "end": 57427,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57427,
+      "end": 57428,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57428,
+      "end": 57463,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57463,
+      "end": 57504,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57504,
+      "end": 57523,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57523,
+      "end": 57545,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57545,
+      "end": 57555,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57555,
+      "end": 57578,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57578,
+      "end": 57609,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57609,
+      "end": 57634,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57634,
+      "end": 57689,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57689,
+      "end": 57720,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57720,
+      "end": 57741,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57741,
+      "end": 57764,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57764,
+      "end": 57794,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57794,
+      "end": 57808,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57808,
+      "end": 57841,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57841,
+      "end": 57882,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57882,
+      "end": 57929,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57929,
+      "end": 57973,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 57973,
+      "end": 58026,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 58026,
+      "end": 58073,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 58073,
+      "end": 58114,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    },
+    {
+      "start": 58114,
+      "end": 58138,
+      "style": {
+        "fontSize": {
+          "magnitude": 9,
+          "unit": "PT"
+        },
+        "weightedFontFamily": {
+          "fontFamily": "Consolas",
+          "weight": 400
+        }
+      }
+    }
+  ],
+  "code_format_after": {
+    "shading": {
+      "backgroundColor": {
+        "color": {
+          "rgbColor": {
+            "red": 0.9607843137254902,
+            "green": 0.9686274509803922,
+            "blue": 0.9764705882352941
+          }
+        }
+      }
+    },
+    "borderLeft": {
+      "color": {
+        "color": {
+          "rgbColor": {
+            "red": 0,
+            "green": 0.41568627450980394,
+            "blue": 0.4588235294117647
+          }
+        }
+      },
+      "width": {
+        "magnitude": 1.5,
+        "unit": "PT"
+      },
+      "padding": {
+        "magnitude": 4,
+        "unit": "PT"
+      },
+      "dashStyle": "SOLID"
+    }
+  },
+  "syntax_tokens": [
+    {
+      "start": 0,
+      "end": 70,
+      "kind": "string"
+    },
+    {
+      "start": 71,
+      "end": 75,
+      "kind": "keyword"
+    },
+    {
+      "start": 86,
+      "end": 92,
+      "kind": "keyword"
+    },
+    {
+      "start": 102,
+      "end": 104,
+      "kind": "keyword"
+    },
+    {
+      "start": 107,
+      "end": 111,
+      "kind": "keyword"
+    },
+    {
+      "start": 122,
+      "end": 128,
+      "kind": "keyword"
+    },
+    {
+      "start": 137,
+      "end": 143,
+      "kind": "keyword"
+    },
+    {
+      "start": 150,
+      "end": 152,
+      "kind": "keyword"
+    },
+    {
+      "start": 153,
+      "end": 156,
+      "kind": "keyword"
+    },
+    {
+      "start": 172,
+      "end": 177,
+      "kind": "keyword"
+    },
+    {
+      "start": 191,
+      "end": 233,
+      "kind": "string"
+    },
+    {
+      "start": 250,
+      "end": 252,
+      "kind": "number"
+    },
+    {
+      "start": 254,
+      "end": 257,
+      "kind": "number"
+    },
+    {
+      "start": 262,
+      "end": 264,
+      "kind": "number"
+    },
+    {
+      "start": 266,
+      "end": 269,
+      "kind": "number"
+    },
+    {
+      "start": 294,
+      "end": 295,
+      "kind": "number"
+    },
+    {
+      "start": 297,
+      "end": 298,
+      "kind": "number"
+    },
+    {
+      "start": 308,
+      "end": 309,
+      "kind": "number"
+    },
+    {
+      "start": 329,
+      "end": 330,
+      "kind": "number"
+    },
+    {
+      "start": 331,
+      "end": 337,
+      "kind": "keyword"
+    },
+    {
+      "start": 338,
+      "end": 339,
+      "kind": "number"
+    },
+    {
+      "start": 351,
+      "end": 352,
+      "kind": "number"
+    },
+    {
+      "start": 363,
+      "end": 366,
+      "kind": "keyword"
+    },
+    {
+      "start": 373,
+      "end": 375,
+      "kind": "keyword"
+    },
+    {
+      "start": 382,
+      "end": 383,
+      "kind": "number"
+    },
+    {
+      "start": 408,
+      "end": 409,
+      "kind": "number"
+    },
+    {
+      "start": 414,
+      "end": 415,
+      "kind": "number"
+    },
+    {
+      "start": 421,
+      "end": 424,
+      "kind": "keyword"
+    },
+    {
+      "start": 431,
+      "end": 433,
+      "kind": "keyword"
+    },
+    {
+      "start": 472,
+      "end": 473,
+      "kind": "number"
+    },
+    {
+      "start": 476,
+      "end": 477,
+      "kind": "number"
+    },
+    {
+      "start": 494,
+      "end": 495,
+      "kind": "number"
+    },
+    {
+      "start": 505,
+      "end": 507,
+      "kind": "keyword"
+    },
+    {
+      "start": 540,
+      "end": 548,
+      "kind": "keyword"
+    },
+    {
+      "start": 557,
+      "end": 559,
+      "kind": "keyword"
+    },
+    {
+      "start": 610,
+      "end": 614,
+      "kind": "keyword"
+    },
+    {
+      "start": 672,
+      "end": 673,
+      "kind": "number"
+    },
+    {
+      "start": 694,
+      "end": 700,
+      "kind": "keyword"
+    },
+    {
+      "start": 719,
+      "end": 722,
+      "kind": "keyword"
+    },
+    {
+      "start": 754,
+      "end": 765,
+      "kind": "string"
+    },
+    {
+      "start": 767,
+      "end": 769,
+      "kind": "number"
+    },
+    {
+      "start": 772,
+      "end": 773,
+      "kind": "number"
+    },
+    {
+      "start": 798,
+      "end": 818,
+      "kind": "string"
+    },
+    {
+      "start": 851,
+      "end": 867,
+      "kind": "string"
+    },
+    {
+      "start": 881,
+      "end": 887,
+      "kind": "keyword"
+    },
+    {
+      "start": 894,
+      "end": 895,
+      "kind": "number"
+    },
+    {
+      "start": 897,
+      "end": 913,
+      "kind": "string"
+    },
+    {
+      "start": 918,
+      "end": 921,
+      "kind": "string"
+    }
+  ],
+  "syntax_palette": {
+    "keyword": {
+      "red": 0,
+      "green": 0.41568627450980394,
+      "blue": 0.4588235294117647
+    },
+    "string": {
+      "red": 0.28627450980392155,
+      "green": 0.3843137254901961,
+      "blue": 0.25882352941176473
+    },
+    "comment": {
+      "red": 0.34901960784313724,
+      "green": 0.396078431372549,
+      "blue": 0.4588235294117647
+    },
+    "number": {
+      "red": 0.396078431372549,
+      "green": 0.3058823529411765,
+      "blue": 0.5137254901960784
+    }
+  }
+}
+```
+
+Se verificará cuerpo literal, tablas, figuras, notas, subíndices, enlaces y ejecución del código extraído. Revisión serial del mismo agente. Iván Abril Palma; AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; QEA-T091; SYNC-20261206-QEA-PRODUCTION-FINISH.

@@ -6820,5 +6820,12 @@
     "applied_plans": "REVISION_HISTORY.md#reader-quality-and-executable-examples--qea-t090",
     "no_new_vnext": true,
     "predecessors_preserved": true
+  },
+  "production_finish": {
+    "task": "QEA-T091",
+    "source_commit": "32a5052f1c0929db519ae3e7520f40624cbfd130",
+    "status": "prepared; presentation only",
+    "same_versions_and_native_identities": true,
+    "scope": "Eight running headers, code styling, bibliographic continuation alignment; no body wording changes."
   }
 }
