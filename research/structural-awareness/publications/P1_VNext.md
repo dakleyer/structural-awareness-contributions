@@ -515,3 +515,471 @@ El bloque de apertura entrega tres elementos al lector: tesis, aportación espec
 AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.
 
 Estado vigente: aplicado, cotejado y publicado. La intervención consta únicamente del bloque de apertura y del identificador de edición; no cambia el resumen ni las secciones previas. No queda un par de esta tanda pendiente.
+
+
+## Edición de fluidez y comprensión — QEA-T083
+
+Revisión para un lector que llega por primera vez. Se conserva el idioma del artículo. La intervención separa pregunta, definición, resultado y consecuencia; explica términos al introducirlos y organiza ejemplos y conexiones con fuentes en párrafos legibles. Las pruebas, fórmulas, resultados numéricos, figuras, tablas, notas y referencias siguen siendo parte íntegra del manuscrito.
+
+Fuente literal: [v1.7](https://docs.google.com/document/d/1C_C1EeVyWuU14DsAGhWrz4qq4lTXbuvhWh08KE41eY4/edit), publicada en el commit 18b44f33ce2fc4338f529e0267674aec9b2698f8. Se trabaja sobre una edición sucesora v1.8; el predecesor permanece íntegro. Revisor: AGENT-IVAN-CODEX-QEA-READABILITY-20261206, mismo agente, revisión serial. Instrucción de Iván: mejorar fluidez y legibilidad sin perder ni diluir la información; autorización vigente de incorporar y publicar.
+
+Prioridad: Primera. Tanda: edición integral de lectura. Impacto: comprensión más directa del argumento y del uso de cada resultado. Riesgo: Bajo, limitado a formulaciones de prosa; se cotejan las condiciones y la atribución. Esfuerzo: Alto, por la lectura por secciones y la verificación de los ocho documentos y sus exportaciones. Estado: pares preparados, incorporación autorizada en curso.
+
+### READ-P1-01
+
+Ubicación: párrafo fuente 14, índices nativos 1418–2081; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+El desarrollo conecta los resultados del corpus con la reparación diferida y la delegación UC21. Su valor positivo es adquirir la distinción pertinente, conservar pruebas válidas y evitar reconstrucciones innecesarias. La orientación cuántica concreta una familia de selección de consultas que desarrolla el Artículo 3. [1–7,13] Se añade una condición dinámica de suficiencia, un refinamiento finito mínimo de la interfaz y una palabra testigo que identifica la distinción requerida por el siguiente uso. La respuesta numérica recibe además un radio de error óptimo por fibra, con un ejemplo de dos resúmenes de igual tamaño que sólo uno satisface la tolerancia.
+```
+
+Texto después — propuesto completo:
+
+```text
+El artículo aplica estos resultados a la reparación diferida y a la delegación UC21. El objetivo es conseguir la distinción que necesita la decisión, conservar las pruebas válidas y evitar reconstrucciones innecesarias. El Artículo 3 desarrolla la selección de consultas que conecta este trabajo con la computación cuántica. [1–7,13]
+La extensión dinámica establece qué información debe conservar la interfaz a lo largo de las operaciones. Un refinamiento finito mínimo construye esa memoria, y una palabra testigo —una secuencia concreta de operaciones— muestra por qué hace falta cada distinción. Para respuestas numéricas se obtiene además el radio de error óptimo de cada fibra, es decir, de cada grupo de estados que produce el mismo resumen. Dos resúmenes de igual tamaño pueden tener errores distintos: el ejemplo muestra que sólo uno satisface la tolerancia.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-02
+
+Ubicación: párrafo fuente 19, índices nativos 2755–3153; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Es una pregunta de relación entre autorización, premisa, cambio y ejecución. El origen puede conocer el cambio y seguir entregando una respuesta correcta para su tarea. La operación receptora necesita que ese conocimiento alcance la conclusión que dependía de él. Existencia de información en algún participante, entrega de esa información y suficiencia para la decisión son propiedades distintas.
+```
+
+Texto después — propuesto completo:
+
+```text
+La pregunta relaciona la autorización con la premisa de la que dependía, el cambio ocurrido y la ejecución prevista. Quien produjo el dato puede conocer el cambio y seguir dando una respuesta correcta para su tarea. Para justificar la operación, ese conocimiento debe llegar a quien revisa la conclusión afectada.
+Conviene distinguir tres hechos: que alguien tenga la información, que la entregue y que lo entregado baste para decidir. Ninguno implica por sí solo el siguiente.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-03
+
+Ubicación: párrafo fuente 20, índices nativos 3153–3452; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Esta separación es el objeto del artículo. Permite conservar los controles válidos y hacer explícito el trabajo adicional de composición y recalificación: qué conclusión perdió base, qué información necesita y qué continúa justificado. Un agregado de semáforos no responde por sí solo esa pregunta.
+```
+
+Texto después — propuesto completo:
+
+```text
+El artículo estudia esa separación. Los controles que siguen siendo válidos se conservan. El trabajo adicional consiste en identificar qué conclusión perdió su base, qué información necesita y qué parte continúa justificada. La recalificación es la revisión de esa justificación para el uso actual. Un agregado de semáforos no establece por sí solo esas relaciones.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-04
+
+Ubicación: párrafo fuente 22, índices nativos 3497–3937; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Cada afirmación se interpreta para una operación q, un receptor p, un contexto c, un horizonte h y un perfil κ. El perfil declara evidencia admitida, versiones, autoridad, método y capacidad de respuesta. El contexto incluye las condiciones que dan significado a esa operación y a sus premisas; un cambio de contexto puede modificar la pregunta, la validez de una fuente o la relación entre resultados, aun conservando sus valores locales.
+```
+
+Texto después — propuesto completo:
+
+```text
+Cada afirmación se interpreta para una operación q, un receptor p, un contexto c, un horizonte h y un perfil κ. El perfil hace explícitas las condiciones de la evaluación: evidencia admitida, versiones, autoridad, método y capacidad de respuesta.
+El contexto reúne las condiciones que dan significado a la operación y a sus premisas. Un cambio puede alterar la pregunta, la validez de una fuente o la relación entre resultados, aunque los valores de esos resultados sigan siendo los mismos.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-05
+
+Ubicación: párrafo fuente 41, índices nativos 4878–5285; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La admisibilidad material booleana se denota aκ; la respuesta cualificada, rκ. Esta distinción evita confundir la verdad de una condición material con la base disponible para establecerla. Cuando el perfil está completamente evaluado, rκ puede reducirse a aκ; cuando falta una determinación material, la respuesta queda not-evaluable. Un permiso y una predicción de riesgo siguen siendo objetos diferentes.
+```
+
+Texto después — propuesto completo:
+
+```text
+La admisibilidad material booleana se denota aκ: expresa si se cumple la condición material. La respuesta cualificada, rκ, expresa qué puede establecerse con la base disponible. Distinguirlas evita tratar una falta de conocimiento como si fuera el valor de la condición.
+Con un perfil completamente evaluado, rκ puede reducirse a aκ. Si falta una determinación material, la respuesta queda not-evaluable. Un permiso y una predicción de riesgo siguen siendo objetos diferentes.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-06
+
+Ubicación: párrafo fuente 49, índices nativos 7126–7584; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La condición exacta no obliga a una única serialización. Los calificadores de premisa, dependencia, vigencia, recalificación, conflicto y UNKNOWN son una realización operativa del contrato. Un hash, una prueba o un resultado receptor ya cualificado pueden servir si determinan la misma respuesta bajo el perfil y permiten comprobar las obligaciones exigidas. Transportar un campo y ejecutar la función que ese campo necesita son responsabilidades distintas.
+```
+
+Texto después — propuesto completo:
+
+```text
+La condición exacta permite distintas formas de representar la información. Los calificadores de premisa, dependencia, vigencia, recalificación, conflicto y UNKNOWN realizan el contrato de manera operativa. También pueden servir un hash, una prueba o un resultado receptor ya cualificado, si determinan la misma respuesta bajo el perfil y permiten comprobar las obligaciones exigidas.
+Por eso se comprueba tanto qué campo se transporta como qué función se ejecuta con él. Entregar el campo no garantiza haber realizado la comprobación que requiere.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-07
+
+Ubicación: párrafo fuente 50, índices nativos 7584–8097; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La minimalidad correcta es relativa a la tarea. Para una familia de preguntas ℛ, defínase w≈ℛw′ si todas las preguntas r∈ℛ les asignan la misma respuesta. Todo resumen suficiente para esa familia debe separar clases diferentes de ≈ℛ; el cociente Wκ/≈ℛ es la representación informacional más gruesa que conserva todas esas respuestas. Puede codificarse de muchas formas. Esta formulación fortalece la necesidad: lo irrenunciable son las distinciones que la operación necesita, no el nombre de una lista de campos.
+```
+
+Texto después — propuesto completo:
+
+```text
+El resumen mínimo se define respecto de la tarea. Para una familia de preguntas ℛ, defínase w≈ℛw′ si todas las preguntas r∈ℛ les asignan la misma respuesta. Todo resumen suficiente debe distinguir los estados que pertenecen a clases diferentes de ≈ℛ.
+El cociente Wκ/≈ℛ agrupa exactamente los estados que esas preguntas no necesitan distinguir. Es la representación informacional más gruesa que conserva todas sus respuestas, y admite muchas codificaciones. Lo necesario son esas distinciones; una lista concreta de nombres de campos es sólo una forma de representarlas.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-08
+
+Ubicación: párrafo fuente 63, índices nativos 10111–10499; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Cada separación tiene un testigo interpretable. Una diferencia inicial de salida usa la palabra vacía; si los sucesores se separan por una palabra v, sus predecesores se separan por u seguido de v. Un recorrido del grafo de pares obtiene una palabra testigo. Esa palabra explica qué uso futuro necesita una distinción adicional, en vez de pedir más contexto sin una función identificada.
+```
+
+Texto después — propuesto completo:
+
+```text
+Cada separación se explica mediante una secuencia de uso. Si las salidas ya difieren, basta la palabra vacía: no hay que ejecutar ninguna operación. Si los estados sucesores se distinguen mediante una palabra v, los estados anteriores se distinguen ejecutando primero u y después v.
+Un recorrido del grafo de pares obtiene esa palabra testigo. El resultado dice qué uso futuro necesita la distinción adicional y permite pedir el contexto que cumple esa función.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-09
+
+Ubicación: párrafo fuente 71, índices nativos 11522–11951; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+D3-S1 caracteriza respuestas exactas. Si la pregunta receptora pide una cantidad q:W→R con valores y unidades definidos sobre un W finito no vacío, puede fijar una tolerancia absoluta η en lugar de exigir igualdad. Esta extensión se refiere a esa cantidad numérica; justified, not-justified y not-evaluable conservan sus significados propios. Para cada salida s de o, sean m_s=min{q(w):o(w)=s} y M_s=max{q(w):o(w)=s}. [4, §§5–6]
+```
+
+Texto después — propuesto completo:
+
+```text
+Hasta aquí, D3-S1 exige una respuesta exacta. Para una cantidad numérica q:W→R puede admitirse un error absoluto η, siempre con valores y unidades definidos sobre un W finito no vacío. La tolerancia se refiere a esa cantidad; justified, not-justified y not-evaluable conservan sus significados propios.
+Una misma salida s puede corresponder a varios estados. Sus valores extremos son m_s=min{q(w):o(w)=s} y M_s=max{q(w):o(w)=s}. Ese intervalo muestra cuánto deja abierto el resumen. [4, §§5–6]
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-10
+
+Ubicación: párrafo fuente 96, índices nativos 17193–17638; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+El hecho de que C₂ contenga ambas versiones no elimina el problema receptor. C₂ puede establecer que hubo cambio; el receptor necesita que ese cambio se relacione con la autorización utilizada y que llegue al proceso que debe recalificarla. La transversalidad relevante se prueba sobre información y responsabilidad efectivamente disponibles al receptor, aplicando D3-S1, no contando sólo en qué conjuntos aparecen los nombres de las variables.
+```
+
+Texto después — propuesto completo:
+
+```text
+C₂ contiene las dos versiones y permite establecer que hubo un cambio. Para que eso ayude al receptor, el cambio debe vincularse con la autorización utilizada y llegar al proceso encargado de recalificarla.
+La comprobación transversal sigue, por tanto, la información y la responsabilidad que llegan efectivamente al receptor, aplicando D3-S1. Contar en cuántos conjuntos aparecen las variables no comprueba esa ruta.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-11
+
+Ubicación: párrafo fuente 103, índices nativos 19813–20185; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Este resultado explica por qué el problema supera la corrección puntual de una integración. La arquitectura debe reconocer cuándo una conclusión cambió de pregunta o perdió su base, conservar lo que aún permite responder y dirigir la adquisición de evidencia hacia la diferencia material. Volver a consultar el mismo resultado local no garantiza conseguir esa diferencia.
+```
+
+Texto después — propuesto completo:
+
+```text
+La arquitectura debe reconocer cuándo una conclusión cambió de pregunta o perdió su base. A partir de ahí puede conservar lo que todavía sirve y dirigir la búsqueda de evidencia hacia la diferencia material que falta. Esa es una capacidad más amplia que corregir una integración puntual. Repetir la consulta al mismo resultado local puede dejar sin resolver precisamente esa diferencia.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-12
+
+Ubicación: párrafo fuente 112, índices nativos 22399–22870; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La dirección positiva es decisiva: define qué evidencia adicional basta sin reconstruir todos los datos del ecosistema. Una consulta puede separar muchos pares; varias consultas pueden compartir origen y exigir comprobaciones de dependencia. El coste comprende descubrimiento, acceso, cualificación, ejecución, interpretación y mantenimiento. El Artículo 3 construye una codificación exacta de la selección de consultas cuando ese coste es aditivo y el menú está fijado.
+```
+
+Texto después — propuesto completo:
+
+```text
+El resultado también indica cómo reparar la insuficiencia: qué evidencia adicional basta para responder, sin reconstruir todos los datos del ecosistema. Una consulta puede resolver muchos pares; varias consultas pueden compartir origen, lo que exige comprobar sus dependencias.
+El coste incluye descubrir la fuente, acceder a ella, cualificarla, ejecutar la consulta, interpretar la respuesta y mantenerla. Con un menú fijado y costes aditivos, el Artículo 3 da una codificación exacta para elegir las consultas.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-13
+
+Ubicación: párrafo fuente 113, índices nativos 22870–23299; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Una declaración que crea autoridad no es una consulta de lectura. Cuando falta un hecho institucional todavía no constituido, debe realizarse el acto autorizado correspondiente y cualificarse el nuevo estado. SA-U6 y la Field Note de las tres cajas proporcionan la distinción de tipos: recuperar, elicitar y constituir demandan operaciones distintas. Esa diferencia evita pedir a un estimador que fabrique un permiso. [4, §9; 9]
+```
+
+Texto después — propuesto completo:
+
+```text
+Hay que distinguir obtener información de realizar un acto que crea autoridad. Si el hecho institucional aún no existe, la tarea es ejecutar el acto autorizado y cualificar el estado que produce. Una consulta de lectura no realiza ese acto.
+SA-U6 y la Field Note de las tres cajas distinguen recuperar, elicitar y constituir. Cada tarea requiere su operación; esa separación impide pedir a un estimador que fabrique un permiso. [4, §9; 9]
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-14
+
+Ubicación: párrafo fuente 141, índices nativos 24963–25468; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La utilidad puede aparecer sin añadir información de Shannon: una conclusión ya implicada por datos públicos puede ser costosa de redemostrar, mientras una prueba vigente resulta barata de verificar. A la inversa, acumular resultados muy precisos sobre variables irrelevantes puede no añadir información para la nueva pregunta; SA-V3 construye una familia donde una propiedad cualificada aporta la diferencia pertinente. Estas dos ventajas tienen causas distintas y deben medirse por separado. [2, §§4–5]
+```
+
+Texto después — propuesto completo:
+
+```text
+Puede ahorrarse trabajo sin añadir información de Shannon. Aunque unos datos públicos ya impliquen una conclusión, volver a demostrarla puede ser caro y verificar una prueba vigente puede ser barato.
+También puede ocurrir lo contrario: acumular resultados muy precisos sobre variables irrelevantes no aporta la distinción que exige la nueva pregunta. SA-V3 construye una familia donde una propiedad cualificada sí aporta esa diferencia. El ahorro de trabajo y la ganancia de información pertinente tienen causas distintas y se miden por separado. [2, §§4–5]
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-15
+
+Ubicación: párrafo fuente 144, índices nativos 26112–26662; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+El lenguaje de secciones, contextos y compatibilidad proviene de la teoría de contextualidad en haces. D3 usa ese lenguaje para separar resultados locales y admisibilidad receptora. El objeto enriquecido contiene, además, una condición de admisibilidad de la operación. Que un pegado viole esa condición no prueba por sí solo contextualidad física o la inexistencia de secciones globales del soporte empírico de Abramsky–Brandenburger. La correspondencia se declara entre objetos concretos y las pruebas propias establecen el resultado receptor. [8]
+```
+
+Texto después — propuesto completo:
+
+```text
+El lenguaje matemático de secciones, contextos y compatibilidad procede de la teoría de contextualidad en haces. D3 emplea ese lenguaje para describir cómo se reúnen los resultados locales y qué condición debe cumplir la operación que los recibe. El modelo añade expresamente esa condición de admisibilidad.
+Puede existir un pegado de los datos y fallar esa condición. Ese hecho establece el resultado receptor por su prueba propia; no establece por sí solo contextualidad física ni ausencia de secciones globales en el soporte empírico de Abramsky–Brandenburger. La conexión con ese formalismo requiere declarar la correspondencia entre sus objetos. [8]
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-16
+
+Ubicación: párrafo fuente 146, índices nativos 26964–27427; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La computación cuántica recibe un problema cualificado: qué estados se admiten, qué respuesta se busca, qué fuentes se permiten, qué restricciones valen y qué precisión se exige. El Artículo 3 transforma la selección de consultas de D3-R1 en un Hamiltoniano de coste. El recurso cuántico puede explorar candidatos; el receptor verifica la separación y la vigencia del perfil. Esa relación hace que la orientación cuántica tenga una función operacional explícita.
+```
+
+Texto después — propuesto completo:
+
+```text
+Antes de calcular se fija el problema: qué estados se admiten, qué respuesta se busca, qué fuentes se permiten, qué restricciones valen y qué precisión se exige. Esa es la cualificación del problema que recibe el cálculo cuántico.
+El Artículo 3 convierte la selección de consultas de D3-R1 en un Hamiltoniano de coste. El recurso cuántico explora candidatos, y el receptor verifica que separen los pares necesarios y que el perfil siga vigente. Así queda definida la función operativa de la vía cuántica.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-17
+
+Ubicación: párrafo fuente 155, índices nativos 30059–30582; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La evaluación principal conserva R2 → freeze → R3. Ambos participantes demuestran primero su solución del contexto conocido, con toda su adaptación legítima. Se congelan reglas, fuentes, permisos, recursos y mecanismos generales. Un cambio posterior admitido introduce una necesidad que esa preparación específica no cubre. Se mide reconocimiento de pérdida de fundamento, adquisición legítima de evidencia, reutilización válida, recuperación y continuidad. Una reparación creada después cuenta como nueva preparación. [5]
+```
+
+Texto después — propuesto completo:
+
+```text
+La evaluación sigue R2 → freeze → R3. Primero, ambos participantes muestran cómo resuelven el contexto conocido, con toda su adaptación legítima. Después se fijan las reglas, las fuentes, los permisos, los recursos y los mecanismos generales.
+Un cambio posterior admitido introduce una necesidad que la preparación específica no cubre. Se mide si el sistema reconoce qué perdió fundamento, obtiene evidencia legítima, reutiliza lo válido y recupera la continuidad. Una reparación creada después de conocer ese cambio se registra como nueva preparación. [5]
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-18
+
+Ubicación: párrafo fuente 161, índices nativos 31616–32363; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La campaña 00K registra 379 pruebas simbólicas; A16 conserva contra-modelos de independencia relativa y A22 realiza 64 firmas en su modelo simplificado. A14 documenta correcciones y 77 comprobaciones adicionales, manteniendo identificados los comparadores de lógica compartida. A23 retiró el cierre general de las seis implicaciones: las proyecciones finitas sostienen P1/P2/P4 y mantienen contra-modelos P3/P5/P6 bajo revisión de fidelidad semántica. Los 65.536 estados pertenecen a la formulación antigua; la reconstrucción usa proyecciones exactas de expresiones sobre 33 campos. Son resultados reproducibles con preguntas y alcances propios. El cubo P1–P6, la firma de premisa y el estado del optimizador conservan sus significados. [6,16–17]
+```
+
+Texto después — propuesto completo:
+
+```text
+La campaña 00K registra 379 pruebas simbólicas.
+A16 conserva contra-modelos de independencia relativa y A22 realiza 64 firmas en su modelo simplificado.
+A14 documenta correcciones y 77 comprobaciones adicionales, manteniendo identificados los comparadores de lógica compartida.
+A23 retiró el cierre general de las seis implicaciones: las proyecciones finitas sostienen P1/P2/P4 y mantienen contra-modelos P3/P5/P6 bajo revisión de fidelidad semántica.
+Los 65.536 estados pertenecen a la formulación antigua; la reconstrucción usa proyecciones exactas de expresiones sobre 33 campos.
+Son resultados reproducibles con preguntas y alcances propios. El cubo P1–P6, la firma de premisa y el estado del optimizador conservan sus significados. [6,16–17]
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-19
+
+Ubicación: párrafo fuente 163, índices nativos 32733–33178; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Entregables: contrato receptor con pregunta y perfil; contra-modelos finitos que muestren insuficiencia de resúmenes; ejemplos positivos de restauración de suficiencia; comparación prospectiva con contabilidad completa; interfaz hacia el selector variacional y hacia certificados QAVA. D4 consume estas obligaciones para su examen de cobertura y su propuesta de estandarización. Los documentos del dossier no son por sí mismos normas adoptadas.
+```
+
+Texto después — propuesto completo:
+
+```text
+El trabajo entrega un contrato receptor que fija pregunta y perfil; contra-modelos finitos que muestran cuándo un resumen no basta; y ejemplos de cómo recuperar la suficiencia. Añade una comparación prospectiva con contabilidad completa y una interfaz tanto con el selector variacional como con los certificados QAVA.
+D4 utiliza esas obligaciones para examinar cobertura y proponer estandarización. Los documentos del dossier conservan su condición de propuestas e investigación; no son por sí mismos normas adoptadas.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-20
+
+Ubicación: párrafo fuente 180, índices nativos 38466–39260; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Ecosystem Awareness aporta una capacidad general de conservar fronteras y evidencias revisables, reconocer esa pérdida, conseguir la distinción pertinente y conservar las pruebas que siguen siendo aplicables. El corpus ofrece clases positivas de información, reducción de trabajo y plasticidad operacional que sustentan esa aportación. Su unión con cuántica se vuelve concreta al mantener cualificado el problema que se calcula y al seleccionar, con verificación posterior, la recalificación necesaria. La suficiencia dinámica añade un producto verificable: la memoria estable y la secuencia de uso que justifica cada nueva distinción. La respuesta numérica recibe además un radio de error óptimo por fibra, con un ejemplo de dos resúmenes de igual tamaño que sólo uno satisface la tolerancia.
+```
+
+Texto después — propuesto completo:
+
+```text
+Ecosystem Awareness permite conservar fronteras y evidencias revisables, reconocer cuándo una conclusión pierde su base, obtener la distinción pertinente y mantener las pruebas aplicables. El corpus sustenta ese trabajo con clases positivas de información, reducción de esfuerzo y plasticidad operacional.
+La conexión con cuántica consiste en mantener cualificado el problema que se calcula y seleccionar la recalificación necesaria con verificación posterior. La extensión dinámica entrega una memoria estable y la secuencia de uso que justifica cada distinción nueva. La extensión numérica entrega el radio de error óptimo por fibra: el ejemplo demuestra que dos resúmenes de igual tamaño pueden diferir en si satisfacen la tolerancia.
+```
+
+Razón: Una idea por párrafo, términos explicados al introducirlos y relación explícita entre condición, resultado y uso. Impacto Alto; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-21
+
+Ubicación: párrafo fuente 89, índices nativos 14557–15494; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+La reparación puede ser pequeña: una observación independiente que establezca la cobertura de captura, o un segundo canal que distinga esos estados. Una señal de fallo sólo ayuda si llega realmente al receptor y separa el par pertinente; no se supone disponible por escribirla en el modelo. Así, ausencia de registro, negativo comprobado y captura no cualificada conservan significados distintos. Esta es la traducción operativa del evento de formalización de The Given Universe, §4, y de sus Field Notes, A4: localizar qué distinción faltó al entrar y qué evidencia permite recuperarla. Fuente de autor: https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A . La construcción de dos estados es la instancia explicativa desarrollada aquí.
+```
+
+Texto después — propuesto completo:
+
+```text
+La reparación puede ser pequeña: una observación independiente que establezca la cobertura de captura, o un segundo canal que distinga esos estados. Una señal de fallo sólo ayuda si llega realmente al receptor y separa el par pertinente; no se supone disponible por escribirla en el modelo. Así, ausencia de registro, negativo comprobado y captura no cualificada conservan significados distintos.
+Esta es la traducción operativa del evento de formalización de The Given Universe, §4, y de sus Field Notes, A4: localizar qué distinción faltó al entrar y qué evidencia permite recuperarla. Fuente de autor: https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A . La construcción de dos estados es la instancia explicativa desarrollada aquí.
+```
+
+Razón: Dividir el párrafo en unidades de argumento y consecuencia, conservando literalmente todas sus palabras, signos, cifras y referencias. Impacto Medio; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-22
+
+Ubicación: párrafo fuente 166, índices nativos 34183–34910; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Estos datos dan una instancia operativa del problema de la interfaz: comparar tasas puede servir para describir frecuencias, pero no identifica qué respuestas requieren revisión. Permutar los identificadores conservando los recuentos deja intacta la tasa y puede cambiar la respuesta correcta a «¿debe revisarse este caso?». Para esa pregunta receptora hacen falta la asociación caso–evaluador–etiqueta y la definición de la categoría, no sólo el agregado. El teorema especifica exactamente qué distinción debe recuperarse; el conjunto externo muestra por qué esa distinción importa en una evaluación publicada. El acuerdo medido describe coincidencia entre jueces, sin aportar por sí mismo una referencia de corrección. [FG1]
+```
+
+Texto después — propuesto completo:
+
+```text
+Estos datos dan una instancia operativa del problema de la interfaz: comparar tasas puede servir para describir frecuencias, pero no identifica qué respuestas requieren revisión. Permutar los identificadores conservando los recuentos deja intacta la tasa y puede cambiar la respuesta correcta a «¿debe revisarse este caso?».
+Para esa pregunta receptora hacen falta la asociación caso–evaluador–etiqueta y la definición de la categoría, no sólo el agregado. El teorema especifica exactamente qué distinción debe recuperarse; el conjunto externo muestra por qué esa distinción importa en una evaluación publicada. El acuerdo medido describe coincidencia entre jueces, sin aportar por sí mismo una referencia de corrección. [FG1]
+```
+
+Razón: Dividir el párrafo en unidades de argumento y consecuencia, conservando literalmente todas sus palabras, signos, cifras y referencias. Impacto Medio; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-23
+
+Ubicación: párrafo fuente 175, índices nativos 36860–37870; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+El caso remitido por el autor a la consulta OECD Law as Code el 17 de septiembre de 2026 hace operativa la pregunta de este artículo: un agente combina reglas de distintas autoridades o versiones mientras una excepción de aplicabilidad sigue abierta. Dos situaciones pueden producir el mismo resultado local y exigir distinta respuesta a la pregunta receptora. D3-S1 entrega la prueba decisiva: mostrar ese par o construir un decodificador que responda correctamente en toda la fibra. Una resolución competente que establece una nueva condición produce otro estado, con su autor, alcance y fecha; D3-C1 y el cociente operativo permiten comprobar qué distinciones y transiciones debe conservar la interfaz. La aportación convierte un problema de aplicabilidad normativa en un objeto verificable: pregunta, mundos admitidos, distinción necesaria y vía cualificada para recuperarla. La comunicación a la OCDE documenta el origen de la aplicación; el argumento matemático y su certificado sostienen la conclusión.
+```
+
+Texto después — propuesto completo:
+
+```text
+El caso remitido por el autor a la consulta OECD Law as Code el 17 de septiembre de 2026 hace operativa la pregunta de este artículo: un agente combina reglas de distintas autoridades o versiones mientras una excepción de aplicabilidad sigue abierta. Dos situaciones pueden producir el mismo resultado local y exigir distinta respuesta a la pregunta receptora.
+D3-S1 entrega la prueba decisiva: mostrar ese par o construir un decodificador que responda correctamente en toda la fibra. Una resolución competente que establece una nueva condición produce otro estado, con su autor, alcance y fecha; D3-C1 y el cociente operativo permiten comprobar qué distinciones y transiciones debe conservar la interfaz.
+La aportación convierte un problema de aplicabilidad normativa en un objeto verificable: pregunta, mundos admitidos, distinción necesaria y vía cualificada para recuperarla. La comunicación a la OCDE documenta el origen de la aplicación; el argumento matemático y su certificado sostienen la conclusión.
+```
+
+Razón: Dividir el párrafo en unidades de argumento y consecuencia, conservando literalmente todas sus palabras, signos, cifras y referencias. Impacto Medio; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
+### READ-P1-VERSION
+
+Ubicación: párrafo fuente 2, índices nativos 111–209; fuente v1.7.
+
+Texto antes — viejo literal completo:
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.7
+```
+
+Texto después — propuesto completo:
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.8
+```
+
+Razón: Identificar la nueva edición de lectura; conservar la fecha de origen y las referencias históricas. Impacto Bajo; riesgo Bajo. Dependencia: conservar la misma formulación matemática, los supuestos, los datos y la procedencia; verificar texto completo y objetos al exportar.
+
