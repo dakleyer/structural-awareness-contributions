@@ -7,13 +7,13 @@
   "articles": [
     {
       "id": "P1",
-      "drive": "https://docs.google.com/document/d/1n-Q1rByn9SzHevW8w_FW7IYmp9N0VPJo6cggM4BzigI/edit",
-      "version": "v1.11",
+      "drive": "https://docs.google.com/document/d/1uo0GsIdTOs3IylSdAV7Vh_lS2xhtrOyFxA0ThwBO78k/edit",
+      "version": "v1.12",
       "slug": "Obstruction_and_Interface_Sufficiency",
       "title": "El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto",
       "scope": "Static interface sufficiency and the coarsest stable memory for declared future operations.",
       "language": "es",
-      "predecessor_drive_id": "1_8hyBR-eedhns1CoL1jWGt4tRhM-q7TdjZr191rtN7c",
+      "predecessor_drive_id": "1n-Q1rByn9SzHevW8w_FW7IYmp9N0VPJo6cggM4BzigI",
       "preserved_predecessor_drive_ids": [
         "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
         "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8",
@@ -25,18 +25,19 @@
         "1C_C1EeVyWuU14DsAGhWrz4qq4lTXbuvhWh08KE41eY4",
         "1DqOnI0mhvGeM-G5vBcRZR_L7XNOnjUc2FTgPbIly2oE",
         "1_2vkxt5AJTw34RDwS-oqTJjf_a6E02xKu6YXSQs07tw",
-        "1_8hyBR-eedhns1CoL1jWGt4tRhM-q7TdjZr191rtN7c"
+        "1_8hyBR-eedhns1CoL1jWGt4tRhM-q7TdjZr191rtN7c",
+        "1n-Q1rByn9SzHevW8w_FW7IYmp9N0VPJo6cggM4BzigI"
       ]
     },
     {
       "id": "P2",
-      "drive": "https://docs.google.com/document/d/1UJ3xsbwzG8UleZWNzFUQTuFgjWchVgm4NquXS1n89UY/edit",
-      "version": "v0.14",
+      "drive": "https://docs.google.com/document/d/1vY25ML6VrviZzcftIZrQqL6c8o5-cz0cN4xfKGmDleo/edit",
+      "version": "v0.15",
       "slug": "From_Component_Validity_to_Decision_Validity",
       "title": "De la validez de los componentes a la validez de la decisión",
       "scope": "Common acceptable-path witnesses, inclusion-minimal control conflicts and architectural evidence for a concrete decision.",
       "language": "es",
-      "predecessor_drive_id": "1rCcdzOJyrpyv5Tp5DXGcHGA22zEk-bihEWNuIH8J07k",
+      "predecessor_drive_id": "1UJ3xsbwzG8UleZWNzFUQTuFgjWchVgm4NquXS1n89UY",
       "preserved_predecessor_drive_ids": [
         "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc",
         "15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw",
@@ -47,18 +48,19 @@
         "1uIe0JJF4D30zR0Y_ShZpwhe9b9JHgqaaPYuimwzrAcQ",
         "1uYBSay7KXBXl-Z7jJlQJMLRxKjLQquRY30gBdTqsKjk",
         "1uN0QkTgQxkj8I5e0Z1gXpjRroJkxSryv-K0dXOkdoss",
-        "1rCcdzOJyrpyv5Tp5DXGcHGA22zEk-bihEWNuIH8J07k"
+        "1rCcdzOJyrpyv5Tp5DXGcHGA22zEk-bihEWNuIH8J07k",
+        "1UJ3xsbwzG8UleZWNzFUQTuFgjWchVgm4NquXS1n89UY"
       ]
     },
     {
       "id": "P3",
-      "drive": "https://docs.google.com/document/d/1a7JUecTplRLTg1hGO92buhhlh2pjeeQAU8Ms_mSQ_xQ/edit",
-      "version": "v0.16",
+      "drive": "https://docs.google.com/document/d/1Gb71qwJskzZN__D8LOhqOI7k3qju7Z-f0lVEKFA47uU/edit",
+      "version": "v0.17",
       "slug": "Minimal_Requalification_QUBO_Ising",
       "title": "De la obstrucción a la recalificación mínima — QUBO/Ising",
       "scope": "Exact minimum-cost query selection with QUBO/Ising encoding and witness-driven global certification. Finite minimum-history-window sufficiency with a minimality witness and complete-oracle call bound.",
       "language": "es",
-      "predecessor_drive_id": "1Eprwx2Sw6FBLpiD_DG4O5L6hnYcDwafb-afK0W7vY08",
+      "predecessor_drive_id": "1a7JUecTplRLTg1hGO92buhhlh2pjeeQAU8Ms_mSQ_xQ",
       "preserved_predecessor_drive_ids": [
         "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
         "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0",
@@ -70,18 +72,19 @@
         "1q2vRM-Ui1oNMjw3m5Stm6GrYGHqz6NyVxUX2Y91rQIY",
         "1CmZ5A789s26BEeYi--XClNc-YCoyvsaeN-Vio7JGZ5M",
         "1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg",
-        "1Eprwx2Sw6FBLpiD_DG4O5L6hnYcDwafb-afK0W7vY08"
+        "1Eprwx2Sw6FBLpiD_DG4O5L6hnYcDwafb-afK0W7vY08",
+        "1a7JUecTplRLTg1hGO92buhhlh2pjeeQAU8Ms_mSQ_xQ"
       ]
     },
     {
       "id": "P4",
-      "drive": "https://docs.google.com/document/d/1au9JpzdEeKDO02W6N5jiqNS5gv_ceQ04n1B5QuDpxtU/edit",
-      "version": "v0.15",
+      "drive": "https://docs.google.com/document/d/15b2SuK8nZfBK4rRDqzxVhsuEv_X34TWidKDNlizGybs/edit",
+      "version": "v0.16",
       "slug": "Adaptive_Quantum_Assessment_Requalification",
       "title": "Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto",
       "scope": "Adaptive assessment and quantified reuse of certificates under operator defects. Jointly executable certificate renewal under shared qualified resources.",
       "language": "es",
-      "predecessor_drive_id": "1om8FufjG2prvQ11SEXOxoO9vYko8TrgSEshdj4UjSPY",
+      "predecessor_drive_id": "1au9JpzdEeKDO02W6N5jiqNS5gv_ceQ04n1B5QuDpxtU",
       "preserved_predecessor_drive_ids": [
         "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
         "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ",
@@ -93,36 +96,38 @@
         "1Z4T86Vi_Ah3LWP5TrGqCS7lTc7ArxqeTPJz5Co3nwm8",
         "1guI7_C5b4xHFWKJh3pCqZgml8tPh9ujaXRbqYI7L1ng",
         "1D_QmWBTr2kCEc86LyGxScOH57UfAM55pUyjGx3km7Ho",
-        "1om8FufjG2prvQ11SEXOxoO9vYko8TrgSEshdj4UjSPY"
+        "1om8FufjG2prvQ11SEXOxoO9vYko8TrgSEshdj4UjSPY",
+        "1au9JpzdEeKDO02W6N5jiqNS5gv_ceQ04n1B5QuDpxtU"
       ]
     },
     {
       "id": "A4-S1",
-      "drive": "https://docs.google.com/document/d/1NKpUthinyFdo7ztjoNA6lurbEAEqkuJgF7Rc36bnPbI/edit",
-      "version": "v0.9",
+      "drive": "https://docs.google.com/document/d/1uUs3sBmqsgpGE_vt9P69lT130jytan_vZkXTYIikN28/edit",
+      "version": "v0.10",
       "slug": "Local_Compatibility_Global_Admissibility_UC21",
       "title": "Compatibilidad local, admisibilidad global y recalificación — suplemento UC21",
       "scope": "Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate.",
       "language": "es",
-      "predecessor_drive_id": "1ZVNZHhewuvhvNuvzZXo_iDTQD6OjVr9YLeuU9prHpH8",
+      "predecessor_drive_id": "1NKpUthinyFdo7ztjoNA6lurbEAEqkuJgF7Rc36bnPbI",
       "preserved_predecessor_drive_ids": [
         "1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo",
         "1i3VTohp_zUWzz6pIzMr0g4WVS1Ar7YAkFF8CCZ8Gm0w",
         "1NalQxfFdbfghnQFuVuyWPz2H8YbaWrBE2UJAJc4XLmg",
         "1GdIsf4rrR4g2WJtFQIBazLFw3fnszqXazpox245YUSw",
         "15CWteCtXgxXfRXVOEsZN2_xlCOt0iGejOMgYCQroD9k",
-        "1ZVNZHhewuvhvNuvzZXo_iDTQD6OjVr9YLeuU9prHpH8"
+        "1ZVNZHhewuvhvNuvzZXo_iDTQD6OjVr9YLeuU9prHpH8",
+        "1NKpUthinyFdo7ztjoNA6lurbEAEqkuJgF7Rc36bnPbI"
       ]
     },
     {
       "id": "P5-R1",
-      "drive": "https://docs.google.com/document/d/1eoDFiPL2pFqj0L0XlAQXS1itxtQyhKycULpqQWs0cUw/edit",
-      "version": "v0.11",
+      "drive": "https://docs.google.com/document/d/1QYLU1mOD-dYzFoIp3DMh7cWez-rgu_5At9wS19zXvYM/edit",
+      "version": "v0.12",
       "slug": "Information_Acquisition_Frontiers",
       "title": "Information Acquisition Frontiers for Safe and Effective Agentic Decisions",
       "scope": "Information-acquisition frontiers and finite clarification policies with authorized state creation, cost and time.",
       "language": "en",
-      "predecessor_drive_id": "11RmGSnPfye2B1eySTcnZH8VrJbA-2lpiXyMBYkRY4L4",
+      "predecessor_drive_id": "1eoDFiPL2pFqj0L0XlAQXS1itxtQyhKycULpqQWs0cUw",
       "preserved_predecessor_drive_ids": [
         "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY",
         "1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k",
@@ -132,18 +137,19 @@
         "14vo4A1hNVcivZBS9jW7i-oPtQoiyDoWo5Vmf3KWzy8Y",
         "1iFonk3oW8RqRc1Au5I_6e5d7K1SCG0ZIyXGgCUcVoE0",
         "1i54C5pXt8H8lc4QAHM_B_OXJQMiOUrc_XpfFvopw7TQ",
-        "11RmGSnPfye2B1eySTcnZH8VrJbA-2lpiXyMBYkRY4L4"
+        "11RmGSnPfye2B1eySTcnZH8VrJbA-2lpiXyMBYkRY4L4",
+        "1eoDFiPL2pFqj0L0XlAQXS1itxtQyhKycULpqQWs0cUw"
       ]
     },
     {
       "id": "P6-R2",
-      "drive": "https://docs.google.com/document/d/1GkbJISg1E_Rya7pv7pMpAYtwVd2hnNQzY-pHaxineRQ/edit",
-      "version": "v0.12",
+      "drive": "https://docs.google.com/document/d/19gsGHsvUyZH7WPLJS3eJaP5cmfTjOA8zQJ4q8Skk0Wg/edit",
+      "version": "v0.13",
       "slug": "Effective_Human_Contribution",
       "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
       "scope": "Effective human contribution with jointly admissible qualified slots, shared execution resources and atomic reservation.",
       "language": "en",
-      "predecessor_drive_id": "1S16b7ydc2_PiEKXmgwvU_UOYQuhzhATLZ7OCt2jAJyo",
+      "predecessor_drive_id": "1GkbJISg1E_Rya7pv7pMpAYtwVd2hnNQzY-pHaxineRQ",
       "preserved_predecessor_drive_ids": [
         "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A",
         "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA",
@@ -154,18 +160,19 @@
         "1mRcxfJLjJl51wdkLiZUMLsSyfnYonSeNrFvAFTJ1I-Q",
         "170I60AynhqQ6WSRPEV3USmqLzmWQ3A91JjFvtMrJNhg",
         "1SpZ77-M7SG5CPIRsp06olF-5Wvf-IIKd5GhCrRdBdZY",
-        "1S16b7ydc2_PiEKXmgwvU_UOYQuhzhATLZ7OCt2jAJyo"
+        "1S16b7ydc2_PiEKXmgwvU_UOYQuhzhATLZ7OCt2jAJyo",
+        "1GkbJISg1E_Rya7pv7pMpAYtwVd2hnNQzY-pHaxineRQ"
       ]
     },
     {
       "id": "P7-R3",
-      "drive": "https://docs.google.com/document/d/1Svm1qOY07EM5rIhUQJgTvUykGrJY9uDeT_rU89GuXP8/edit",
-      "version": "v0.14",
+      "drive": "https://docs.google.com/document/d/1kNOylHXRWuWS69BWTZlC5iwfb3Iunt8-b87XuTYZjlE/edit",
+      "version": "v0.15",
       "slug": "Prospective_Warning_Frontiers",
       "title": "Prospective Warning of Systemic Failures from Partial Evidence",
       "scope": "Exact detection and acquisition, source-quality and receiving frontiers, logged-query calibration and priced finite-frame diagnosis.",
       "language": "en",
-      "predecessor_drive_id": "1mhID9OPbQqDDC4zkmMsnvoCYRbkdOveDGaj3u7KLqrg",
+      "predecessor_drive_id": "1Svm1qOY07EM5rIhUQJgTvUykGrJY9uDeT_rU89GuXP8",
       "preserved_predecessor_drive_ids": [
         "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
         "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
@@ -179,7 +186,8 @@
         "13re0OJu-_sL2eAmc5MfmLlxfxWOZX6Rm1uNl71n7ufE",
         "1MDAEYcsnelG4epoYhshPJD2F3dqgSR8oHUUycTJKvXY",
         "1xJtl0W8uxvF-B7RkM6VW5f20ZtMnGiqI63AI6X22BZs",
-        "1mhID9OPbQqDDC4zkmMsnvoCYRbkdOveDGaj3u7KLqrg"
+        "1mhID9OPbQqDDC4zkmMsnvoCYRbkdOveDGaj3u7KLqrg",
+        "1Svm1qOY07EM5rIhUQJgTvUykGrJY9uDeT_rU89GuXP8"
       ]
     }
   ],
@@ -1266,53 +1274,53 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 55226,
-      "sha256": "82a9118f5727876a2096c0f082a4259021d23d519f856669d284721e7c427cd4"
+      "bytes": 56790,
+      "sha256": "194c755bd10a991920daf3f5b279ffcdf72627f5e64cfc1d37a2656750d0be8f"
     },
     {
       "file": "P2_VNext.md",
-      "bytes": 40350,
-      "sha256": "8e86c920971f75def1023c26d499af20d1ad0d643e5a14821204e6bab93154d3"
+      "bytes": 41949,
+      "sha256": "181fdd5228e96fd458c099a4018288e000662705189cf2047119305403dea51a"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 55357,
-      "sha256": "364b3dc44519baee870f09bb5d33b47773187456444fa0d5216f1ba96c307517"
+      "bytes": 56927,
+      "sha256": "56861dd8f078bdeb10e46ed799ba99502378612ce134a80c1c2bd51fbbfebce8"
     },
     {
       "file": "P4_VNext.md",
-      "bytes": 52996,
-      "sha256": "d21b2cf547029056b631e17b4111f25b290460cb39d86246228f446a9e1d2d8d"
+      "bytes": 54575,
+      "sha256": "a554c46b39fcf1a818494770ea0bcf49c86c69a4fc71f0178cdf02b4ac7ab555"
     },
     {
       "file": "R1_VNext.md",
-      "bytes": 45992,
-      "sha256": "4ffa60a5770101aaad149e000d4b1d91454da52905d767b10fa3d4b0445918b6"
+      "bytes": 47657,
+      "sha256": "bd16d4a7b6f01c700875c8090d4f2e7cbd1ed9019d4226c14466d9f4b64da304"
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 126496,
-      "sha256": "ea8735ab508f9a4cdd28f05222f3dbbb354778125d5ef5414f3d80cb8572c113"
+      "bytes": 128182,
+      "sha256": "447123516951bd9f07b125e6327f83fbb1704358980231413bce114da1a6698c"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 206132,
-      "sha256": "170caa7bf768a00a5f055368b420a913f0a7361b3c3f7af4ded61b0dd3bb12e6"
+      "bytes": 207796,
+      "sha256": "25f3045e5e6b3361d0e4d3d7880e9e4efffad852175446dd5dde54c836508959"
     },
     {
       "file": "A4-S1_VNext.md",
-      "bytes": 25260,
-      "sha256": "8ed82db41267a9f637273be52f8028d7dede9964c218b565adbf9259aa485adc"
+      "bytes": 26858,
+      "sha256": "321893465736738eb7d95cffc2d27d27555d230471ca107eb094962125825d8a"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 3267361,
-      "sha256": "a24e4eab06587ca994025230b39bb9a0b0bdeb98b04b2d8f479ced3295ee14c6"
+      "bytes": 3350836,
+      "sha256": "82fa384265341f9a4e45f0664cda0afed673f5402f660150a3e7fa90d729704a"
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 25749,
-      "sha256": "d7c668b60eb0d5060bbaf39eb0a9766bb812d3a3f3ddd032f51a9d6dc4470b8c"
+      "bytes": 27410,
+      "sha256": "4b58177de10182d704aa802592c05e4f1d9518dc7b545e8278695c5ece754003"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.10.md",
@@ -1583,6 +1591,546 @@
       "file": "P7-R3_Prospective_Warning_Frontiers_v0.14.md",
       "bytes": 101993,
       "sha256": "ae76a8a1cf333111fa06b60b782eabf75b798957556cab9eec04570d2f44989d"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.13.md",
+      "bytes": 87168,
+      "sha256": "1a1595bc058f94044a005052a8521bc45764bd8dd9fdcfd19d3cc9d7a6fb4bee"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.15.md",
+      "bytes": 102566,
+      "sha256": "b0d5206e31e5b5dda989c63955ac766383052b61f55b01bad65f1db520fa340d"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.12.pdf",
+      "bytes": 2037344,
+      "sha256": "fa333430a28a8820f759e0d1d77a1c8391b7d6599d329386f2ac2126e4269ab9"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.12.docx",
+      "bytes": 1820305,
+      "sha256": "ff3cc83104dca3cb523ce3c56691af022c41a2390ef03e9dfac3c5b003aec384"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.15.pdf",
+      "bytes": 2693424,
+      "sha256": "17ef2aee2c1ae211f88d262a26c999234e203a41647f0d58526ba6879ee61e64"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.15.docx",
+      "bytes": 4234970,
+      "sha256": "65d886b443c8ccf0528ac01d2832fde5721145e6acc36169612a2f87a9123a8e"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.17.pdf",
+      "bytes": 2039097,
+      "sha256": "7b5ebf81a88dea3b70af7d9c5cae6eb4be902b615a86e33a5e1bdbd685fae69d"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.17.docx",
+      "bytes": 1786740,
+      "sha256": "831a8704caab801a3ff4bf4539b9d9890e0c7ee7a86513fd53e97a7c6965a573"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.16.pdf",
+      "bytes": 2263937,
+      "sha256": "384f159579fc4ca3820c896ea1bff72de2a7ed8b58cff47a81732017260c6a54"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.16.docx",
+      "bytes": 4094126,
+      "sha256": "f508c6743e08038a066d67e6e6baa2dafbd6a459b9bafea65773b3df7c5d914e"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.12.pdf",
+      "bytes": 1253070,
+      "sha256": "20b5d93b71f6826fc78a64c32edb5f1f20ee9767d0ad975f3ac4830ca79293db"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.12.docx",
+      "bytes": 865210,
+      "sha256": "9e9f609c3a6a4780395e6fc7ac88d3931167acb5881cccc68269b5a15d0d043f"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.13.pdf",
+      "bytes": 1434975,
+      "sha256": "1c665d29b1dafa3b67adb0cdd9e97658e30c55311566dac1a9d3473be5efac53"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.13.docx",
+      "bytes": 1767684,
+      "sha256": "f2b837e74d3ac7a5b405964669523204e92a740333e34de6b258f990491f2b39"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.15.pdf",
+      "bytes": 2198390,
+      "sha256": "36daad64c5e8c575a0caeb4a2e5095f29ebbd8d33ecc15439b2c1562be49dc17"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.15.docx",
+      "bytes": 3715632,
+      "sha256": "b90ceffefed6b56b5f9f48e0b2bc4269c078eae01aa92aab52699265e053fe26"
+    },
+    {
+      "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.10.pdf",
+      "bytes": 2034388,
+      "sha256": "b85b24180f75751b1cebd18748ccf5a6efca0536247e3b72117aed7d0f8a1bcb"
+    },
+    {
+      "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.10.docx",
+      "bytes": 2411111,
+      "sha256": "96221969e35e3ba1f2ec04f195a296924815287bff1da30131e0f974755b3789"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F01.svg",
+      "bytes": 3986,
+      "sha256": "81eff927f0ebd591c4fe268c8352a2a2d023d2820a42effd2fbc2c076494dfcd"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F01.png",
+      "bytes": 171268,
+      "sha256": "f3b6484bcaa12dd75ff9029f7874aece7c3dc55e92d4638f16e94f2908ea1463"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F02.svg",
+      "bytes": 4733,
+      "sha256": "4263400638de73b7c1b9eb1427b5173e84eaf3c82b564463774166e1a7c746e3"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F02.png",
+      "bytes": 147620,
+      "sha256": "f129f9f1b86ee29a602e3b1a674622c14c6303f5bc1673199c4aad2fd7938be0"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F03.svg",
+      "bytes": 5152,
+      "sha256": "9e752a3332e947979d8bcb601fba08f5a00bb9930d499dedd8cdc24f2ee8c3df"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F03.png",
+      "bytes": 191250,
+      "sha256": "355313bb4653658117f404df057ca08c459d09678a9a8c9f6e69a74232d0dc48"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F04.svg",
+      "bytes": 5260,
+      "sha256": "a501cc44e1a5a79d5b48dd70d1498e72e1b496844a88ab2683582098519b4f3e"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F04.png",
+      "bytes": 162239,
+      "sha256": "24b150b2dc31214bcf1e4669fc659be544e45a27c6f43fa1c367f14280f8dcfa"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F05.svg",
+      "bytes": 3861,
+      "sha256": "7a8b0abb307ab4c35afad50326de95154b022fc56ff26743b3aaa6d95d7f6e47"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F05.png",
+      "bytes": 153059,
+      "sha256": "0c618f21751ff7e2d0e66dc8172bdd00c3d3e7da9605186aed79709e972af6b7"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F06.svg",
+      "bytes": 3864,
+      "sha256": "b2e697491828bf73c074075d7d03f7380790d126b2357a9f3a86258e435336e4"
+    },
+    {
+      "file": "reproduction/visual-edition/P1_F06.png",
+      "bytes": 212110,
+      "sha256": "ee2e61d8a208ea64c916b178b89cbbe6c79b1385c9a441ba858ac2cbea1cb6ce"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F01.svg",
+      "bytes": 3867,
+      "sha256": "fe76e0b627d1d980dacb96cbb3118f65fbd0d658266fb550a89157d5f309042c"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F01.png",
+      "bytes": 180412,
+      "sha256": "5a8e482548a900bde5e72009dd0006d050275a8e714cc4ccadf068f346f9ab87"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F02.svg",
+      "bytes": 6281,
+      "sha256": "b39020a06f4e726cbc4c1840b2056fbdd47a1f525edcda9108db6267c6aecfdc"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F02.png",
+      "bytes": 209194,
+      "sha256": "bf00a628385094bdb7988647b88ce14fd3d843ef8806e03a5b4b530521c668f0"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F03.svg",
+      "bytes": 4815,
+      "sha256": "16ff365da9690340bbcbce1db9f51c6bac13c987ce84be9acbb118e7838691f3"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F03.png",
+      "bytes": 257919,
+      "sha256": "6593eee21251fc4b749c9e696a5e275bb65aadc9a8e72cbba8db2d133959564e"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F04.svg",
+      "bytes": 4001,
+      "sha256": "dd3463a20ff0760ef5510d83c620d6c62d88645863e65fb9b1f88fcdfc86bbe6"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F04.png",
+      "bytes": 174372,
+      "sha256": "5f34627599e9caf7a698450dde727e8e1273538c66e7122beb2cb06e2f8ef9bd"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F05.svg",
+      "bytes": 3524,
+      "sha256": "5287b6b1511921bdeee12f0a99d2fd6016f9940cd04d3b6118e76f2a3fc18cb3"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F05.png",
+      "bytes": 194708,
+      "sha256": "f35f42147863bd605e24f07f1880e3f895d314809255204db00c80cb6f16e592"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F06.svg",
+      "bytes": 3075,
+      "sha256": "ddb526f214b052cfe73134794e59b22a1a6046a09d086ae8f9c06ae65e48e3b5"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F06.png",
+      "bytes": 189189,
+      "sha256": "d513990038fec71fb4cd4d235191d63be6ce76b206c5cca0ba8c47f899404bc9"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F07.svg",
+      "bytes": 3325,
+      "sha256": "595460524f8e8e01cc41fd71902bb34dcac99f27e5dec9b59d72cb2a9062289f"
+    },
+    {
+      "file": "reproduction/visual-edition/P2_F07.png",
+      "bytes": 169633,
+      "sha256": "be3892753651532b9194b6ce09062fd33e248a40859069cc963d6b59eec4f88d"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F01.svg",
+      "bytes": 6283,
+      "sha256": "e9f2a7144852546cef8903eb9e408287459e8c46f75c9fb35e547f17fbc4d839"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F01.png",
+      "bytes": 146204,
+      "sha256": "b794c8ddae40a7adff7f7b64ab583dc39df94be5effd42dda35e828521af4421"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F02.svg",
+      "bytes": 4114,
+      "sha256": "98be9da48eee96ab6f61863154380716b690adb07ff984936f1c73207b24b48f"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F02.png",
+      "bytes": 119343,
+      "sha256": "42a35dbe20adaecf300975510a1b3d913fcdb85b0bdf1e5f6010089078934efe"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F03.svg",
+      "bytes": 4777,
+      "sha256": "551fb348f70b1d1624e29374d90e8017aac91c4d877b246637306747bfceb322"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F03.png",
+      "bytes": 190151,
+      "sha256": "c8cb5069781b086f05fa6ddac3fa1dd884a6f3dd7d600e59620b59557bd9caa9"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F04.svg",
+      "bytes": 5687,
+      "sha256": "a08ff112152e6ce347c4a1c88ffa51b899116240dd07c5b57c16e02f609bc1d3"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F04.png",
+      "bytes": 145800,
+      "sha256": "dbb47651a65224ad57fc877e8d7a257742883a31d40df3481273fa8d0343c793"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F05.svg",
+      "bytes": 4974,
+      "sha256": "ac8dc68bd27954c209579948964712410c6d98ecfdab2f982645876ddf0a7a64"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F05.png",
+      "bytes": 272418,
+      "sha256": "6cdd9d5f469ac8a4e7560db1663578f08a047ed7a8b96a1cef333dd618223a6a"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F06.svg",
+      "bytes": 3163,
+      "sha256": "85bfe3e08fbfc25a02500b9b8617fc89d7160176361cc1d654f1e4cd6f9a1bbc"
+    },
+    {
+      "file": "reproduction/visual-edition/P3_F06.png",
+      "bytes": 179510,
+      "sha256": "2386e53cecc74915a672fba4488d7ca1a81ec41f0e72bd8e9b2fd7f540f22324"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F01.svg",
+      "bytes": 3590,
+      "sha256": "c281e02631d879e70e7936a362b7008449360dc564c49fa92a6e18838df1108f"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F01.png",
+      "bytes": 148314,
+      "sha256": "a6f0e8ccdfa054e3f6fd2dfbb68b0005065845ed2b94d69203aa57068388d744"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F02.svg",
+      "bytes": 3871,
+      "sha256": "2ebd936f8a2e5a62e18ca7ef3c5b8439b72a0bf47775a4fecca93c0bc3ea4c05"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F02.png",
+      "bytes": 185776,
+      "sha256": "b7d23d24e3380178240f69c20b2a95caedf8529cb3014a213c8953b6b5527692"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F03.svg",
+      "bytes": 6313,
+      "sha256": "7dc593582ba5916920ed0ce1505d0e5144fd7ba6c5eef542e2827ba95b8d7635"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F03.png",
+      "bytes": 136356,
+      "sha256": "eb2fe91f9d0e09975a27df5f84db0190af59dcf900f9bbe1cfc20a63388bc305"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F04.svg",
+      "bytes": 3324,
+      "sha256": "9f665b35ae9c20afa070841a33667dc80d4711ed652e692496abd6f8f1dfc0de"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F04.png",
+      "bytes": 173765,
+      "sha256": "8d482c2e4c97b074f1bda2fc563351a696af7429042b983d7813c8c7be52a2bd"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F05.svg",
+      "bytes": 4461,
+      "sha256": "c57d03296b86923ba579714a4ead974dbd4d77f90279854207c64fd1b0799c97"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F05.png",
+      "bytes": 175544,
+      "sha256": "5734e1064d6d8c8fd92584ec7ad2d55d8e31d845ab0664e1590a536db379050f"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F06.svg",
+      "bytes": 5103,
+      "sha256": "af668bffb112ee2306ccd2798f42e1bb24676281159f04f918b46db1492b2e56"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F06.png",
+      "bytes": 203012,
+      "sha256": "8c5d673b580950a2a7978ec196b5865a1aa7547f5d3dce6b462060e3a128b8ed"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F07.svg",
+      "bytes": 3155,
+      "sha256": "f3d75cefcb67aef44a5e523b2845fe16dafe5ba7bd75f885d27a4e042b34523b"
+    },
+    {
+      "file": "reproduction/visual-edition/P4_F07.png",
+      "bytes": 200998,
+      "sha256": "152946182c3e01c1c297581295f199af05fd0a154977540b42390c3f77fa104b"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F01.svg",
+      "bytes": 3347,
+      "sha256": "9ac6bb07bff14a1561365c083cd1fed303bd04015bc333a8ddd5d0f85b113465"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F01.png",
+      "bytes": 178580,
+      "sha256": "b3856b4a4278109f968fd384f53328334afc80fd592b46a8d525386999774b8c"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F02.svg",
+      "bytes": 3947,
+      "sha256": "c10de7d6245a74e1300f5afd85c1060ec223c4fe5c6af8b055bf0290a87ad238"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F02.png",
+      "bytes": 154560,
+      "sha256": "6ddf7e78cc9996e672737fa987ec2a9c040a8521135acc3d95eeed0a1168c606"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F03.svg",
+      "bytes": 6587,
+      "sha256": "713245e4d6daec71703f8ff69b176b74c2f8f81e2955b5340313ff223eaab50d"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F03.png",
+      "bytes": 178950,
+      "sha256": "8763f1ddf3920d855bd042207b02f6c448e905d3dcc482f1ec90915b353f3a08"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F04.svg",
+      "bytes": 3784,
+      "sha256": "1a5fed4c0d9adbf4929c033bb8ee38a0e033bdde539f08f3a96072c1fedc7620"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F04.png",
+      "bytes": 181435,
+      "sha256": "696e5c5dfa10fea8b12512c66f5887d27d53eb9e0e728a66522c88a67f653627"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F05.svg",
+      "bytes": 2542,
+      "sha256": "e6c982efda79f991ba73e8288ed9905e2863c947abab01663c2bce80bf8f6a8e"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F05.png",
+      "bytes": 199840,
+      "sha256": "ba2119a3a73a9b601e0698bd89a5cfa84ee28095e2ec8bf12f130f3d4d807072"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F06.svg",
+      "bytes": 3821,
+      "sha256": "2fb6009027f85b9968cb03abc6a5fac9e9c8131ca993221ec5de868a1ef80485"
+    },
+    {
+      "file": "reproduction/visual-edition/A4-S1_F06.png",
+      "bytes": 219125,
+      "sha256": "6e2e858581fc9581e51735997764ed8f7bf322e42919bdcf1230e93f1a6eb94a"
+    },
+    {
+      "file": "reproduction/visual-edition/R1_F01.svg",
+      "bytes": 5286,
+      "sha256": "e7c529b13222fda1926d6ff80baf0c1ee37f010b8b7c9f86db61ebc1d64dcf8a"
+    },
+    {
+      "file": "reproduction/visual-edition/R1_F01.png",
+      "bytes": 136876,
+      "sha256": "e178fe75fd8cde963c783a0705e1773c032f7635870d9a28096e3269f015659a"
+    },
+    {
+      "file": "reproduction/visual-edition/R1_F02.svg",
+      "bytes": 6805,
+      "sha256": "2d6f1f9827ae1848da1e6b7141a274dde8bc95a93c76237b96d07ee2c53e8ea8"
+    },
+    {
+      "file": "reproduction/visual-edition/R1_F02.png",
+      "bytes": 162571,
+      "sha256": "56689fd33c6523fdbf9a0c773fe1fb55e43fac65d16aadc3d3b6d1c7344d12b4"
+    },
+    {
+      "file": "reproduction/visual-edition/R2_F01.svg",
+      "bytes": 5000,
+      "sha256": "cac0782a42275018b25d811824a3e9cc060378775299021a2e18f85167493aeb"
+    },
+    {
+      "file": "reproduction/visual-edition/R2_F01.png",
+      "bytes": 143898,
+      "sha256": "3a0b3f48ddf6dc80d9b3638bacb3b7a0fd7cce474cc37b43c647c97e7ede77fa"
+    },
+    {
+      "file": "reproduction/visual-edition/R2_F02.svg",
+      "bytes": 9041,
+      "sha256": "17fe8fc8886047957992888f50fe6b3deaada7fa2c59ac22feb58068f647aa8e"
+    },
+    {
+      "file": "reproduction/visual-edition/R2_F02.png",
+      "bytes": 140042,
+      "sha256": "f8ac421c4fc973476b09137cbd802e3598055892c68bfd0e7f4998cf8b53c712"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F01.svg",
+      "bytes": 5683,
+      "sha256": "4ac135be682a6a011b780170fb05070468180e4e370527abf5c09a0a61bd09b3"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F01.png",
+      "bytes": 182668,
+      "sha256": "f354ed63fd2d7875bf3bfb9e834d1c176ed5838bd35fb89e45823022df2fe2dd"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F02.svg",
+      "bytes": 7003,
+      "sha256": "7f841dfc624e53a9da175c776cc044f74742d29c0ebb49c92f182c898504e5ca"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F02.png",
+      "bytes": 207794,
+      "sha256": "839ef994f91a27830d9706402195d7c020d9983208f48a9a883484f2796222d9"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F03.svg",
+      "bytes": 7122,
+      "sha256": "829176a2dfd586d04274ad5f74871c16130a306fee5f7899720ced023ebdabbb"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F03.png",
+      "bytes": 229410,
+      "sha256": "ea8ea8108d69bc24fe851f63a6c44b01866277575ba46f354b9af5ea79203bd1"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F04.svg",
+      "bytes": 4772,
+      "sha256": "368baea7dc811fb31c85be513df5bf1464a7505f94b84c5a6a313197c63ae24b"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F04.png",
+      "bytes": 174895,
+      "sha256": "cf3057e0d8b120620d412cccfdc4d674071c8a1be18002bc4815e3b4f1fd5972"
+    },
+    {
+      "file": "reproduction/visual-edition/R1_F03.svg",
+      "bytes": 5982,
+      "sha256": "0b947cfe940942ab79f4775916ee6cc96d1484bf57f69487fc298211f66dff31"
+    },
+    {
+      "file": "reproduction/visual-edition/R1_F03.png",
+      "bytes": 236453,
+      "sha256": "21dc279ef407d326ec32cc545318bae0ebd2102f66fb4a1cf5c48c1834b08480"
+    },
+    {
+      "file": "reproduction/visual-edition/R2_F03.svg",
+      "bytes": 10344,
+      "sha256": "27b23184c83b06d2a6501012b8b30df346766063e6afbf8090483a8a9b32e0ce"
+    },
+    {
+      "file": "reproduction/visual-edition/R2_F03.png",
+      "bytes": 299238,
+      "sha256": "5efa68d9a18ac30e5a9e4e887f42072491485d8fe61fb9dae8428d572eae5ca4"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F05.svg",
+      "bytes": 6470,
+      "sha256": "0d4035fe174858ffd5a164ce43f94c6b628768e941184d3320feaea1c1845fb8"
+    },
+    {
+      "file": "reproduction/visual-edition/R3_F05.png",
+      "bytes": 246348,
+      "sha256": "0c79e84740e1d16220d050c4e8748977c08ea7f5e95380d660b0a47c656fddbf"
+    },
+    {
+      "file": "reproduction/visual-edition/build_figures.py",
+      "bytes": 21819,
+      "sha256": "acaf87d6c898e4462c24a7cb50166870c546a7253c862730a40e86b01b400ab3"
+    },
+    {
+      "file": "reproduction/visual-edition/render_figures.cjs",
+      "bytes": 1034,
+      "sha256": "184990593ce4a6c74e32312762f3a6fb6aa5a6deb9ae1dd8fa03241950482649"
+    },
+    {
+      "file": "reproduction/visual-edition/figure-specifications.json",
+      "bytes": 12623,
+      "sha256": "731d4eb2ac74dc1e7578b157d2abcc6d18d5995dbadff6617b59bb07c458d646"
+    },
+    {
+      "file": "reproduction/visual-edition/figure-manifest.json",
+      "bytes": 14271,
+      "sha256": "b8be8a7b52106e2ef97876e5c07aa4075217ef258b23ed790e851ba901734f3e"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -6062,5 +6610,41 @@
       "2f7b596e62b25e4035685e8800ff961b371e93d4"
     ],
     "record": "REVISION_HISTORY.md#premium-composition--qea-t087"
+  },
+  "scientific_visual_edition": {
+    "task": "QEA-T088",
+    "date": "2026-12-06",
+    "source_commit": "30bc1362854b438dd63694b80609c2b9c854d89e",
+    "preparation_commits": [
+      "4732d00af878c84828cc6c997f0ca6dee4fe3d57",
+      "a2b15e92900f6dc2b9d239f4211e05c081bd8d5a"
+    ],
+    "figures": 43,
+    "revised_existing": 40,
+    "new_exhibits": 3,
+    "scope": {
+      "pages": 178,
+      "figures": 43,
+      "tables": 15,
+      "notes": 35
+    },
+    "preserved": [
+      "scientific body except edition identifiers and three additional captions",
+      "existing captions",
+      "tables",
+      "notes",
+      "math and subscript runs",
+      "PDF link destinations",
+      "authentic predecessors and original figures"
+    ],
+    "masters": {
+      "svg": "editable vectors",
+      "png_width": 2400,
+      "exported_image_width": 2048
+    },
+    "verification": "All PDF pages visually reviewed; native full body, DOCX structures and image content after export resampling checked.",
+    "manifest": "reproduction/visual-edition/figure-manifest.json",
+    "author": "Iván Abril Palma",
+    "assisted_reviewer": "AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206"
   }
 }

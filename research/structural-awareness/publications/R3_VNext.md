@@ -1812,149 +1812,12 @@ La tesis y la aportación existentes quedan reunidas en un recuadro de apertura.
 Los pares literales y los estilos anteriores/posteriores aplicados pasan al [historial acumulativo](REVISION_HISTORY.md#premium-composition--qea-t087). Esta tanda está aplicada y verificada; no queda en la cola pendiente. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Autor/revisor de esta pasada: AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206 (misma revisión serial, no auditor independiente). Iván Abril Palma. QEA-T087. SYNC-20261206-QEA-PREMIUM-LAYOUT.
 
 
-## Ayudas visuales científicas — QEA-T088 — plan preparado
+## Ayudas visuales científicas aplicadas — QEA-T088
 
-6 de diciembre de 2026. Instrucción de Iván: revisar y editar las ayudas existentes y crear las necesarias con calidad de artículo científico. Se reutiliza este único expediente. Fuente actual: [v0.14](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P7-R3_Prospective_Warning_Frontiers_v0.14.pdf), [documento nativo](https://docs.google.com/document/d/1Svm1qOY07EM5rIhUQJgTvUykGrJY9uDeT_rU89GuXP8/edit). Predecessor exacto de esta VNext: commit 30bc1362854b438dd63694b80609c2b9c854d89e; su texto íntegro permanece en Git y en el prefijo de esta edición.
+6 de diciembre de 2026. Edición v0.15: [PDF completo](P7-R3_Prospective_Warning_Frontiers_v0.15.pdf), [DOCX editable](P7-R3_Prospective_Warning_Frontiers_v0.15.docx), [fuente nativa actual](https://docs.google.com/document/d/1kNOylHXRWuWS69BWTZlC5iwfb3Iunt8-b87XuTYZjlE/edit). El [predecessor auténtico v0.14](https://docs.google.com/document/d/1Svm1qOY07EM5rIhUQJgTvUykGrJY9uDeT_rU89GuXP8/edit) conserva su identidad y contenido.
 
-La revisión distingue la forma visual de la afirmación científica. Los 32 esquemas conservan todos sus rótulos y geometría material; se corrigen separación de columnas, espacios matemáticos, tipografía y contraste. Ocho trazados/diagramas de R1–R3 se reconstruyen con las ecuaciones y contratos del artículo. Cada SVG conserva texto y descripción accesibles; la imagen de lectura tiene 2400 píxeles de ancho. Los tres nuevos paneles explican una distinción o certificado ya demostrado, sin sustituir el argumento.
+Cuatro figuras reconstruidas y un nuevo panel que relaciona 738 episodios de fallo con el tráfico esperado a distintas prevalencias. 5 figuras en 36 páginas. Los rótulos científicos originales se conservan. Se publican [maestros SVG y PNG](reproduction/visual-edition/figure-manifest.json), especificaciones y generación reproducible.
 
-Impacto esperado: Alto en comprensión y verificabilidad. Riesgo: Bajo, limitado a representación, rotulación y colocación; se cotejan datos, fórmulas, leyendas y cuerpo literal. Esfuerzo: Medio para reconstrucción y revisión de las páginas. Prioridad: Primera, tanda QEA-T088. Dependencia: fuente v0.14 y ecuaciones citadas; las versiones previas no se borran. Autorización de Iván: editar, crear, integrar y publicar estas ayudas. Estado de esta entrada: preparado para aplicar y comprobar.
+Cuerpo científico exacto respecto al predecessor salvo el identificador de edición y el nuevo pie de figura documentado; tablas, notas, expresiones y destinos de enlaces conservados. Se revisó visualmente el PDF completo. Google exporta las imágenes a 2048 píxeles de ancho: se comprobó su contenido tras ese remuestreo; los maestros PNG conservan 2400 píxeles y los SVG son vectoriales.
 
-### Sustituciones de imagen delimitadas
-
-El antes binario se conserva en el PDF/DOCX de la edición fuente, con el SHA256 de cada imagen extraída del DOCX. El después tiene SVG editable y PNG de lectura. Se conserva literalmente la leyenda de cada figura y su ubicación; reemplazar el dibujo no elimina el resultado ni su fuente.
-
-#### R3_F01 — imagen antes / imagen después
-
-**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P7-R3_Prospective_Warning_Frontiers_v0.14.pdf), figura 1, parte DOCX `media/image2.png`; SHA256 `7f7ea6f94f520188fc0db3b3cfae30463e0defb5eee87f85bac87f9bf79453fe`.
-
-**Después:** [SVG](reproduction/visual-edition/R3_F01.svg), [PNG](reproduction/visual-edition/R3_F01.png); PNG SHA256 `f354ed63fd2d7875bf3bfb9e834d1c176ed5838bd35fb89e45823022df2fe2dd`. Misma figura, mismo tamaño nativo y mismo contenido científico.
-
-**Leyenda antes — completa**
-
-```text
-Figure 1. Exact sensitivity frontier for the constructed joint law at FPR ≤ 1%. The refined interface sharply exceeds the uninformative coarsening. The second plateau is set by the false-positive ceiling. These are analytic construction values, not measurements from a deployed ecosystem.
-```
-
-**Leyenda después — conservada completa**
-
-```text
-Figure 1. Exact sensitivity frontier for the constructed joint law at FPR ≤ 1%. The refined interface sharply exceeds the uninformative coarsening. The second plateau is set by the false-positive ceiling. These are analytic construction values, not measurements from a deployed ecosystem.
-```
-
-#### R3_F02 — imagen antes / imagen después
-
-**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P7-R3_Prospective_Warning_Frontiers_v0.14.pdf), figura 2, parte DOCX `media/image1.png`; SHA256 `1eb52c5e4ab475a291c07296bea0f7e0c3af84530a08edf127b66eb71b135f87`.
-
-**Después:** [SVG](reproduction/visual-edition/R3_F02.svg), [PNG](reproduction/visual-edition/R3_F02.png); PNG SHA256 `81485a64eea62353d8652430cd3112151bcab60290f5fb543bb41d4ca97b9fd5`. Misma figura, mismo tamaño nativo y mismo contenido científico.
-
-**Leyenda antes — completa**
-
-```text
-Figure 2. Exact robust acquisition frontier for the context-switch construction, p=0.01 and c=1. The same 1% alert-load budget supports 50% guaranteed sensitivity without the marker, 75% at expected query cost 0.01 and 100% at 0.02. The full-recovery policy queries only the two potentially failure-bearing cells. The line and points are analytic construction values.
-```
-
-**Leyenda después — conservada completa**
-
-```text
-Figure 2. Exact robust acquisition frontier for the context-switch construction, p=0.01 and c=1. The same 1% alert-load budget supports 50% guaranteed sensitivity without the marker, 75% at expected query cost 0.01 and 100% at 0.02. The full-recovery policy queries only the two potentially failure-bearing cells. The line and points are analytic construction values.
-```
-
-#### R3_F03 — imagen antes / imagen después
-
-**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P7-R3_Prospective_Warning_Frontiers_v0.14.pdf), figura 3, parte DOCX `media/image3.png`; SHA256 `1d58a78599d2d10d7859bfbc1552cc178b344326986b9d3355871b21b31b49c4`.
-
-**Después:** [SVG](reproduction/visual-edition/R3_F03.svg), [PNG](reproduction/visual-edition/R3_F03.png); PNG SHA256 `8ffbd82cd4d8f5db644460f5e9d94aa29825faf93a8ee924bfac7f88db54190d`. Misma figura, mismo tamaño nativo y mismo contenido científico.
-
-**Leyenda antes — completa**
-
-```text
-Figure 3. Exact acquisition frontiers with imperfect context service. All curves use p=0.01,c=1 and retain the same 1% alert-load budget. Ideal service reaches 100%; γ=0.9,e=0.1 plateaus at 86%; γ=0.6,e=0.2 plateaus at 68%. The 90% target intersects only the ideal curve among these profiles. Values are analytic constructions.
-```
-
-**Leyenda después — conservada completa**
-
-```text
-Figure 3. Exact acquisition frontiers with imperfect context service. All curves use p=0.01,c=1 and retain the same 1% alert-load budget. Ideal service reaches 100%; γ=0.9,e=0.1 plateaus at 86%; γ=0.6,e=0.2 plateaus at 68%. The 90% target intersects only the ideal curve among these profiles. Values are analytic constructions.
-```
-
-#### R3_F04 — imagen antes / imagen después
-
-**Antes:** [edición fuente](https://github.com/dakleyer/structural-awareness-contributions/blob/30bc1362854b438dd63694b80609c2b9c854d89e/research/structural-awareness/publications/P7-R3_Prospective_Warning_Frontiers_v0.14.pdf), figura 4, parte DOCX `media/image4.png`; SHA256 `e700b6737728cab90657a4f5dcb96bf9031fc9301f710d25c2023e3cc0ad80f9`.
-
-**Después:** [SVG](reproduction/visual-edition/R3_F04.svg), [PNG](reproduction/visual-edition/R3_F04.png); PNG SHA256 `cf3057e0d8b120620d412cccfdc4d674071c8a1be18002bc4815e3b4f1fd5972`. Misma figura, mismo tamaño nativo y mismo contenido científico.
-
-**Leyenda antes — completa**
-
-```text
-Figure 4. A warning is qualified against the receiving opportunity: evidence arrives before the cutoff; the alert, qualified dispatch and completed response must precede the last effective intervention time. Outcome labels are available only to the later scorer.
-```
-
-**Leyenda después — conservada completa**
-
-```text
-Figure 4. A warning is qualified against the receiving opportunity: evidence arrives before the cutoff; the alert, qualified dispatch and completed response must precede the last effective intervention time. Outcome labels are available only to the later scorer.
-```
-
-### Adición visual R3_F05
-
-Ubicación: inmediatamente después del siguiente párrafo vigente, sin reemplazarlo. Nuevo SVG [R3_F05](reproduction/visual-edition/R3_F05.svg) y PNG de lectura. El panel conserva los contratos, unidades y condiciones de la sección identificada.
-
-**Texto antes — contexto literal completo**
-
-```text
-These calculations make rare-event feasibility a research design parameter. A short demonstration can test timestamp integrity, interface behavior and reproducibility. It may have too few failures to resolve an operational sensitivity target. The experiment should state that distinction before sampling rather than turn a low event count into a broad performance claim.
-```
-
-**Texto después — contexto conservado y leyenda nueva completos**
-
-```text
-These calculations make rare-event feasibility a research design parameter. A short demonstration can test timestamp integrity, interface behavior and reproducibility. It may have too few failures to resolve an operational sensitivity target. The experiment should state that distinction before sampling rather than turn a low event count into a broad performance claim.
-
-Figure 5. Sensitivity precision is governed by observed failures. For the fixed-policy independent-failure statement in §8.2, an absolute error of five percentage points and failure probability η=0.05 require ceil(log(2/η)/(2×0.05²))=738 failure episodes under the stated Hoeffding bound. At prevalence 0.001, 738,000 episodes contain 738 failures in expectation. The prevalence panels show this planning expectation, separately from the required observed failure count; calibration and policy selection retain their own contracts.
-```
-
-Entre el contexto y la leyenda nueva se inserta la imagen R3_F05; no se elimina ni acorta el párrafo anterior.
-
-### Identificadores de la nueva edición
-
-#### VISUAL-LAYOUT-R3-EDITION
-
-**Texto antes — completo**
-
-```text
-Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.14, 6 December 2026P7 / R3
-```
-
-**Texto después — propuesto completo**
-
-```text
-Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.15, 6 December 2026P7 / R3
-```
-
-#### VISUAL-LAYOUT-R3-FOOTER
-
-**Texto antes — completo**
-
-```text
-Iván Abril Palma · R3 · v0.14 · Preprint · 
-```
-
-**Texto después — propuesto completo**
-
-```text
-Iván Abril Palma · R3 · v0.15 · Preprint · 
-```
-
-AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS. La revisión visual es serial del mismo agente; no se presenta como auditoría científica independiente.
-
-
-### Refinamiento de tipografía matemática — misma tanda QEA-T088
-
-Antes de la exportación definitiva se sustituyen únicamente los subíndices escritos con guion bajo por subíndices tipográficos en R3_F02, R3_F03 y R3_F05. Los valores, coordenadas, curvas, unidades, fórmulas y leyendas conservan su significado. El cuerpo del artículo no cambia. Preparación de referencia: 4732d00af878c84828cc6c997f0ca6dee4fe3d57.
-
-| Figura | PNG antes SHA256 | PNG después SHA256 |
-|---|---|---|
-| R3_F02 | `81485a64eea62353d8652430cd3112151bcab60290f5fb543bb41d4ca97b9fd5` | `839ef994f91a27830d9706402195d7c020d9983208f48a9a883484f2796222d9` |
-| R3_F03 | `8ffbd82cd4d8f5db644460f5e9d94aa29825faf93a8ee924bfac7f88db54190d` | `ea8ea8108d69bc24fe851f63a6c44b01866277575ba46f354b9af5ea79203bd1` |
-| R3_F05 | `1e63dcd9a5f2fa5a5726d51e94c2a6b995d0bc75529bfe8d8a2cbcf317760c80` | `0c79e84740e1d16220d050c4e8748977c08ea7f5e95380d660b0a47c656fddbf` |
+El plan literal antes/después, el inventario y su comprobación pasan al [historial acumulativo](REVISION_HISTORY.md#scientific-visual-edition--qea-t088). Tanda aplicada y verificada; no queda como propuesta pendiente. Las demás auditorías y propuestas permanecen. Autor/revisor: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206, revisión serial del mismo agente. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS.

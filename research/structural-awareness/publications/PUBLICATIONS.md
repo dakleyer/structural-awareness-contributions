@@ -29,16 +29,16 @@ This collection brings the publication programme into the existing Contributions
 
 | Article | Complete paper | Editable source | Focus |
 |---|---|---|---|
-| P1: El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto (v1.11; es) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.11.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.11.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
-| P2: De la validez de los componentes a la validez de la decisión (v0.14; es) | [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.14.pdf) | [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.14.docx) | Positioning: how component evidence supports a concrete decision. |
-| P3: De la obstrucción a la recalificación mínima — QUBO/Ising (v0.16; es) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.16.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.16.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
-| P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.15; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.15.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.15.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
-| A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.9; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.9.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.9.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
-| P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.11; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.11.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.11.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
-| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.12; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.12.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.12.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
-| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.14; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.14.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.14.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
+| P1: El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto (v1.12; es) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.12.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.12.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
+| P2: De la validez de los componentes a la validez de la decisión (v0.15; es) | [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.15.pdf) | [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.15.docx) | Positioning: how component evidence supports a concrete decision. |
+| P3: De la obstrucción a la recalificación mínima — QUBO/Ising (v0.17; es) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.17.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.17.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
+| P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.16; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.16.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.16.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
+| A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.10; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.10.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.10.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
+| P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.12; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.12.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.12.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
+| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.13; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.13.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.13.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
+| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.15; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.15.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.15.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
 
-**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.7.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.8.md).
+**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.13.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.15.md).
 
 ## Revisions and reproducibility
 
@@ -174,3 +174,16 @@ The current PDF and DOCX editions above now have a consistent title hierarchy, c
 ## Premium composition — QEA-T087
 
 All eight current reading editions now have a coherent opening contribution box, restrained result callouts, clearer tables and controlled figure/caption spacing. The complete 176-page PDF set was rendered and reviewed; 40 figures, 15 tables and 35 source notes are preserved. Scientific text and PDF link destinations match the predecessors; only the eight edition labels and their matching footer labels change. The table above links the new PDF/DOCX editions. [Applied literal pairs and native style records](REVISION_HISTORY.md#premium-composition--qea-t087). Earlier files remain available. No pending composition candidate remains in the owner VNext files.
+
+
+## Scientific visual edition — 6 December 2026
+
+The eight current PDFs and editable exports above contain **43 scientific figures**: 40 revised figures and three new exhibits. The figures share a restrained visual system, readable mathematical labels, explicit scales and original editable SVG masters. Previous editions and original artwork remain preserved.
+
+- **R1 — cost contract:** [Figure 3](reproduction/visual-edition/R1_F03.svg) contrasts an expected-cost policy with a hard per-execution ceiling at the same delivery rate.
+- **R2 — qualified capacity:** [Figure 3](reproduction/visual-edition/R2_F03.svg) shows the Hall bottleneck and which additional slots actually recover coverage.
+- **R3 — calibration evidence:** [Figure 5](reproduction/visual-edition/R3_F05.svg) connects the failure-episode requirement to expected traffic at three prevalences.
+
+[Figure inventory and provenance](reproduction/visual-edition/figure-manifest.json) · [Scientific specifications](reproduction/visual-edition/figure-specifications.json) · [Rebuild the SVG figures](reproduction/visual-edition/build_figures.py) · [Render the PNG masters](reproduction/visual-edition/render_figures.cjs) · [Applied revision record](REVISION_HISTORY.md#scientific-visual-edition--qea-t088).
+
+The complete visual review covered 178 PDF pages. Existing scientific passages, 15 tables, 35 notes and link destinations were preserved; only edition identifiers and three new figure captions were added to manuscript text. Native Docs exports resample the images to 2048 pixels wide; the public PNG masters are 2400 pixels wide and the SVG sources remain vector graphics.
