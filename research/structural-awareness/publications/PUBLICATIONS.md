@@ -1,5 +1,9 @@
 # Research articles
 
+> **Language policy.** English is the master version of every paper. The Spanish-language editions are **deprecated (descatalogadas)** and kept only for history — see [SPANISH_DEPRECATED.md](SPANISH_DEPRECATED.md).
+>
+> **Readable edition (recommended for reading).** [`readable-edition/`](readable-edition/) holds a plain-language rewrite of the latest English version of all seven papers and the A4-S1 supplement — same content paragraph by paragraph, same numbers, formal statements and citations, typeset with the magazine-quality figures. The original wording is available in [`editorial-edition/`](editorial-edition/) and in the versioned files below.
+
 ## Reader's map: the point of each paper
 
 The programme develops one connected chain: preserve the decisive information, qualify its joint use, obtain what is missing and maintain its guarantee through change. R1 prices feasible delivery, R2 makes qualified human contribution executable, and R3 makes the warning-and-response contract explicit. The UC21 supplement supplies a finite worked case.

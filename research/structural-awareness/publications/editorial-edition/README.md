@@ -1,7 +1,7 @@
 # Editorial edition (typeset PDFs)
 
 Typeset PDFs of the latest versions of the seven articles and the A4-S1 supplement, with the magazine-quality figures integrated.
-Text, equations, tables and numbers are those of the corresponding versioned `.docx` — only layout and figures differ.
+Text, equations, tables and numbers are those of the corresponding versioned `.docx` — only layout and figures differ. This edition keeps the **original wording**; for a plain-language rewrite with the same content, see [`../readable-edition/`](../readable-edition/). English is the master version; Spanish editions are deprecated ([`../SPANISH_DEPRECATED.md`](../SPANISH_DEPRECATED.md)).
 
 | File | Source version |
 |---|---|
