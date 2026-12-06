@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 566" width="1200" height="566" role="img" aria-label="A local change of one coefficient can change both bits"><rect width="1200" height="566" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P3 · MINIMAL REQUALIFICATION · FIG. 4</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">A local change of one coefficient can change both bits</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">The four assignments are evaluated exactly; each energy has a unique minimum.</text>
+<text xml:space="preserve" x="284.0" y="202.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle" font-style="italic">E<tspan font-size="0.7em" dy="0.26em">0</tspan><tspan dy="-0.26em"> = −3x − 2y + 4xy</tspan></text>
+<text xml:space="preserve" x="239.0" y="247.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.4">y = 0</text>
+<text xml:space="preserve" x="389.0" y="247.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.4">y = 1</text>
+<text xml:space="preserve" x="140.0" y="317.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="end" letter-spacing="0.4">x = 0</text>
+<rect x="168.0" y="270.4" width="142.0" height="84.0" rx="10" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="239.0" y="327.1" font-family="'Newsreader SemiBold', Newsreader" font-size="30" font-weight="400" fill="#0B1F33" text-anchor="middle">0</text>
+<rect x="318.0" y="270.4" width="142.0" height="84.0" rx="10" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="389.0" y="327.1" font-family="'Newsreader SemiBold', Newsreader" font-size="30" font-weight="400" fill="#0B1F33" text-anchor="middle">−2</text>
+<text xml:space="preserve" x="140.0" y="409.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="end" letter-spacing="0.4">x = 1</text>
+<rect x="168.0" y="362.4" width="142.0" height="84.0" rx="10" fill="#E5F3F2" stroke="#0A7C86" stroke-width="2.2" />
+<text xml:space="preserve" x="239.0" y="419.1" font-family="'Newsreader SemiBold', Newsreader" font-size="30" font-weight="400" fill="#06555D" text-anchor="middle">−3</text>
+<rect x="318.0" y="362.4" width="142.0" height="84.0" rx="10" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="389.0" y="419.1" font-family="'Newsreader SemiBold', Newsreader" font-size="30" font-weight="400" fill="#0B1F33" text-anchor="middle">−1</text>
+<text xml:space="preserve" x="844.0" y="202.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle" font-style="italic">E<tspan font-size="0.7em" dy="0.26em">1</tspan><tspan dy="-0.26em"> = −x − 2y + 4xy</tspan></text>
+<text xml:space="preserve" x="799.0" y="247.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.4">y = 0</text>
+<text xml:space="preserve" x="949.0" y="247.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.4">y = 1</text>
+<text xml:space="preserve" x="700.0" y="317.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="end" letter-spacing="0.4">x = 0</text>
+<rect x="728.0" y="270.4" width="142.0" height="84.0" rx="10" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="799.0" y="327.1" font-family="'Newsreader SemiBold', Newsreader" font-size="30" font-weight="400" fill="#0B1F33" text-anchor="middle">0</text>
+<rect x="878.0" y="270.4" width="142.0" height="84.0" rx="10" fill="#E5F3F2" stroke="#0A7C86" stroke-width="2.2" />
+<text xml:space="preserve" x="949.0" y="327.1" font-family="'Newsreader SemiBold', Newsreader" font-size="30" font-weight="400" fill="#06555D" text-anchor="middle">−2</text>
+<text xml:space="preserve" x="700.0" y="409.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="end" letter-spacing="0.4">x = 1</text>
+<rect x="728.0" y="362.4" width="142.0" height="84.0" rx="10" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="799.0" y="419.1" font-family="'Newsreader SemiBold', Newsreader" font-size="30" font-weight="400" fill="#0B1F33" text-anchor="middle">−1</text>
+<rect x="878.0" y="362.4" width="142.0" height="84.0" rx="10" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="949.0" y="419.1" font-family="'Newsreader SemiBold', Newsreader" font-size="30" font-weight="400" fill="#0B1F33" text-anchor="middle">1</text>
+<line x1="484.0" y1="358.4" x2="676.5" y2="358.4" stroke="#B4600F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M684.0 358.4 L675.0 363.1 L675.0 353.7 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="564.0" y="333.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#7A3F07" text-anchor="middle">Only −3x becomes −x</text>
+<rect x="64.0" y="493.4" width="4.0" height="21.3" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="510.3" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">The optimum moves from (1,0) to (0,1): keeping the terms does not guarantee local search.</text></svg>

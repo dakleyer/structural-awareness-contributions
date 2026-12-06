@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 566" width="1200" height="566" role="img" aria-label="Four objects that must remain in correspondence"><rect width="1200" height="566" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P4 · ADAPTIVE REQUALIFICATION · FIG. 2</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Four objects that must remain in correspondence</text>
+<rect x="64.0" y="154.6" width="480.0" height="141.9" rx="12" fill="#EAF0F9" stroke="#C6D5EC" stroke-width="1.2" />
+<path d="M64.0 166.6 A12 12 0 0 1 76.0 154.6 H532.0 A12 12 0 0 1 544.0 166.6 V159.1 H64.0 Z" fill="#2456A0"/>
+<text xml:space="preserve" x="88.0" y="201.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="23" font-weight="600" fill="#173B72" text-anchor="start">Receiving contract K</text>
+<text xml:space="preserve" x="88.0" y="237.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Operation, question and authority</text>
+<text xml:space="preserve" x="88.0" y="263.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Precision, tolerance and deadline</text>
+<rect x="656.0" y="154.6" width="480.0" height="141.9" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M656.0 166.6 A12 12 0 0 1 668.0 154.6 H1124.0 A12 12 0 0 1 1136.0 166.6 V159.1 H656.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="680.0" y="201.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="23" font-weight="600" fill="#0B1F33" text-anchor="start">Model M</text>
+<text xml:space="preserve" x="680.0" y="237.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Dependencies, states and evolution</text>
+<text xml:space="preserve" x="680.0" y="263.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Failure F and horizon T</text>
+<rect x="64.0" y="384.5" width="480.0" height="141.9" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M64.0 396.5 A12 12 0 0 1 76.0 384.5 H532.0 A12 12 0 0 1 544.0 396.5 V389.0 H64.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="88.0" y="431.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="23" font-weight="600" fill="#06555D" text-anchor="start">Certificate W</text>
+<text xml:space="preserve" x="88.0" y="467.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Guarantee and validity conditions</text>
+<text xml:space="preserve" x="88.0" y="493.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Problem version covered</text>
+<rect x="656.0" y="384.5" width="480.0" height="141.9" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M656.0 396.5 A12 12 0 0 1 668.0 384.5 H1124.0 A12 12 0 0 1 1136.0 396.5 V389.0 H656.0 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="680.0" y="431.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="23" font-weight="600" fill="#7A3F07" text-anchor="start">Computational artifact A</text>
+<text xml:space="preserve" x="680.0" y="467.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Preparation, oracle or Hamiltonian</text>
+<text xml:space="preserve" x="680.0" y="493.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Access, circuit and parameters</text>
+<line x1="554.0" y1="225.5" x2="638.5" y2="225.5" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M646.0 225.5 L637.0 230.2 L637.0 220.9 Z" fill="#6B7C8C"/>
+<line x1="646.0" y1="225.5" x2="561.5" y2="225.5" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M554.0 225.5 L563.0 220.9 L563.0 230.2 Z" fill="#6B7C8C"/>
+<line x1="554.0" y1="455.4" x2="638.5" y2="455.4" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M646.0 455.4 L637.0 460.1 L637.0 450.7 Z" fill="#6B7C8C"/>
+<line x1="646.0" y1="455.4" x2="561.5" y2="455.4" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M554.0 455.4 L563.0 450.7 L563.0 460.1 Z" fill="#6B7C8C"/>
+<line x1="304.0" y1="306.5" x2="304.0" y2="367.0" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M304.0 374.5 L299.3 365.5 L308.7 365.5 Z" fill="#6B7C8C"/>
+<line x1="304.0" y1="374.5" x2="304.0" y2="314.0" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M304.0 306.5 L308.7 315.5 L299.3 315.5 Z" fill="#6B7C8C"/>
+<line x1="896.0" y1="306.5" x2="896.0" y2="367.0" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M896.0 374.5 L891.3 365.5 L900.7 365.5 Z" fill="#6B7C8C"/>
+<line x1="896.0" y1="374.5" x2="896.0" y2="314.0" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M896.0 306.5 L900.7 315.5 L891.3 315.5 Z" fill="#6B7C8C"/></svg>

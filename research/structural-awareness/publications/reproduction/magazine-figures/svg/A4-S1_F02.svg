@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 483" width="1200" height="483" role="img" aria-label="Matching data do not decide admissibility"><rect width="1200" height="483" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">A4-S1 · UC21 SUPPLEMENT · FIG. 2</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Matching data do not decide admissibility</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Model contexts; each participant keeps its declared observation.</text>
+<rect x="64.0" y="178.4" width="312.0" height="130.6" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M64.0 190.4 A12 12 0 0 1 76.0 178.4 H364.0 A12 12 0 0 1 376.0 190.4 V182.9 H64.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="88.0" y="219.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#06555D" text-anchor="start">C<tspan font-size="0.7em" dy="0.26em">1</tspan><tspan dy="-0.26em">: authorization</tspan></text>
+<text xml:space="preserve" x="88.0" y="255.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">a, m, s<tspan font-size="0.7em" dy="0.26em">0</tspan></text>
+<text xml:space="preserve" x="88.0" y="280.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Attestation, mandate, basis</text>
+<rect x="444.0" y="178.4" width="312.0" height="130.6" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M444.0 190.4 A12 12 0 0 1 456.0 178.4 H744.0 A12 12 0 0 1 756.0 190.4 V182.9 H444.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="468.0" y="219.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">C<tspan font-size="0.7em" dy="0.26em">2</tspan><tspan dy="-0.26em">: dependency</tspan></text>
+<text xml:space="preserve" x="468.0" y="255.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">c, s<tspan font-size="0.7em" dy="0.26em">0</tspan><tspan dy="-0.26em">, s</tspan><tspan font-size="0.7em" dy="0.26em">1</tspan></text>
+<text xml:space="preserve" x="468.0" y="280.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Change and versions</text>
+<rect x="824.0" y="178.4" width="312.0" height="130.6" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M824.0 190.4 A12 12 0 0 1 836.0 178.4 H1124.0 A12 12 0 0 1 1136.0 190.4 V182.9 H824.0 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="848.0" y="219.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#7A3F07" text-anchor="start">C<tspan font-size="0.7em" dy="0.26em">3</tspan><tspan dy="-0.26em">: execution</tspan></text>
+<text xml:space="preserve" x="848.0" y="255.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">n, r<tspan font-size="0.7em" dy="0.26em">q</tspan><tspan dy="-0.26em">, s</tspan><tspan font-size="0.7em" dy="0.26em">1</tspan><tspan dy="-0.26em">, m</tspan></text>
+<text xml:space="preserve" x="848.0" y="280.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Signal and review</text>
+<line x1="378.0" y1="243.7" x2="442.0" y2="243.7" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="butt"/>
+<rect x="386.0" y="226.7" width="48.0" height="34.0" rx="17" fill="#FFFFFF" stroke="#9FB0C0" stroke-width="1.4" />
+<text xml:space="preserve" x="410.0" y="250.5" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="19" font-weight="400" fill="#0B1F33" text-anchor="middle" font-style="italic">s<tspan font-size="0.7em" dy="0.26em">0</tspan></text>
+<line x1="758.0" y1="243.7" x2="822.0" y2="243.7" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="butt"/>
+<rect x="766.0" y="226.7" width="48.0" height="34.0" rx="17" fill="#FFFFFF" stroke="#9FB0C0" stroke-width="1.4" />
+<text xml:space="preserve" x="790.0" y="250.5" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="19" font-weight="400" fill="#0B1F33" text-anchor="middle" font-style="italic">s<tspan font-size="0.7em" dy="0.26em">1</tspan></text>
+<path d="M220.0 313.0 V355.0 Q220.0 369.0 236.0 369.0 H964.0 Q980.0 369.0 980.0 355.0 V313.0" fill="none" stroke="#6B7C8C" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="576.0" y="352.0" width="48.0" height="34.0" rx="17" fill="#FFFFFF" stroke="#9FB0C0" stroke-width="1.4" />
+<text xml:space="preserve" x="600.0" y="375.8" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="19" font-weight="400" fill="#0B1F33" text-anchor="middle" font-style="italic">m</text>
+<text xml:space="preserve" x="64.0" y="437.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#5B6C7D" text-anchor="start">s<tspan font-size="0.7em" dy="0.26em">1</tspan><tspan dy="-0.26em"> is the real state; including it in C</tspan><tspan font-size="0.7em" dy="0.26em">3</tspan><tspan dy="-0.26em"> does not imply that the receiver already knows it.</tspan></text></svg>

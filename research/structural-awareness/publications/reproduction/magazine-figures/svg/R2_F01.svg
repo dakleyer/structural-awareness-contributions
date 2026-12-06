@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 528" width="1200" height="528" role="img" aria-label="A contribution needs a visible route into the decision"><rect width="1200" height="528" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P6/R2 · HUMAN CONTRIBUTION · FIG. 1</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">A contribution needs a visible route into the decision</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">The evidence chain and the causal comparison have different jobs.</text>
+<text xml:space="preserve" x="64.0" y="191.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">EVIDENCE CHAIN</text>
+<rect x="64.0" y="210.4" width="187.2" height="120.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M64.0 222.4 A12 12 0 0 1 76.0 210.4 H239.2 A12 12 0 0 1 251.2 222.4 V214.9 H64.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="80.0" y="246.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#0B1F33" text-anchor="start">Request</text>
+<text xml:space="preserve" x="80.0" y="276.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">Judgment needed</text>
+<rect x="285.2" y="210.4" width="187.2" height="120.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M285.2 222.4 A12 12 0 0 1 297.2 210.4 H460.4 A12 12 0 0 1 472.4 222.4 V214.9 H285.2 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="301.2" y="246.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#0B1F33" text-anchor="start">Examination</text>
+<text xml:space="preserve" x="301.2" y="276.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">Evidence and</text>
+<text xml:space="preserve" x="301.2" y="299.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">alternatives</text>
+<rect x="506.4" y="210.4" width="187.2" height="120.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M506.4 222.4 A12 12 0 0 1 518.4 210.4 H681.6 A12 12 0 0 1 693.6 222.4 V214.9 H506.4 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="522.4" y="246.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#06555D" text-anchor="start">Review result</text>
+<text xml:space="preserve" x="522.4" y="276.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">Confirm, revise or</text>
+<text xml:space="preserve" x="522.4" y="299.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">hold</text>
+<rect x="727.6" y="210.4" width="187.2" height="120.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M727.6 222.4 A12 12 0 0 1 739.6 210.4 H902.8 A12 12 0 0 1 914.8 222.4 V214.9 H727.6 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="743.6" y="246.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#0B1F33" text-anchor="start">Receiver uptake</text>
+<text xml:space="preserve" x="743.6" y="276.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">Qualified use</text>
+<rect x="948.8" y="210.4" width="187.2" height="120.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M948.8 222.4 A12 12 0 0 1 960.8 210.4 H1124.0 A12 12 0 0 1 1136.0 222.4 V214.9 H948.8 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="964.8" y="246.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#0B1F33" text-anchor="start">Effect</text>
+<text xml:space="preserve" x="964.8" y="276.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">Useful outcome</text>
+<line x1="260.2" y1="270.4" x2="268.7" y2="270.4" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M276.2 270.4 L267.2 275.1 L267.2 265.7 Z" fill="#6B7C8C"/>
+<line x1="481.4" y1="270.4" x2="489.9" y2="270.4" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M497.4 270.4 L488.4 275.1 L488.4 265.7 Z" fill="#6B7C8C"/>
+<line x1="702.6" y1="270.4" x2="711.1" y2="270.4" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M718.6 270.4 L709.6 275.1 L709.6 265.7 Z" fill="#6B7C8C"/>
+<line x1="923.8" y1="270.4" x2="932.3" y2="270.4" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M939.8 270.4 L930.8 275.1 L930.8 265.7 Z" fill="#6B7C8C"/>
+<text xml:space="preserve" x="64.0" y="399.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">CAUSAL COMPARISON</text>
+<rect x="256.6" y="418.4" width="686.8" height="70.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M268.6 418.4 H262.6 A12 12 0 0 0 256.6 430.4 V476.4 A12 12 0 0 0 262.6 488.4 H268.6 Z" fill="#B4600F" opacity="0"/>
+<rect x="256.6" y="432.4" width="4.5" height="42.0" rx="2" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="600.0" y="459.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#7A3F07" text-anchor="middle">Frozen comparator + assigned process + outcome assessment</text>
+<line x1="600.0" y1="412.4" x2="600.0" y2="345.9" stroke="#52677B" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M600.0 338.4 L604.7 347.4 L595.3 347.4 Z" fill="#52677B"/></svg>

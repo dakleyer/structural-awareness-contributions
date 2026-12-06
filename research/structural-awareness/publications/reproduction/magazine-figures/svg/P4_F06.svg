@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 653" width="1200" height="653" role="img" aria-label="A prospective protocol with changes and positive controls"><rect width="1200" height="653" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P4 · ADAPTIVE REQUALIFICATION · FIG. 6</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">A prospective protocol with changes and positive controls</text>
+<rect x="64.0" y="154.6" width="314.7" height="100.5" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M64.0 166.6 A12 12 0 0 1 76.0 154.6 H366.7 A12 12 0 0 1 378.7 166.6 V159.1 H64.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="88.0" y="211.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">R2: documented tie</text>
+<rect x="442.7" y="154.6" width="314.7" height="100.5" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M442.7 166.6 A12 12 0 0 1 454.7 154.6 H745.3 A12 12 0 0 1 757.3 166.6 V159.1 H442.7 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="466.7" y="198.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Freeze rules and</text>
+<text xml:space="preserve" x="466.7" y="224.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">resources</text>
+<rect x="821.3" y="154.6" width="314.7" height="100.5" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M821.3 166.6 A12 12 0 0 1 833.3 154.6 H1124.0 A12 12 0 0 1 1136.0 166.6 V159.1 H821.3 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="845.3" y="211.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#7A3F07" text-anchor="start">R3: unprepared change</text>
+<line x1="387.7" y1="204.8" x2="426.2" y2="204.8" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M433.7 204.8 L424.7 209.5 L424.7 200.2 Z" fill="#6B7C8C"/>
+<line x1="766.3" y1="204.8" x2="804.8" y2="204.8" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M812.3 204.8 L803.3 209.5 L803.3 200.2 Z" fill="#6B7C8C"/>
+<text xml:space="preserve" x="64.0" y="314.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">CHANGES THAT REQUIRE REVIEW</text>
+<rect x="64.0" y="335.1" width="338.7" height="92.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M76.0 335.1 H70.0 A12 12 0 0 0 64.0 347.1 V415.1 A12 12 0 0 0 70.0 427.1 H76.0 Z" fill="#B4600F" opacity="0"/>
+<rect x="64.0" y="349.1" width="4.5" height="64.0" rx="2" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<rect x="88.0" y="363.1" width="39.3" height="28.5" rx="7" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="107.6" y="381.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.4">T1</text>
+<text xml:space="preserve" x="154.0" y="380.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#7A3F07" text-anchor="start">Dependency between</text>
+<text xml:space="preserve" x="154.0" y="404.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#7A3F07" text-anchor="start">sources</text>
+<rect x="430.7" y="335.1" width="338.7" height="92.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M442.7 335.1 H436.7 A12 12 0 0 0 430.7 347.1 V415.1 A12 12 0 0 0 436.7 427.1 H442.7 Z" fill="#B4600F" opacity="0"/>
+<rect x="430.7" y="349.1" width="4.5" height="64.0" rx="2" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<rect x="454.7" y="363.1" width="42.3" height="28.5" rx="7" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="475.8" y="381.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.4">T2</text>
+<text xml:space="preserve" x="520.7" y="380.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#7A3F07" text-anchor="start">Selective update</text>
+<rect x="797.3" y="335.1" width="338.7" height="92.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M809.3 335.1 H803.3 A12 12 0 0 0 797.3 347.1 V415.1 A12 12 0 0 0 803.3 427.1 H809.3 Z" fill="#B4600F" opacity="0"/>
+<rect x="797.3" y="349.1" width="4.5" height="64.0" rx="2" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<rect x="821.3" y="363.1" width="42.5" height="28.5" rx="7" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="842.6" y="381.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.4">T3</text>
+<text xml:space="preserve" x="887.3" y="380.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#7A3F07" text-anchor="start">New receiving question</text>
+<text xml:space="preserve" x="64.0" y="484.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">CONTROLS THAT MUST RETAIN VALUE</text>
+<rect x="64.0" y="505.1" width="522.0" height="108.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M76.0 505.1 H70.0 A12 12 0 0 0 64.0 517.1 V601.1 A12 12 0 0 0 70.0 613.1 H76.0 Z" fill="#0A7C86" opacity="0"/>
+<rect x="64.0" y="519.1" width="4.5" height="80.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<rect x="88.0" y="527.1" width="50.5" height="28.5" rx="7" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="113.2" y="545.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.4">CP1</text>
+<text xml:space="preserve" x="162.0" y="544.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#06555D" text-anchor="start">Preservable guarantee</text>
+<text xml:space="preserve" x="162.0" y="576.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Restriction or demonstrated transport</text>
+<rect x="614.0" y="505.1" width="522.0" height="108.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M626.0 505.1 H620.0 A12 12 0 0 0 614.0 517.1 V601.1 A12 12 0 0 0 620.0 613.1 H626.0 Z" fill="#0A7C86" opacity="0"/>
+<rect x="614.0" y="519.1" width="4.5" height="80.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<rect x="638.0" y="527.1" width="53.5" height="28.5" rx="7" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="664.7" y="545.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="700" fill="#FFFFFF" text-anchor="middle" letter-spacing="0.4">CP2</text>
+<text xml:space="preserve" x="712.0" y="544.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#06555D" text-anchor="start">Same computation</text>
+<text xml:space="preserve" x="712.0" y="576.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Statistical precision and coverage</text></svg>

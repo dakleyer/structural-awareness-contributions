@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 523" width="1200" height="523" role="img" aria-label="Three quantum lines with different guarantees"><rect width="1200" height="523" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P2 · DECISION VALIDITY · FIG. 4</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Three quantum lines with different guarantees</text>
+<rect x="64.0" y="154.6" width="336.0" height="190.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M64.0 166.6 A12 12 0 0 1 76.0 154.6 H388.0 A12 12 0 0 1 400.0 166.6 V159.1 H64.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="88.0" y="200.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">Formal foundation</text>
+<text xml:space="preserve" x="88.0" y="238.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Composition and questions</text>
+<text xml:space="preserve" x="88.0" y="263.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Quantum-like tools</text>
+<line x1="90.0" y1="286.6" x2="374.0" y2="286.6" stroke="#D5DEE7" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="90.0" y="315.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#2456A0" text-anchor="start">Source: document D3</text>
+<line x1="232.0" y1="352.6" x2="232.0" y2="389.1" stroke="#0A7C86" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M232.0 396.6 L227.3 387.6 L236.7 387.6 Z" fill="#0A7C86"/>
+<rect x="432.0" y="154.6" width="336.0" height="190.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M432.0 166.6 A12 12 0 0 1 444.0 154.6 H756.0 A12 12 0 0 1 768.0 166.6 V159.1 H432.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="456.0" y="200.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">Quantum computation</text>
+<text xml:space="preserve" x="456.0" y="238.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Estimation and optimization</text>
+<text xml:space="preserve" x="456.0" y="263.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Model and access defined</text>
+<line x1="458.0" y1="286.6" x2="742.0" y2="286.6" stroke="#D5DEE7" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="458.0" y="315.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#2456A0" text-anchor="start">QAE / QAOA</text>
+<line x1="600.0" y1="352.6" x2="600.0" y2="389.1" stroke="#0A7C86" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M600.0 396.6 L595.3 387.6 L604.7 387.6 Z" fill="#0A7C86"/>
+<rect x="800.0" y="154.6" width="336.0" height="190.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M800.0 166.6 A12 12 0 0 1 812.0 154.6 H1124.0 A12 12 0 0 1 1136.0 166.6 V159.1 H800.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="824.0" y="200.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">Quantum-safe guarantees</text>
+<text xml:space="preserve" x="824.0" y="238.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Cryptography and keys</text>
+<text xml:space="preserve" x="824.0" y="263.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Migration and agility</text>
+<line x1="826.0" y1="286.6" x2="1110.0" y2="286.6" stroke="#D5DEE7" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="826.0" y="315.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#2456A0" text-anchor="start">PQC / QKD</text>
+<line x1="968.0" y1="352.6" x2="968.0" y2="389.1" stroke="#0A7C86" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M968.0 396.6 L963.3 387.6 L972.7 387.6 Z" fill="#0A7C86"/>
+<rect x="64.0" y="404.6" width="1072.0" height="78.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<text xml:space="preserve" x="600.0" y="451.8" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="24" font-weight="400" fill="#06555D" text-anchor="middle" font-style="italic">Common question: which guarantee supports this decision now?</text></svg>

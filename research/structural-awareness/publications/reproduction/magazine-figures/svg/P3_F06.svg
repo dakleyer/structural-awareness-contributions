@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 643" width="1200" height="643" role="img" aria-label="Three families: three objectives and three certificates"><rect width="1200" height="643" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P3 · MINIMAL REQUALIFICATION · FIG. 6</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Three families: three objectives and three certificates</text>
+<text xml:space="preserve" x="64.0" y="167.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">FAMILY AND OBJECTIVE</text>
+<text xml:space="preserve" x="600.0" y="167.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">CERTIFICATE</text>
+<rect x="64.0" y="192.6" width="440.0" height="118.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M76.0 192.6 H70.0 A12 12 0 0 0 64.0 204.6 V298.6 A12 12 0 0 0 70.0 310.6 H76.0 Z" fill="#B4600F" opacity="0"/>
+<rect x="64.0" y="206.6" width="4.5" height="90.0" rx="2" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="240.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#7A3F07" text-anchor="start">PC · find insufficiency</text>
+<text xml:space="preserve" x="94.0" y="275.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Find a conflicting pair</text>
+<line x1="514.0" y1="251.6" x2="582.5" y2="251.6" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M590.0 251.6 L581.0 256.3 L581.0 246.9 Z" fill="#6B7C8C"/>
+<rect x="600.0" y="192.6" width="536.0" height="118.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M612.0 192.6 H606.0 A12 12 0 0 0 600.0 204.6 V298.6 A12 12 0 0 0 606.0 310.6 H612.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="600.0" y="206.6" width="4.5" height="90.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="630.0" y="243.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Same information delivered</text>
+<text xml:space="preserve" x="630.0" y="270.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Different answers</text>
+<rect x="64.0" y="338.6" width="440.0" height="118.0" rx="12" fill="#EAF0F9" stroke="#C6D5EC" stroke-width="1.2" />
+<path d="M76.0 338.6 H70.0 A12 12 0 0 0 64.0 350.6 V444.6 A12 12 0 0 0 70.0 456.6 H76.0 Z" fill="#2456A0" opacity="0"/>
+<rect x="64.0" y="352.6" width="4.5" height="90.0" rx="2" fill="#2456A0" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="386.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#173B72" text-anchor="start">PS · select queries</text>
+<text xml:space="preserve" x="94.0" y="421.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Separate all pairs</text>
+<line x1="514.0" y1="397.6" x2="582.5" y2="397.6" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M590.0 397.6 L581.0 402.3 L581.0 392.9 Z" fill="#6B7C8C"/>
+<rect x="600.0" y="338.6" width="536.0" height="118.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M612.0 338.6 H606.0 A12 12 0 0 0 600.0 350.6 V444.6 A12 12 0 0 0 606.0 456.6 H612.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="600.0" y="352.6" width="4.5" height="90.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="630.0" y="389.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Sufficient coverage</text>
+<text xml:space="preserve" x="630.0" y="416.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Eligible sources</text>
+<rect x="64.0" y="484.6" width="440.0" height="118.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M76.0 484.6 H70.0 A12 12 0 0 0 64.0 496.6 V590.6 A12 12 0 0 0 70.0 602.6 H76.0 Z" fill="#0A7C86" opacity="0"/>
+<rect x="64.0" y="498.6" width="4.5" height="90.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="532.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#06555D" text-anchor="start">PR · repair</text>
+<text xml:space="preserve" x="94.0" y="567.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Choose interventions</text>
+<line x1="514.0" y1="543.6" x2="582.5" y2="543.6" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M590.0 543.6 L581.0 548.3 L581.0 538.9 Z" fill="#6B7C8C"/>
+<rect x="600.0" y="484.6" width="536.0" height="118.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M612.0 484.6 H606.0 A12 12 0 0 0 600.0 496.6 V590.6 A12 12 0 0 0 606.0 602.6 H612.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="600.0" y="498.6" width="4.5" height="90.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="630.0" y="535.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Feasible and authorized actions</text>
+<text xml:space="preserve" x="630.0" y="562.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">New verified basis</text></svg>

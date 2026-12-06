@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 564" width="1200" height="564" role="img" aria-label="One direct certificate; a mathematical extension with its own route"><rect width="1200" height="564" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">A4-S1 · UC21 SUPPLEMENT · FIG. 5</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">One direct certificate; a mathematical extension with its own route</text>
+<rect x="64.0" y="154.6" width="520.0" height="300.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M64.0 166.6 A12 12 0 0 1 76.0 154.6 H572.0 A12 12 0 0 1 584.0 166.6 V159.1 H64.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="88.0" y="202.8" font-family="'Newsreader SemiBold', Newsreader" font-size="24" font-weight="400" fill="#06555D" text-anchor="start">Current certificate</text>
+<circle cx="104.0" cy="251.6" r="5.5" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="126.0" y="257.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Sections and overlaps</text>
+<circle cx="104.0" cy="303.6" r="5.5" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="126.0" y="309.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Unique gluing g</text>
+<circle cx="104.0" cy="355.6" r="5.5" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="126.0" y="361.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Material clause violated</text>
+<circle cx="104.0" cy="407.6" r="5.5" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="126.0" y="413.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Positive control restored</text>
+<rect x="616.0" y="154.6" width="520.0" height="300.0" rx="12" fill="#EAF0F9" stroke="#C6D5EC" stroke-width="1.2" />
+<path d="M616.0 166.6 A12 12 0 0 1 628.0 154.6 H1124.0 A12 12 0 0 1 1136.0 166.6 V159.1 H616.0 Z" fill="#2456A0"/>
+<text xml:space="preserve" x="640.0" y="202.8" font-family="'Newsreader SemiBold', Newsreader" font-size="24" font-weight="400" fill="#173B72" text-anchor="start">Cohomological development</text>
+<circle cx="656.0" cy="251.6" r="5.5" fill="#2456A0" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="678.0" y="257.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Support and abelian module</text>
+<circle cx="656.0" cy="303.6" r="5.5" fill="#2456A0" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="678.0" y="309.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Restrictions and relative complex</text>
+<circle cx="656.0" cy="355.6" r="5.5" fill="#2456A0" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="678.0" y="361.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Computation of the obstruction</text>
+<circle cx="656.0" cy="407.6" r="5.5" fill="#2456A0" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="678.0" y="413.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="start">Correspondence with the operation</text>
+<rect x="64.0" y="491.6" width="4.0" height="21.3" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="508.6" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">The admissibility proof is verified without presupposing an invariant that has not been computed.</text></svg>

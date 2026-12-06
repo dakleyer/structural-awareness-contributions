@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 648" width="1200" height="648" role="img" aria-label="Interoperate with existing guarantees; make the contract explicit"><rect width="1200" height="648" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P2 · DECISION VALIDITY · FIG. 3</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Interoperate with existing guarantees; make the contract explicit</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">The groups keep their own objects and owners. The map shows proposed interfaces.</text>
+<rect x="64.0" y="178.4" width="460.0" height="92.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M76.0 178.4 H70.0 A12 12 0 0 0 64.0 190.4 V258.4 A12 12 0 0 0 70.0 270.4 H76.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="64.0" y="192.4" width="4.5" height="64.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="214.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Identity and evidence</text>
+<text xml:space="preserve" x="94.0" y="246.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#2F4358" text-anchor="start">IETF RATS / EAT / WIMSE</text>
+<rect x="64.0" y="288.4" width="460.0" height="92.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M76.0 288.4 H70.0 A12 12 0 0 0 64.0 300.4 V368.4 A12 12 0 0 0 70.0 380.4 H76.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="64.0" y="302.4" width="4.5" height="64.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="324.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Provenance and events</text>
+<text xml:space="preserve" x="94.0" y="356.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#2F4358" text-anchor="start">W3C PROV / VC; OpenID</text>
+<rect x="64.0" y="398.4" width="460.0" height="92.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M76.0 398.4 H70.0 A12 12 0 0 0 64.0 410.4 V478.4 A12 12 0 0 0 70.0 490.4 H76.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="64.0" y="412.4" width="4.5" height="64.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="434.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Management and assessment</text>
+<text xml:space="preserve" x="94.0" y="466.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#2F4358" text-anchor="start">NIST AI RMF; ISO/IEC SC42</text>
+<rect x="64.0" y="508.4" width="460.0" height="92.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M76.0 508.4 H70.0 A12 12 0 0 0 64.0 520.4 V588.4 A12 12 0 0 0 70.0 600.4 H76.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="64.0" y="522.4" width="4.5" height="64.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="544.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Quantum and transition</text>
+<text xml:space="preserve" x="94.0" y="576.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#2F4358" text-anchor="start">JSC3A; ITU; ETSI; NIST</text>
+<line x1="526.0" y1="224.4" x2="560.0" y2="224.4" stroke="#9FB0C0" stroke-width="2" stroke-linecap="butt"/>
+<line x1="526.0" y1="334.4" x2="560.0" y2="334.4" stroke="#9FB0C0" stroke-width="2" stroke-linecap="butt"/>
+<line x1="526.0" y1="444.4" x2="560.0" y2="444.4" stroke="#9FB0C0" stroke-width="2" stroke-linecap="butt"/>
+<line x1="526.0" y1="554.4" x2="560.0" y2="554.4" stroke="#9FB0C0" stroke-width="2" stroke-linecap="butt"/>
+<line x1="560.0" y1="224.4" x2="560.0" y2="554.4" stroke="#9FB0C0" stroke-width="2" stroke-linecap="butt"/>
+<rect x="620.0" y="272.1" width="516.0" height="162.7" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M620.0 284.1 A12 12 0 0 1 632.0 272.1 H1124.0 A12 12 0 0 1 1136.0 284.1 V276.6 H620.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="644.0" y="317.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="24" font-weight="600" fill="#06555D" text-anchor="start">EA receiving contract</text>
+<text xml:space="preserve" x="644.0" y="353.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Conclusion and basis identified</text>
+<text xml:space="preserve" x="644.0" y="378.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Material relations and limits</text>
+<text xml:space="preserve" x="644.0" y="404.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Review, continuity and cost</text>
+<line x1="560.0" y1="389.4" x2="602.5" y2="389.4" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M610.0 389.4 L601.0 394.1 L601.0 384.7 Z" fill="#6B7C8C"/>
+<text xml:space="preserve" x="620.0" y="476.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="600" fill="#0B1F33" text-anchor="start">Output: requirements, profiles and tests reusable across</text>
+<text xml:space="preserve" x="620.0" y="501.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="600" fill="#0B1F33" text-anchor="start">implementations.</text></svg>

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 768" width="1200" height="768" role="img" aria-label="An exact analytic reference to check the certificate"><rect width="1200" height="768" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P4 · ADAPTIVE REQUALIFICATION · FIG. 3</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">An exact analytic reference to check the certificate</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Synthetic absorbing model: p<tspan font-size="0.7em" dy="0.26em">0</tspan><tspan dy="-0.26em"> = 0; q = 0.005; bound = 1 − 0.995</tspan><tspan font-size="0.7em" dy="-0.42em">T</tspan><tspan dy="0.42em">.</tspan></text>
+<line x1="190.0" y1="628.4" x2="1090.0" y2="628.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="190.0" y1="552.4" x2="1090.0" y2="552.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="190.0" y1="476.4" x2="1090.0" y2="476.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="190.0" y1="400.4" x2="1090.0" y2="400.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="190.0" y1="324.4" x2="1090.0" y2="324.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="190.0" y1="248.4" x2="1090.0" y2="248.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="190.0" y1="628.4" x2="1090.0" y2="628.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="190.0" y1="248.4" x2="190.0" y2="628.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="176.0" y="632.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0.00</text>
+<text xml:space="preserve" x="176.0" y="556.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0.01</text>
+<text xml:space="preserve" x="176.0" y="480.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0.02</text>
+<text xml:space="preserve" x="176.0" y="404.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0.03</text>
+<text xml:space="preserve" x="176.0" y="328.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0.04</text>
+<text xml:space="preserve" x="176.0" y="252.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0.05</text>
+<line x1="190.0" y1="628.4" x2="190.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="190.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">0</text>
+<line x1="280.0" y1="628.4" x2="280.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="280.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">1</text>
+<line x1="370.0" y1="628.4" x2="370.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="370.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">2</text>
+<line x1="460.0" y1="628.4" x2="460.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="460.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">3</text>
+<line x1="550.0" y1="628.4" x2="550.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="550.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">4</text>
+<line x1="640.0" y1="628.4" x2="640.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="640.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">5</text>
+<line x1="730.0" y1="628.4" x2="730.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="730.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">6</text>
+<line x1="820.0" y1="628.4" x2="820.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="820.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">7</text>
+<line x1="910.0" y1="628.4" x2="910.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="910.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">8</text>
+<line x1="1000.0" y1="628.4" x2="1000.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1000.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">9</text>
+<line x1="1090.0" y1="628.4" x2="1090.0" y2="635.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1090.0" y="657.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">10</text>
+<text xml:space="preserve" x="640.0" y="688.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33" text-anchor="middle">Horizon T (steps)</text>
+<text transform="translate(112.0,438.4) rotate(-90)" text-anchor="middle" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33">Bound R<tspan font-size="0.7em" dy="0.26em">T</tspan></text>
+<path d="M190.0 628.4 L280.0 590.4 L370.0 552.6 L460.0 515.0 L550.0 477.5 L640.0 440.3 L730.0 403.2 L820.0 366.4 L910.0 329.7 L1000.0 293.2 L1090.0 256.8 L1090.0 628.4 L190.0 628.4 Z" fill="#0A7C86" opacity="0.08"/>
+<path d="M190.0 628.4 L280.0 590.4 L370.0 552.6 L460.0 515.0 L550.0 477.5 L640.0 440.3 L730.0 403.2 L820.0 366.4 L910.0 329.7 L1000.0 293.2 L1090.0 256.8" fill="none" stroke="#0A7C86" stroke-width="3.4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="190.0" cy="628.4" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="280.0" cy="590.4" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="370.0" cy="552.6" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="460.0" cy="515.0" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="550.0" cy="477.5" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="640.0" cy="440.3" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="730.0" cy="403.2" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="820.0" cy="366.4" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="910.0" cy="329.7" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="1000.0" cy="293.2" r="5.5" fill="#FFFFFF" stroke="#0A7C86" stroke-width="2.6"/>
+<circle cx="1090.0" cy="256.8" r="8.5" fill="#0A7C86" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="1090.0" y1="242.8" x2="1090.0" y2="212.8" stroke="#0A7C86" stroke-width="1.5" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1076.0" y="196.6" font-family="'Newsreader SemiBold', Newsreader" font-size="22" font-weight="400" fill="#06555D" text-anchor="end">R<tspan font-size="0.7em" dy="0.26em">10</tspan><tspan dy="-0.26em"> ≤ 0.04889</tspan></text>
+<text xml:space="preserve" x="1076.0" y="215.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5B6C7D" text-anchor="end">rounded up</text></svg>

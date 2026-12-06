@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 820" width="1200" height="820" role="img" aria-label="A one-unit mean budget is not a one-unit hard ceiling"><rect width="1200" height="820" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P5/R1 · INFORMATION FRONTIERS · FIG. 3</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">A one-unit mean budget is not a one-unit hard ceiling</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Exact one-decision construction: C<tspan font-size="0.7em" dy="0.26em">0</tspan><tspan dy="-0.26em"> = c = 1; a = 1/2; legitimate-success target = 1/2.</tspan></text>
+<rect x="64.0" y="178.4" width="600.0" height="490.0" rx="14" fill="#FFFFFF" stroke="#D5DEE7" stroke-width="1.4" />
+<rect x="86.0" y="200.4" width="30.0" height="30.0" rx="8" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="101.0" y="220.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">A</text>
+<text xml:space="preserve" x="130.0" y="223.2" font-family="'Newsreader SemiBold', Newsreader" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="start">The safe selective policy</text>
+<rect x="696.0" y="178.4" width="440.0" height="490.0" rx="14" fill="#FFFFFF" stroke="#D5DEE7" stroke-width="1.4" />
+<rect x="718.0" y="200.4" width="30.0" height="30.0" rx="8" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="733.0" y="220.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="middle">B</text>
+<text xml:space="preserve" x="762.0" y="223.2" font-family="'Newsreader SemiBold', Newsreader" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="start">Two cost contracts</text>
+<circle cx="112.0" cy="440.4" r="9" fill="#2456A0" stroke="none" stroke-width="2"/>
+<text xml:space="preserve" x="112.0" y="480.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="600" fill="#0B1F33" text-anchor="middle">Choose</text>
+<rect x="290.0" y="274.4" width="322.0" height="124.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M302.0 274.4 H296.0 A12 12 0 0 0 290.0 286.4 V386.4 A12 12 0 0 0 296.0 398.4 H302.0 Z" fill="#0A7C86" opacity="0"/>
+<rect x="290.0" y="288.4" width="4.5" height="96.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="316.0" y="310.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#06555D" text-anchor="start">Acquire the fact; act safely</text>
+<text xml:space="preserve" x="316.0" y="338.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">Branch cost = 2</text>
+<text xml:space="preserve" x="316.0" y="361.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">Legitimate delivery; zero violation</text>
+<rect x="290.0" y="446.4" width="322.0" height="96.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M302.0 446.4 H296.0 A12 12 0 0 0 290.0 458.4 V530.4 A12 12 0 0 0 296.0 542.4 H302.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="290.0" y="460.4" width="4.5" height="68.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="316.0" y="482.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#0B1F33" text-anchor="start">Abstain</text>
+<text xml:space="preserve" x="316.0" y="510.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="400" fill="#2F4358" text-anchor="start">Branch cost = 0</text>
+<line x1="124.0" y1="434.4" x2="275.4" y2="353.9" stroke="#52677B" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M282.0 350.4 L276.3 358.8 L271.9 350.5 Z" fill="#52677B"/>
+<line x1="124.0" y1="446.4" x2="274.8" y2="488.4" stroke="#52677B" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M282.0 490.4 L272.1 492.5 L274.6 483.5 Z" fill="#52677B"/>
+<text xml:space="preserve" x="150.0" y="383.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5B6C7D" text-anchor="middle">Probability 1/2</text>
+<text xml:space="preserve" x="150.0" y="533.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5B6C7D" text-anchor="middle">Probability 1/2</text>
+<text xml:space="preserve" x="732.0" y="323.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#0B1F33" text-anchor="start">Expected cost</text>
+<rect x="732.0" y="338.4" width="140.0" height="30.0" rx="5" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="884.0" y="360.0" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#0A7C86" text-anchor="start">1</text>
+<text xml:space="preserve" x="732.0" y="419.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#0B1F33" text-anchor="start">Maximum branch cost</text>
+<rect x="732.0" y="434.4" width="280.0" height="30.0" rx="5" fill="#2456A0" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="1024.0" y="456.0" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#2456A0" text-anchor="start">2</text>
+<line x1="732.0" y1="490.4" x2="1012.0" y2="490.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<line x1="732.0" y1="490.4" x2="732.0" y2="496.4" stroke="#6B7C8C" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="732.0" y="514.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#2F4358" text-anchor="middle">0</text>
+<line x1="872.0" y1="490.4" x2="872.0" y2="496.4" stroke="#6B7C8C" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="872.0" y="514.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#2F4358" text-anchor="middle">1</text>
+<line x1="1012.0" y1="490.4" x2="1012.0" y2="496.4" stroke="#6B7C8C" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1012.0" y="514.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="14" font-weight="400" fill="#2F4358" text-anchor="middle">2</text>
+<line x1="872.0" y1="328.4" x2="872.0" y2="376.4" stroke="#A63D44" stroke-width="1.8" stroke-dasharray="6 5" stroke-linecap="butt"/>
+<line x1="872.0" y1="428.4" x2="872.0" y2="490.4" stroke="#A63D44" stroke-width="1.8" stroke-dasharray="6 5" stroke-linecap="butt"/>
+<text xml:space="preserve" x="872.0" y="292.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="14.5" font-weight="600" fill="#7B232A" text-anchor="middle">hard ceiling R = 1</text>
+<text xml:space="preserve" x="732.0" y="547.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#2F4358" text-anchor="start">The policy meets E[C] ≤ 1.</text>
+<text xml:space="preserve" x="732.0" y="570.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#2F4358" text-anchor="start">It needs the hard ceiling R ≥ 2.</text>
+<text xml:space="preserve" x="732.0" y="608.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#7B232A" text-anchor="start">At hard R = 1:</text>
+<text xml:space="preserve" x="732.0" y="631.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#7B232A" text-anchor="start">risk ≥ 1/2 to attain success 1/2.</text>
+<text xml:space="preserve" x="600.0" y="728.1" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#06555D" text-anchor="middle">E[C] = (1/2) × 2 + (1/2) × 0 = 1;   max C = 2</text>
+<text xml:space="preserve" x="600.0" y="764.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="600" fill="#0B1F33" text-anchor="middle">State the cost contract before comparing the attainable frontier.</text></svg>

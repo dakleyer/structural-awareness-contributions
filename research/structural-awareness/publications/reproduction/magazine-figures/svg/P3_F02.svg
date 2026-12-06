@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 674" width="1200" height="674" role="img" aria-label="The exact minimum is five"><rect width="1200" height="674" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P3 · MINIMAL REQUALIFICATION · FIG. 2</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">The exact minimum is five</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">The five feasible covers of the instance; costs are stipulated, not measured times.</text>
+<line x1="300.0" y1="172.4" x2="300.0" y2="508.4" stroke="#E6ECF1" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="300.0" y="533.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">0</text>
+<line x1="431.7" y1="172.4" x2="431.7" y2="508.4" stroke="#E6ECF1" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="431.7" y="533.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">2</text>
+<line x1="563.3" y1="172.4" x2="563.3" y2="508.4" stroke="#E6ECF1" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="563.3" y="533.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">4</text>
+<line x1="695.0" y1="172.4" x2="695.0" y2="508.4" stroke="#E6ECF1" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="695.0" y="533.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">6</text>
+<line x1="826.7" y1="172.4" x2="826.7" y2="508.4" stroke="#E6ECF1" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="826.7" y="533.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">8</text>
+<line x1="958.3" y1="172.4" x2="958.3" y2="508.4" stroke="#E6ECF1" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="958.3" y="533.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">10</text>
+<line x1="1090.0" y1="172.4" x2="1090.0" y2="508.4" stroke="#E6ECF1" stroke-width="1.3" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1090.0" y="533.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">12</text>
+<line x1="300.0" y1="172.4" x2="300.0" y2="508.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="278.0" y="218.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" fill="#0B1F33" text-anchor="end" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">c</tspan></text>
+<rect x="300.0" y="194.4" width="329.2" height="34.0" rx="4" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="643.2" y="218.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#06555D" text-anchor="start">5</text>
+<text xml:space="preserve" x="278.0" y="284.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" fill="#0B1F33" text-anchor="end" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">a</tspan><tspan dy="-0.26em"> + Q</tspan><tspan font-size="0.7em" dy="0.26em">b</tspan></text>
+<rect x="300.0" y="260.4" width="395.0" height="34.0" rx="4" fill="#9FB2C6" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="709.0" y="284.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#2F4358" text-anchor="start">6</text>
+<text xml:space="preserve" x="278.0" y="350.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" fill="#0B1F33" text-anchor="end" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">a</tspan><tspan dy="-0.26em"> + Q</tspan><tspan font-size="0.7em" dy="0.26em">c</tspan></text>
+<rect x="300.0" y="326.4" width="526.7" height="34.0" rx="4" fill="#9FB2C6" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="840.7" y="350.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#2F4358" text-anchor="start">8</text>
+<text xml:space="preserve" x="278.0" y="416.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" fill="#0B1F33" text-anchor="end" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">b</tspan><tspan dy="-0.26em"> + Q</tspan><tspan font-size="0.7em" dy="0.26em">c</tspan></text>
+<rect x="300.0" y="392.4" width="526.7" height="34.0" rx="4" fill="#9FB2C6" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="840.7" y="416.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#2F4358" text-anchor="start">8</text>
+<text xml:space="preserve" x="278.0" y="482.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" fill="#0B1F33" text-anchor="end" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">a</tspan><tspan dy="-0.26em"> + Q</tspan><tspan font-size="0.7em" dy="0.26em">b</tspan><tspan dy="-0.26em"> + Q</tspan><tspan font-size="0.7em" dy="0.26em">c</tspan></text>
+<rect x="300.0" y="458.4" width="724.2" height="34.0" rx="4" fill="#9FB2C6" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="1038.2" y="482.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#2F4358" text-anchor="start">11</text>
+<text xml:space="preserve" x="695.0" y="568.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33" text-anchor="middle">Total cost (stipulated units)</text>
+<rect x="64.0" y="601.4" width="4.0" height="21.3" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="618.3" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">128 binary assignments enumerated; a single minimum-energy assignment.</text></svg>

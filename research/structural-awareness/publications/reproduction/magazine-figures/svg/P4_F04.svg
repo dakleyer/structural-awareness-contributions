@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 645" width="1200" height="645" role="img" aria-label="Two positive routes to keep a certificate"><rect width="1200" height="645" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P4 · ADAPTIVE REQUALIFICATION · FIG. 4</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Two positive routes to keep a certificate</text>
+<text xml:space="preserve" x="330.0" y="176.4" font-family="'Newsreader SemiBold', Newsreader" font-size="22" font-weight="400" fill="#0B1F33" text-anchor="middle">Problem restriction</text>
+<text xml:space="preserve" x="870.0" y="176.4" font-family="'Newsreader SemiBold', Newsreader" font-size="22" font-weight="400" fill="#0B1F33" text-anchor="middle">Faithful unitary re-expression</text>
+<ellipse cx="330" cy="344.6" rx="240" ry="132" fill="#EAF0F9" stroke="#2456A0" stroke-width="2.6"/>
+<ellipse cx="330" cy="382.6" rx="130" ry="68" fill="#E5F3F2" stroke="#0A7C86" stroke-width="2.6"/>
+<text xml:space="preserve" x="330.0" y="265.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#173B72" text-anchor="middle">Previous C</text>
+<text xml:space="preserve" x="330.0" y="388.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#06555D" text-anchor="middle">New C</text>
+<rect x="620.0" y="289.6" width="220.0" height="130.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="730.0" y="346.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="400" fill="#2F4358" text-anchor="middle">ρ, F, W</text>
+<text xml:space="preserve" x="730.0" y="375.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="400" fill="#2F4358" text-anchor="middle">and channels Φ</text>
+<rect x="900.0" y="289.6" width="220.0" height="130.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<text xml:space="preserve" x="1010.0" y="346.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="400" fill="#2F4358" text-anchor="middle">VρV†, VFV†,</text>
+<text xml:space="preserve" x="1010.0" y="375.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="400" fill="#2F4358" text-anchor="middle">VWV†</text>
+<line x1="850.0" y1="354.6" x2="882.5" y2="354.6" stroke="#0A7C86" stroke-width="2.6" stroke-linecap="round"/>
+<path d="M890.0 354.6 L881.0 359.3 L881.0 349.9 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="860.0" y="336.3" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#06555D" text-anchor="middle" font-style="italic">V</text>
+<text xml:space="preserve" x="330.0" y="553.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="middle">Same F and T; covered evolutions</text>
+<text xml:space="preserve" x="330.0" y="585.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#06555D" text-anchor="middle">The bound does not increase</text>
+<text xml:space="preserve" x="870.0" y="553.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="400" fill="#2F4358" text-anchor="middle">Same problem and horizon</text>
+<text xml:space="preserve" x="870.0" y="585.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#06555D" text-anchor="middle">The bound is preserved</text>
+<line x1="600.0" y1="164.6" x2="600.0" y2="594.6" stroke="#D5DEE7" stroke-width="1.4" stroke-linecap="butt"/></svg>

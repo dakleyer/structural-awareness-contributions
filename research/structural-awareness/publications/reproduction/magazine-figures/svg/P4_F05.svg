@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 610" width="1200" height="610" role="img" aria-label="Review what is affected and keep the other branches"><rect width="1200" height="610" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P4 · ADAPTIVE REQUALIFICATION · FIG. 5</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Review what is affected and keep the other branches</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Selective-continuity scheme: correspondence is verified on each path.</text>
+<text xml:space="preserve" x="224.0" y="195.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="1.0">EVIDENCE</text>
+<text xml:space="preserve" x="600.0" y="195.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="1.0">MODEL / CERTIFICATE</text>
+<text xml:space="preserve" x="976.0" y="195.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="1.0">RECEIVER USE</text>
+<text xml:space="preserve" x="64.0" y="236.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#B4600F" text-anchor="start" letter-spacing="1.4">AFFECTED BRANCH</text>
+<rect x="64.0" y="252.4" width="320.0" height="112.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M64.0 264.4 A12 12 0 0 1 76.0 252.4 H372.0 A12 12 0 0 1 384.0 264.4 V256.9 H64.0 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="224.0" y="297.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#7A3F07" text-anchor="middle">New dependency</text>
+<text xml:space="preserve" x="224.0" y="330.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="middle">Affected relation</text>
+<rect x="440.0" y="252.4" width="320.0" height="112.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M440.0 264.4 A12 12 0 0 1 452.0 252.4 H748.0 A12 12 0 0 1 760.0 264.4 V256.9 H440.0 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="600.0" y="297.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#7A3F07" text-anchor="middle">Review obligations</text>
+<text xml:space="preserve" x="600.0" y="330.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="middle">Revalidate or redo</text>
+<rect x="816.0" y="252.4" width="320.0" height="112.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M816.0 264.4 A12 12 0 0 1 828.0 252.4 H1124.0 A12 12 0 0 1 1136.0 264.4 V256.9 H816.0 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="976.0" y="297.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#7A3F07" text-anchor="middle">New conclusion</text>
+<text xml:space="preserve" x="976.0" y="330.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="middle">for this branch</text>
+<line x1="392.0" y1="308.4" x2="424.5" y2="308.4" stroke="#B4600F" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M432.0 308.4 L423.0 313.1 L423.0 303.7 Z" fill="#B4600F"/>
+<line x1="768.0" y1="308.4" x2="800.5" y2="308.4" stroke="#B4600F" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M808.0 308.4 L799.0 313.1 L799.0 303.7 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="64.0" y="418.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="14" font-weight="700" fill="#0A7C86" text-anchor="start" letter-spacing="1.4">PRESERVED BRANCH</text>
+<rect x="64.0" y="434.4" width="320.0" height="112.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M64.0 446.4 A12 12 0 0 1 76.0 434.4 H372.0 A12 12 0 0 1 384.0 446.4 V438.9 H64.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="224.0" y="479.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#06555D" text-anchor="middle">Basis preserved</text>
+<text xml:space="preserve" x="224.0" y="512.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="middle">No material change</text>
+<rect x="440.0" y="434.4" width="320.0" height="112.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M440.0 446.4 A12 12 0 0 1 452.0 434.4 H748.0 A12 12 0 0 1 760.0 446.4 V438.9 H440.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="600.0" y="479.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#06555D" text-anchor="middle">Applicable guarantee</text>
+<text xml:space="preserve" x="600.0" y="512.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="middle">Reuse checked</text>
+<rect x="816.0" y="434.4" width="320.0" height="112.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M816.0 446.4 A12 12 0 0 1 828.0 434.4 H1124.0 A12 12 0 0 1 1136.0 446.4 V438.9 H816.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="976.0" y="479.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#06555D" text-anchor="middle">Continuity</text>
+<text xml:space="preserve" x="976.0" y="512.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="middle">supported</text>
+<line x1="392.0" y1="490.4" x2="424.5" y2="490.4" stroke="#0A7C86" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M432.0 490.4 L423.0 495.1 L423.0 485.7 Z" fill="#0A7C86"/>
+<line x1="768.0" y1="490.4" x2="800.5" y2="490.4" stroke="#0A7C86" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M808.0 490.4 L799.0 495.1 L799.0 485.7 Z" fill="#0A7C86"/></svg>

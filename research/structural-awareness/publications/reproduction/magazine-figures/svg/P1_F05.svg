@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 574" width="1200" height="574" role="img" aria-label="The same local controls permit different joint risks"><rect width="1200" height="574" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P1 · INTERFACE SUFFICIENCY · FIG. 5</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">The same local controls permit different joint risks</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">QAVA example: p(failure 1) = p(failure 2) = 0.1.</text>
+<rect x="64.0" y="178.4" width="330.0" height="129.4" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M76.0 178.4 H70.0 A12 12 0 0 0 64.0 190.4 V295.8 A12 12 0 0 0 70.0 307.8 H76.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="64.0" y="192.4" width="4.5" height="101.4" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="219.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Local summary</text>
+<text xml:space="preserve" x="94.0" y="252.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Marginal 1: 0.1</text>
+<text xml:space="preserve" x="94.0" y="278.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Marginal 2: 0.1</text>
+<rect x="464.0" y="178.4" width="420.0" height="129.4" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M476.0 178.4 H470.0 A12 12 0 0 0 464.0 190.4 V295.8 A12 12 0 0 0 470.0 307.8 H476.0 Z" fill="#B4600F" opacity="0"/>
+<rect x="464.0" y="192.4" width="4.5" height="101.4" rx="2" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="494.0" y="232.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#7A3F07" text-anchor="start">Receiving question</text>
+<text xml:space="preserve" x="494.0" y="265.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">What joint failure risk is supported?</text>
+<line x1="406.0" y1="243.1" x2="444.5" y2="243.1" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M452.0 243.1 L443.0 247.8 L443.0 238.4 Z" fill="#6B7C8C"/>
+<text xml:space="preserve" x="600.0" y="383.6" font-family="'Newsreader SemiBold', Newsreader" font-size="22" font-weight="400" fill="#2456A0" text-anchor="middle">Interval compatible with the marginals: [0, 0.1]</text>
+<rect x="120.0" y="417.8" width="960.0" height="12.0" rx="6" fill="#2456A0" stroke="none" stroke-width="1.2" />
+<line x1="120.0" y1="405.8" x2="120.0" y2="441.8" stroke="#0B1F33" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="120.0" y="469.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="500" fill="#2F4358" text-anchor="middle">0</text>
+<line x1="216.0" y1="405.8" x2="216.0" y2="441.8" stroke="#0B1F33" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="216.0" y="469.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="500" fill="#2F4358" text-anchor="middle">0.01</text>
+<line x1="600.0" y1="405.8" x2="600.0" y2="441.8" stroke="#0B1F33" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="600.0" y="469.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="500" fill="#2F4358" text-anchor="middle">0.05</text>
+<line x1="1080.0" y1="405.8" x2="1080.0" y2="441.8" stroke="#0B1F33" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1080.0" y="469.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="500" fill="#2F4358" text-anchor="middle">0.1</text>
+<circle cx="216.0" cy="423.8" r="11" fill="#0A7C86" stroke="#FFFFFF" stroke-width="3"/>
+<line x1="216.0" y1="485.8" x2="216.0" y2="503.8" stroke="#0A7C86" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="210.0" y="526.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#06555D" text-anchor="start">0.01 requires justified independence</text></svg>

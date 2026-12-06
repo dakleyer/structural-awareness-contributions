@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 643" width="1200" height="643" role="img" aria-label="Three queries to separate three conflicting pairs"><rect width="1200" height="643" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P3 · MINIMAL REQUALIFICATION · FIG. 1</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Three queries to separate three conflicting pairs</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Mathematical instance: six states (g,t); each pair shares g and differs in t.</text>
+<rect x="875.0" y="170.4" width="170.0" height="356.0" rx="12" fill="#E5F3F2" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="201.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">PAIR TO BE SEPARATED</text>
+<text xml:space="preserve" x="560.0" y="208.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">a</tspan></text>
+<text xml:space="preserve" x="760.0" y="208.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">b</tspan></text>
+<text xml:space="preserve" x="960.0" y="208.2" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">c</tspan></text>
+<line x1="64.0" y1="234.4" x2="1136.0" y2="234.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="64.0" y="281.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="500" fill="#0B1F33" text-anchor="start">u<tspan font-size="0.7em" dy="0.26em">1</tspan><tspan dy="-0.26em"> = {(1,0), (1,1)}</tspan></text>
+<circle cx="560.0" cy="272.4" r="15" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<path d="M553.7 272.7 L558.5 277.8 L566.9 267.3" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="750.0" y1="272.4" x2="770.0" y2="272.4" stroke="#B3BFCB" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="960.0" cy="272.4" r="15" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<path d="M953.7 272.7 L958.5 277.8 L966.9 267.3" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="64.0" y1="310.4" x2="1136.0" y2="310.4" stroke="#D5DEE7" stroke-width="1.2" stroke-linecap="butt"/>
+<text xml:space="preserve" x="64.0" y="357.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="500" fill="#0B1F33" text-anchor="start">u<tspan font-size="0.7em" dy="0.26em">2</tspan><tspan dy="-0.26em"> = {(2,0), (2,1)}</tspan></text>
+<circle cx="560.0" cy="348.4" r="15" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<path d="M553.7 348.7 L558.5 353.8 L566.9 343.3" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="760.0" cy="348.4" r="15" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<path d="M753.7 348.7 L758.5 353.8 L766.9 343.3" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="960.0" cy="348.4" r="15" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<path d="M953.7 348.7 L958.5 353.8 L966.9 343.3" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="64.0" y1="386.4" x2="1136.0" y2="386.4" stroke="#D5DEE7" stroke-width="1.2" stroke-linecap="butt"/>
+<text xml:space="preserve" x="64.0" y="433.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="500" fill="#0B1F33" text-anchor="start">u<tspan font-size="0.7em" dy="0.26em">3</tspan><tspan dy="-0.26em"> = {(3,0), (3,1)}</tspan></text>
+<line x1="550.0" y1="424.4" x2="570.0" y2="424.4" stroke="#B3BFCB" stroke-width="2.4" stroke-linecap="round"/>
+<circle cx="760.0" cy="424.4" r="15" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<path d="M753.7 424.7 L758.5 429.8 L766.9 419.3" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="960.0" cy="424.4" r="15" fill="#0A7C86" stroke="none" stroke-width="2"/>
+<path d="M953.7 424.7 L958.5 429.8 L966.9 419.3" fill="none" stroke="#FFFFFF" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"/>
+<line x1="64.0" y1="462.4" x2="1136.0" y2="462.4" stroke="#D5DEE7" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="64.0" y1="462.4" x2="1136.0" y2="462.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="64.0" y="509.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Full cost</text>
+<text xml:space="preserve" x="560.0" y="510.1" font-family="'Newsreader SemiBold', Newsreader" font-size="34" font-weight="400" fill="#0B1F33" text-anchor="middle">3</text>
+<text xml:space="preserve" x="760.0" y="510.1" font-family="'Newsreader SemiBold', Newsreader" font-size="34" font-weight="400" fill="#0B1F33" text-anchor="middle">3</text>
+<text xml:space="preserve" x="960.0" y="510.1" font-family="'Newsreader SemiBold', Newsreader" font-size="34" font-weight="400" fill="#06555D" text-anchor="middle">5</text>
+<rect x="64.0" y="569.4" width="4.0" height="22.6" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="587.3" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">Q<tspan font-size="0.7em" dy="0.26em">c</tspan><tspan dy="-0.26em"> covers all three pairs for 5; Q</tspan><tspan font-size="0.7em" dy="0.26em">a</tspan><tspan dy="-0.26em"> + Q</tspan><tspan font-size="0.7em" dy="0.26em">b</tspan><tspan dy="-0.26em"> cover them for 6.</tspan></text></svg>

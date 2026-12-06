@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 566" width="1200" height="566" role="img" aria-label="Quantum search proposes; verification checks"><rect width="1200" height="566" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P3 · MINIMAL REQUALIFICATION · FIG. 3</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Quantum search proposes; verification checks</text>
+<rect x="64.0" y="160.6" width="320.0" height="136.6" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M64.0 172.6 A12 12 0 0 1 76.0 160.6 H372.0 A12 12 0 0 1 384.0 172.6 V165.1 H64.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="88.0" y="205.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">Qualified problem</text>
+<text xml:space="preserve" x="88.0" y="239.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Pairs, sources and costs</text>
+<text xml:space="preserve" x="88.0" y="264.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Constraints and version</text>
+<rect x="440.0" y="160.6" width="320.0" height="136.6" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M440.0 172.6 A12 12 0 0 1 452.0 160.6 H748.0 A12 12 0 0 1 760.0 172.6 V165.1 H440.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="464.0" y="205.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">QUBO encoding</text>
+<text xml:space="preserve" x="464.0" y="239.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Energy and penalties</text>
+<text xml:space="preserve" x="464.0" y="264.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Diagonal Hamiltonian</text>
+<rect x="816.0" y="160.6" width="320.0" height="136.6" rx="12" fill="#EAF0F9" stroke="#C6D5EC" stroke-width="1.2" />
+<path d="M816.0 172.6 A12 12 0 0 1 828.0 160.6 H1124.0 A12 12 0 0 1 1136.0 172.6 V165.1 H816.0 Z" fill="#2456A0"/>
+<text xml:space="preserve" x="840.0" y="205.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#173B72" text-anchor="start">Variational circuit</text>
+<text xml:space="preserve" x="840.0" y="239.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Prepare and measure</text>
+<text xml:space="preserve" x="840.0" y="264.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Candidates and energies</text>
+<line x1="392.0" y1="228.9" x2="424.5" y2="228.9" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M432.0 228.9 L423.0 233.6 L423.0 224.2 Z" fill="#6B7C8C"/>
+<line x1="768.0" y1="228.9" x2="800.5" y2="228.9" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M808.0 228.9 L799.0 233.6 L799.0 224.2 Z" fill="#6B7C8C"/>
+<rect x="440.0" y="389.2" width="320.0" height="136.6" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M440.0 401.2 A12 12 0 0 1 452.0 389.2 H748.0 A12 12 0 0 1 760.0 401.2 V393.7 H440.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="464.0" y="434.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">Classical optimizer</text>
+<text xml:space="preserve" x="464.0" y="467.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Adjusts the parameters</text>
+<text xml:space="preserve" x="464.0" y="493.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Repeats the search</text>
+<rect x="816.0" y="389.2" width="320.0" height="136.6" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M816.0 401.2 A12 12 0 0 1 828.0 389.2 H1124.0 A12 12 0 0 1 1136.0 401.2 V393.7 H816.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="840.0" y="434.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#06555D" text-anchor="start">Classical verifier</text>
+<text xml:space="preserve" x="840.0" y="467.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Coverage, cost and profile</text>
+<text xml:space="preserve" x="840.0" y="493.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Query still eligible</text>
+<line x1="976.0" y1="305.2" x2="976.0" y2="373.7" stroke="#0A7C86" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M976.0 381.2 L971.3 372.2 L980.7 372.2 Z" fill="#0A7C86"/>
+<line x1="808.0" y1="457.5" x2="775.5" y2="457.5" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M768.0 457.5 L777.0 452.9 L777.0 462.2 Z" fill="#6B7C8C"/>
+<line x1="600.0" y1="381.2" x2="600.0" y2="343.2" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="600.0" y1="343.2" x2="876.0" y2="343.2" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<line x1="876.0" y1="343.2" x2="876.0" y2="312.7" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M876.0 305.2 L880.7 314.2 L871.3 314.2 Z" fill="#6B7C8C"/>
+<circle cx="600.0" cy="343.2" r="1.1" fill="#6B7C8C" stroke="none" stroke-width="2"/>
+<circle cx="876.0" cy="343.2" r="1.1" fill="#6B7C8C" stroke="none" stroke-width="2"/></svg>

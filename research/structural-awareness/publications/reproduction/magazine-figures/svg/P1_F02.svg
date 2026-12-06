@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 534" width="1200" height="534" role="img" aria-label="An interface suffices when it keeps the necessary differences"><rect width="1200" height="534" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P1 · INTERFACE SUFFICIENCY · FIG. 2</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">An interface suffices when it keeps the necessary differences</text>
+<text xml:space="preserve" x="64.0" y="167.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">ADMISSIBLE STATE</text>
+<text xml:space="preserve" x="436.0" y="167.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">INFORMATION DELIVERED</text>
+<text xml:space="preserve" x="836.0" y="167.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">REQUIRED RESPONSE</text>
+<rect x="64.0" y="188.6" width="300.0" height="92.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M76.0 188.6 H70.0 A12 12 0 0 0 64.0 200.6 V268.6 A12 12 0 0 0 70.0 280.6 H76.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="64.0" y="202.6" width="4.5" height="64.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="241.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">World w</text>
+<rect x="64.0" y="324.6" width="300.0" height="92.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M76.0 324.6 H70.0 A12 12 0 0 0 64.0 336.6 V404.6 A12 12 0 0 0 70.0 416.6 H76.0 Z" fill="#7E93A8" opacity="0"/>
+<rect x="64.0" y="338.6" width="4.5" height="64.0" rx="2" fill="#7E93A8" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="94.0" y="377.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">World w′</text>
+<rect x="436.0" y="284.6" width="328.0" height="128.0" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M448.0 284.6 H442.0 A12 12 0 0 0 436.0 296.6 V400.6 A12 12 0 0 0 442.0 412.6 H448.0 Z" fill="#B4600F" opacity="0"/>
+<rect x="436.0" y="298.6" width="4.5" height="100.0" rx="2" fill="#B4600F" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="600.0" y="335.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#7A3F07" text-anchor="middle">Same summary</text>
+<text xml:space="preserve" x="600.0" y="373.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="400" fill="#2F4358" text-anchor="middle">o(w) = o(w′)</text>
+<rect x="836.0" y="188.6" width="300.0" height="92.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M848.0 188.6 H842.0 A12 12 0 0 0 836.0 200.6 V268.6 A12 12 0 0 0 842.0 280.6 H848.0 Z" fill="#0A7C86" opacity="0"/>
+<rect x="836.0" y="202.6" width="4.5" height="64.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="866.0" y="241.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#06555D" text-anchor="start">Response r(w)</text>
+<rect x="836.0" y="324.6" width="300.0" height="92.0" rx="12" fill="#FBEBEC" stroke="#EFC6C9" stroke-width="1.2" />
+<path d="M848.0 324.6 H842.0 A12 12 0 0 0 836.0 336.6 V404.6 A12 12 0 0 0 842.0 416.6 H848.0 Z" fill="#A63D44" opacity="0"/>
+<rect x="836.0" y="338.6" width="4.5" height="64.0" rx="2" fill="#A63D44" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="866.0" y="377.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#7B232A" text-anchor="start">A different one: r(w′)</text>
+<line x1="376.0" y1="234.6" x2="420.5" y2="320.0" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M424.0 326.6 L415.7 320.8 L424.0 316.5 Z" fill="#6B7C8C"/>
+<line x1="376.0" y1="370.6" x2="416.5" y2="370.6" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M424.0 370.6 L415.0 375.3 L415.0 365.9 Z" fill="#6B7C8C"/>
+<line x1="776.0" y1="326.6" x2="820.5" y2="241.2" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M824.0 234.6 L824.0 244.7 L815.7 240.4 Z" fill="#6B7C8C"/>
+<line x1="776.0" y1="370.6" x2="816.5" y2="370.6" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M824.0 370.6 L815.0 375.3 L815.0 365.9 Z" fill="#6B7C8C"/>
+<rect x="64.0" y="459.6" width="4.0" height="23.9" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="478.4" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="23" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">If r(w) ≠ r(w′), that summary cannot answer exactly.</text></svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" width="1200" height="664" role="img" aria-label="A plan can conform without identifying the rule applied"><rect width="1200" height="664" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P3 · MINIMAL REQUALIFICATION · FIG. 5</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">A plan can conform without identifying the rule applied</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Proposed instance: two vehicles, four groups and six candidate plans.</text>
+<text xml:space="preserve" x="64.0" y="191.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">INPUTS</text>
+<rect x="64.0" y="212.4" width="322.7" height="133.4" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M64.0 224.4 A12 12 0 0 1 76.0 212.4 H374.7 A12 12 0 0 1 386.7 224.4 V216.9 H64.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="88.0" y="257.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Authorized input</text>
+<text xml:space="preserve" x="88.0" y="290.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Eligible plan and records</text>
+<text xml:space="preserve" x="88.0" y="316.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Versions and access time</text>
+<rect x="438.7" y="212.4" width="322.7" height="133.4" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M438.7 224.4 A12 12 0 0 1 450.7 212.4 H749.3 A12 12 0 0 1 761.3 224.4 V216.9 H438.7 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="462.7" y="257.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="start">Two declared rules</text>
+<text xml:space="preserve" x="462.7" y="290.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Punctuality / occupancy</text>
+<text xml:space="preserve" x="462.7" y="316.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Hard constraints first</text>
+<rect x="813.3" y="212.4" width="322.7" height="133.4" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M813.3 224.4 A12 12 0 0 1 825.3 212.4 H1124.0 A12 12 0 0 1 1136.0 224.4 V216.9 H813.3 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="837.3" y="257.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#7A3F07" text-anchor="start">Reserved reference</text>
+<text xml:space="preserve" x="837.3" y="290.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Real state and rule</text>
+<text xml:space="preserve" x="837.3" y="316.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Only for scoring</text>
+<line x1="394.7" y1="279.1" x2="423.2" y2="279.1" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M430.7 279.1 L421.7 283.8 L421.7 274.4 Z" fill="#6B7C8C"/>
+<rect x="813.3" y="212.4" width="322.7" height="133.4" rx="12" fill="none" stroke="#B4600F" stroke-width="1.8" stroke-dasharray="7 6"/>
+<text xml:space="preserve" x="64.0" y="398.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="13" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.2">QUESTIONS THE VERIFIER ASKS</text>
+<rect x="64.0" y="419.8" width="510.0" height="133.4" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M64.0 431.8 A12 12 0 0 1 76.0 419.8 H562.0 A12 12 0 0 1 574.0 431.8 V424.3 H64.0 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="88.0" y="465.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#06555D" text-anchor="start">Q1: conformity</text>
+<text xml:space="preserve" x="88.0" y="498.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Can the declared rule select that plan in the admitted</text>
+<text xml:space="preserve" x="88.0" y="523.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">state?</text>
+<rect x="626.0" y="419.8" width="510.0" height="133.4" rx="12" fill="#EAF0F9" stroke="#C6D5EC" stroke-width="1.2" />
+<path d="M626.0 431.8 A12 12 0 0 1 638.0 419.8 H1124.0 A12 12 0 0 1 1136.0 431.8 V424.3 H626.0 Z" fill="#2456A0"/>
+<text xml:space="preserve" x="650.0" y="465.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#173B72" text-anchor="start">Q2: identification</text>
+<text xml:space="preserve" x="650.0" y="498.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Which rule was actually applied?</text>
+<text xml:space="preserve" x="650.0" y="523.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">It can remain open even when Q1 closes.</text>
+<rect x="64.0" y="592.1" width="4.0" height="21.3" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="609.1" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">The verifier separates a supported answer, ambiguity and a useful new observation.</text></svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 596" width="1200" height="596" role="img" aria-label="Separate the architectural contribution from the computing resource"><rect width="1200" height="596" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P2 · DECISION VALIDITY · FIG. 7</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Separate the architectural contribution from the computing resource</text>
+<text xml:space="preserve" x="480.0" y="175.4" font-family="'Newsreader SemiBold', Newsreader" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="middle">Classical computation</text>
+<text xml:space="preserve" x="946.0" y="175.4" font-family="'Newsreader SemiBold', Newsreader" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="middle">Quantum computation</text>
+<text xml:space="preserve" x="64.0" y="256.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.0">CONVENTIONAL</text>
+<text xml:space="preserve" x="64.0" y="276.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#5B6C7D" text-anchor="start" letter-spacing="1.0">BASELINE</text>
+<rect x="290.0" y="202.6" width="380.0" height="104.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="480.0" y="243.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="middle">Competent conventional</text>
+<text xml:space="preserve" x="480.0" y="277.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="middle">+ classical solution</text>
+<rect x="756.0" y="202.6" width="380.0" height="104.0" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<text xml:space="preserve" x="946.0" y="243.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="middle">Competent conventional</text>
+<text xml:space="preserve" x="946.0" y="277.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="middle">+ quantum solution</text>
+<text xml:space="preserve" x="64.0" y="434.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.0">EA CAPABILITY</text>
+<rect x="290.0" y="380.6" width="380.0" height="104.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<text xml:space="preserve" x="480.0" y="421.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="middle">EA adaptation</text>
+<text xml:space="preserve" x="480.0" y="455.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="middle">+ classical solution</text>
+<rect x="756.0" y="380.6" width="380.0" height="104.0" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<text xml:space="preserve" x="946.0" y="421.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="middle">EA adaptation</text>
+<text xml:space="preserve" x="946.0" y="455.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="21" font-weight="600" fill="#0B1F33" text-anchor="middle">+ quantum solution</text>
+<line x1="480.0" y1="314.6" x2="480.0" y2="365.1" stroke="#0A7C86" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M480.0 372.6 L475.3 363.6 L484.7 363.6 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="500.0" y="346.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#06555D" text-anchor="start">architectural contribution</text>
+<line x1="678.0" y1="254.6" x2="740.5" y2="254.6" stroke="#B4600F" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M748.0 254.6 L739.0 259.3 L739.0 249.9 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="713.0" y="222.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="14" font-weight="600" fill="#7A3F07" text-anchor="middle">computing</text>
+<text xml:space="preserve" x="713.0" y="240.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="14" font-weight="600" fill="#7A3F07" text-anchor="middle">resource</text>
+<rect x="64.0" y="523.6" width="4.0" height="21.3" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="540.5" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">Same question and decision conditions; preparation and adaptation accounted for.</text></svg>

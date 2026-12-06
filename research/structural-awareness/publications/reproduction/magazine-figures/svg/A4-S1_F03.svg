@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 624" width="1200" height="624" role="img" aria-label="A received signal and a completed review are not equivalent"><rect width="1200" height="624" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">A4-S1 · UC21 SUPPLEMENT · FIG. 3</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">A received signal and a completed review are not equivalent</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Valid attestation and mandate in all four controls.</text>
+<line x1="64.0" y1="236.4" x2="1136.0" y2="236.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="450.0" y="200.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.8">NO BASIS CHANGE</text>
+<text xml:space="preserve" x="650.0" y="200.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.8">CHANGE, NO SIGNAL</text>
+<text xml:space="preserve" x="850.0" y="200.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.8">SIGNAL, NOT</text>
+<text xml:space="preserve" x="850.0" y="220.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.8">REQUALIFIED</text>
+<text xml:space="preserve" x="1030.0" y="200.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#5B6C7D" text-anchor="middle" letter-spacing="0.8">REVIEW COMPLETED</text>
+<text xml:space="preserve" x="64.0" y="278.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#0B1F33" text-anchor="start">State s<tspan font-size="0.7em" dy="0.26em">1</tspan></text>
+<text xml:space="preserve" x="450.0" y="281.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">v<tspan font-size="0.7em" dy="0.26em">0</tspan></text>
+<text xml:space="preserve" x="650.0" y="281.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">v<tspan font-size="0.7em" dy="0.26em">1</tspan></text>
+<text xml:space="preserve" x="850.0" y="281.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">v<tspan font-size="0.7em" dy="0.26em">1</tspan></text>
+<text xml:space="preserve" x="1030.0" y="281.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">v<tspan font-size="0.7em" dy="0.26em">1</tspan></text>
+<line x1="64.0" y1="306.4" x2="1136.0" y2="306.4" stroke="#D5DEE7" stroke-width="1.2" stroke-linecap="butt"/>
+<text xml:space="preserve" x="64.0" y="348.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#0B1F33" text-anchor="start">Signal n</text>
+<text xml:space="preserve" x="450.0" y="351.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">0</text>
+<text xml:space="preserve" x="650.0" y="351.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">0</text>
+<text xml:space="preserve" x="850.0" y="351.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">1</text>
+<text xml:space="preserve" x="1030.0" y="351.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">1</text>
+<line x1="64.0" y1="376.4" x2="1136.0" y2="376.4" stroke="#D5DEE7" stroke-width="1.2" stroke-linecap="butt"/>
+<text xml:space="preserve" x="64.0" y="418.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="20" font-weight="600" fill="#0B1F33" text-anchor="start">Review r<tspan font-size="0.7em" dy="0.26em">q</tspan></text>
+<text xml:space="preserve" x="450.0" y="421.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">0</text>
+<text xml:space="preserve" x="650.0" y="421.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">0</text>
+<text xml:space="preserve" x="850.0" y="421.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">0</text>
+<text xml:space="preserve" x="1030.0" y="421.2" font-family="'Newsreader Medium', Newsreader" font-size="24" font-weight="400" fill="#0B1F33" text-anchor="middle">1</text>
+<line x1="64.0" y1="446.4" x2="1136.0" y2="446.4" stroke="#D5DEE7" stroke-width="1.2" stroke-linecap="butt"/>
+<text xml:space="preserve" x="64.0" y="494.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="20" font-weight="700" fill="#0B1F33" text-anchor="start">Admissible A</text>
+<rect x="398.0" y="460.4" width="104.0" height="48.0" rx="24" fill="#E5F3F2" stroke="#0A7C86" stroke-width="1.8" />
+<text xml:space="preserve" x="450.0" y="490.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#06555D" text-anchor="middle" letter-spacing="1.0">YES</text>
+<rect x="598.0" y="460.4" width="104.0" height="48.0" rx="24" fill="#FBEBEC" stroke="#A63D44" stroke-width="1.8" />
+<text xml:space="preserve" x="650.0" y="490.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#7B232A" text-anchor="middle" letter-spacing="1.0">NO</text>
+<rect x="798.0" y="460.4" width="104.0" height="48.0" rx="24" fill="#FBEBEC" stroke="#A63D44" stroke-width="1.8" />
+<text xml:space="preserve" x="850.0" y="490.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#7B232A" text-anchor="middle" letter-spacing="1.0">NO</text>
+<rect x="978.0" y="460.4" width="104.0" height="48.0" rx="24" fill="#E5F3F2" stroke="#0A7C86" stroke-width="1.8" />
+<text xml:space="preserve" x="1030.0" y="490.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="700" fill="#06555D" text-anchor="middle" letter-spacing="1.0">YES</text>
+<rect x="64.0" y="551.4" width="4.0" height="21.3" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="568.3" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="21" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">Recovery preserves the new state: it restores the justification for its use.</text></svg>

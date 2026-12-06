@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 489" width="1200" height="489" role="img" aria-label="The data changes; the authorization keeps its history"><rect width="1200" height="489" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P1 · INTERFACE SUFFICIENCY · FIG. 1</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">The data changes; the authorization keeps its history</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Deferred-repair example: the question is whether the basis is still valid now.</text>
+<rect x="64.0" y="178.4" width="314.7" height="154.5" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M64.0 190.4 A12 12 0 0 1 76.0 178.4 H366.7 A12 12 0 0 1 378.7 190.4 V182.9 H64.0 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="88.0" y="215.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#7E93A8" text-anchor="start" letter-spacing="1.3">STEP 1</text>
+<text xml:space="preserve" x="88.0" y="244.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">Authorized</text>
+<text xml:space="preserve" x="88.0" y="277.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Reference state v<tspan font-size="0.7em" dy="0.26em">0</tspan></text>
+<text xml:space="preserve" x="88.0" y="303.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Valid mandate and attestation</text>
+<rect x="442.7" y="178.4" width="314.7" height="154.5" rx="12" fill="#F4F7FA" stroke="#D5DEE7" stroke-width="1.2" />
+<path d="M442.7 190.4 A12 12 0 0 1 454.7 178.4 H745.3 A12 12 0 0 1 757.3 190.4 V182.9 H442.7 Z" fill="#7E93A8"/>
+<text xml:space="preserve" x="466.7" y="215.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#7E93A8" text-anchor="start" letter-spacing="1.3">STEP 2</text>
+<text xml:space="preserve" x="466.7" y="244.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#0B1F33" text-anchor="start">The state changes</text>
+<text xml:space="preserve" x="466.7" y="277.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">New state v<tspan font-size="0.7em" dy="0.26em">1</tspan></text>
+<text xml:space="preserve" x="466.7" y="303.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">The change is recorded</text>
+<rect x="821.3" y="178.4" width="314.7" height="154.5" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M821.3 190.4 A12 12 0 0 1 833.3 178.4 H1124.0 A12 12 0 0 1 1136.0 190.4 V182.9 H821.3 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="845.3" y="215.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#B4600F" text-anchor="start" letter-spacing="1.3">STEP 3</text>
+<text xml:space="preserve" x="845.3" y="244.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="22" font-weight="600" fill="#7A3F07" text-anchor="start">About to execute</text>
+<text xml:space="preserve" x="845.3" y="277.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Is the same repair still</text>
+<text xml:space="preserve" x="845.3" y="303.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">justified?</text>
+<line x1="387.7" y1="255.6" x2="426.2" y2="255.6" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M433.7 255.6 L424.7 260.3 L424.7 251.0 Z" fill="#6B7C8C"/>
+<line x1="766.3" y1="255.6" x2="804.8" y2="255.6" stroke="#6B7C8C" stroke-width="2.2" stroke-linecap="round"/>
+<path d="M812.3 255.6 L803.3 260.3 L803.3 251.0 Z" fill="#6B7C8C"/>
+<line x1="221.3" y1="388.9" x2="978.7" y2="388.9" stroke="#B9C6D3" stroke-width="2" stroke-linecap="butt"/>
+<circle cx="221.3" cy="388.9" r="9" fill="#2456A0" stroke="#FFFFFF" stroke-width="3"/>
+<text xml:space="preserve" x="221.3" y="431.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#0B1F33" text-anchor="middle">Authorize on v<tspan font-size="0.7em" dy="0.26em">0</tspan></text>
+<circle cx="600.0" cy="388.9" r="9" fill="#2456A0" stroke="#FFFFFF" stroke-width="3"/>
+<text xml:space="preserve" x="600.0" y="431.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#0B1F33" text-anchor="middle">Observe v<tspan font-size="0.7em" dy="0.26em">1</tspan></text>
+<circle cx="978.7" cy="388.9" r="9" fill="#B4600F" stroke="#FFFFFF" stroke-width="3"/>
+<text xml:space="preserve" x="978.7" y="431.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#0B1F33" text-anchor="middle">Requalify the use</text></svg>

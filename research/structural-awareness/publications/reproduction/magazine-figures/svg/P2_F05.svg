@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 451" width="1200" height="451" role="img" aria-label="Three different tests for the same evidence"><rect width="1200" height="451" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P2 · DECISION VALIDITY · FIG. 5</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Three different tests for the same evidence</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Ximo's post-quantum profile and the receiver's qualification of use.</text>
+<rect x="64.0" y="178.4" width="330.7" height="155.7" rx="12" fill="#FBEBEC" stroke="#EFC6C9" stroke-width="1.2" />
+<path d="M64.0 190.4 A12 12 0 0 1 76.0 178.4 H382.7 A12 12 0 0 1 394.7 190.4 V182.9 H64.0 Z" fill="#A63D44"/>
+<text xml:space="preserve" x="88.0" y="215.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#A63D44" text-anchor="start" letter-spacing="1.3">1 · INTEGRITY</text>
+<text xml:space="preserve" x="88.0" y="245.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="23" font-weight="600" fill="#7B232A" text-anchor="start">Altered message</text>
+<text xml:space="preserve" x="88.0" y="279.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">The signature does not validate</text>
+<text xml:space="preserve" x="88.0" y="304.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Reject the record</text>
+<rect x="434.7" y="178.4" width="330.7" height="155.7" rx="12" fill="#FDF0E1" stroke="#F0D3AE" stroke-width="1.2" />
+<path d="M434.7 190.4 A12 12 0 0 1 446.7 178.4 H753.3 A12 12 0 0 1 765.3 190.4 V182.9 H434.7 Z" fill="#B4600F"/>
+<text xml:space="preserve" x="458.7" y="215.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#B4600F" text-anchor="start" letter-spacing="1.3">2 · CURRENCY OF USE</text>
+<text xml:space="preserve" x="458.7" y="245.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="23" font-weight="600" fill="#7A3F07" text-anchor="start">Authentic and expired</text>
+<text xml:space="preserve" x="458.7" y="279.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Authenticity preserved</text>
+<text xml:space="preserve" x="458.7" y="304.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Requalify the conclusion</text>
+<rect x="805.3" y="178.4" width="330.7" height="155.7" rx="12" fill="#E5F3F2" stroke="#BFE0DE" stroke-width="1.2" />
+<path d="M805.3 190.4 A12 12 0 0 1 817.3 178.4 H1124.0 A12 12 0 0 1 1136.0 190.4 V182.9 H805.3 Z" fill="#0A7C86"/>
+<text xml:space="preserve" x="829.3" y="215.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="11.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.3">3 · VERIFIABLE HISTORY</text>
+<text xml:space="preserve" x="829.3" y="245.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="23" font-weight="600" fill="#06555D" text-anchor="start">After migrating the keys</text>
+<text xml:space="preserve" x="829.3" y="279.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Validation material</text>
+<text xml:space="preserve" x="829.3" y="304.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="18" font-weight="400" fill="#2F4358" text-anchor="start">Check the historical act</text>
+<rect x="64.0" y="377.1" width="4.0" height="22.6" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="86.0" y="395.0" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="22" font-weight="400" fill="#0B1F33" text-anchor="start" font-style="italic">Protecting a record and justifying its present use are connected obligations.</text></svg>

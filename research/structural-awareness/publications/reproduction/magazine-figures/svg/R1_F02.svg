@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 703" width="1200" height="703" role="img" aria-label="Independent facts create a graded information frontier"><rect width="1200" height="703" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P5/R1 · INFORMATION FRONTIERS · FIG. 2</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Independent facts create a graded information frontier</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Four-fact construction: a = 0.99; C<tspan font-size="0.7em" dy="0.26em">0</tspan><tspan dy="-0.26em"> = 10; c = 2; legitimate success ≥ 95%.</tspan></text>
+<line x1="200.0" y1="552.4" x2="1080.0" y2="552.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="466.7" x2="1080.0" y2="466.7" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="381.0" x2="1080.0" y2="381.0" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="295.3" x2="1080.0" y2="295.3" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="209.5" x2="1080.0" y2="209.5" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="552.4" x2="1080.0" y2="552.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="200.0" y1="192.4" x2="200.0" y2="552.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="186.0" y="556.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0%</text>
+<text xml:space="preserve" x="186.0" y="471.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">1%</text>
+<text xml:space="preserve" x="186.0" y="385.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">2%</text>
+<text xml:space="preserve" x="186.0" y="299.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">3%</text>
+<text xml:space="preserve" x="186.0" y="214.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">4%</text>
+<line x1="237.4" y1="552.4" x2="237.4" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="237.4" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">10</text>
+<line x1="424.7" y1="552.4" x2="424.7" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="424.7" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">12</text>
+<line x1="611.9" y1="552.4" x2="611.9" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="611.9" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">14</text>
+<line x1="799.1" y1="552.4" x2="799.1" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="799.1" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">16</text>
+<line x1="986.4" y1="552.4" x2="986.4" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="986.4" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">18</text>
+<text xml:space="preserve" x="640.0" y="612.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33" text-anchor="middle">Hard aggregate cost ceiling R</text>
+<text transform="translate(122.0,372.4) rotate(-90)" text-anchor="middle" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33">Minimum attainable risk</text>
+<line x1="200.0" y1="381.0" x2="1080.0" y2="381.0" stroke="#B4600F" stroke-width="1.8" stroke-dasharray="8 6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="214.0" y="370.8" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#7A3F07" text-anchor="start">2% risk ceiling</text>
+<line x1="200.0" y1="543.8" x2="1080.0" y2="543.8" stroke="#A63D44" stroke-width="1.8" stroke-dasharray="8 6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="214.0" y="533.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#7B232A" text-anchor="start">0.1% risk ceiling</text>
+<path d="M237.4 218.4 H424.7 V303.1 H611.9 V387.1 H799.1 V470.1 H986.4 V552.4 H1080.0" fill="none" stroke="#0A7C86" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="237.4" cy="218.4" r="7" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="251.4" y="200.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#06555D" text-anchor="start">0 paid facts  ·  3.90%</text>
+<circle cx="424.7" cy="303.1" r="7" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="438.7" y="285.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#06555D" text-anchor="start">1 paid fact  ·  2.91%</text>
+<circle cx="611.9" cy="387.1" r="7" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="625.9" y="368.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#06555D" text-anchor="start">2 paid facts  ·  1.93%</text>
+<circle cx="799.1" cy="470.1" r="7" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="813.1" y="452.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#06555D" text-anchor="start">3 paid facts  ·  0.96%</text>
+<circle cx="986.4" cy="552.4" r="7" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="972.4" y="534.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="600" fill="#06555D" text-anchor="end">4 paid facts  ·  0.00%</text>
+<text xml:space="preserve" x="64.0" y="657.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#5B6C7D" text-anchor="start">Exact indivisible reads: an intermediate budget does not buy a fraction of a fact.</text></svg>

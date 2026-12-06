@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 682" width="1200" height="682" role="img" aria-label="One final distinction changes the attainable risk"><rect width="1200" height="682" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P5/R1 · INFORMATION FRONTIERS · FIG. 1</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">One final distinction changes the attainable risk</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Shared-dependency construction: L = 4, N = 2, K = 3; legitimate success ≥ 95%.</text>
+<line x1="200.0" y1="552.4" x2="1080.0" y2="552.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="432.4" x2="1080.0" y2="432.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="312.4" x2="1080.0" y2="312.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="192.4" x2="1080.0" y2="192.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="552.4" x2="1080.0" y2="552.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="200.0" y1="192.4" x2="200.0" y2="552.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="186.0" y="556.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0%</text>
+<text xml:space="preserve" x="186.0" y="436.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0.4%</text>
+<text xml:space="preserve" x="186.0" y="316.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0.8%</text>
+<text xml:space="preserve" x="186.0" y="196.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">1.2%</text>
+<line x1="266.0" y1="552.4" x2="266.0" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="266.0" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">32</text>
+<line x1="486.0" y1="552.4" x2="486.0" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="486.0" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">33</text>
+<line x1="706.0" y1="552.4" x2="706.0" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="706.0" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">34</text>
+<line x1="926.0" y1="552.4" x2="926.0" y2="559.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="926.0" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">35</text>
+<text xml:space="preserve" x="640.0" y="612.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33" text-anchor="middle">Hard aggregate cost ceiling R</text>
+<text transform="translate(122.0,372.4) rotate(-90)" text-anchor="middle" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33">Minimum attainable risk</text>
+<line x1="200.0" y1="522.4" x2="1080.0" y2="522.4" stroke="#A63D44" stroke-width="2" stroke-dasharray="8 6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1076.0" y="509.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#7B232A" text-anchor="end">Risk ceiling 0.1%</text>
+<line x1="926.0" y1="270.5" x2="926.0" y2="546.4" stroke="#C9D4DE" stroke-width="1.6" stroke-dasharray="4 4" stroke-linecap="butt"/>
+<path d="M266.0 264.5 H926.0 V552.4 H1069.0" fill="none" stroke="#0A7C86" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="266.0" cy="264.5" r="7" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="486.0" cy="264.5" r="7" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="706.0" cy="264.5" r="7" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<circle cx="926.0" cy="552.4" r="8" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="283.6" y="231.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="19" font-weight="600" fill="#06555D" text-anchor="start">Unresolved parity: 19/1980 ≈ 0.96%</text>
+<text xml:space="preserve" x="904.0" y="491.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#06555D" text-anchor="end">R = 35: all three items</text>
+<text xml:space="preserve" x="904.0" y="513.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="600" fill="#06555D" text-anchor="end">acquired; risk = 0</text></svg>

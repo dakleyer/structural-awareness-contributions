@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 798" width="1200" height="798" role="img" aria-label="Qualified context has an exact acquisition value"><rect width="1200" height="798" fill="#FFFFFF"/><rect x="64.0" y="34.0" width="44.0" height="4.0" rx="2" fill="#0A7C86" stroke="none" stroke-width="1.2" />
+<text xml:space="preserve" x="64.0" y="62.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="12.5" font-weight="600" fill="#0A7C86" text-anchor="start" letter-spacing="1.6">P7/R3 · PROSPECTIVE WARNING · FIG. 2</text>
+<text xml:space="preserve" x="64.0" y="108.8" font-family="'Newsreader SemiBold', Newsreader" font-size="35" font-weight="400" fill="#0B1F33" text-anchor="start">Qualified context has an exact acquisition value</text>
+<text xml:space="preserve" x="64.0" y="141.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="400" fill="#5B6C7D" text-anchor="start">Two source modes; p = 0.01; complete query cost c = 1; alert load fixed at 1%.</text>
+<line x1="200.0" y1="594.4" x2="1080.0" y2="594.4" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="503.5" x2="1080.0" y2="503.5" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="412.6" x2="1080.0" y2="412.6" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="321.7" x2="1080.0" y2="321.7" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="230.8" x2="1080.0" y2="230.8" stroke="#E6ECF1" stroke-width="1.2" stroke-linecap="butt"/>
+<line x1="200.0" y1="594.4" x2="1080.0" y2="594.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<line x1="200.0" y1="194.4" x2="200.0" y2="594.4" stroke="#6B7C8C" stroke-width="1.6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="186.0" y="598.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">0%</text>
+<text xml:space="preserve" x="186.0" y="508.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">25%</text>
+<text xml:space="preserve" x="186.0" y="417.1" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">50%</text>
+<text xml:space="preserve" x="186.0" y="326.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">75%</text>
+<text xml:space="preserve" x="186.0" y="235.3" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="end">100%</text>
+<line x1="200.0" y1="594.4" x2="200.0" y2="601.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="200.0" y="623.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">0</text>
+<line x1="376.0" y1="594.4" x2="376.0" y2="601.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="376.0" y="623.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">0.005</text>
+<line x1="552.0" y1="594.4" x2="552.0" y2="601.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="552.0" y="623.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">0.01</text>
+<line x1="728.0" y1="594.4" x2="728.0" y2="601.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="728.0" y="623.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">0.015</text>
+<line x1="904.0" y1="594.4" x2="904.0" y2="601.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="904.0" y="623.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">0.02</text>
+<line x1="1080.0" y1="594.4" x2="1080.0" y2="601.4" stroke="#6B7C8C" stroke-width="1.4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1080.0" y="623.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="400" fill="#2F4358" text-anchor="middle">0.025</text>
+<text xml:space="preserve" x="640.0" y="654.7" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33" text-anchor="middle">Expected query-cost allowance per episode B<tspan font-size="0.7em" dy="0.26em">obs</tspan></text>
+<text transform="translate(122.0,394.4) rotate(-90)" text-anchor="middle" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="16" font-weight="500" fill="#0B1F33">Guaranteed sensitivity across both modes</text>
+<line x1="200.0" y1="412.6" x2="1080.0" y2="412.6" stroke="#52677B" stroke-width="2" stroke-dasharray="8 6" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1076.0" y="402.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="500" fill="#52677B" text-anchor="end">No-query robust optimum</text>
+<line x1="200.0" y1="594.4" x2="1080.0" y2="594.4" stroke="#B4600F" stroke-width="2.4" stroke-dasharray="4 4" stroke-linecap="butt"/>
+<text xml:space="preserve" x="1076.0" y="581.2" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15" font-weight="600" fill="#7A3F07" text-anchor="end">Nominal fixed-mode policy: worst mode 0%</text>
+<path d="M200.0 412.6 L904.0 230.8 H1080.0" fill="none" stroke="#0A7C86" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="200.0" cy="412.6" r="7.5" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="218.0" y="389.4" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#06555D" text-anchor="start">50%</text>
+<circle cx="552.0" cy="321.7" r="7.5" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="546.0" y="298.5" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#06555D" text-anchor="end">75%</text>
+<circle cx="763.2" cy="267.1" r="7.5" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="757.2" y="244.0" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#06555D" text-anchor="end">90%</text>
+<circle cx="904.0" cy="230.8" r="7.5" fill="#0A7C86" stroke="#FFFFFF" stroke-width="2.5"/>
+<text xml:space="preserve" x="898.0" y="207.6" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="17" font-weight="700" fill="#06555D" text-anchor="end">100%</text>
+<text xml:space="preserve" x="64.0" y="720.1" font-family="Newsreader, Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#06555D" text-anchor="start">R<tspan font-size="0.7em" dy="0.26em">acq</tspan><tspan dy="-0.26em">(B</tspan><tspan font-size="0.7em" dy="0.26em">obs</tspan><tspan dy="-0.26em">) = min{1, 1/2 + B</tspan><tspan font-size="0.7em" dy="0.26em">obs</tspan><tspan dy="-0.26em"> / (4pc)}</tspan></text>
+<text xml:space="preserve" x="64.0" y="751.9" font-family="Inter, 'IBM Plex Sans', Arial, sans-serif" font-size="15.5" font-weight="400" fill="#5B6C7D" text-anchor="start">Only A/B episodes need querying; the returned mode is a pre-cutoff configuration fact.</text></svg>
