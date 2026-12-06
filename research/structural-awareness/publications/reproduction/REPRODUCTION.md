@@ -1,5 +1,31 @@
 # Reproducing the finite constructions
 
+## Start here: executable examples for each article
+
+Each current article contains a complete, runnable Python example. Copy its block into the named file and run it with Python 3, or use these published sources. The examples expose the paper's main distinction with a positive result and a contrasting control. They use only Python's standard library.
+
+| Paper | Executable | Result to inspect |
+|---|---|---|
+| P1 | [p1.py](reader-lab/p1.py) | A separating pair for the coarse interface; a decoder for the refined interface. |
+| P2 | [p2.py](reader-lab/p2.py) | Pairwise agreement with no common witness; an inclusion-minimal conflict and its repair. |
+| P3 | [p3.py](reader-lab/p3.py) | All 128 QUBO assignments: five feasible menus, one optimum of cost 5. |
+| P4 | [p4.py](reader-lab/p4.py) | Latest certified renewal start 9.362406 minutes; starting at 9 versus 10. |
+| R1/P5 | [r1.py](reader-lab/r1.py) | Exact cost–risk steps while legitimate success remains 95%. |
+| R2/P6 | [r2.py](reader-lab/r2.py) | Qualified coverage 6, 6, 7, 8, 5 under the five pool changes. |
+| R3/P7 | [r3.py](reader-lab/r3.py) | 50%, 75%, 90%, 100% worst-mode sensitivity at unchanged 1% alert load. |
+| A4-S1 | [a4_s1.py](reader-lab/a4_s1.py) | 48 coherent states, 8 admissible; completed requalification changes the decision. |
+
+From the repository root, run all examples and cross-checks:
+
+```sh
+python research/structural-awareness/publications/reproduction/reader-lab/run_all.py
+```
+
+[The combined report](reader-lab/execution_report.json) records the exact outputs, code hashes and finite cross-check counts. The programme rejects `-O` and `PYTHONOPTIMIZE`, which would disable assertions. Run it with the normal Python interpreter. Inputs are explicit at the top of each example; its assertions state the reference instance's expected result. Change the inputs and expected contract together when exploring a different model.
+
+The review also reran all 13 preserved verification programmes listed below, including the original JavaScript verifier for P1–P4/UC21. Their 13 regenerated reports matched the published references. The examples illustrate the declared models; the papers retain their general mathematical proofs and source attribution.
+
+
 These are the manuscript authors' mathematical reconstruction programs and outputs. The programs use the Python standard library. Copy the chosen verifier into a separate scratch directory, then run that copy so its generated report does not overwrite the published reference. Compare the generated JSON to the identified reference below. Plotting is optional and may require the dependencies named in each plot program.
 
 | Paper | Verifier | Published reference | Figures |

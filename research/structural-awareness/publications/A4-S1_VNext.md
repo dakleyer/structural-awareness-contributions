@@ -262,3 +262,180 @@ Seis figuras del caso UC21, la reparación, la interfaz y el certificado. 6 figu
 Cuerpo científico exacto respecto al predecessor salvo el identificador de edición; tablas, notas, expresiones y destinos de enlaces conservados. Se revisó visualmente el PDF completo. Google exporta las imágenes a 2048 píxeles de ancho: se comprobó su contenido tras ese remuestreo; los maestros PNG conservan 2400 píxeles y los SVG son vectoriales.
 
 El plan literal antes/después, el inventario y su comprobación pasan al [historial acumulativo](REVISION_HISTORY.md#scientific-visual-edition--qea-t088). Tanda aplicada y verificada; no queda como propuesta pendiente. Las demás auditorías y propuestas permanecen. Autor/revisor: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206, revisión serial del mismo agente. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS.
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; A4-S1 v0.10. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+Ajustes de A4-S1: 2 figuras. Impacto: Alto en legibilidad; riesgo: Bajo; esfuerzo: Bajo. Beneficio: devolver los rótulos al interior de sus cajas y mantener separación respecto a flechas y celdas. Se comprueba cada rótulo literal y la igualdad del resto de la geometría.
+
+### A4-S1_F01.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="55" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Base de referencia: v₀</tspan><tspan x="55" dy="33.800000000000004">Atestación y mandato válidos</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="55" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Base de referencia: v₀</tspan><tspan x="55" dy="33.800000000000004">Atestación y mandato válidos</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="455" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="455" dy="0">La dependencia pasa a v₁</tspan><tspan x="455" dy="33.800000000000004">El origen registra el cambio</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="455" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="455" dy="0">La dependencia pasa a v₁</tspan><tspan x="455" dy="33.800000000000004">El origen registra el cambio</tspan></text>
+```
+
+### A4-S1_F04.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="55" y="403" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Cambio; revisión completada</tspan><tspan x="55" dy="33.800000000000004">Operación justificada</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="55" y="403" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="24" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Cambio; revisión completada</tspan><tspan x="55" dy="33.800000000000004">Operación justificada</tspan></text>
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.10
+```
+
+**Texto después — completo**
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.11
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · A4-S1 · v0.10 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · A4-S1 · v0.11 · Preprint
+```
+
+Preparación para v0.11. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; A4-S1 tendrá edición v0.11, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.10 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-13 — Identificar UC21 para quien llega directamente al anexo.
+
+**Texto antes — literal completo**
+```text
+Cada control puede tener razón en su propio ámbito y la operación haber perdido su fundamento al cambiar el contexto. El caso de reparación diferida de este anexo permite seguir, paso a paso, cómo ocurre esa separación.
+```
+
+**Texto después — completo**
+```text
+Cada control puede tener razón en su propio ámbito y la operación haber perdido su fundamento al cambiar el contexto. UC21 es el caso de uso «When the controls work but the system fails»: una operación combina resultados locales válidos y puede perder su fundamento al cambiar una dependencia. El caso de reparación diferida de este anexo permite seguir, paso a paso, cómo ocurre esa separación.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-18 — Identificar como historia cronológica las notas antiguas de edición; la versión vigente sigue en portada y pie.
+
+**Texto antes — literal completo**
+```text
+Control de documento y firma
+```
+
+**Texto después — completo**
+```text
+Historial de ediciones y atribución
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.10
+```
+
+**Texto después**
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.11
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · A4-S1 · v0.10 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · A4-S1 · v0.11 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «9. Conclusiones (acotadas)»
+
+**Texto antes — contexto existente completo**
+```text
+9. Conclusiones (acotadas)
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Demostración ejecutable — la reparación conserva los hechos y cambia la admisibilidad
+Los siete bits representan atestación, mandato, versión original, cambio, versión actual, señal y revisión completada. Se conservan el cambio real y los resultados de autorización. Lo que cambia es que la señal llega y se completa la recalificación. Copiar el bloque completo en a4_s1.py y ejecutar python a4_s1.py.
+
+"""UC21: preserve compatible records and complete requalification."""
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+def coherent(state):
+    a, mandate, old, changed, current, signal, review = state
+    return changed == (old != current) and review <= signal
+
+def admissible(state):
+    a, mandate, old, changed, current, signal, review = state
+    return bool(a and mandate and (old == current or signal and review))
+
+states = [s for s in product((0, 1), repeat=7) if coherent(s)]
+authorized = [s for s in states if s[0] and s[1]]
+before = (1, 1, 0, 1, 1, 0, 0)
+after = (1, 1, 0, 1, 1, 1, 1)
+assert coherent(before) and coherent(after)
+assert before[:2] == after[:2]
+assert not admissible(before) and admissible(after)
+assert len(states) == 48 and len(authorized) == 12
+assert sum(map(admissible, states)) == 8
+print(json.dumps({"coherent_states": len(states),
+                  "admissible_states": sum(map(admissible, states)),
+                  "before": admissible(before),
+                  "after_requalification": admissible(after)}))
+
+Resultado: hay 48 estados coherentes y 8 admisibles. El caso original no es admisible; el reparado sí lo es, con la misma autorización y la misma versión nueva.
+Fuente completa y comprobación conjunta: a4_s1.py y run_all.py en el paquete reproducible de esta edición.
+
+9. Conclusiones (acotadas)
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.

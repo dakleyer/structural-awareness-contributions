@@ -568,3 +568,125 @@ Siete figuras de transporte, conservación, cota y renovación. 7 figuras en 16 
 Cuerpo científico exacto respecto al predecessor salvo el identificador de edición; tablas, notas, expresiones y destinos de enlaces conservados. Se revisó visualmente el PDF completo. Google exporta las imágenes a 2048 píxeles de ancho: se comprobó su contenido tras ese remuestreo; los maestros PNG conservan 2400 píxeles y los SVG son vectoriales.
 
 El plan literal antes/después, el inventario y su comprobación pasan al [historial acumulativo](REVISION_HISTORY.md#scientific-visual-edition--qea-t088). Tanda aplicada y verificada; no queda como propuesta pendiente. Las demás auditorías y propuestas permanecen. Autor/revisor: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206, revisión serial del mismo agente. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS.
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; P4 v0.16. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+**Resultado de P4:** sus figuras mantienen márgenes y letras legibles. No requiere alterar el documento ni generar otra edición por esta revisión. Se conservan v0.16, todas sus figuras y sus leyendas.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; P4 tendrá edición v0.17, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.16 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-05 — Dar significado al transporte antes de introducir sus operadores.
+
+**Texto antes — literal completo**
+```text
+El artículo desarrolla dos vías positivas para conservar garantías: restringir el problema y transportarlas mediante una reexpresión unitaria fiel.
+```
+
+**Texto después — completo**
+```text
+El artículo desarrolla dos vías positivas para conservar garantías: restringir el problema y transportarlas mediante una reexpresión unitaria fiel, un cambio de representación que conserva conjuntamente estados, evolución y pregunta.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-06 — Explicar QAE donde se introduce su función.
+
+**Texto antes — literal completo**
+```text
+Una estimación QAE corresponde a una probabilidad de un modelo e inicialización fijados, bajo el acceso coherente especificado.
+```
+
+**Texto después — completo**
+```text
+Una estimación QAE —estimación cuántica de amplitud— corresponde a una probabilidad de un modelo e inicialización fijados, bajo el acceso coherente especificado.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-17 — Identificar como historia cronológica las notas antiguas de edición; la versión vigente sigue en portada y pie.
+
+**Texto antes — literal completo**
+```text
+Anexo. Edición y procedencia
+```
+
+**Texto después — completo**
+```text
+Anexo. Historial de ediciones y procedencia
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.16
+```
+
+**Texto después**
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.17
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · P4 · v0.16 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · P4 · v0.17 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «10. Conclusión»
+
+**Texto antes — contexto existente completo**
+```text
+10. Conclusión
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Demostración ejecutable — cuándo debe empezar la renovación
+El ejemplo de §4.2 fija un horizonte de diez pasos, una tasa inicial de fallo 0,005, tolerancia 0,06 y dos minutos para completar la renovación. El programa usa fracciones exactas para distinguir el vencimiento de la garantía del último momento en que aún puede iniciarse el trabajo. Copiar el bloque completo en p4.py y ejecutar python p4.py.
+
+"""Certificate renewal: exact arithmetic includes completion latency."""
+from fractions import Fraction as Q
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+survival, horizon = Q(199, 200), 10
+threshold, latency = Q(3, 50), Q(2)
+beta = 1 - survival**horizon
+drift = Q(1, 10000)*sum(survival**j for j in range(horizon))
+expiry = (threshold - beta)/drift
+latest_start = expiry - latency
+valid = lambda start: beta + drift*(Q(start) + latency) <= threshold
+assert valid(9) and not valid(10)
+assert latest_start < expiry and drift > 0
+print(json.dumps({"last_certified_start_minutes":
+                  format(float(latest_start), ".6f"),
+                  "start_at_9": valid(9), "start_at_10": valid(10)}))
+
+Resultado: el último inicio certificado es 9,362406 minutos. Empezar en el minuto 9 termina a tiempo; empezar en el 10 termina después de la ventana certificada.
+Fuente completa y comprobación conjunta: p4.py y run_all.py en el paquete reproducible de esta edición.
+
+10. Conclusión
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.

@@ -7,7 +7,7 @@
       "paper": "P1",
       "source": "../P1-P4/D3_01.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "81eff927f0ebd591c4fe268c8352a2a2d023d2820a42effd2fbc2c076494dfcd",
+      "svg_sha256": "41936db4e423a7ce2e4c6b8cb6574e3d2d5614bd16c0fe551ce4e03596b48c31",
       "source_label_sha256": "4a92c8e64286b46d7e1ee96df339c0ec743e01c0848b5737f180bf155ae8a2e3",
       "labels_preserved": true
     },
@@ -34,7 +34,7 @@
       "paper": "P1",
       "source": "../P1-P4/D3_04.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "a501cc44e1a5a79d5b48dd70d1498e72e1b496844a88ab2683582098519b4f3e",
+      "svg_sha256": "19ed970c80fbfbe7d31ea6ae8f26debc48bab25b9f8c151e450ea9df008d7919",
       "source_label_sha256": "c192c5c87b1ef13d909a1c6e56050ff283504668812ab56e60b581b55bd8295c",
       "labels_preserved": true
     },
@@ -43,7 +43,7 @@
       "paper": "P1",
       "source": "../P1-P4/D3_QAVA.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "7a8b0abb307ab4c35afad50326de95154b022fc56ff26743b3aaa6d95d7f6e47",
+      "svg_sha256": "70d3862920546d36ca74f2b17eae8c9c43c9e430a192c801813c2081a3871516",
       "source_label_sha256": "61311e1dc24f2778c48d6317212f66073ec77c5b7caab3a008be31f5ece3f54f",
       "labels_preserved": true
     },
@@ -61,7 +61,7 @@
       "paper": "P2",
       "source": "../P1-P4/D4_01.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "fe76e0b627d1d980dacb96cbb3118f65fbd0d658266fb550a89157d5f309042c",
+      "svg_sha256": "7c9e8f298beebb0a51feaddaeaffad9c111f0d913461826552e760f8aa10af26",
       "source_label_sha256": "a6d8737c48868372a912e8819d25041a03b38b1dbc195bc829e9b076f0977914",
       "labels_preserved": true
     },
@@ -115,7 +115,7 @@
       "paper": "P2",
       "source": "../P1-P4/D4_05.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "595460524f8e8e01cc41fd71902bb34dcac99f27e5dec9b59d72cb2a9062289f",
+      "svg_sha256": "bd1befb911fe0d0f112b7ed3b043aec6412aa7587751d1b74c90fe2e328a2ab0",
       "source_label_sha256": "988fe9a172581caebfadb197a71cfba3a45bd6f8cdeb38c4b35873d0aa4bfeda",
       "labels_preserved": true
     },
@@ -160,7 +160,7 @@
       "paper": "P3",
       "source": "../P1-P4/A3_RUTAS.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "ac8dc68bd27954c209579948964712410c6d98ecfdab2f982645876ddf0a7a64",
+      "svg_sha256": "7b62eef96e94210f3f20e6b4ba80a9d0206b7c6ecb15a73c4a1e46136fe63a62",
       "source_label_sha256": "4936b39e14441446836d4b979940cc11f61728e21af74d8addf51368b08f19b5",
       "labels_preserved": true
     },
@@ -241,7 +241,7 @@
       "paper": "A4-S1",
       "source": "../P1-P4/UC_01.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "9ac6bb07bff14a1561365c083cd1fed303bd04015bc333a8ddd5d0f85b113465",
+      "svg_sha256": "aa1104ed1913c44dbebc614ea59be3855bc37e7c380b99286d1963c156596735",
       "source_label_sha256": "ac1b5093265a7d5daee324f77a0f37eb0a7d1e8ad3fd9e2c7eeaf8b4cb6594a8",
       "labels_preserved": true
     },
@@ -268,7 +268,7 @@
       "paper": "A4-S1",
       "source": "../P1-P4/UC_04.svg",
       "role": "retained scientific diagram",
-      "svg_sha256": "1a5fed4c0d9adbf4929c033bb8ee38a0e033bdde539f08f3a96072c1fedc7620",
+      "svg_sha256": "ce353363e445376372a82a39a5ea7e911cd313a362e86439e42e9caa32f34df2",
       "source_label_sha256": "486299819252522d79753a9b7d44a945b9e84c618fa55c408e5b004a75cff9fd",
       "labels_preserved": true
     },
@@ -362,6 +362,21 @@
     "exact_arithmetic_checks": "passed",
     "source_laws": "R1 §§4–6,9.4; R2 §§4,9.3; R3 §§6.1–6.8,8.2",
     "new_experiments": false
+  },
+  "readability_review": {
+    "task": "QEA-T090",
+    "source_commit": "603be96d0668a2f7e975475fe46e6bdb2a2880bd",
+    "typography_only_figures": [
+      "P1_F01",
+      "P1_F04",
+      "P1_F05",
+      "P2_F01",
+      "P2_F07",
+      "P3_F05",
+      "A4-S1_F01",
+      "A4-S1_F04"
+    ],
+    "unchanged_scientific_labels": true
   },
   "licence": "Original figure design CC BY-SA 4.0; source equations and attribution remain with the manuscripts."
 }

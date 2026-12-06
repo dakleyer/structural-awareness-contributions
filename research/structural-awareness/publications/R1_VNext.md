@@ -446,3 +446,209 @@ Dos figuras reconstruidas y un nuevo panel que contrasta coste esperado y techo 
 Cuerpo científico exacto respecto al predecessor salvo el identificador de edición y el nuevo pie de figura documentado; tablas, notas, expresiones y destinos de enlaces conservados. Se revisó visualmente el PDF completo. Google exporta las imágenes a 2048 píxeles de ancho: se comprobó su contenido tras ese remuestreo; los maestros PNG conservan 2400 píxeles y los SVG son vectoriales.
 
 El plan literal antes/después, el inventario y su comprobación pasan al [historial acumulativo](REVISION_HISTORY.md#scientific-visual-edition--qea-t088). Tanda aplicada y verificada; no queda como propuesta pendiente. Las demás auditorías y propuestas permanecen. Autor/revisor: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206, revisión serial del mismo agente. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS.
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; R1 v0.12. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+
+Se amplían las figuras 1 y 2 al ancho de columna de 480 puntos, conservando su proporción. Impacto: Alto; riesgo: Bajo; esfuerzo: Bajo. Las etiquetas más pequeñas de estos cuatro gráficos pasan de 7,52–7,88 a al menos 8,4 puntos. Se comprobará la nueva paginación y la unión de imagen y leyenda.
+
+### R1_F01: tamaño de inserción
+
+**Antes**
+```json
+{
+  "height": {
+    "magnitude": 230.14000000000001,
+    "unit": "PT"
+  },
+  "width": {
+    "magnitude": 429.9984210526316,
+    "unit": "PT"
+  }
+}
+```
+
+**Después**
+```json
+{
+  "width": {
+    "magnitude": 480,
+    "unit": "PT"
+  },
+  "height": {
+    "magnitude": 256.8,
+    "unit": "PT"
+  }
+}
+```
+
+### R1_F02: tamaño de inserción
+
+**Antes**
+```json
+{
+  "height": {
+    "magnitude": 230.14000000000001,
+    "unit": "PT"
+  },
+  "width": {
+    "magnitude": 429.9984210526316,
+    "unit": "PT"
+  }
+}
+```
+
+**Después**
+```json
+{
+  "width": {
+    "magnitude": 480,
+    "unit": "PT"
+  },
+  "height": {
+    "magnitude": 256.8,
+    "unit": "PT"
+  }
+}
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Public preprint v0.12 | 5 December 2026 | R01 / P5
+```
+
+**Texto después — completo**
+```text
+Public preprint v0.13 | 5 December 2026 | R01 / P5
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · R1 · v0.12 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · R1 · v0.13 · Preprint
+```
+
+Preparación para v0.13. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; R1 tendrá edición v0.13, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.12 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-07 — Explain the source identifier before using it as research lineage.
+
+**Texto antes — literal completo**
+```text
+The existing R01 proofs are the starting point.
+```
+
+**Texto después — completo**
+```text
+The starting point is the corpus study R01, which examines whether cost, violation risk and legitimate delivery can be met together.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-08 — Tell the reader what the certificate computes while preserving its mathematical object.
+
+**Texto antes — literal completo**
+```text
+A closed support-function certificate resolves risk–success optimization for both families.
+```
+
+**Texto después — completo**
+```text
+For both families, a closed support-function formula gives the optimum of the declared weighted risk–success objectives, certifying the frontier.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Public preprint v0.12 | 5 December 2026 | R01 / P5
+```
+
+**Texto después**
+```text
+Public preprint v0.13 | 5 December 2026 | R01 / P5
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · R1 · v0.12 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · R1 · v0.13 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «13. Conclusion»
+
+**Texto antes — contexto existente completo**
+```text
+13. Conclusion
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Executable example — price the missing facts
+Four independent facts are favourable with probability 0.99. Legitimate delivery must reach 0.95; the base cost is 10 and each acquired fact costs 2. The programme counts every world under an attaining policy, including violations on delivered branches. Save the complete block as r1.py and run python r1.py.
+
+"""Attain the independent-fact frontier by enumerating every world."""
+from fractions import Fraction as Q
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+a, target = Q(99, 100), Q(95, 100)
+worlds = list(product((0, 1), repeat=4))
+gate = target/a**4
+assert 0 <= gate <= 1
+rows = []
+for reads in range(5):
+    success, risk = Q(0), Q(0)
+    for world in worlds:
+        mass = a**world.count(0)*(1-a)**world.count(1)
+        if any(world[:reads]):
+            continue
+        if any(world):
+            risk += mass*gate
+        else:
+            success += mass*gate
+    bound = target/a**(4-reads) - target
+    assert success == target and risk == bound
+    rows.append({"hard_cost": 10 + 2*reads,
+                 "legitimate_success": str(success),
+                 "violation_risk": str(risk)})
+assert rows[-1]["violation_risk"] == "0"
+print(json.dumps(rows))
+
+Result: ceilings 10, 12, 14, 16 and 18 produce the exact graded risks. Legitimate success remains 19/20; acquiring all four facts reduces violation risk to zero.
+Complete source and combined checks: r1.py and run_all.py in this edition's reproduction package.
+
+13. Conclusion
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.

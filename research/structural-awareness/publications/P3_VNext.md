@@ -571,3 +571,190 @@ Seis figuras de consultas, certificados, reserva y rutas de resolución. 6 figur
 Cuerpo científico exacto respecto al predecessor salvo el identificador de edición; tablas, notas, expresiones y destinos de enlaces conservados. Se revisó visualmente el PDF completo. Google exporta las imágenes a 2048 píxeles de ancho: se comprobó su contenido tras ese remuestreo; los maestros PNG conservan 2400 píxeles y los SVG son vectoriales.
 
 El plan literal antes/después, el inventario y su comprobación pasan al [historial acumulativo](REVISION_HISTORY.md#scientific-visual-edition--qea-t088). Tanda aplicada y verificada; no queda como propuesta pendiente. Las demás auditorías y propuestas permanecen. Autor/revisor: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206, revisión serial del mismo agente. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS.
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; P3 v0.17. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+Ajustes de P3: 1 figuras. Impacto: Alto en legibilidad; riesgo: Bajo; esfuerzo: Bajo. Beneficio: devolver los rótulos al interior de sus cajas y mantener separación respecto a flechas y celdas. Se comprueba cada rótulo literal y la igualdad del resto de la geometría.
+
+### P3_F05.svg: atributos tipográficos
+
+**Antes — elemento completo**
+```xml
+<text x="55" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Plan y registros elegibles</tspan><tspan x="55" dy="33.800000000000004">Versiones y tiempo de acceso</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="55" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="23.5" font-weight="400" text-anchor="start"><tspan x="55" dy="0">Plan y registros elegibles</tspan><tspan x="55" dy="33.800000000000004">Versiones y tiempo de acceso</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="455" y="170" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="29" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="455" dy="0">Dos reglas declaradas</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="455" y="170" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="28" font-weight="700" text-anchor="start" letter-spacing="-0.15"><tspan x="455" dy="0">Dos reglas declaradas</tspan></text>
+```
+
+**Antes — elemento completo**
+```xml
+<text x="455" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="26" font-weight="400" text-anchor="start"><tspan x="455" dy="0">Puntualidad / ocupación</tspan><tspan x="455" dy="33.800000000000004">Restricciones duras primero</tspan></text>
+```
+
+**Después — elemento propuesto completo**
+```xml
+<text x="455" y="213" fill="#102A43" font-family="Arial, DejaVu Sans, sans-serif" font-size="23.5" font-weight="400" text-anchor="start"><tspan x="455" dy="0">Puntualidad / ocupación</tspan><tspan x="455" dy="33.800000000000004">Restricciones duras primero</tspan></text>
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.17
+```
+
+**Texto después — completo**
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.18
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · P3 · v0.17 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · P3 · v0.18 · Preprint
+```
+
+Preparación para v0.18. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; P3 tendrá edición v0.18, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.17 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-03 — Explicar el localizador SA-V6 y el significado operativo de Ising antes de desarrollar la formulación.
+
+**Texto antes — literal completo**
+```text
+Partiendo de SA-V6 y de la suficiencia del Artículo 1, esa tarea se formula como cobertura ponderada: cada consulta cubre los pares que logra separar. La selección se codifica de forma exacta como QUBO —optimización de variables binarias con un objetivo cuadrático— y como modelo Ising. [1–3]
+```
+
+**Texto después — completo**
+```text
+Partiendo de SA-V6 —el resultado del corpus sobre selección de consultas— y de la suficiencia del Artículo 1, esa tarea se formula como cobertura ponderada: cada consulta cubre los pares que logra separar. La selección se codifica de forma exacta como QUBO —optimización de variables binarias con un objetivo cuadrático— y como modelo Ising, que expresa la selección mediante variables de espín con valores −1 y +1. [1–3]
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-04 — Desarrollar la sigla en su primera aparición en el cuerpo técnico.
+
+**Texto antes — literal completo**
+```text
+QAOA organiza la búsqueda mediante parámetros: alterna exp(−iγℓ HE) y exp(−iβℓ HM).
+```
+
+**Texto después — completo**
+```text
+QAOA, el algoritmo de optimización cuántica aproximada, organiza la búsqueda mediante parámetros: alterna exp(−iγℓ HE) y exp(−iβℓ HM).
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-16 — Identificar como historia cronológica las notas antiguas de edición; la versión vigente sigue en portada y pie.
+
+**Texto antes — literal completo**
+```text
+Anexo B. Versión y firma
+```
+
+**Texto después — completo**
+```text
+Anexo B. Historial de ediciones y atribución
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.17
+```
+
+**Texto después**
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.18
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · P3 · v0.17 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · P3 · v0.18 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «12. Conclusión»
+
+**Texto antes — contexto existente completo**
+```text
+12. Conclusión
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Demostración ejecutable — el óptimo y su certificado completo
+Las tres decisiones a, b y c seleccionan consultas; los otros cuatro bits representan holguras de cobertura. El programa recorre las 128 asignaciones, calcula exactamente la energía de §5 y comprueba las cinco coberturas factibles. Copiar el bloque completo en p3.py y ejecutar python p3.py.
+
+"""Exact seven-bit QUBO: compare every assignment with coverage."""
+from itertools import product
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+rows = []
+for bits in product((0, 1), repeat=7):
+    a, b, c, s1, s2, s3, s4 = bits
+    residual = (a + c - 1 - s1,
+                a + b + c - 1 - s2 - 2*s3,
+                b + c - 1 - s4)
+    cost = 3*a + 3*b + 5*c
+    energy = cost + 12*sum(value**2 for value in residual)
+    rows.append((energy, bits, not any(residual)))
+minimum = min(row[0] for row in rows)
+winners = [bits for energy, bits, _ in rows if energy == minimum]
+feasible = [(bits[:3], energy)
+            for energy, bits, valid in rows if valid]
+assert len(rows) == 128 and len(feasible) == 5
+assert minimum == 5 and winners == [(0, 0, 1, 0, 0, 0, 0)]
+assert all(a+c >= 1 and a+b+c >= 1 and b+c >= 1
+           for (a, b, c), _ in feasible)
+print(json.dumps({"assignments": len(rows), "minimum": minimum,
+                  "selected": ["Qc"], "feasible_menus": feasible}))
+
+Resultado: el mínimo global es único, selecciona Qc y vale 5. Qa y Qb juntas cuestan 6; el solucionador se contrasta con un óptimo conocido.
+Fuente completa y comprobación conjunta: p3.py y run_all.py en el paquete reproducible de esta edición.
+
+12. Conclusión
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.

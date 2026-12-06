@@ -247,12 +247,32 @@ def verify_math():
  deficiency=max(t.bit_count()-(4 if t else 0) for t in range(64))
  assert deficiency==2 and 8-deficiency==6
  return {'exact_arithmetic_checks':'passed','source_laws':'R1 §§4–6,9.4; R2 §§4,9.3; R3 §§6.1–6.8,8.2','new_experiments':False}
+
+def apply_readability_polish(key, svg):
+ """QEA-T090: preserve every label; adjust only local typography and two label x positions."""
+ patches={"P1_F01":[["Estado de referencia",23],["Nuevo estado",24]],"P1_F04":[["Después de consultar",27]],"P1_F05":[["¿Qué riesgo de fallo",24]],"P2_F01":[["Contexto de operación",24.5],["Pregunta y dependencias",23.5],["Política y autoridad",24]],"P2_F07":[["Baseconvencional",22,28],["CapacidadEA",22,28]],"P3_F05":[["Plan y registros elegibles",23.5],["Dos reglas declaradas",28],["Puntualidad / ocupación",23.5]],"A4-S1_F01":[["Base de referencia",24],["La dependencia pasa",24]],"A4-S1_F04":[["Cambio; revisión completada",24]]}
+ if key not in patches:return svg
+ root=ET.fromstring(svg)
+ before=[''.join(t.itertext()) for t in root.iter('{'+N+'}text')]
+ for patch in patches[key]:
+  needle,size,*pos=patch
+  found=[t for t in root.iter('{'+N+'}text') if needle in ''.join(t.itertext())]
+  assert len(found)==1,(key,needle,len(found))
+  t=found[0];t.set('font-size',str(size))
+  if pos:
+   t.set('x',str(pos[0]))
+   for span in t:
+    if 'x' in span.attrib:span.set('x',str(pos[0]))
+ assert before==[''.join(t.itertext()) for t in root.iter('{'+N+'}text')],key
+ return ET.tostring(root,encoding='unicode')
+
 def main():
  ap=argparse.ArgumentParser();ap.add_argument('--source-dir',default='../P1-P4');ap.add_argument('--out',default='.');ap.add_argument('--captions',default='figure-specifications.json');a=ap.parse_args()
  out=Path(a.out);out.mkdir(parents=True,exist_ok=True);spec=json.loads(Path(a.captions).read_text(encoding='utf8'));records=[]
  for paper,names in mapping.items():
   for i,name in enumerate(names,1):
    key=f'{paper}_F{i:02}';src=(Path(a.source_dir)/(name+'.svg')).read_text(encoding='utf8');svg,check=restyle(src,spec['existing'][paper][i-1]['caption'])
+   svg=apply_readability_polish(key,svg)
    (out/(key+'.svg')).write_text(svg,encoding='utf8');records.append({'key':key,'paper':paper,'source':f'../P1-P4/{name}.svg','role':'retained scientific diagram','svg_sha256':digest(svg),**check})
  for key,svg in {**make_plots(spec),**new_exhibits()}.items():
   root=ET.fromstring(svg);desc=root.find('{'+N+'}desc')
@@ -260,7 +280,7 @@ def main():
   desc.text=(spec['existing'].get(paper,[])[idx]['caption'] if idx<len(spec['existing'].get(paper,[])) else spec['new'][paper])
   svg=ET.tostring(root,encoding='unicode');(out/(key+'.svg')).write_text(svg,encoding='utf8')
   records.append({'key':key,'paper':paper,'role':'new scientific exhibit' if key in ['R1_F03','R2_F03','R3_F05'] else 'redrawn exact construction','svg_sha256':digest(svg)})
- report={'task':'QEA-T088','source_commit':spec['source_commit'],'figures':records,'total':len(records),'verification':verify_math(),'licence':'Original figure design CC BY-SA 4.0; source equations and attribution remain with the manuscripts.'}
+ report={'task':'QEA-T088','source_commit':spec['source_commit'],'figures':records,'total':len(records),'verification':verify_math(),'readability_review':{'task':'QEA-T090','source_commit':'603be96d0668a2f7e975475fe46e6bdb2a2880bd','typography_only_figures':["P1_F01","P1_F04","P1_F05","P2_F01","P2_F07","P3_F05","A4-S1_F01","A4-S1_F04"],'unchanged_scientific_labels':True},'licence':'Original figure design CC BY-SA 4.0; source equations and attribution remain with the manuscripts.'}
  assert len(records)==43
  (out/'figure-manifest.json').write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf8')
  print(json.dumps({'figures':len(records),'original_diagram_labels_preserved':32,'arithmetic':'passed'}))

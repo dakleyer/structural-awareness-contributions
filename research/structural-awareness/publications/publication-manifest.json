@@ -1019,8 +1019,8 @@
     },
     {
       "file": "reproduction/REPRODUCTION.md",
-      "bytes": 14250,
-      "sha256": "f03c4f900f4408631391cc6a979a5e52e235352f425fcec8e803b8c295b67df7"
+      "bytes": 16494,
+      "sha256": "9995b6d6700cc486e08e5186f5cbc2c2acf225327cd501a0fded0765176b84c2"
     },
     {
       "file": "articles.bib",
@@ -1274,43 +1274,43 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 56790,
-      "sha256": "194c755bd10a991920daf3f5b279ffcdf72627f5e64cfc1d37a2656750d0be8f"
+      "bytes": 66133,
+      "sha256": "c4b1693b42269ae414b6f57c623a3ac9ab34dab6c36486a20b030e256dcc13ce"
     },
     {
       "file": "P2_VNext.md",
-      "bytes": 41949,
-      "sha256": "181fdd5228e96fd458c099a4018288e000662705189cf2047119305403dea51a"
+      "bytes": 51914,
+      "sha256": "0081be927f67120025a737133ef51c1b10009752c9b01a842c9be400aa7667a4"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 56927,
-      "sha256": "56861dd8f078bdeb10e46ed799ba99502378612ce134a80c1c2bd51fbbfebce8"
+      "bytes": 66667,
+      "sha256": "e6629be9b92385d0d3188e409c51102c624fc8cd178766f1174e493dbc27cbcf"
     },
     {
       "file": "P4_VNext.md",
-      "bytes": 54575,
-      "sha256": "a554c46b39fcf1a818494770ea0bcf49c86c69a4fc71f0178cdf02b4ac7ab555"
+      "bytes": 60831,
+      "sha256": "1ef1323d8110e4b2436b4d027f4652b6410629b3035e78deb60acab7a3a51768"
     },
     {
       "file": "R1_VNext.md",
-      "bytes": 47657,
-      "sha256": "bd16d4a7b6f01c700875c8090d4f2e7cbd1ed9019d4226c14466d9f4b64da304"
+      "bytes": 54953,
+      "sha256": "2405c02f5899a06c4f0722682e48136044e20cd7e4bdf3e2a10c480b28e24719"
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 128182,
-      "sha256": "447123516951bd9f07b125e6327f83fbb1704358980231413bce114da1a6698c"
+      "bytes": 136075,
+      "sha256": "e3b3c9dc78a677869c3680a9eb6f18ea2870d6db119d61b3e0877bafcb99860e"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 207796,
-      "sha256": "25f3045e5e6b3361d0e4d3d7880e9e4efffad852175446dd5dde54c836508959"
+      "bytes": 214046,
+      "sha256": "7ed35ea4d4755adc688d68911247df60d938fb9c2a7c2ed2d3bc831a59764cb9"
     },
     {
       "file": "A4-S1_VNext.md",
-      "bytes": 26858,
-      "sha256": "321893465736738eb7d95cffc2d27d27555d230471ca107eb094962125825d8a"
+      "bytes": 36185,
+      "sha256": "6a3a4781d60d34cae698fe5570a99a9a930b6cb4afb2676c8ace20f5e03a55be"
     },
     {
       "file": "REVISION_HISTORY.md",
@@ -1685,12 +1685,12 @@
     {
       "file": "reproduction/visual-edition/P1_F01.svg",
       "bytes": 3986,
-      "sha256": "81eff927f0ebd591c4fe268c8352a2a2d023d2820a42effd2fbc2c076494dfcd"
+      "sha256": "41936db4e423a7ce2e4c6b8cb6574e3d2d5614bd16c0fe551ce4e03596b48c31"
     },
     {
       "file": "reproduction/visual-edition/P1_F01.png",
-      "bytes": 171268,
-      "sha256": "f3b6484bcaa12dd75ff9029f7874aece7c3dc55e92d4638f16e94f2908ea1463"
+      "bytes": 168699,
+      "sha256": "9286c0062d0624a29ba36f81474da1c251ee9918ada5b5d8c6a8b87771eebed1"
     },
     {
       "file": "reproduction/visual-edition/P1_F02.svg",
@@ -1715,22 +1715,22 @@
     {
       "file": "reproduction/visual-edition/P1_F04.svg",
       "bytes": 5260,
-      "sha256": "a501cc44e1a5a79d5b48dd70d1498e72e1b496844a88ab2683582098519b4f3e"
+      "sha256": "19ed970c80fbfbe7d31ea6ae8f26debc48bab25b9f8c151e450ea9df008d7919"
     },
     {
       "file": "reproduction/visual-edition/P1_F04.png",
-      "bytes": 162239,
-      "sha256": "24b150b2dc31214bcf1e4669fc659be544e45a27c6f43fa1c367f14280f8dcfa"
+      "bytes": 161550,
+      "sha256": "4895ecadf656023ac3da90220b140347924847ce4ccae338d90df390830e9ed3"
     },
     {
       "file": "reproduction/visual-edition/P1_F05.svg",
       "bytes": 3861,
-      "sha256": "7a8b0abb307ab4c35afad50326de95154b022fc56ff26743b3aaa6d95d7f6e47"
+      "sha256": "70d3862920546d36ca74f2b17eae8c9c43c9e430a192c801813c2081a3871516"
     },
     {
       "file": "reproduction/visual-edition/P1_F05.png",
-      "bytes": 153059,
-      "sha256": "0c618f21751ff7e2d0e66dc8172bdd00c3d3e7da9605186aed79709e972af6b7"
+      "bytes": 151799,
+      "sha256": "aa440b04d2f42ad3d1e516333c7615536ad2c0ce395621065c090cfb42db3116"
     },
     {
       "file": "reproduction/visual-edition/P1_F06.svg",
@@ -1744,13 +1744,13 @@
     },
     {
       "file": "reproduction/visual-edition/P2_F01.svg",
-      "bytes": 3867,
-      "sha256": "fe76e0b627d1d980dacb96cbb3118f65fbd0d658266fb550a89157d5f309042c"
+      "bytes": 3871,
+      "sha256": "7c9e8f298beebb0a51feaddaeaffad9c111f0d913461826552e760f8aa10af26"
     },
     {
       "file": "reproduction/visual-edition/P2_F01.png",
-      "bytes": 180412,
-      "sha256": "5a8e482548a900bde5e72009dd0006d050275a8e714cc4ccadf068f346f9ab87"
+      "bytes": 176112,
+      "sha256": "227286aae68b9b12bd0ce11a2a26b1e4c1be66f54da0eddec92c426191769d05"
     },
     {
       "file": "reproduction/visual-edition/P2_F02.svg",
@@ -1805,12 +1805,12 @@
     {
       "file": "reproduction/visual-edition/P2_F07.svg",
       "bytes": 3325,
-      "sha256": "595460524f8e8e01cc41fd71902bb34dcac99f27e5dec9b59d72cb2a9062289f"
+      "sha256": "bd1befb911fe0d0f112b7ed3b043aec6412aa7587751d1b74c90fe2e328a2ab0"
     },
     {
       "file": "reproduction/visual-edition/P2_F07.png",
-      "bytes": 169633,
-      "sha256": "be3892753651532b9194b6ce09062fd33e248a40859069cc963d6b59eec4f88d"
+      "bytes": 167355,
+      "sha256": "8219ee90bec06c95c11da7e8c855cbce21239286090fbc87201adb8f9f550e90"
     },
     {
       "file": "reproduction/visual-edition/P3_F01.svg",
@@ -1854,13 +1854,13 @@
     },
     {
       "file": "reproduction/visual-edition/P3_F05.svg",
-      "bytes": 4974,
-      "sha256": "ac8dc68bd27954c209579948964712410c6d98ecfdab2f982645876ddf0a7a64"
+      "bytes": 4978,
+      "sha256": "7b62eef96e94210f3f20e6b4ba80a9d0206b7c6ecb15a73c4a1e46136fe63a62"
     },
     {
       "file": "reproduction/visual-edition/P3_F05.png",
-      "bytes": 272418,
-      "sha256": "6cdd9d5f469ac8a4e7560db1663578f08a047ed7a8b96a1cef333dd618223a6a"
+      "bytes": 269409,
+      "sha256": "fb02080d18ec706bbef5826c1370fcf70c493356643afa95b0a451a5ed3e9127"
     },
     {
       "file": "reproduction/visual-edition/P3_F06.svg",
@@ -1945,12 +1945,12 @@
     {
       "file": "reproduction/visual-edition/A4-S1_F01.svg",
       "bytes": 3347,
-      "sha256": "9ac6bb07bff14a1561365c083cd1fed303bd04015bc333a8ddd5d0f85b113465"
+      "sha256": "aa1104ed1913c44dbebc614ea59be3855bc37e7c380b99286d1963c156596735"
     },
     {
       "file": "reproduction/visual-edition/A4-S1_F01.png",
-      "bytes": 178580,
-      "sha256": "b3856b4a4278109f968fd384f53328334afc80fd592b46a8d525386999774b8c"
+      "bytes": 176779,
+      "sha256": "58823e02103d33f421e3d18502765758869694d895bc070a07fd3c1f94cd197f"
     },
     {
       "file": "reproduction/visual-edition/A4-S1_F02.svg",
@@ -1975,12 +1975,12 @@
     {
       "file": "reproduction/visual-edition/A4-S1_F04.svg",
       "bytes": 3784,
-      "sha256": "1a5fed4c0d9adbf4929c033bb8ee38a0e033bdde539f08f3a96072c1fedc7620"
+      "sha256": "ce353363e445376372a82a39a5ea7e911cd313a362e86439e42e9caa32f34df2"
     },
     {
       "file": "reproduction/visual-edition/A4-S1_F04.png",
-      "bytes": 181435,
-      "sha256": "696e5c5dfa10fea8b12512c66f5887d27d53eb9e0e728a66522c88a67f653627"
+      "bytes": 179916,
+      "sha256": "884c169a3b11a677a3b61a1b8cddf8ae3ccc0dc35e685aea4f55c70dee47c41e"
     },
     {
       "file": "reproduction/visual-edition/A4-S1_F05.svg",
@@ -2114,8 +2114,8 @@
     },
     {
       "file": "reproduction/visual-edition/build_figures.py",
-      "bytes": 21819,
-      "sha256": "acaf87d6c898e4462c24a7cb50166870c546a7253c862730a40e86b01b400ab3"
+      "bytes": 23358,
+      "sha256": "051774c231440ac67ea2ef8fc74c7314fdbb05e00a8fabc54da1f60f1869826f"
     },
     {
       "file": "reproduction/visual-edition/render_figures.cjs",
@@ -2129,8 +2129,58 @@
     },
     {
       "file": "reproduction/visual-edition/figure-manifest.json",
-      "bytes": 14271,
-      "sha256": "b8be8a7b52106e2ef97876e5c07aa4075217ef258b23ed790e851ba901734f3e"
+      "bytes": 14619,
+      "sha256": "80da15ba1849418b64296072c9c361c1209fc4835b5175b2c50dd030e021fecf"
+    },
+    {
+      "file": "reproduction/reader-lab/p1.py",
+      "bytes": 867,
+      "sha256": "3444d02871145def11333e75dd13742ca46bd35ac412b6ecc4ad0ededdb71a54"
+    },
+    {
+      "file": "reproduction/reader-lab/p2.py",
+      "bytes": 973,
+      "sha256": "715f0ee9f3b9f0f54f6e0e018f6fed7e76f6abf4615d0a0aaa453d2e58eb4da3"
+    },
+    {
+      "file": "reproduction/reader-lab/p3.py",
+      "bytes": 1041,
+      "sha256": "625b239a46a9cd190528eb43a347b5f1388e7199c0c1346c9c478c31c021a7a0"
+    },
+    {
+      "file": "reproduction/reader-lab/p4.py",
+      "bytes": 756,
+      "sha256": "579c03a59ddb47cfb04eb4b90ad241a737066043db74ba05142d5752238522e2"
+    },
+    {
+      "file": "reproduction/reader-lab/r1.py",
+      "bytes": 946,
+      "sha256": "a76ba2089079573e09cf57d7a2a38235bd691124f935480b523b44ad9939e290"
+    },
+    {
+      "file": "reproduction/reader-lab/r2.py",
+      "bytes": 1212,
+      "sha256": "a99fd14812203f664c4bb645d23e73d199b633015cc0c98917a284148ebea75d"
+    },
+    {
+      "file": "reproduction/reader-lab/r3.py",
+      "bytes": 1163,
+      "sha256": "fede57c7f2e3e0cf06717f609fb0d0d7cc09f08544b656c607c24c81b46eee77"
+    },
+    {
+      "file": "reproduction/reader-lab/a4_s1.py",
+      "bytes": 1126,
+      "sha256": "01204e3165a4bf51ac6ccff35cd1f4063e7a5292e83f6344d8929d4dfa445422"
+    },
+    {
+      "file": "reproduction/reader-lab/run_all.py",
+      "bytes": 6027,
+      "sha256": "b4b4badcc002fe95de8996bb9852c1caf4ade37a01b4d9b793f80681aaf12833"
+    },
+    {
+      "file": "reproduction/reader-lab/execution_report.json",
+      "bytes": 7754,
+      "sha256": "e75eaf459ded2e7f9ea6bee0a203b83fce6427fe46370bf5ad529a0c2fbc7d82"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -6646,5 +6696,18 @@
     "manifest": "reproduction/visual-edition/figure-manifest.json",
     "author": "Iván Abril Palma",
     "assisted_reviewer": "AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206"
+  },
+  "reader_quality_revision": {
+    "task": "QEA-T090",
+    "source_commit": "603be96d0668a2f7e975475fe46e6bdb2a2880bd",
+    "status": "prepared; manuscript incorporation in progress",
+    "reader_pairs": 18,
+    "figures_inspected": 43,
+    "typography_corrected": 8,
+    "figures_to_enlarge": 4,
+    "standalone_examples": 8,
+    "legacy_verifiers_rerun": 13,
+    "legacy_reports_equal": 13,
+    "executable_report": "reproduction/reader-lab/execution_report.json"
   }
 }

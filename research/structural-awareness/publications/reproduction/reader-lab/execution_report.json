@@ -1,0 +1,337 @@
+{
+  "task": "QEA-T090",
+  "source_commit": "603be96d0668a2f7e975475fe46e6bdb2a2880bd",
+  "author": "Iván Abril Palma",
+  "reviewer": "AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206",
+  "scope": "Reader-facing examples and exact finite reconstruction; no operational experiment",
+  "cross_checks": {
+    "P1_all_observation_answer_maps": 4096,
+    "P2_rule_and_subset_cases": 4096,
+    "P3_complete_assignments": 128,
+    "P4_absorbing_ages": 401,
+    "R1_attaining_policies_and_worlds": 80,
+    "R2_pool_profiles": 81,
+    "R3_mode_and_service_profiles": 90,
+    "UC21_complete_assignments": 128
+  },
+  "examples": {
+    "A4-S1": {
+      "disabled_assertions_rejected": true,
+      "result": {
+        "admissible_states": 8,
+        "after_requalification": true,
+        "before": false,
+        "coherent_states": 48
+      },
+      "script": "a4_s1.py",
+      "sha256": "01204e3165a4bf51ac6ccff35cd1f4063e7a5292e83f6344d8929d4dfa445422"
+    },
+    "P1": {
+      "disabled_assertions_rejected": true,
+      "result": {
+        "coarse": {
+          "sufficient": false,
+          "witness": [
+            [
+              0,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ]
+        },
+        "refined": {
+          "decoder": [
+            [
+              [
+                0,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                0,
+                1
+              ],
+              1
+            ],
+            [
+              [
+                1,
+                0
+              ],
+              0
+            ],
+            [
+              [
+                1,
+                1
+              ],
+              1
+            ]
+          ],
+          "sufficient": true
+        }
+      },
+      "script": "p1.py",
+      "sha256": "3444d02871145def11333e75dd13742ca46bd35ac412b6ecc4ad0ededdb71a54"
+    },
+    "P2": {
+      "disabled_assertions_rejected": true,
+      "result": {
+        "conflicting_core": [
+          0,
+          1,
+          2
+        ],
+        "repaired_common_witness": [
+          "b"
+        ]
+      },
+      "script": "p2.py",
+      "sha256": "715f0ee9f3b9f0f54f6e0e018f6fed7e76f6abf4615d0a0aaa453d2e58eb4da3"
+    },
+    "P3": {
+      "disabled_assertions_rejected": true,
+      "result": {
+        "assignments": 128,
+        "feasible_menus": [
+          [
+            [
+              0,
+              0,
+              1
+            ],
+            5
+          ],
+          [
+            [
+              0,
+              1,
+              1
+            ],
+            8
+          ],
+          [
+            [
+              1,
+              0,
+              1
+            ],
+            8
+          ],
+          [
+            [
+              1,
+              1,
+              0
+            ],
+            6
+          ],
+          [
+            [
+              1,
+              1,
+              1
+            ],
+            11
+          ]
+        ],
+        "minimum": 5,
+        "selected": [
+          "Qc"
+        ]
+      },
+      "script": "p3.py",
+      "sha256": "625b239a46a9cd190528eb43a347b5f1388e7199c0c1346c9c478c31c021a7a0"
+    },
+    "P4": {
+      "disabled_assertions_rejected": true,
+      "result": {
+        "last_certified_start_minutes": "9.362406",
+        "start_at_10": false,
+        "start_at_9": true
+      },
+      "script": "p4.py",
+      "sha256": "579c03a59ddb47cfb04eb4b90ad241a737066043db74ba05142d5752238522e2"
+    },
+    "R1": {
+      "disabled_assertions_rejected": true,
+      "result": [
+        {
+          "hard_cost": 10,
+          "legitimate_success": "19/20",
+          "violation_risk": "74867581/1921192020"
+        },
+        {
+          "hard_cost": 12,
+          "legitimate_success": "19/20",
+          "violation_risk": "564319/19405980"
+        },
+        {
+          "hard_cost": 14,
+          "legitimate_success": "19/20",
+          "violation_risk": "3781/196020"
+        },
+        {
+          "hard_cost": 16,
+          "legitimate_success": "19/20",
+          "violation_risk": "19/1980"
+        },
+        {
+          "hard_cost": 18,
+          "legitimate_success": "19/20",
+          "violation_risk": "0"
+        }
+      ],
+      "script": "r1.py",
+      "sha256": "a76ba2089079573e09cf57d7a2a38235bd691124f935480b523b44ad9939e290"
+    },
+    "R2": {
+      "disabled_assertions_rejected": true,
+      "result": {
+        "profiles": [
+          [
+            4,
+            8
+          ],
+          [
+            4,
+            12
+          ],
+          [
+            5,
+            8
+          ],
+          [
+            6,
+            8
+          ],
+          [
+            3,
+            8
+          ]
+        ],
+        "served": [
+          6,
+          6,
+          7,
+          8,
+          5
+        ]
+      },
+      "script": "r2.py",
+      "sha256": "a99fd14812203f664c4bb645d23e73d199b633015cc0c98917a284148ebea75d"
+    },
+    "R3": {
+      "disabled_assertions_rejected": true,
+      "result": [
+        {
+          "alert_load": "1/100",
+          "expected_query_cost": "0",
+          "worst_mode_sensitivity": "1/2"
+        },
+        {
+          "alert_load": "1/100",
+          "expected_query_cost": "1/100",
+          "worst_mode_sensitivity": "3/4"
+        },
+        {
+          "alert_load": "1/100",
+          "expected_query_cost": "2/125",
+          "worst_mode_sensitivity": "9/10"
+        },
+        {
+          "alert_load": "1/100",
+          "expected_query_cost": "1/50",
+          "worst_mode_sensitivity": "1"
+        }
+      ],
+      "script": "r3.py",
+      "sha256": "fede57c7f2e3e0cf06717f609fb0d0d7cc09f08544b656c607c24c81b46eee77"
+    }
+  },
+  "legacy_verification": [
+    {
+      "script": "R1/verify_frontiers.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "R1/verification_results.json"
+    },
+    {
+      "script": "R1/verify_signal_frontier.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "R1/signal_frontier_report.json"
+    },
+    {
+      "script": "R2/verify_r2.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "R2/verification_results.json"
+    },
+    {
+      "script": "R2/verify_r2_strengthening.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "R2/r2_strengthening_report.json"
+    },
+    {
+      "script": "R3/verify_r3.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "R3/r3_exact_report.json"
+    },
+    {
+      "script": "R3/verify_r3_audit_strengthening.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "R3/r3_audit_strengthening_report.json"
+    },
+    {
+      "script": "R3/verify_r3_robust.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "R3/r3_robust_report.json"
+    },
+    {
+      "script": "R3/verify_r3_strengthening.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "R3/r3_strengthening_report.json"
+    },
+    {
+      "script": "corpus-to-articles/verify_additions.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "corpus-to-articles/exact_report.json"
+    },
+    {
+      "script": "second-pass/verify_second_pass.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "second-pass/second_pass_report.json"
+    },
+    {
+      "script": "tegrity-articles/verify_additions.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "tegrity-articles/exact_report.json"
+    },
+    {
+      "script": "researchgate/verify_context_and_maintenance.py",
+      "exit": 0,
+      "report_equal": true,
+      "report": "researchgate/researchgate_reuse_report.json"
+    },
+    {
+      "script": "P1-P4/verify_math.cjs",
+      "exit": 0,
+      "report_equal": true,
+      "report": "P1-P4/math_verification.json"
+    }
+  ]
+}

@@ -1129,3 +1129,212 @@ Dos figuras reconstruidas y un nuevo testigo de Hall: doce plazas nominales cubr
 Cuerpo científico exacto respecto al predecessor salvo el identificador de edición y el nuevo pie de figura documentado; tablas, notas, expresiones y destinos de enlaces conservados. Se revisó visualmente el PDF completo. Google exporta las imágenes a 2048 píxeles de ancho: se comprobó su contenido tras ese remuestreo; los maestros PNG conservan 2400 píxeles y los SVG son vectoriales.
 
 El plan literal antes/después, el inventario y su comprobación pasan al [historial acumulativo](REVISION_HISTORY.md#scientific-visual-edition--qea-t088). Tanda aplicada y verificada; no queda como propuesta pendiente. Las demás auditorías y propuestas permanecen. Autor/revisor: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206, revisión serial del mismo agente. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS.
+
+
+## Segunda revisión completa de ayudas visuales — QEA-T090
+
+6 de diciembre de 2026. Revisión serial del mismo agente, por nueva instrucción de Iván. Fuente y predecessor exacto: commit 603be96d0668a2f7e975475fe46e6bdb2a2880bd; R2 v0.13. Se inspeccionaron las 43 figuras ampliadas dentro de los PDF, con sus leyendas, y se midieron posición y tamaño de letra a escala de lectura. Todas las imágenes quedan dentro de la página. Los rótulos detectados fuera de sus cajas se corrigen por tipografía local; no se cambian palabras, datos, flechas ni relaciones científicas.
+
+
+Se amplían las figuras 1 y 2 al ancho de columna de 480 puntos, conservando su proporción. Impacto: Alto; riesgo: Bajo; esfuerzo: Bajo. Las etiquetas más pequeñas de estos cuatro gráficos pasan de 7,52–7,88 a al menos 8,4 puntos. Se comprobará la nueva paginación y la unión de imagen y leyenda.
+
+### R2_F01: tamaño de inserción
+
+**Antes**
+```json
+{
+  "height": {
+    "magnitude": 184,
+    "unit": "PT"
+  },
+  "width": {
+    "magnitude": 429.94059405940595,
+    "unit": "PT"
+  }
+}
+```
+
+**Después**
+```json
+{
+  "width": {
+    "magnitude": 480,
+    "unit": "PT"
+  },
+  "height": {
+    "magnitude": 205.44,
+    "unit": "PT"
+  }
+}
+```
+
+### R2_F02: tamaño de inserción
+
+**Antes**
+```json
+{
+  "height": {
+    "magnitude": 201,
+    "unit": "PT"
+  },
+  "width": {
+    "magnitude": 431.23636363636365,
+    "unit": "PT"
+  }
+}
+```
+
+**Después**
+```json
+{
+  "width": {
+    "magnitude": 480,
+    "unit": "PT"
+  },
+  "height": {
+    "magnitude": 224,
+    "unit": "PT"
+  }
+}
+```
+
+### Identificación de edición
+
+**Texto antes — completo**
+```text
+Public preprint v0.13 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Texto después — completo**
+```text
+Public preprint v0.14 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+### Identificación de edición en pie
+
+**Texto antes — completo**
+```text
+Iván Abril Palma · R2 · v0.13 · Preprint
+```
+
+**Texto después — completo**
+```text
+Iván Abril Palma · R2 · v0.14 · Preprint
+```
+
+Preparación para v0.14. Autorización de Iván: revisar y corregir las ayudas visuales, publicar los ajustes. El cuerpo científico, tablas, notas, fórmulas, referencias y pies de figura se conservan. Antes de aplicar se preserva el documento nativo auténtico y el historial de Git. Publicar, releer y retirar esta tanda de la cola pendiente tras verificar la aplicación.
+
+Firma: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; Iván Abril Palma; QEA-T090; SYNC-20261206-QEA-FIGURE-READABILITY.
+
+
+## Plan consolidado — lectura desde cero y ejemplos ejecutables — QEA-T090
+
+Instrucciones adicionales de Iván: incluir código ejecutable que transmita el resultado principal, auditar sus pruebas y hacer una lectura final desde el punto de vista de quien desconoce siglas y corpus. Este plan completa la revisión visual anterior; R2 tendrá edición v0.14, incluso cuando sus figuras no necesitaban otra corrección. La preparación conserva la edición v0.13 y todo el expediente anterior. Impacto: Alto en comprensión y reproducción; riesgo: Bajo; esfuerzo: Medio, por ejecución y comprobación de la paginación.
+
+### READER-09 — Explain the shortage behind the named theorem at its first appearance.
+
+**Texto antes — literal completo**
+```text
+A Hall-deficiency certificate identifies how many obligations cannot be served and where the shortage lies.
+```
+
+**Texto después — completo**
+```text
+A Hall-deficiency certificate identifies a group of obligations whose eligible slots are too few, quantifying how many reviews cannot be served and where the shortage lies.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### READER-10 — Explain the record type and the role of the estimand before the causal section.
+
+**Texto antes — literal completo**
+```text
+All-treated records give a sharp finite set of compatible effects; randomized comparison supplies an identified estimand.
+```
+
+**Texto después — completo**
+```text
+Records in which every case received human review give a sharp finite set of compatible effects; randomized comparison supplies an identified estimand—the causal quantity fixed by the study design.
+```
+
+Impacto Alto; riesgo Bajo; esfuerzo Bajo. Se comprueba coincidencia literal única en la fuente actual.
+
+### Edición
+
+**Texto antes**
+```text
+Public preprint v0.13 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Texto después**
+```text
+Public preprint v0.14 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+### Edición — pie
+
+**Texto antes**
+```text
+Iván Abril Palma · R2 · v0.13 · Preprint
+```
+
+**Texto después**
+```text
+Iván Abril Palma · R2 · v0.14 · Preprint
+```
+
+### Adición del ejemplo ejecutable antes de «14. Conclusion»
+
+**Texto antes — contexto existente completo**
+```text
+14. Conclusion
+```
+
+**Texto después — bloque completo y contexto conservado**
+```text
+Executable example — repair the qualified bottleneck
+Six obligations require specialist slots and two require general slots. Every slot is a distinct qualified service opportunity in the declared window. The programme finds a maximum assignment and checks it against a separately enumerated Hall-deficiency certificate. Save the complete block as r2.py and run python r2.py.
+
+"""Qualified coverage: compute matching and an independent Hall cut."""
+from itertools import combinations
+import json
+
+if not __debug__:
+    raise RuntimeError("Run Python without -O or PYTHONOPTIMIZE.")
+
+def coverage(specialist, general):
+    edges = [set(range(specialist)) if job < 6 else
+             set(range(specialist, specialist + general))
+             for job in range(8)]
+    owner = {}
+    def augment(job, seen):
+        for slot in sorted(edges[job]):
+            if slot in seen:
+                continue
+            seen.add(slot)
+            if slot not in owner or augment(owner[slot], seen):
+                owner[slot] = job
+                return True
+        return False
+    served = sum(augment(job, set()) for job in range(8))
+    deficiency = max(len(jobs) -
+                     len(set().union(*(edges[j] for j in jobs)))
+                     for size in range(9)
+                     for jobs in combinations(range(8), size))
+    assert served == 8 - deficiency
+    return served
+
+profiles = [(4, 8), (4, 12), (5, 8), (6, 8), (3, 8)]
+served = [coverage(*profile) for profile in profiles]
+assert served == [6, 6, 7, 8, 5]
+print(json.dumps({"profiles": profiles, "served": served}))
+
+Result: the five pool profiles serve 6, 6, 7, 8 and 5 obligations. Four extra general slots leave the shortage unchanged; two compatible specialist slots recover all eight reviews.
+Complete source and combined checks: r2.py and run_all.py in this edition's reproduction package.
+
+14. Conclusion
+```
+
+El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
+
+Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
