@@ -540,3 +540,72 @@ Edición vigente: [v0.14](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-
 Los textos antes/aplicado completos y la reubicación exacta se conservan en el [historial de incorporación](REVISION_HISTORY.md#pasada-narrativa-incorporada--qea-t084). La cola activa no contiene pares pendientes de esta tanda. Prioridad Primera; impacto esperado Alto en interés y continuidad de lectura; riesgo Bajo de contenido,con cotejo completo y verificación de fuentes y objetos; esfuerzo Medio de redacción y Alto de validación/exportación. No se altera el resultado científico.
 
 AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206. QEA-T084. Iván Abril Palma. SYNC-20261206-QEA-NARRATIVE.
+
+
+## Fidelidad y acabado editorial — QEA-T085 · preparado
+
+Revisión de AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206, en continuidad con T082–T084; no es una auditoría independiente. Se ha reconstruido exactamente la edición actual desde la apertura de T082, las 196 sustituciones de T083, las 72 de T084 y los traslados íntegros a apéndices existentes. La comprobación de parches se ha complementado con lectura de los pasajes de condiciones, optimización, causalidad, recursos y tiempo. El punto central sigue explícito en las tres piezas iniciales: tesis, diferencial y conclusión que el lector debe retener.
+
+Se recupera una precisión lógica de la conclusión: la aplicabilidad exige mantener establecidas sus condiciones. La edición de lectura había omitido el «sólo»; las condiciones del cuerpo técnico y los resultados no se alteraron.
+
+Prioridad Primera; impacto Alto en lectura, localización de fuentes e identificación de edición; riesgo Bajo de contenido y Medio de paginación, sujeto a revisión visual completa; esfuerzo Alto por cotejo de fuentes y objetos y verificación de ocho exportaciones. Autorización de Iván: revisar fidelidad y dar acabado profesional a todos los artículos, publicando el trabajo concluido. No se añaden avales, revistas, DOI, coautores o resultados.
+
+### PREM-P3-VERSION
+
+**Fuente:** edición v0.14, [documento nativo](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg/edit); coincidencia única comprobada. **Razón:** Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas.
+
+**Texto antes — completo**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.14
+```
+
+**Texto después — propuesto completo**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.15
+```
+
+### PREM-P3-REF
+
+**Fuente:** edición v0.14, [documento nativo](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg/edit); coincidencia única comprobada. **Razón:** Sustituir la URL visible de varias líneas por el título identificable de la fuente; destino íntegro, localizadores y atribución conservados.
+
+**Texto antes — completo**
+
+```text
+https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector
+```
+
+**Texto después — propuesto completo**
+
+```text
+Minimalistic Regime-Aware Early Warning Systems — texto de autor
+```
+
+Enlace antes y después, íntegro e idéntico: https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector
+
+### PREM-P3-APPLICABILITY
+
+**Fuente:** edición v0.14, [documento nativo](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg/edit); coincidencia única comprobada. **Razón:** Restituir la condición necesaria explícita de aplicabilidad presente antes de la edición de lectura. El resultado matemático y las demás condiciones permanecen iguales.
+
+**Texto antes — completo**
+
+```text
+El resultado arquitectónico es volver a disponer de una base suficiente y mantenerla mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar la búsqueda de candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan unidos por un contrato: bajo cambio, sigue siendo aplicable mientras sus condiciones continúen establecidas.
+```
+
+**Texto después — propuesto completo**
+
+```text
+El resultado arquitectónico es volver a disponer de una base suficiente y mantenerla mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar la búsqueda de candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan unidos por un contrato que, bajo cambio, sigue siendo aplicable sólo mientras sus condiciones continúen establecidas.
+```
+
+### Presentación antes/después
+
+Antes: tipografía de títulos y subtítulos desigual entre las ediciones; blancos de apertura acumulados; encabezados y leyendas con espaciados heredados; sin pie identificador de edición.
+
+Después: título Georgia 22, subtítulo Arial 12,5, identificación Arial 9,5; encabezados Georgia 13/11,5/11 según nivel; color de tinta oscuro discreto y leyendas 9,5; blancos compactos en la guía inicial sin borrar párrafos; conservación de bloques y control de viudas/huérfanas según el formato existente. Se corrigen sólo las clasificaciones de prosa citadas. El cuerpo, los subíndices, ecuaciones, demostraciones, listas, figuras, notas, tablas y datos no reciben una sustitución tipográfica global. Pie a añadir: «Iván Abril Palma · P3 · v0.15 · Preprint», sin atribuir una revista o aprobación externa.
+
+35 rangos de formato delimitados por sus párrafos nativos; estados anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. Dependencia: estos 13 pares y el formato se aplican contra las versiones identificadas, no contra otra revisión concurrente. La versión anterior nativa se conserva en old y la VNext en el commit predecesor; no se crea otro expediente.
+
+SYNC-20261206-QEA-PREMIUM. Estado: preparado para aplicar y verificar bajo la autorización vigente de Iván.

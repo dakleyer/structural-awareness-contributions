@@ -415,3 +415,36 @@ Edición vigente: [v0.9](https://docs.google.com/document/d/1i54C5pXt8H8lc4QAHM_
 Los textos antes/aplicado completos y la reubicación exacta se conservan en el [historial de incorporación](REVISION_HISTORY.md#pasada-narrativa-incorporada--qea-t084). La cola activa no contiene pares pendientes de esta tanda. Prioridad Primera; impacto esperado Alto en interés y continuidad de lectura; riesgo Bajo de contenido,con cotejo completo y verificación de fuentes y objetos; esfuerzo Medio de redacción y Alto de validación/exportación. No se altera el resultado científico.
 
 AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206. QEA-T084. Iván Abril Palma. SYNC-20261206-QEA-NARRATIVE.
+
+
+## Fidelidad y acabado editorial — QEA-T085 · preparado
+
+Revisión de AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206, en continuidad con T082–T084; no es una auditoría independiente. Se ha reconstruido exactamente la edición actual desde la apertura de T082, las 196 sustituciones de T083, las 72 de T084 y los traslados íntegros a apéndices existentes. La comprobación de parches se ha complementado con lectura de los pasajes de condiciones, optimización, causalidad, recursos y tiempo. El punto central sigue explícito en las tres piezas iniciales: tesis, diferencial y conclusión que el lector debe retener.
+
+Prioridad Primera; impacto Alto en lectura, localización de fuentes e identificación de edición; riesgo Bajo de contenido y Medio de paginación, sujeto a revisión visual completa; esfuerzo Alto por cotejo de fuentes y objetos y verificación de ocho exportaciones. Autorización de Iván: revisar fidelidad y dar acabado profesional a todos los artículos, publicando el trabajo concluido. No se añaden avales, revistas, DOI, coautores o resultados.
+
+### PREM-R1-VERSION
+
+**Fuente:** edición v0.9, [documento nativo](https://docs.google.com/document/d/1i54C5pXt8H8lc4QAHM_B_OXJQMiOUrc_XpfFvopw7TQ/edit); coincidencia única comprobada. **Razón:** Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas.
+
+**Texto antes — completo**
+
+```text
+Public preprint v0.9 | 5 December 2026 | R01 / P5
+```
+
+**Texto después — propuesto completo**
+
+```text
+Public preprint v0.10 | 5 December 2026 | R01 / P5
+```
+
+### Presentación antes/después
+
+Antes: tipografía de títulos y subtítulos desigual entre las ediciones; blancos de apertura acumulados; encabezados y leyendas con espaciados heredados; sin pie identificador de edición.
+
+Después: título Georgia 22, subtítulo Arial 12,5, identificación Arial 9,5; encabezados Georgia 13/11,5/11 según nivel; color de tinta oscuro discreto y leyendas 9,5; blancos compactos en la guía inicial sin borrar párrafos; conservación de bloques y control de viudas/huérfanas según el formato existente. Se corrigen sólo las clasificaciones de prosa citadas. El cuerpo, los subíndices, ecuaciones, demostraciones, listas, figuras, notas, tablas y datos no reciben una sustitución tipográfica global. Pie a añadir: «Iván Abril Palma · R1 · v0.10 · Preprint», sin atribuir una revista o aprobación externa.
+
+56 rangos de formato delimitados por sus párrafos nativos; estados anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. Dependencia: estos 13 pares y el formato se aplican contra las versiones identificadas, no contra otra revisión concurrente. La versión anterior nativa se conserva en old y la VNext en el commit predecesor; no se crea otro expediente.
+
+SYNC-20261206-QEA-PREMIUM. Estado: preparado para aplicar y verificar bajo la autorización vigente de Iván.

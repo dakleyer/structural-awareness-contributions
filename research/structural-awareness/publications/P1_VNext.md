@@ -539,3 +539,54 @@ Edición vigente: [v1.9](https://docs.google.com/document/d/1_2vkxt5AJTw34RDwS-o
 Los textos antes/aplicado completos y la reubicación exacta se conservan en el [historial de incorporación](REVISION_HISTORY.md#pasada-narrativa-incorporada--qea-t084). La cola activa no contiene pares pendientes de esta tanda. Prioridad Primera; impacto esperado Alto en interés y continuidad de lectura; riesgo Bajo de contenido,con cotejo completo y verificación de fuentes y objetos; esfuerzo Medio de redacción y Alto de validación/exportación. No se altera el resultado científico.
 
 AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206. QEA-T084. Iván Abril Palma. SYNC-20261206-QEA-NARRATIVE.
+
+
+## Fidelidad y acabado editorial — QEA-T085 · preparado
+
+Revisión de AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206, en continuidad con T082–T084; no es una auditoría independiente. Se ha reconstruido exactamente la edición actual desde la apertura de T082, las 196 sustituciones de T083, las 72 de T084 y los traslados íntegros a apéndices existentes. La comprobación de parches se ha complementado con lectura de los pasajes de condiciones, optimización, causalidad, recursos y tiempo. El punto central sigue explícito en las tres piezas iniciales: tesis, diferencial y conclusión que el lector debe retener.
+
+Prioridad Primera; impacto Alto en lectura, localización de fuentes e identificación de edición; riesgo Bajo de contenido y Medio de paginación, sujeto a revisión visual completa; esfuerzo Alto por cotejo de fuentes y objetos y verificación de ocho exportaciones. Autorización de Iván: revisar fidelidad y dar acabado profesional a todos los artículos, publicando el trabajo concluido. No se añaden avales, revistas, DOI, coautores o resultados.
+
+### PREM-P1-VERSION
+
+**Fuente:** edición v1.9, [documento nativo](https://docs.google.com/document/d/1_2vkxt5AJTw34RDwS-oqTJjf_a6E02xKu6YXSQs07tw/edit); coincidencia única comprobada. **Razón:** Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas.
+
+**Texto antes — completo**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.9
+```
+
+**Texto después — propuesto completo**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.10
+```
+
+### PREM-P1-REF
+
+**Fuente:** edición v1.9, [documento nativo](https://docs.google.com/document/d/1_2vkxt5AJTw34RDwS-oqTJjf_a6E02xKu6YXSQs07tw/edit); coincidencia única comprobada. **Razón:** Sustituir la URL visible de varias líneas por el título identificable de la fuente; destino íntegro, localizadores y atribución conservados.
+
+**Texto antes — completo**
+
+```text
+https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A
+```
+
+**Texto después — propuesto completo**
+
+```text
+The Given Universe — texto de autor
+```
+
+Enlace antes y después, íntegro e idéntico: https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A
+
+### Presentación antes/después
+
+Antes: tipografía de títulos y subtítulos desigual entre las ediciones; blancos de apertura acumulados; encabezados y leyendas con espaciados heredados; sin pie identificador de edición.
+
+Después: título Georgia 22, subtítulo Arial 12,5, identificación Arial 9,5; encabezados Georgia 13/11,5/11 según nivel; color de tinta oscuro discreto y leyendas 9,5; blancos compactos en la guía inicial sin borrar párrafos; conservación de bloques y control de viudas/huérfanas según el formato existente. Se corrigen sólo las clasificaciones de prosa citadas. El cuerpo, los subíndices, ecuaciones, demostraciones, listas, figuras, notas, tablas y datos no reciben una sustitución tipográfica global. Pie a añadir: «Iván Abril Palma · P1 · v1.10 · Preprint», sin atribuir una revista o aprobación externa.
+
+35 rangos de formato delimitados por sus párrafos nativos; estados anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. Dependencia: estos 13 pares y el formato se aplican contra las versiones identificadas, no contra otra revisión concurrente. La versión anterior nativa se conserva en old y la VNext en el commit predecesor; no se crea otro expediente.
+
+SYNC-20261206-QEA-PREMIUM. Estado: preparado para aplicar y verificar bajo la autorización vigente de Iván.
