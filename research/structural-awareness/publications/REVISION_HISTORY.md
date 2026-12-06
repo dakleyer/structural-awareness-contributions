@@ -288,3 +288,123 @@ The full native body matches the v0.2 source plus the published pairs; its exist
 Sixteen exact source pairs strengthen the existing third article. The added Theorem 5 gives qualified weighted dispatch and its dual; Theorem 6 proves the exact recovery frontier for a context service with timely availability γ and conditional error e; Proposition 4 reconstructs joint calibration masses from known frozen positive query propensities. The explicit branch probabilities, protocol, notation, source references and complete reproduction make those results executable. The five review readings and all complete old/applied passages are in R3_VNext.md; they are not called independent agent reviews.
 
 The native body equals the v0.3 source plus those pairs. All 25 table cells, eleven prior notes and three prior image bytes remain. The complete export has 29 visually reviewed pages, four figures and thirteen notes. The added source-quality figure and code accompany the article. Its exact checker passes 63 imperfect-marker primal/dual cases, twelve inverse-target cases, 256 graph/weight cases on 64 distinct graphs and 48 joint-cell expectation checks; a non-identification example is verified. Previous v0.2/v0.3 checkers pass again, and the new verifier rejects optimized execution disabling assertions. R2's existing VNext receives the weighted-receiving relation; the R2 article and every previous public reading edition remain unchanged. No ready editorial change from this strengthening batch is left pending.
+
+
+## Cross-article review — seven main papers and the UC21 supplement
+
+QEA-T073 · Iván Abril Palma · AGENT-IVAN-CODEX-QEA-SEVEN-20261206 · 2026-12-06 01:29:26 UTC · SYNC-20261206-QEA-SEVEN
+Lectura cruzada del agente redactor. Fuente pública: commit d61012c9d07c2a5965f9b877b142552c4b29072a y las ocho fuentes nativas identificadas abajo.
+
+## Dictamen
+Se conserva un programa de siete artículos principales y un suplemento de P4. Las mayores repeticiones son de fundamento, ejemplos y herramientas reutilizadas; las contribuciones centrales permanecen distinguibles. P2 es una contribución de arquitectura/interoperabilidad y estandarización, no otro artículo de teoremas originales. P1 y A4-S1 tienen el mayor solapamiento formal: el anexo convierte el resultado general en un caso UC21 reproducible. Una corrección científica concreta en el anexo elimina una deducción injustificada sobre C/D y conserva el límite informacional exacto. Los otros siete textos no necesitan reescritura para resolver esa inconsistencia.
+
+## Contrato de cada pieza
+| Pieza y edición leída | Pregunta propia y resultado central | Base compartida y frontera |
+|---|---|---|
+| P1 v1.0 | ¿Qué distinciones debe conservar una interfaz? D3-S1 y D3-R1, cambio de pregunta y reconstrucción de suficiencia. | Fundamento formal común; sus instancias en otros artículos no se cuentan de nuevo como teoremas independientes. |
+| P2/D4 v0.4 | ¿Qué producto, propietario, requisitos e interfaces hacen operativa la cualificación receptora? Ocho diferenciales, RQ1–RQ10 y V1–V5. | Usa P1/P3/P4; su aporte es arquitectónico y comparativo. Los estados de fuentes y propuestas se conservan. |
+| P3 v0.5 | ¿Qué menú suficiente cuesta menos y cómo se conserva al codificarlo? V2, QUBO/Ising completo y óptimo exacto. | V1 reproduce la cobertura de P1; no se presenta como descubrimiento distinto. Selección de consultas pasivas y transición de estado son tipos diferentes. |
+| P4 v0.4 | ¿Cuándo sigue aplicando una garantía tras cambiar el contexto? Restricción y transporte unitario del certificado, contrato y protocolo. | QAVA aporta el certificado; la correspondencia operativa y sus condiciones de conservación son el objeto de P4. |
+| P5/R1 v0.2 | ¿Qué combinaciones de coste, riesgo irreversible y entrega legítima alcanzan todas las políticas admitidas? Cortes, fronteras y controles que las alcanzan. | Usa información/abstención con techo máximo por ejecución, distinto del presupuesto esperado de P7. |
+| P6/R2 v0.2 | ¿Puede entregarse una contribución humana cualificada y cómo recuperar/acreditar esa capacidad? Deficiencia, flujo de coste mínimo, reserva y atribución. | Matching, flujo y estimación causal son herramientas clásicas atribuidas; el contrato de reparación y contribución es la integración propia. |
+| P7/R3 v0.4 | ¿Qué evento futuro puede anticiparse desde evidencia previa al corte y con qué respuesta? Detección/adquisición robusta, calidad de fuente, asignación ponderada y calibración. | Reutiliza cualificación de P6; verdad de la alerta, ejecución y prevención causal siguen siendo resultados distintos. |
+| A4-S1 v0.3 → v0.4 | ¿Cómo falla y se restaura una operación UC21 con controles locales compatibles? Instancia, controles y certificado finito directo. | Suplemento de P4; especializa P1. La futura extensión cohomológica conserva su estado y objetos pendientes. |
+
+## Cotejo de las 28 parejas
+Alto/Medio/Bajo califica proximidad del contenido, no duplicación indebida ni impacto del cambio.
+| Pareja | Proximidad | Pasajes y juicio |
+|---|---|---|
+| P1 / P2 | Medio | P1 §3/§6 demuestra suficiencia y separación; P2 §3/§7 convierte esas obligaciones en producto receptor y diez requisitos. P2 no debe contar esas pruebas como novedad matemática propia. |
+| P1 / P3 | Alto | P3 V1 reproduce P1 D3-R1 con atribución. El resultado específico de P3 es V2, su QUBO/Ising conservativo y el óptimo de la instancia de siete bits. |
+| P1 / P4 | Medio | P1 §5 fija cuándo cambia la suficiencia de la pregunta; P4 §4 demuestra conservación por restricción y transporte unitario de certificados. |
+| P1 / P5 | Medio | La indistinguibilidad es común. P1 exige respuesta exacta sobre W; P5 fija clase de políticas, evento irreversible, coste máximo y fronteras probabilísticas alcanzadas. |
+| P1 / P6 | Bajo | P1 §7 incorpora capacidad como condición del perfil. P6 §§4–9 entrega asignación cualificada, reparación de coste mínimo y evidencia causal del proceso humano. |
+| P1 / P7 | Medio | La partición observacional es común. P7 §§3–4 obtiene sensibilidad, falsas alarmas y carga óptimas; esos objetivos no son la factorización exacta de P1. |
+| P1 / A4-S1 | Alto | A4 §§3–6 instancia UC21 y verifica 128 configuraciones, 48 coherentes y 8 admisibles. Sus proposiciones 1/2 y L especializan P1; el aporte es el caso reproducible, no una segunda prueba general independiente. |
+| P2 / P3 | Bajo | P2 RQ7/RQ8 exige correspondencia y conservación; P3 construye el problema de cobertura, penalización y verificador que realiza un caso de esos requisitos. |
+| P2 / P4 | Alto | P2 §6.4 reproduce conservación por restricción; P4 A4-R1 da esa derivación y A4-R2 añade transporte unitario. P2 conserva el papel comparativo y normativo, P4 la especialización de certificación. |
+| P2 / P5 | Bajo | Coste completo y suficiencia son comunes. P2 RQ6/RQ10 propone obligaciones; P5 demuestra fronteras coste–riesgo–entrega bajo contratos explícitos. |
+| P2 / P6 | Medio | P2 RQ6 exige capacidad útil en plazo. P6 formula el contrato de obligaciones/slots y distingue prueba de capacidad, contribución y efecto. |
+| P2 / P7 | Medio | P2 V1–V5 y P7 §10 comparten disciplina prospectiva. P7 añade un evento futuro y una ley de detección; P2 no es un estudio de alerta ejecutado. |
+| P2 / A4-S1 | Medio | A4 §4 deja la cobertura de estándares a P2. El caso formal muestra una obligación; no demuestra por sí solo ausencia de esa obligación en un charter. |
+| P3 / P4 | Alto | P3 §7 y P4 §5 comparten conservación de cobertura y el contraejemplo del óptimo no local. P3 optimiza la selección; P4 comprueba vigencia de modelo, certificado y cálculo tras cambio. |
+| P3 / P5 | Medio | P3 compra un menú no adaptativo suficiente para todos los estados del dominio a coste aditivo. P5 admite adquisición adaptativa y aceptación probabilística con techo de coste por ejecución. No son el mismo problema de mínimo coste. |
+| P3 / P6 | Bajo | Ambos optimizan costes. P3 cubre pares conflictivos con consultas; P6 empareja obligaciones con slots exclusivos. Una consulta que sirve varias distinciones no equivale a un slot unitario que atiende una obligación. |
+| P3 / P7 | Medio | P3 exige separar todo par con respuestas distintas. P7 selecciona consultas según evidencia inicial y optimiza detección con presupuestos esperados y tolerancia de falsas alarmas. Un menú exacto de P3 puede ser una opción de P7, no su frontera general. |
+| P3 / A4-S1 | Medio | A4 identifica el testigo y la recalificación aplicable; P3 selecciona fuentes para recuperar la distinción. Una intervención que constituye autoridad exige transición, no se trata como consulta pasiva. |
+| P4 / P5 | Medio | P4 conserva o reconstruye una garantía al cambiar su contexto. P5 prueba factibilidad e imposibilidad de acción bajo un contrato fijado. El cambio de contrato necesita una nueva evaluación de la frontera. |
+| P4 / P6 | Medio | La disponibilidad de respuesta es común. P4 la exige para usar una evaluación; P6 proporciona un certificado de la capacidad cualificada y sigue su incorporación a la decisión. |
+| P4 / P7 | Medio | QAVA y el ejemplo de dependencia son antecedentes comunes. P4 conserva una cota robusta de riesgo del modelo; P7 puntúa predicción de un evento reservado antes del corte. Precisión de una cota y sensibilidad predictiva no son métricas intercambiables. |
+| P4 / A4-S1 | Alto | El anexo es complemento declarado de P4: explica por qué la aplicabilidad puede fallar aun con controles locales válidos. Sus resultados y futura identidad DOI se citan como suplemento; no se contabilizan como otro artículo principal. |
+| P5 / P6 | Medio | P5 §4 incluye respuestas humanas como procesamiento de historia, sin información nueva gratuita. P6 demuestra cómo una ruta humana aporta/valida información o intervención y cómo acredita su efecto. Una firma humana no rompe el corte de P5. |
+| P5 / P7 | Alto | Ambos obtienen fronteras de adquisición y usan abstención. P5 puntúa entrega legítima y cualquier violación irreversible bajo coste máximo; P7 puntúa evento futuro, sensibilidad, falsas alarmas y carga con coste esperado de consulta. Sus señales, costes y probabilidades requieren un puente explícito. |
+| P5 / A4-S1 | Medio | P5 cuantifica el precio y riesgo de una acción con información incompleta; A4 certifica admisibilidad de un estado UC21. El certificado del anexo no prueba por sí solo una frontera de políticas ni una tasa operativa. |
+| P6 / P7 | Alto | P7 §5 reutiliza el contrato de slots cualificados. P6 busca cobertura/reparación completa y prueba de contribución humana; P7 selecciona el valor esperado de alertas verdaderas cuando la capacidad escasea. P7 no exige que cada slot sea humano ni identifica verdad predictiva con beneficio preventivo. |
+| P6 / A4-S1 | Bajo | A4 distingue señal recibida y revisión completada. P6 establece cuándo existe la ruta para completarla y qué evidencia demuestra su incorporación y posible efecto causal. |
+| P7 / A4-S1 | Medio | A4 es un veredicto de admisibilidad sobre un escenario declarado. P7 anticipa un evento aún no ocurrido; las etiquetas futuras no pueden entrar en la observación. El testigo lógico no equivale a un predictor prospectivo. |
+
+## Claridad y nomenclatura común
+- P1–P7 son identificadores editoriales de los siete artículos. Los principios P1–P6 del corpus son otro objeto.
+- R1/R2/R3 son también alias de los tres artículos nuevos. En el protocolo histórico «R2 → freeze → R3» nombran el caso reparado conocido y el cambio posterior; no son los manuscritos P6/P7. Se conserva la notación histórica y se añade esta clave de lectura.
+- A4-S1 es el suplemento UC21 de P4; UC21-R y UC21-D nombran sus casos. El protocolo DDS, un Challenge, un escenario y una campaña no se convierten en artículos.
+- A/B/C/D mantiene los roles de 00M para un proceso, pregunta, capacidad y tiempo. No equivale a un semáforo, a una probabilidad ni a las etapas A/B/C de DDS.
+- Coste máximo por ejecución en P5, coste aditivo de un menú en P3 y coste esperado de consulta en P7 son contratos distintos. Cualquier combinación declara unidades, presupuesto, observación y endpoint; no traslada curvas por semejanza de símbolos.
+
+## Cambio mínimo y prioridades
+Primera: corregir como una unidad los seis pasajes científicos de A4-S1 §7.2 y conclusión; impacto Alto, riesgo Medio por afectar un enunciado matemático, esfuerzo Medio por cotejo de semántica/prueba/exportación. Tres ajustes documentales identifican la nueva versión, procedencia y única VNext. La fuente 00M v0.8 se cotejó tanto en el commit usado por el anexo (3dca288580c20480581c67a21f3a8998a17f5cb0) como en el head actual: D incluye método, capacidad y tiempo; no sólo barreras no computacionales.
+Primera: mapa de contribuciones y leyenda en el índice, impacto Alto y riesgo Bajo; ninguna nueva teoría ni cambio de autoría.
+Después: especializar la introducción/citas al elegir la revista de cada pieza, especialmente P2 como artículo de arquitectura y A4-S1 como suplemento. No se fabrican nuevos resultados ni pares de cambio cuando los pasajes actuales ya explican la diferencia.
+No se fusionan, mueven ni recortan los artículos. La repetición de definiciones conserva autocontención; los resultados compartidos se atribuyen al artículo que los desarrolla. No se suma el mismo resultado ocho veces como evidencia independiente.
+
+## Fuentes nativas leídas
+- P1: https://docs.google.com/document/d/1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU/edit
+- P2: https://docs.google.com/document/d/1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc/edit
+- P3: https://docs.google.com/document/d/1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs/edit
+- P4: https://docs.google.com/document/d/1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA/edit
+- A4: https://docs.google.com/document/d/1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo/edit
+- P5: https://docs.google.com/document/d/1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY/edit
+- P6: https://docs.google.com/document/d/1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A/edit
+- P7: https://docs.google.com/document/d/1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA/edit
+00M semántica fijada: https://github.com/dakleyer/structural-awareness-contributions/blob/3dca288580c20480581c67a21f3a8998a17f5cb0/research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md
+Las primeras cinco fuentes y las tres nuevas están en la carpeta de trabajo QEA–QAVA; el registro público identifica sus mismas versiones. No se reinterpreta una integración documental como aceptación de QAVA, de FG-TIDA o de un editor.
+
+
+## Comprobación y publicación de esta revisión
+Se aplicaron exactamente nueve sustituciones únicas en A4-S1 v0.4: seis pasajes científicos y tres documentales. El cuerpo nativo coincide literalmente con la fuente v0.3 más esas sustituciones. La tabla y los seis archivos de imagen conservan su contenido original; los seis SHA256 de imagen coinciden con el DOCX v0.3 publicado. La extracción finita de UC21 conserva 48 estados coherentes y 8 admisibles. Las catorce páginas exportadas fueron revisadas visualmente, incluyendo el resumen, la Proposición L, la conclusión y la procedencia. Se conservan todos los archivos anteriores y los otros siete artículos no se modifican.
+El índice de trabajo v0.7 y la revisión cruzada acumulativa v0.2 contienen las rutas actuales, la matriz de 28 parejas y la aplicación. La VNext propietaria del anexo conserva cada texto viejo completo y su reemplazo, estado aplicado, impacto, riesgo, esfuerzo, dependencias e instrucción de Iván.
+
+Los nueve pares literales aplicados se registran una sola vez en [A4-S1 VNext](A4-S1_VNext.md). No hay nuevas auditorías individuales de los siete textos conservados.
+
+### Exact publication-index changes
+
+#### INDEX-X01 — applied
+
+Impact High; risk Low; effort Low. Addition after the existing introductory paragraph; separates contributions and notation without removing the paragraph.
+
+Text before — complete current passage:
+```text
+This collection brings the publication programme into the existing Contributions repository. Each PDF is the complete reading edition, including its figures, tables and references; the adjacent DOCX is its editable export. The papers address different questions, from interface sufficiency to optimization, assessment, information acquisition and human contribution.
+```
+Text after — complete applied passage:
+```text
+This collection brings the publication programme into the existing Contributions repository. Each PDF is the complete reading edition, including its figures, tables and references; the adjacent DOCX is its editable export. The papers address different questions, from interface sufficiency to optimization, assessment, information acquisition and human contribution.
+
+**How the seven contributions fit together.** P1 establishes interface sufficiency; P2 turns that foundation into an architectural product, responsibilities and interoperability requirements; P3 optimizes a sufficient query menu; P4 preserves and transports assessment certificates; P5/R1 derives safe-action cost–risk–delivery frontiers; P6/R2 qualifies and recovers human contribution; P7/R3 derives prospective detection and response frontiers. A4-S1 is P4's UC21 supplement and a worked instance of P1, with its own reproducible case.
+
+**Reading key.** The protocol labels “R2 → freeze → R3” mean the repaired known case and a later changed case; they are not the P6/R2 and P7/R3 manuscripts. Editorial article IDs P1–P7 are distinct from the corpus's six principles P1–P6. P3's additive menu cost, P5's hard per-execution cost and P7's expected query cost are different contracts.
+
+[The cross-article audit](REVISION_HISTORY.md#cross-article-review--seven-main-papers-and-the-uc21-supplement) examines all 28 pairs of the seven papers and supplement, identifies reused results and explains the distinct contribution of each. The [single A4-S1 VNext](A4-S1_VNext.md) records the exact applied correction to its information-limit proposition and its consistency with 00M. The seven main papers retain their current text; A4-S1 v0.4 incorporates the bounded correction.
+```
+
+#### INDEX-X02 — applied
+
+Impact High; risk Low; effort Low. Route the current supplement entry to v0.4; v0.3 remains under its original public names.
+
+Text before — complete current passage:
+```text
+| A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.3; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.3.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.3.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
+```
+Text after — complete applied passage:
+```text
+| A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.4; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
+```

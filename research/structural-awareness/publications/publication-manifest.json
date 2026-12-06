@@ -43,12 +43,13 @@
     },
     {
       "id": "A4-S1",
-      "drive": "1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo",
-      "version": "v0.3",
+      "drive": "1i3VTohp_zUWzz6pIzMr0g4WVS1Ar7YAkFF8CCZ8Gm0w",
+      "version": "v0.4",
       "slug": "Local_Compatibility_Global_Admissibility_UC21",
       "title": "Compatibilidad local, admisibilidad global y recalificación — suplemento UC21",
       "scope": "Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate.",
-      "language": "es"
+      "language": "es",
+      "predecessor_drive_id": "1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo"
     },
     {
       "id": "P5-R1",
@@ -398,13 +399,13 @@
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 8105,
-      "sha256": "cf2712220b8b7ba4e73fa19e78dd1530575ee3f4d2f220d453acc58ebd3f9b24"
+      "bytes": 9494,
+      "sha256": "8b3a4dce15fd05fbaab67ad0df052c3d18e3e82ead56dd6ac1d7f8af64ac0e9c"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 33910,
-      "sha256": "a0b9cc72863e939b204da52f459ee383993983c48e9b3d817150453e647174eb"
+      "bytes": 51783,
+      "sha256": "f138944ec5d2c7fe9662a69dcb38ef642d10a5672a4b2ae70ce13fd9ff520565"
     },
     {
       "file": "reproduction/REPRODUCTION.md",
@@ -414,7 +415,7 @@
     {
       "file": "articles.bib",
       "bytes": 3693,
-      "sha256": "afc92ef6137b1a10566784094fffb9dacba0e0e344e56369c0a3ed21f5dfc989"
+      "sha256": "65084c0fd7a98e97ea9a4c6e66dc3bf05823543f97c10eccab9c35a8c00e3755"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.2.md",
@@ -535,6 +536,21 @@
       "file": "reproduction/R3/imperfect_context_frontier.png",
       "bytes": 52343,
       "sha256": "1d58a78599d2d10d7859bfbc1552cc178b344326986b9d3355871b21b31b49c4"
+    },
+    {
+      "file": "A4-S1_VNext.md",
+      "bytes": 17872,
+      "sha256": "195b6bb5fa6fe0a97f34fbfb9e15c4643364dca006f045c74bc498611ed214e3"
+    },
+    {
+      "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.pdf",
+      "bytes": 2007082,
+      "sha256": "90eec9e579a9b407c4dad5834076583ea56ec6c304f364e04feaf8ba8f43ab64"
+    },
+    {
+      "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.docx",
+      "bytes": 2419991,
+      "sha256": "2562a58c7b2f198e1393ad58437085e01c79a42abb8690e8fac3cf6828ec68e0"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -921,5 +937,47 @@
       "edition": "v0.4",
       "report": "reproduction/R3/r3_audit_strengthening_report.json"
     }
-  ]
+  ],
+  "portfolio_cross_review": {
+    "task": "QEA-T073",
+    "source_commit": "d61012c9d07c2a5965f9b877b142552c4b29072a",
+    "scope": "Seven main papers and A4-S1 supplement; all 28 pairs",
+    "reviewer": "AGENT-IVAN-CODEX-QEA-SEVEN-20261206",
+    "main_article_changes": 0,
+    "supplement_changes": 9,
+    "scientific_passages": 6,
+    "documentary_passages": 3,
+    "review": "REVISION_HISTORY.md#cross-article-review--seven-main-papers-and-the-uc21-supplement",
+    "owner_review": "A4-S1_VNext.md",
+    "native_review_id": "18OCKTAzuwZLMH4609zu5lYKjcv_2tvkdYEIL3lLL2kw",
+    "native_index_id": "1-oAQgIENCLNGwobX1Pf3bIL7JjXuivQIJRteK7fSJhQ",
+    "disposition": "Seven contributions retained; source-specific correction and reader map incorporated; preserved predecessors",
+    "previous_file_records": [
+      {
+        "file": "PUBLICATIONS.md",
+        "bytes": 8105,
+        "sha256": "cf2712220b8b7ba4e73fa19e78dd1530575ee3f4d2f220d453acc58ebd3f9b24"
+      },
+      {
+        "file": "REVISION_HISTORY.md",
+        "bytes": 33910,
+        "sha256": "a0b9cc72863e939b204da52f459ee383993983c48e9b3d817150453e647174eb"
+      },
+      {
+        "file": "articles.bib",
+        "bytes": 3693,
+        "sha256": "afc92ef6137b1a10566784094fffb9dacba0e0e344e56369c0a3ed21f5dfc989"
+      }
+    ],
+    "verification": {
+      "source_body": "Exact predecessor body plus nine unique bounded substitutions",
+      "unchanged_main_manuscripts": 7,
+      "old_supplement_preserved": true,
+      "images_same_bytes": 6,
+      "tables_same_content": 1,
+      "pdf_pages_reviewed": 14,
+      "uc21_coherent_states": 48,
+      "uc21_admissible_states": 8
+    }
+  }
 }
