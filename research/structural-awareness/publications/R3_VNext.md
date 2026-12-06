@@ -1664,3 +1664,65 @@ Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.7, 6 December 2026P7 / R
 
 Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
 
+
+
+## Tres revisiones completadas — QEA-T079 — v0.8
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Conecta la frontera estadística con el aviso recibido y la capacidad de respuesta. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T070/T072: prefijo, adquisición y robustez | ¿La política ve el dato antes de pagar o elige una política por ley oculta? | Se conservan q(X), ramas no anticipatorias, coste de todas las consultas y una política compartida entre leyes. El dual finito atestigua el resultado; la aplicación nueva exige observación antes del corte y respuesta todavía útil. | Theorems1–4, §§4–6 |
+| T072/T075: recepción, calibración y diagnóstico | ¿Cobertura, envío al gateway o discrepancia diagnóstica se reportan como prevención? | Se mantienen las garantías separadas y conectadas. El nuevo caso de agua exige destinatario, efecto y recurso disponible; §7 conserva la comparación causal. La muestra finita y la propensión positiva siguen sustentando sus propias inferencias. | Theorem5, §7, §8.5; nueva aplicación antes de §11 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Detector correcto, aviso inútil | Exigir emisión, recepción y efecto dentro de la ventana con recurso disponible. | La frontera se consume mediante una respuesta cualificada, no mediante la sola salida del detector. |
+| Elegir el caso cambiado tras diseñar una defensa especializada | Fijar políticas y medición, introducir el cambio admitido y mantener un control de continuidad. | El ensayo evalúa la continuidad prospectiva y el valor de la observación o reparación que la restaura. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.8. Beneficio: Conecta la frontera estadística con el aviso recibido y la capacidad de respuesta. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.7.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+11. External neighbours and optional computational acceleration
+```
+
+**Texto después — completo, aplicado**
+
+```text
+A receiving-service test for a useful warning
+
+The TG4.1-I-004 water-service case and the TG4.2 R1 handover tests make the receiving opportunity concrete. A detector can pass its local test and transmit to a gateway while the school-notice obligation remains unresolved. Define the warning event, population and cutoff separately from the required downstream response; qualify the observation before that cutoff, then bind each response to a recipient, authority, useful window and available execution resource. Sections 4–6 compute which detection target and response value that interface can attain, and which observation or receiving repair restores the target. An evaluation can require both an admitted timely route and a changed-context case that defeats an obsolete route while preserving an independently qualified alternative. The outcome record states the delivered effect; the prospective comparison in Section 7 tests prevention. This turns the warning frontier into an end-to-end service design and an inspectable acceptance test.
+[IM7] Abril Palma, I. TG4.1-I-004, §§13/15, water-notice case (29 October 2026); Candidate TG4.2 R1, Annex C, WH0–WH3 (12 November 2026). Public receiving contract: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .
+
+11. External neighbours and optional computational acceleration
+```
+
+**Identificación de edición — antes**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.7, 6 December 2026P7 / R3
+```
+
+**Identificación de edición — después**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.8, 6 December 2026P7 / R3
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.

@@ -236,3 +236,65 @@ Artículo de investigación y propuesta de estandarización. Versión 0.7. 5 de 
 
 Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
 
+
+
+## Tres revisiones completadas — QEA-T079 — v0.8
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Une testigo conjunto y continuidad legítima con cuatro pruebas concretas. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T075/T078: ruta conjunta y conflicto mínimo | ¿Se ignora que Margrave y un integrador competente ya usan contexto? | La comparación preserva ese motor. El producto adicional es el testigo de la decisión receptora, con controles de continuidad y nueva base. El caso del aviso de agua concreta la diferencia y usa trabajo WG4/TG4.1 existente. | §3.3; aplicación antes de §4 |
+| T075: núcleo mínimo por inclusión y m+1 llamadas | ¿Se promete menor cardinalidad o coste polinómico del problema completo? | No se deriva esa promesa: se comprueba eliminación monotónica y testigo al retirar cada control restante. m+1 cuenta llamadas a factibilidad; se conserva el coste interno del solver. La nueva prueba de servicio no cambia esas garantías. | §3.3; VNext T075/T078 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Un diseño seguro que detiene toda actividad | Exigir U1 con ruta legítima y U2/U3 con premisa material cambiada o autoridad equivocada. | La misma arquitectura debe conservar continuidad cualificada y rechazar la composición indebida; no gana por bloqueo total. |
+| Resolver un control y declarar compuesta toda la ruta | Retener el conjunto completo de condiciones del receptor y comprobar el nuevo testigo conjunto. | La eliminación de un conflicto es local; el testigo de ruta prueba la decisión completa. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.8. Beneficio: Une testigo conjunto y continuidad legítima con cuatro pruebas concretas. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.7.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Del resultado local a la continuidad de un servicio receptor
+
+WG4-I-008 y TG4.1-I-004 convierten la composición en una decisión concreta: un proveedor verifica el detector de agua; otro servicio necesita que el aviso llegue a la escuela correcta, con significado, autoridad y tiempo útiles. El producto arquitectónico de este artículo es la ruta conjunta que enlaza esas condiciones y su testigo de viabilidad. Cuatro casos permiten evaluarlo: continuidad cualificada; cambio de una premisa material; aprobación de un actor que no gobierna la acción requerida; y nueva base competente que permite reanudar. El primero exige conservar una ruta legítima, por lo que parar toda actividad no satisface la prueba; los otros tres exigen localizar la obligación afectada y verificar la reparación antes de declararla lograda. La evaluación conserva los controles competentes y hace observable la composición que el receptor necesita. El recorrido también permite reutilizar capacidades existentes cuando sostienen el objetivo, en vez de imponer una sustitución tecnológica como condición de validez.
+[IM2] Abril Palma, I. WG4-I-008 (21 octubre 2026), TG4.1-I-004 §§9/10/13/15 (29 octubre 2026) y método candidato TG4.2 R1 §4.5 / Anexo C (12 noviembre 2026). Contribuciones técnicas con estado propio; sus reglas operativas se explican aquí. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .
+
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Identificación de edición — antes**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.7. 5 de diciembre de 2026.
+```
+
+**Identificación de edición — después**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.8. 5 de diciembre de 2026.
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.

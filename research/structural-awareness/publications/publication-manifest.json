@@ -7,65 +7,69 @@
   "articles": [
     {
       "id": "P1",
-      "drive": "https://docs.google.com/document/d/1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg/edit",
-      "version": "v1.4",
+      "drive": "https://docs.google.com/document/d/1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E/edit",
+      "version": "v1.5",
       "slug": "Obstruction_and_Interface_Sufficiency",
       "title": "El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto",
       "scope": "Static interface sufficiency and the coarsest stable memory for declared future operations.",
       "language": "es",
-      "predecessor_drive_id": "1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY",
+      "predecessor_drive_id": "1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg",
       "preserved_predecessor_drive_ids": [
         "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
         "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8",
         "1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g",
-        "1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY"
+        "1L3XDo44uPNXCOxMZpjalB0a5ucPDb-pJQtwvyEpCVuY",
+        "1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg"
       ]
     },
     {
       "id": "P2",
-      "drive": "https://docs.google.com/document/d/1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU/edit",
-      "version": "v0.7",
+      "drive": "https://docs.google.com/document/d/13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo/edit",
+      "version": "v0.8",
       "slug": "From_Component_Validity_to_Decision_Validity",
       "title": "De la validez de los componentes a la validez de la decisión",
       "scope": "Common acceptable-path witnesses, inclusion-minimal control conflicts and architectural evidence for a concrete decision.",
       "language": "es",
-      "predecessor_drive_id": "1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84",
+      "predecessor_drive_id": "1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU",
       "preserved_predecessor_drive_ids": [
         "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc",
         "15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw",
-        "1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84"
+        "1ysiaWz3pJgpJfj7UuXPbjeTLxV9OBa9nSNjYVo5EO84",
+        "1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU"
       ]
     },
     {
       "id": "P3",
-      "drive": "https://docs.google.com/document/d/1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw/edit",
-      "version": "v0.9",
+      "drive": "https://docs.google.com/document/d/1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o/edit",
+      "version": "v0.10",
       "slug": "Minimal_Requalification_QUBO_Ising",
       "title": "De la obstrucción a la recalificación mínima — QUBO/Ising",
       "scope": "Exact minimum-cost query selection with QUBO/Ising encoding and witness-driven global certification.",
       "language": "es",
-      "predecessor_drive_id": "1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0",
+      "predecessor_drive_id": "1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw",
       "preserved_predecessor_drive_ids": [
         "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
         "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0",
         "1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw",
-        "1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0"
+        "1nJdgRsiKtgUTPosU7Nyre98-OlNcYTSNYoOQgu8f9s0",
+        "1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw"
       ]
     },
     {
       "id": "P4",
-      "drive": "https://docs.google.com/document/d/1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU/edit",
-      "version": "v0.8",
+      "drive": "https://docs.google.com/document/d/1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw/edit",
+      "version": "v0.9",
       "slug": "Adaptive_Quantum_Assessment_Requalification",
       "title": "Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto",
       "scope": "Adaptive assessment and quantified reuse of certificates under operator defects.",
       "language": "es",
-      "predecessor_drive_id": "1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE",
+      "predecessor_drive_id": "1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU",
       "preserved_predecessor_drive_ids": [
         "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
         "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ",
         "1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg",
-        "1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE"
+        "1FmOcNRMK-13hZ9C4KqXtJ5AB83ZAWDWj1izzbFbInFE",
+        "1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU"
       ]
     },
     {
@@ -80,51 +84,54 @@
     },
     {
       "id": "P5-R1",
-      "drive": "https://docs.google.com/document/d/1clOCvy9UvTyWXTC8KSE3WxS7XNKyx88OvFpejTqoU5Q/edit",
-      "version": "v0.5",
+      "drive": "https://docs.google.com/document/d/1VmneMK_h6d9Dm5vAItZS9ScSCv6Ozs-iVY1q7rS5gMg/edit",
+      "version": "v0.6",
       "slug": "Information_Acquisition_Frontiers",
       "title": "Information Acquisition Frontiers for Safe and Effective Agentic Decisions",
       "scope": "Information-acquisition frontiers and finite clarification policies with authorized state creation, cost and time.",
       "language": "en",
-      "predecessor_drive_id": "1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA",
+      "predecessor_drive_id": "1clOCvy9UvTyWXTC8KSE3WxS7XNKyx88OvFpejTqoU5Q",
       "preserved_predecessor_drive_ids": [
         "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY",
         "1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k",
-        "1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA"
+        "1apjIKXLXMr-dzetTK0GwJmeXFDG_1BWJaAsTQLt1BJA",
+        "1clOCvy9UvTyWXTC8KSE3WxS7XNKyx88OvFpejTqoU5Q"
       ]
     },
     {
       "id": "P6-R2",
-      "drive": "https://docs.google.com/document/d/1pz1XSPjOiC8NKEZkgTKH2Nf7D0GY796gILyCvbk98ok/edit",
-      "version": "v0.6",
+      "drive": "https://docs.google.com/document/d/1yQMFw7YLKr64p9R-qea9vHqA1FAIWcTAdbqzJPXYQSs/edit",
+      "version": "v0.7",
       "slug": "Effective_Human_Contribution",
       "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
       "scope": "Effective human contribution with jointly admissible qualified slots, shared execution resources and atomic reservation.",
       "language": "en",
-      "predecessor_drive_id": "14WlEdfyjabpfQn55HppwxPhhjrPCuz_3OZgd-t1QEgg",
+      "predecessor_drive_id": "1pz1XSPjOiC8NKEZkgTKH2Nf7D0GY796gILyCvbk98ok",
       "preserved_predecessor_drive_ids": [
         "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A",
         "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA",
         "1vAD82X8PRGoWqMnTuqXmmwXBuJIRmdTwqgY8O00Vf1M",
-        "14WlEdfyjabpfQn55HppwxPhhjrPCuz_3OZgd-t1QEgg"
+        "14WlEdfyjabpfQn55HppwxPhhjrPCuz_3OZgd-t1QEgg",
+        "1pz1XSPjOiC8NKEZkgTKH2Nf7D0GY796gILyCvbk98ok"
       ]
     },
     {
       "id": "P7-R3",
-      "drive": "https://docs.google.com/document/d/1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg/edit",
-      "version": "v0.7",
+      "drive": "https://docs.google.com/document/d/1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY/edit",
+      "version": "v0.8",
       "slug": "Prospective_Warning_Frontiers",
       "title": "Prospective Warning of Systemic Failures from Partial Evidence",
       "scope": "Exact detection and acquisition, source-quality and receiving frontiers, logged-query calibration and priced finite-frame diagnosis.",
       "language": "en",
-      "predecessor_drive_id": "1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI",
+      "predecessor_drive_id": "1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg",
       "preserved_predecessor_drive_ids": [
         "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
         "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
         "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok",
         "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA",
         "1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I",
-        "1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI"
+        "1LhmRioLVApXYXhJ7sr4aZdeeM15tzWMTlTUGhKUvGLI",
+        "1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg"
       ]
     }
   ],
@@ -870,51 +877,6 @@
       "sha256": "b9da673fca2121c5851ad0934db4bddfe440100809a303d50b985981e7fa7f70"
     },
     {
-      "file": "P1_VNext.md",
-      "bytes": 37335,
-      "sha256": "695320df1306998b0d271a254ff52ab7a42c93674d384295bb53e2a39eac243c"
-    },
-    {
-      "file": "P2_VNext.md",
-      "bytes": 23159,
-      "sha256": "1b2819e5e741cdc32ecdce4cec9dbf4a23c74a1096b7ac193f65b67ffa4bc806"
-    },
-    {
-      "file": "P3_VNext.md",
-      "bytes": 37640,
-      "sha256": "a03e8a2843d907cfb83d4cd2a242d568dcdcc3ebf4fe419549303cd6891e75eb"
-    },
-    {
-      "file": "P4_VNext.md",
-      "bytes": 35510,
-      "sha256": "b3b6497ac15aac93f94909fad6f915fec3f820f0bc78d8bc5fabcc62c6275bf5"
-    },
-    {
-      "file": "R1_VNext.md",
-      "bytes": 27774,
-      "sha256": "b6dd975e50713b4a898495cd43f557989e33f577ba34654be4f1e7a15defa943"
-    },
-    {
-      "file": "R2_VNext.md",
-      "bytes": 106909,
-      "sha256": "3a8521e4946da6a73b745611ffc9ab190db4cd2c8a40c5e882c8dfe3c9757cb3"
-    },
-    {
-      "file": "R3_VNext.md",
-      "bytes": 189469,
-      "sha256": "a9cb70a88224fd452b9dc7b6f7e57b3e8e75dbb77a799b18511d5b83f2c2a610"
-    },
-    {
-      "file": "REVISION_HISTORY.md",
-      "bytes": 170208,
-      "sha256": "7c58dab5318d6fd39fe2c6b7c06e156d22d29bfd477499d5bee5fe0390e72c1e"
-    },
-    {
-      "file": "PUBLICATIONS.md",
-      "bytes": 16758,
-      "sha256": "9a5ecb1cd807f1a9b953aab300f941905e55d3bb0e12dfaf387f7bce0bfb8b2f"
-    },
-    {
       "file": "P6-R2_Effective_Human_Contribution_v0.6.md",
       "bytes": 82502,
       "sha256": "e970b00ac753ca4c113103fa8551173f9ce73ef8f84eca3f447bac102974db61"
@@ -925,14 +887,139 @@
       "sha256": "c948b267b9b4333e79442b2ab8a24b6f4932735f3881b1b7bfc69388bd035f7e"
     },
     {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.5.pdf",
+      "bytes": 1988360,
+      "sha256": "53d129a024915cbf53fc90dff3231356eef5353e164df409bb43fe128fd863eb"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.5.docx",
+      "bytes": 1824874,
+      "sha256": "b465e273117cd5619ea802ac6e3147836c849a9bc7b618ea7f5939300f0511d5"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.8.pdf",
+      "bytes": 2655012,
+      "sha256": "dff00615e7902208a673ccb17a3fa8ff05fc394bbc495a831aea0f98711f4054"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.8.docx",
+      "bytes": 4244735,
+      "sha256": "bc312fbcd75874fa122fd3b029739834a60b145f2d140493c9a8d6c47ef59f4b"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.10.pdf",
+      "bytes": 1977442,
+      "sha256": "5ff255d70665dccd01dff8fcd19148c8a2b5c294d28cad86947edd3c8aecdcef"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.10.docx",
+      "bytes": 1784315,
+      "sha256": "4622aed1989ccd601c413ca98d87c98f63fb9d34e3c896fd07b634ae74fe5235"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.9.pdf",
+      "bytes": 2209496,
+      "sha256": "c1b0005b1f0d821c82308cfe43736f46998f340ae19941db45f3f859564d78b4"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.9.docx",
+      "bytes": 4101942,
+      "sha256": "2a27eb7155b0ff4d2869240312b82c7b6ec07e7e51687a7742d607ca4303883f"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.6.pdf",
+      "bytes": 540138,
+      "sha256": "f7c63d04211f74c02e2d4fbe0c06aefd4350b1c980b602f6de95ce0cafac587d"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.6.docx",
+      "bytes": 148447,
+      "sha256": "07e52d5383f29c2d737066cdca06e84fe1245afa89ad3dfab2bac9a5361bc96b"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.7.pdf",
+      "bytes": 631244,
+      "sha256": "19a268cfaa2ac5acc97fba224c373c25a89b40d6c9dea4d8a98f9176a621d9c3"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.7.docx",
+      "bytes": 925743,
+      "sha256": "29e2e39f379260117ec1d2b8b7a31ae39e8876a003df954cab16306c74f8108f"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.8.pdf",
+      "bytes": 718590,
+      "sha256": "d8a446e75ac7cac390d00146a558699c6d1d0d9d2c71494a647894ee47ea07ac"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.8.docx",
+      "bytes": 2116942,
+      "sha256": "79bf033ded44865a4248013d53b430e3d31de4ac33720cfcff37bc16654a2894"
+    },
+    {
+      "file": "P1_VNext.md",
+      "bytes": 42787,
+      "sha256": "3828b103fc9602b5124c7fd56abbb8e02d2516929432cdf2d17753398095e70c"
+    },
+    {
+      "file": "P2_VNext.md",
+      "bytes": 28966,
+      "sha256": "588fe57a773ea5d276e2f03e7a2b3600b3f40fac625952e71986203a2c9c5304"
+    },
+    {
+      "file": "P3_VNext.md",
+      "bytes": 43323,
+      "sha256": "c69c49bbec44ee52379518b5da78a78b045d40481aeeb0a605ac6fa5c83748e4"
+    },
+    {
+      "file": "P4_VNext.md",
+      "bytes": 41013,
+      "sha256": "3a648c3e385946dfc48e6068f0e0f7fad343653c6e3db544cfd6b300d86ecba1"
+    },
+    {
+      "file": "R1_VNext.md",
+      "bytes": 34409,
+      "sha256": "6e7b128706a64d49665ef883f870d8d5580bfb4d68209438ead3ce86f96b27eb"
+    },
+    {
+      "file": "R2_VNext.md",
+      "bytes": 113866,
+      "sha256": "37ed6dc7dd2bff8b25a3efa7dcb902e5557a6f5b6f6aed83ef60c5d98b381ac2"
+    },
+    {
+      "file": "R3_VNext.md",
+      "bytes": 195128,
+      "sha256": "904ed15f9880bc2422bb36ce2f569861227dcabf84d8060dc8bcadfebfc4f9f6"
+    },
+    {
+      "file": "REVISION_HISTORY.md",
+      "bytes": 218876,
+      "sha256": "6072ba7d1e30c89b7b954db74de40daac9c6defe22e62e6e7eb2d26b5899d698"
+    },
+    {
+      "file": "PUBLICATIONS.md",
+      "bytes": 18051,
+      "sha256": "53c8eb1fb11e6e708cf3f213b8538c3e270d21c745290c411ec85190718d45d7"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.7.md",
+      "bytes": 85105,
+      "sha256": "596e3a58af38b3e6d93d761ac1a83426ea02999a43671df9649ee87a1ecbfc78"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.8.md",
+      "bytes": 98394,
+      "sha256": "a78c5246a87f9d9abb9ca0e5817db9aaacd2c07dc671ec9d56b2a59e2650d743"
+    },
+    {
       "file": "reproduction/REPRODUCTION.md",
-      "bytes": 12228,
-      "sha256": "abc197128a9fc5f67b3f81739e23b0e9bca7b8dc5e689b0ada3f7190e8f7dadb"
+      "bytes": 12867,
+      "sha256": "d8acf415bff8af274d9da0bb2a6e2b4c0d4d1e9e4d9fd8d2f787214780cd1ab9"
     },
     {
       "file": "articles.bib",
-      "bytes": 13384,
-      "sha256": "d027cce155d7944194ad4e09fdae8fdad0b7e64fdf0cfc9d65e200b6b5b869a3"
+      "bytes": 16154,
+      "sha256": "bf045d516cd49829a9779efc2fb25baf5a37320728e67fdc61b0b1cfbc0fe60b"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -3837,6 +3924,463 @@
         "file": "reproduction/REPRODUCTION.md",
         "bytes": 10977,
         "sha256": "5d0f6bb5109186ade6fd11ff66633c3aa5917f1098baa8937aa2546d8ab2ae5b"
+      }
+    ]
+  },
+  "imsv_three_reviews": {
+    "task": "QEA-T079",
+    "source_corpus_commit": "31032a706b7f7ec908114e6423f4177bf617806e",
+    "reviewer": "AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206",
+    "applied": true,
+    "ready_editorial_pending": 0,
+    "parts": [
+      "IMSV contribution evidence and article-specific use",
+      "Audit of14material previous findings against current manuscript passages",
+      "Fresh adversarial reading of14material acceptance conditions"
+    ],
+    "evidence_classes": [
+      [
+        "IMSV-01",
+        "OCDE: consulta Law as Code,17Sep2026",
+        "Original enviado releído; argumento de reglas/versiones con excepción de aplicabilidad abierta",
+        "P1/R1: dos mundos, historial previo y determinación competente",
+        "Se cita la contribución de autor y su contexto técnico público; el envío no se usa como revisión científica."
+      ],
+      [
+        "IMSV-02",
+        "OCDE: diálogo de investigación9Ago2026 y URF G0.12",
+        "Original enviado releído; marco público G0.12 y recibo privado de catálogo23Nov separados",
+        "P2/R1/R2: dependencias, trabajo de clarificación y supervisión",
+        "Se reutiliza el contenido técnico atribuido; no se agrega una nueva cita ornamental por cada evento."
+      ],
+      [
+        "IMSV-03",
+        "FG-AI4SSC I-097",
+        "Documento fuente leído en pasajes de arquitectura, objetivo y caso; PDF/DOCX ya públicos en Contributions",
+        "P2: reutilización y objetivo común; P1/P3: suficiencia relativa",
+        "No se infiere mínimo universal ni efecto causal regional del caso operacional."
+      ],
+      [
+        "IMSV-04",
+        "FG-AI4SSC WG4-I-008,21Oct",
+        "Perfil,P1–P9 y controlesU1–U4 leídos",
+        "P2/P3/P4/R3: vínculo, dependencia, autoridad, retorno, continuidad",
+        "Propuesta registrada, distinta de adopción; se explican en los artículos las reglas usadas."
+      ],
+      [
+        "IMSV-05",
+        "FG-AI4SSC TG4.1-I-004,29Oct",
+        "§§9/10/13/15 y caso de agua releídos",
+        "P2/P4/R3: premisas antes de compromiso, receptor y transición",
+        "Las cuatro inserciones originales y sus versiones se mantienen intactas."
+      ],
+      [
+        "IMSV-06",
+        "Anexo Cost of Clarity v0.4,29Oct",
+        "Flujo,tiempos,estado inicial e indicadoresK01/K06/K12/K19/K22 leídos",
+        "P3/P4/R1: precio del conocimiento, disponibilidad y coste de adquisición",
+        "Es anexo interno candidato no enviado; las35pruebas previas verifican aritmética, no verdad de los juicios."
+      ],
+      [
+        "IMSV-07",
+        "TG4.2 método candidatoR1,12Nov",
+        "§4.5,alcance de§5.1 y AnexoC WH0–WH3 releídos",
+        "P3/R1/R3: lectura sellada, observación/intervención, referencia independiente y devolución",
+        "Remitido como propuesta; no se inventa número ni aceptación editorial."
+      ],
+      [
+        "IMSV-08",
+        "TG4.2/Advaya: I-181/I-182",
+        "Evidencia de26Nov y mapa de colaboración releídos",
+        "P2/R3: continuidad de la colaboración y caso receptor",
+        "Registro comunica números; sin nueva tabla/binario completo no se atribuyen aI-182 frases o resultados no leídos. No se usa como prueba técnica nueva."
+      ],
+      [
+        "IMSV-09",
+        "IEEE P7999 SG2",
+        "Brief y preparación de discusión; correspondencia con fuente pública de5Dic",
+        "R2: juicio debido, oportunidad ejercible y control de condiciones",
+        "La preparación de autor no acredita presentación/adopción; no se copian materiales licenciados IEEE."
+      ],
+      [
+        "IMSV-10",
+        "Theme16 / Gap-deuda,5Dic;01K/01K-A01",
+        "Registro público completo de comentarios consultado en distinciones y enlaces; contratos semánticos contrastados",
+        "R2: demanda/capacidad/aplicación/Gap/deuda; receptorR3",
+        "La integración conserva tiempo,slots,medidas de inteligencia,calidad y causalidad como objetos distintos."
+      ],
+      [
+        "IMSV-11",
+        "UNECE WP.6 ESI",
+        "Estrategia vigente leída en rol y alcance",
+        "Sin adición a los siete: formación,IMS y rutas de implementación no añaden una prueba matemática",
+        "Se conserva en el inventario como fuente evaluada; participación o estrategia no se convierte en validación."
+      ],
+      [
+        "IMSV-12",
+        "WIPO y demás evidencias institucionales",
+        "Cribado de inventario y mapas de roles",
+        "Sin nueva cita: acreditación,registro,logística o carta no sustituyen evidencia técnica",
+        "No se afirma haber leído todos los expedientes legales ni cada documento del repositorio IMSV."
+      ]
+    ],
+    "meta_audit": {
+      "P1": [
+        [
+          "D3-S1 / T078: factorización exacta y testigo de indistinguibilidad",
+          "¿Un resultado de abstención se vende como imposibilidad general?",
+          "Se mantiene el conjunto de mundos y la pregunta explícitos. El par con igual o y distinto r refuta ese resumen; un decodificador correcto en cada fibra lo rehabilita. La nueva aplicación Law as Code entrega ambos objetos sin alterar el teorema.",
+          "§§3–4; nueva aplicación antes de §11"
+        ],
+        [
+          "D3-N1 / T076: radio exacto, no promedio",
+          "¿La media numérica se usa como permiso de cruzar un umbral?",
+          "La prueba conserva extremos y punto medio. El ejemplo 0,01/0,04 y el umbral 0,05 distinguen error numérico de resolución del predicado. Sigue intacto y es la lectura que recibe P3.",
+          "§3.2; receptor P3"
+        ]
+      ],
+      "P2": [
+        [
+          "T075/T078: ruta conjunta y conflicto mínimo",
+          "¿Se ignora que Margrave y un integrador competente ya usan contexto?",
+          "La comparación preserva ese motor. El producto adicional es el testigo de la decisión receptora, con controles de continuidad y nueva base. El caso del aviso de agua concreta la diferencia y usa trabajo WG4/TG4.1 existente.",
+          "§3.3; aplicación antes de §4"
+        ],
+        [
+          "T075: núcleo mínimo por inclusión y m+1 llamadas",
+          "¿Se promete menor cardinalidad o coste polinómico del problema completo?",
+          "No se deriva esa promesa: se comprueba eliminación monotónica y testigo al retirar cada control restante. m+1 cuenta llamadas a factibilidad; se conserva el coste interno del solver. La nueva prueba de servicio no cambia esas garantías.",
+          "§3.3; VNext T075/T078"
+        ]
+      ],
+      "P3": [
+        [
+          "T074: V3 / 43.008 perfiles",
+          "¿Un muestreador variacional recibe la garantía del maestro exacto?",
+          "La prueba requiere separador completo y cota inferior. El candidato sirve como proponente; cobertura y cota coincidente certifican los dos resultados distintos. La nueva aplicación explicita el entregable que puede verificar otro solver.",
+          "§6.1 V3; nueva aplicación antes de §11"
+        ],
+        [
+          "T076: reserva de fuentes",
+          "¿Contar dos marcas equivale a independencia o crea dos datos gratis?",
+          "Se conserva la identidad de raíces y la cobertura después de pérdidas, incluidas dependencias superpuestas. El coste del menú y el de comprobarlo se registran por separado. Los costes desconocidos o retornos ausentes no se convierten en cobertura.",
+          "§6.2 V4; recepción de WG4-I-008"
+        ]
+      ],
+      "P4": [
+        [
+          "T074: restricción, transporte y holgura",
+          "¿Un certificado se aplica a otro problema sólo por conservar el número?",
+          "Se conservan objeto, F, T, canales y familia cubierta; A4-R2 transporta todos los objetos juntos y A4-R3 acumula los defectos. Las nuevas referencias operativas hacen inspeccionable el perfil sin cambiar su demostración.",
+          "A4-R1–R3"
+        ],
+        [
+          "T076: expiración y comienzo de renovación",
+          "¿Una fecha retroactiva o un sello reciente sustituye a la evidencia disponible?",
+          "La cota H y el inicio H−ℓ siguen vigentes. La nueva adición distingue emisión/recepción/efectividad y demuestra por qué un dato emitido10:30 no era visible a09:00. El sucesor tiene que terminar a tiempo y sostener el uso.",
+          "A4-R4; nueva aplicación antes de §9"
+        ]
+      ],
+      "R1": [
+        [
+          "Revisión v0.2/T078: corte causal y frontera alcanzada",
+          "¿Sólo se compara con políticas débiles o se cobra varias veces el mismo dato?",
+          "La lectura conserva historias colectivas, reutilización completa y controles que alcanzan las cotas compartida/independiente. La separación media/por mundo y coste máximo/esperado permanece. Una nueva referencia no reemplaza esos controles.",
+          "§§3–7 y apéndices"
+        ],
+        [
+          "T075: Bellman con creación autorizada de estado",
+          "¿La reparación cambia silenciosamente la tarea y valida retrospectivamente el pasado?",
+          "La tarea y sus alternativas se fijan antes. El Bellman distingue observación, transición y terminal; el testigo cuesta3y necesita3unidades de tiempo. La nueva aplicación enlaza el registro previo y posterior de la contribución TG4.2/Law as Code.",
+          "§9.6, Theorem4; transferencia antes de §11"
+        ]
+      ],
+      "R2": [
+        [
+          "T070/T074: coste mínimo y recursos cualificados",
+          "¿Toda hora liberada es un slot adicional compatible o una mejora causal?",
+          "La prueba de flujo exige activaciones compatibles; las restricciones conjuntas de §3.3 cubren recursos compartidos. El registro de aplicación y la identificación causal conservan sus propios contratos. La nueva adición los hace una cadena de capacidad, uso y evidencia.",
+          "§§3.3/6–9.2"
+        ],
+        [
+          "T076/T078: carga realimentada y HID",
+          "¿El nuevo Gap/deuda de5Dic se está reduciendo a déficit de cola o al cociente ACW?",
+          "La revisión anterior no exponía esa correspondencia. Se añade: capacidad factible, contribución aplicada, Gap por ventana y carga compensatoria evitable acumulada son medidas conectadas y distintas. HID_observed conserva su función de proporción del instrumento en un periodo.",
+          "§9.1/9.5; nueva sección antes de §12; fuente pública5Dic"
+        ]
+      ],
+      "R3": [
+        [
+          "T070/T072: prefijo, adquisición y robustez",
+          "¿La política ve el dato antes de pagar o elige una política por ley oculta?",
+          "Se conservan q(X), ramas no anticipatorias, coste de todas las consultas y una política compartida entre leyes. El dual finito atestigua el resultado; la aplicación nueva exige observación antes del corte y respuesta todavía útil.",
+          "Theorems1–4, §§4–6"
+        ],
+        [
+          "T072/T075: recepción, calibración y diagnóstico",
+          "¿Cobertura, envío al gateway o discrepancia diagnóstica se reportan como prevención?",
+          "Se mantienen las garantías separadas y conectadas. El nuevo caso de agua exige destinatario, efecto y recurso disponible; §7 conserva la comparación causal. La muestra finita y la propensión positiva siguen sustentando sus propias inferencias.",
+          "Theorem5, §7, §8.5; nueva aplicación antes de §11"
+        ]
+      ]
+    },
+    "adversarial_checks": {
+      "P1": [
+        [
+          "Reglas locales correctas, aplicabilidad global distinta",
+          "Construir dos mundos con igual resumen y distinta excepción competente; conservar la diferencia o recuperar la determinación.",
+          "El par refuta suficiencia del resumen; un decodificador sobre todas las fibras o una interfaz refinada establece la recuperación."
+        ],
+        [
+          "Misma cantidad de bits, distinto error",
+          "Comparar las dos particiones y sus extremos numéricos de §3.2.",
+          "El radio exacto distingue qué resumen satisface la tolerancia; el tamaño del mensaje no decide la prueba."
+        ]
+      ],
+      "P2": [
+        [
+          "Un diseño seguro que detiene toda actividad",
+          "Exigir U1 con ruta legítima y U2/U3 con premisa material cambiada o autoridad equivocada.",
+          "La misma arquitectura debe conservar continuidad cualificada y rechazar la composición indebida; no gana por bloqueo total."
+        ],
+        [
+          "Resolver un control y declarar compuesta toda la ruta",
+          "Retener el conjunto completo de condiciones del receptor y comprobar el nuevo testigo conjunto.",
+          "La eliminación de un conflicto es local; el testigo de ruta prueba la decisión completa."
+        ]
+      ],
+      "P3": [
+        [
+          "Solución con buena energía pero sin prueba",
+          "Decodificar el menú y cubrir todos los pares; comparar una cota inferior de coste.",
+          "La primera prueba establece suficiencia; igualdad de la cota con el coste establece optimalidad."
+        ],
+        [
+          "Una consulta crea el hecho que pretende medir",
+          "Registrar la transición autorizada y evaluar el coste/tiempo con R1.",
+          "La recuperación existe como política sobre estados, no como observación retrospectiva del estado inicial."
+        ]
+      ],
+      "P4": [
+        [
+          "Renovación empieza dentro de H pero termina fuera",
+          "Contrastar ℓy el último inicio H−ℓ; ejemplo de inicio9frente10.",
+          "La finalización dentro de ventana sostiene continuidad; comenzar tarde deja un intervalo sin esa garantía."
+        ],
+        [
+          "Base efectiva09:00 emitida10:30",
+          "Comparar el historial disponible a09:00 y la nueva base recibida después.",
+          "La revisión del pasado y la cualificación del nuevo uso son decisiones separadas con registros auténticos."
+        ]
+      ],
+      "R1": [
+        [
+          "Evidencia aprendida o creada después del efecto",
+          "Sellar el historial previo y el tiempo de retorno/creación autorizado.",
+          "La política se compara bajo la información realmente disponible; la reparación demuestra un nuevo recorrido, no otra lectura del pasado."
+        ],
+        [
+          "Aumentar éxito relajando la tarea o escondiendo coste de una rama",
+          "Mantener objetivo/violación/entrega y cobrar todas las ramas del Bellman.",
+          "La política que alcanza la cota es un testigo constructivo bajo el mismo contrato."
+        ]
+      ],
+      "R2": [
+        [
+          "Headcount suficiente, rol incumplible",
+          "Comprobar autoridad, competencia, información, plazo y recursos compartidos de cada slot.",
+          "Un corte deficiente localiza la oportunidad que falta; el mínimo coste muestra cómo recuperarla con el servicio conservado."
+        ],
+        [
+          "Minutos ahorrados o Gap grande se denominan deuda probada",
+          "Conservar asignación aplicada, medida compatible, carga evitable atribuible y comparación longitudinal.",
+          "La cadena distingue la capacidad recuperada, la contribución entregada y el mecanismo de deuda; cada uno tiene un registro verificable."
+        ]
+      ],
+      "R3": [
+        [
+          "Detector correcto, aviso inútil",
+          "Exigir emisión, recepción y efecto dentro de la ventana con recurso disponible.",
+          "La frontera se consume mediante una respuesta cualificada, no mediante la sola salida del detector."
+        ],
+        [
+          "Elegir el caso cambiado tras diseñar una defensa especializada",
+          "Fijar políticas y medición, introducir el cambio admitido y mantener un control de continuidad.",
+          "El ensayo evalúa la continuidad prospectiva y el valor de la observación o reparación que la restaura."
+        ]
+      ]
+    },
+    "native_successors": [
+      {
+        "id": "P1",
+        "title": "Artículo 1 — El teorema de la obstrucción y la suficiencia de interfaces — v1.5 — IMSV evidence and audit reconciliation — 2026-12-06",
+        "old_id": "1y1sidB5-3RAnqBJ3L1DkIQTQcrl7LHIIR1rAOjTJYKg",
+        "new_id": "1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E",
+        "version": "v1.5"
+      },
+      {
+        "id": "P2",
+        "title": "Artículo 2 — De la validez de los componentes a la validez de la decisión — v0.8 — IMSV evidence and audit reconciliation — 2026-12-06",
+        "old_id": "1gZaBKoK52YV3HWsNG1QEHnITRoha-u_UV05h0wkdIpU",
+        "new_id": "13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo",
+        "version": "v0.8"
+      },
+      {
+        "id": "P3",
+        "title": "Artículo 3 — Recalificación mínima y reserva de fuentes — v0.10 — IMSV evidence and audit reconciliation — 2026-12-06",
+        "old_id": "1xM4j_MUbMNXZ-pz4hFA5r6aiUWH7bNMTevSH78NYkxw",
+        "new_id": "1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o",
+        "version": "v0.10"
+      },
+      {
+        "id": "P4",
+        "title": "Artículo 4 — Recalificación adaptativa y vida útil de certificados — v0.9 — IMSV evidence and audit reconciliation — 2026-12-06",
+        "old_id": "1QbkcYiu-IPjovKdY3bGoSN2aQWCQkoog7K2wpQNUmJU",
+        "new_id": "1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw",
+        "version": "v0.9"
+      },
+      {
+        "id": "R1",
+        "title": "R1 — Information Acquisition Frontiers for Safe and Effective Agentic Decisions — v0.6 — IMSV evidence and audit reconciliation — 2026-12-06",
+        "old_id": "1clOCvy9UvTyWXTC8KSE3WxS7XNKyx88OvFpejTqoU5Q",
+        "new_id": "1VmneMK_h6d9Dm5vAItZS9ScSCv6Ozs-iVY1q7rS5gMg",
+        "version": "v0.6"
+      },
+      {
+        "id": "R2",
+        "title": "R2 — Effective Human Contribution: capacity and feedback-generated work — v0.7 — IMSV evidence and audit reconciliation — 2026-12-06",
+        "old_id": "1pz1XSPjOiC8NKEZkgTKH2Nf7D0GY796gILyCvbk98ok",
+        "new_id": "1yQMFw7YLKr64p9R-qea9vHqA1FAIWcTAdbqzJPXYQSs",
+        "version": "v0.7"
+      },
+      {
+        "id": "R3",
+        "title": "R3 — Prospective Warning of Systemic Failures from Partial Evidence — v0.8 — IMSV evidence and audit reconciliation — 2026-12-06",
+        "old_id": "1YVBzEsQJjhi3kvGoneOlJOk2zO-edpovcbIl60MZDWg",
+        "new_id": "1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY",
+        "version": "v0.8"
+      }
+    ],
+    "native_reviews": {
+      "shared": "1_IBZjU8bNBo4Zcem_0FBzWpb6-zTgRoBDo6A5AObCNw",
+      "index": "1Gwp4gsvZB8E93uLDU0VVJ-xlQg30JazHT3jEutYJeJs",
+      "r2review": "1OsmIxblO7-2xBk2cIMYoIPx7o1ppofv_57alepSt9BY",
+      "r3review": "1wpkn8hsnh8dTAwIOrf7W_s5dZvPty_cTk14MQBbXY54"
+    },
+    "preservation": {
+      "articles": [
+        {
+          "id": "P1",
+          "pages": 15,
+          "old_images_same_bytes": 6,
+          "old_tables_same_content": 2,
+          "old_notes_same_content": 0
+        },
+        {
+          "id": "P2",
+          "pages": 23,
+          "old_images_same_bytes": 7,
+          "old_tables_same_content": 5,
+          "old_notes_same_content": 0
+        },
+        {
+          "id": "P3",
+          "pages": 16,
+          "old_images_same_bytes": 6,
+          "old_tables_same_content": 2,
+          "old_notes_same_content": 0
+        },
+        {
+          "id": "P4",
+          "pages": 15,
+          "old_images_same_bytes": 7,
+          "old_tables_same_content": 2,
+          "old_notes_same_content": 0
+        },
+        {
+          "id": "R1",
+          "pages": 23,
+          "old_images_same_bytes": 2,
+          "old_tables_same_content": 1,
+          "old_notes_same_content": 7
+        },
+        {
+          "id": "R2",
+          "pages": 26,
+          "old_images_same_bytes": 2,
+          "old_tables_same_content": 1,
+          "old_notes_same_content": 14
+        },
+        {
+          "id": "R3",
+          "pages": 32,
+          "old_images_same_bytes": 4,
+          "old_tables_same_content": 1,
+          "old_notes_same_content": 14
+        }
+      ],
+      "failures": []
+    },
+    "literal_pairs": 15,
+    "source_corpus_modified": false,
+    "new_vnext_files": 0,
+    "new_operational_experiments": 0,
+    "review_method": "Serial readings by the same agent; no new independent reviewer claim; existing mathematical programmes/results preserved",
+    "previous_modified_file_records": [
+      {
+        "file": "P1_VNext.md",
+        "bytes": 37335,
+        "sha256": "695320df1306998b0d271a254ff52ab7a42c93674d384295bb53e2a39eac243c"
+      },
+      {
+        "file": "P2_VNext.md",
+        "bytes": 23159,
+        "sha256": "1b2819e5e741cdc32ecdce4cec9dbf4a23c74a1096b7ac193f65b67ffa4bc806"
+      },
+      {
+        "file": "P3_VNext.md",
+        "bytes": 37640,
+        "sha256": "a03e8a2843d907cfb83d4cd2a242d568dcdcc3ebf4fe419549303cd6891e75eb"
+      },
+      {
+        "file": "P4_VNext.md",
+        "bytes": 35510,
+        "sha256": "b3b6497ac15aac93f94909fad6f915fec3f820f0bc78d8bc5fabcc62c6275bf5"
+      },
+      {
+        "file": "R1_VNext.md",
+        "bytes": 27774,
+        "sha256": "b6dd975e50713b4a898495cd43f557989e33f577ba34654be4f1e7a15defa943"
+      },
+      {
+        "file": "R2_VNext.md",
+        "bytes": 106909,
+        "sha256": "3a8521e4946da6a73b745611ffc9ab190db4cd2c8a40c5e882c8dfe3c9757cb3"
+      },
+      {
+        "file": "R3_VNext.md",
+        "bytes": 189469,
+        "sha256": "a9cb70a88224fd452b9dc7b6f7e57b3e8e75dbb77a799b18511d5b83f2c2a610"
+      },
+      {
+        "file": "REVISION_HISTORY.md",
+        "bytes": 170208,
+        "sha256": "7c58dab5318d6fd39fe2c6b7c06e156d22d29bfd477499d5bee5fe0390e72c1e"
+      },
+      {
+        "file": "PUBLICATIONS.md",
+        "bytes": 16758,
+        "sha256": "9a5ecb1cd807f1a9b953aab300f941905e55d3bb0e12dfaf387f7bce0bfb8b2f"
+      },
+      {
+        "file": "reproduction/REPRODUCTION.md",
+        "bytes": 12228,
+        "sha256": "abc197128a9fc5f67b3f81739e23b0e9bca7b8dc5e689b0ada3f7190e8f7dadb"
+      },
+      {
+        "file": "articles.bib",
+        "bytes": 13384,
+        "sha256": "d027cce155d7944194ad4e09fdae8fdad0b7e64fdf0cfc9d65e200b6b5b869a3"
       }
     ]
   }

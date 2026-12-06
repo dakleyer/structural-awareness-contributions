@@ -412,3 +412,65 @@ Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficie
 
 Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
 
+
+
+## Tres revisiones completadas — QEA-T079 — v0.10
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Separa certificado del menú, coste de ejecución y cambio institucional. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T074: V3 / 43.008 perfiles | ¿Un muestreador variacional recibe la garantía del maestro exacto? | La prueba requiere separador completo y cota inferior. El candidato sirve como proponente; cobertura y cota coincidente certifican los dos resultados distintos. La nueva aplicación explicita el entregable que puede verificar otro solver. | §6.1 V3; nueva aplicación antes de §11 |
+| T076: reserva de fuentes | ¿Contar dos marcas equivale a independencia o crea dos datos gratis? | Se conserva la identidad de raíces y la cobertura después de pérdidas, incluidas dependencias superpuestas. El coste del menú y el de comprobarlo se registran por separado. Los costes desconocidos o retornos ausentes no se convierten en cobertura. | §6.2 V4; recepción de WG4-I-008 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Solución con buena energía pero sin prueba | Decodificar el menú y cubrir todos los pares; comparar una cota inferior de coste. | La primera prueba establece suficiencia; igualdad de la cota con el coste establece optimalidad. |
+| Una consulta crea el hecho que pretende medir | Registrar la transición autorizada y evaluar el coste/tiempo con R1. | La recuperación existe como política sobre estados, no como observación retrospectiva del estado inicial. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.10. Beneficio: Separa certificado del menú, coste de ejecución y cambio institucional. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.9.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+11. Trabajo conjunto y productos normalizables
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Del menú óptimo a una adquisición ejecutable
+
+El método candidato TG4.2 R1 (§4.5) parte de una decisión, sus rutas admitidas, la última hora útil y el trabajo necesario para establecer cada premisa. V1 y V3 precisan el producto que esa adquisición debe entregar: un menú admisible, su coste, la cobertura de cada par relevante y un testigo cuando falta una distinción. El precio optimizado corresponde al contrato de consultas declarado; el registro de ejecución añade acceso, verificación, maestro y separador, y comprueba el retorno útil. Si una consulta crea una autorización u otra condición institucional, se representa como transición de estado y se evalúa con el contrato de R1, en lugar de tratarla como lectura del mundo anterior. Esta separación permite encargar la búsqueda a distintos solvers y aceptar su salida mediante el mismo certificado: cobertura para suficiencia y una cota inferior coincidente para optimalidad. La decisión concreta guía tanto el ahorro informativo como la prueba que debe acompañarlo.
+[IM3] Abril Palma, I. WG4-I-008 (21 octubre 2026), TG4.1-I-004 §§9/10/13/15 (29 octubre 2026) y método candidato TG4.2 R1 §4.5 / Anexo C (12 noviembre 2026). Contribuciones técnicas con estado propio; sus reglas operativas se explican aquí. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .
+
+11. Trabajo conjunto y productos normalizables
+```
+
+**Identificación de edición — antes**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.9
+```
+
+**Identificación de edición — después**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.10
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.

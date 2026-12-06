@@ -408,3 +408,65 @@ Contrato operativo, conservación de certificados y protocolo prospectivo — v0
 
 Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
 
+
+
+## Tres revisiones completadas — QEA-T079 — v0.9
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Ancla el certificado a evidencia disponible y renovación terminada a tiempo. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T074: restricción, transporte y holgura | ¿Un certificado se aplica a otro problema sólo por conservar el número? | Se conservan objeto, F, T, canales y familia cubierta; A4-R2 transporta todos los objetos juntos y A4-R3 acumula los defectos. Las nuevas referencias operativas hacen inspeccionable el perfil sin cambiar su demostración. | A4-R1–R3 |
+| T076: expiración y comienzo de renovación | ¿Una fecha retroactiva o un sello reciente sustituye a la evidencia disponible? | La cota H y el inicio H−ℓ siguen vigentes. La nueva adición distingue emisión/recepción/efectividad y demuestra por qué un dato emitido10:30 no era visible a09:00. El sucesor tiene que terminar a tiempo y sostener el uso. | A4-R4; nueva aplicación antes de §9 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Renovación empieza dentro de H pero termina fuera | Contrastar ℓy el último inicio H−ℓ; ejemplo de inicio9frente10. | La finalización dentro de ventana sostiene continuidad; comenzar tarde deja un intervalo sin esa garantía. |
+| Base efectiva09:00 emitida10:30 | Comparar el historial disponible a09:00 y la nueva base recibida después. | La revisión del pasado y la cualificación del nuevo uso son decisiones separadas con registros auténticos. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.9. Beneficio: Ancla el certificado a evidencia disponible y renovación terminada a tiempo. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.8.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+9. Integración del dossier y siguiente trabajo
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Reloj del certificado y disponibilidad de la evidencia
+
+TG4.1-I-004 y el anexo operativo Cost of Clarity v0.4 separan emisión, verificación, fecha efectiva y última hora útil. Esa distinción hace auditable A4-R4: el registro identifica el estado inicial cualificado, la secuencia W, los defectos admitidos, el horizonte de uso, la ventana restante y la finalización exigida a su sucesor. Una determinación emitida a las 10:30 con efecto declarado desde las 09:00 no era una observación disponible para una política que decidió a las 09:00. Conservar ambos tiempos permite revisar la decisión original y usar la nueva base desde su recepción cualificada. La continuidad se demuestra mediante el margen del certificado y un sucesor terminado dentro de la ventana; un sello reciente o una fecha retroactiva no sustituyen ese cálculo. El anexo de autor suministra el diseño del registro, mientras A4-R1–R4 suministran las condiciones matemáticas de conservación y renovación.
+[IM4] Abril Palma, I. TG4.1-I-004 §§9–15; Cost of Clarity for lifecycle decisions, anexo interno candidato v0.4, 29 octubre 2026, apartados de tiempos y establecimiento de premisas. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .
+
+9. Integración del dossier y siguiente trabajo
+```
+
+**Identificación de edición — antes**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.8
+```
+
+**Identificación de edición — después**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.9
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.

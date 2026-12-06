@@ -409,3 +409,65 @@ Consistencia local, conservación de distinciones y recalificación de la decisi
 
 Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
 
+
+
+## Tres revisiones completadas — QEA-T079 — v1.5
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Convierte Law as Code en un falsificador y una vía verificable de recuperación. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| D3-S1 / T078: factorización exacta y testigo de indistinguibilidad | ¿Un resultado de abstención se vende como imposibilidad general? | Se mantiene el conjunto de mundos y la pregunta explícitos. El par con igual o y distinto r refuta ese resumen; un decodificador correcto en cada fibra lo rehabilita. La nueva aplicación Law as Code entrega ambos objetos sin alterar el teorema. | §§3–4; nueva aplicación antes de §11 |
+| D3-N1 / T076: radio exacto, no promedio | ¿La media numérica se usa como permiso de cruzar un umbral? | La prueba conserva extremos y punto medio. El ejemplo 0,01/0,04 y el umbral 0,05 distinguen error numérico de resolución del predicado. Sigue intacto y es la lectura que recibe P3. | §3.2; receptor P3 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Reglas locales correctas, aplicabilidad global distinta | Construir dos mundos con igual resumen y distinta excepción competente; conservar la diferencia o recuperar la determinación. | El par refuta suficiencia del resumen; un decodificador sobre todas las fibras o una interfaz refinada establece la recuperación. |
+| Misma cantidad de bits, distinto error | Comparar las dos particiones y sus extremos numéricos de §3.2. | El radio exacto distingue qué resumen satisface la tolerancia; el tamaño del mensaje no decide la prueba. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v1.5. Beneficio: Convierte Law as Code en un falsificador y una vía verificable de recuperación. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v1.4.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+11. Conclusión
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Aplicación: una regla computable y una decisión justificable
+
+El caso remitido por el autor a la consulta OECD Law as Code el 17 de septiembre de 2026 hace operativa la pregunta de este artículo: un agente combina reglas de distintas autoridades o versiones mientras una excepción de aplicabilidad sigue abierta. Dos situaciones pueden producir el mismo resultado local y exigir distinta respuesta a la pregunta receptora. D3-S1 entrega la prueba decisiva: mostrar ese par o construir un decodificador que responda correctamente en toda la fibra. Una resolución competente que establece una nueva condición produce otro estado, con su autor, alcance y fecha; D3-C1 y el cociente operativo permiten comprobar qué distinciones y transiciones debe conservar la interfaz. La aportación convierte un problema de aplicabilidad normativa en un objeto verificable: pregunta, mundos admitidos, distinción necesaria y vía cualificada para recuperarla. La comunicación a la OCDE documenta el origen de la aplicación; el argumento matemático y su certificado sostienen la conclusión.
+[IM1] Abril Palma, I. OECD Law as Code — when rule applicability depends on unresolved context, contribución técnica remitida el 17 septiembre 2026. Contexto técnico público: https://github.com/FG-TIDA/themes/issues/13#issuecomment-5585387513 .
+
+11. Conclusión
+```
+
+**Identificación de edición — antes**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.4
+```
+
+**Identificación de edición — después**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.5
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.

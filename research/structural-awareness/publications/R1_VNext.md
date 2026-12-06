@@ -275,3 +275,77 @@ The preserved v0.2 edition incorporated the ten reconciled review improvements (
 
 Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
 
+
+
+## Tres revisiones completadas — QEA-T079 — v0.6
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Hace ejecutable el contraste ex ante entre observar y crear estado. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| Revisión v0.2/T078: corte causal y frontera alcanzada | ¿Sólo se compara con políticas débiles o se cobra varias veces el mismo dato? | La lectura conserva historias colectivas, reutilización completa y controles que alcanzan las cotas compartida/independiente. La separación media/por mundo y coste máximo/esperado permanece. Una nueva referencia no reemplaza esos controles. | §§3–7 y apéndices |
+| T075: Bellman con creación autorizada de estado | ¿La reparación cambia silenciosamente la tarea y valida retrospectivamente el pasado? | La tarea y sus alternativas se fijan antes. El Bellman distingue observación, transición y terminal; el testigo cuesta3y necesita3unidades de tiempo. La nueva aplicación enlaza el registro previo y posterior de la contribución TG4.2/Law as Code. | §9.6, Theorem4; transferencia antes de §11 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Evidencia aprendida o creada después del efecto | Sellar el historial previo y el tiempo de retorno/creación autorizado. | La política se compara bajo la información realmente disponible; la reparación demuestra un nuevo recorrido, no otra lectura del pasado. |
+| Aumentar éxito relajando la tarea o escondiendo coste de una rama | Mantener objetivo/violación/entrega y cobrar todas las ramas del Bellman. | La política que alcanza la cota es un testigo constructivo bajo el mismo contrato. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.6. Beneficio: Hace ejecutable el contraste ex ante entre observar y crear estado. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.5.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+11. Related work and scientific positioning
+```
+
+**Texto después — completo, aplicado**
+
+```text
+From a frozen decision to a constructive clarification policy
+
+The author's OECD Law as Code contribution of 17 September 2026 and the TG4.2 R1 method (§4.5, 12 November 2026) supply a concrete transfer problem: an unresolved applicability condition may require a factual observation, a competent determination, or both. Freeze the decision, initial record, admissible alternatives, deadline and complete acquisition charges before clarification. Theorem 4 then supplies the strongest form of the result: an attaining policy when the contract is feasible, and a lower-bound certificate when it is not. Preserve the pre-request state and the authorized transition separately; a later appointment is evidence of a changed state, not retrospective evidence that the earlier policy already had it. A proposed improvement must exhibit the new observation or authorized transition, price every response branch and complete legitimate delivery in time. The same record can test the claimed frontier and the repair that attains it.
+[IM5] Abril Palma, I. OECD Law as Code — when rule applicability depends on unresolved context (technical contribution sent 17 September 2026); Candidate TG4.2 R1, §4.5 (12 November 2026). Public technical context: https://github.com/FG-TIDA/themes/issues/13#issuecomment-5585387513 . Public URF G0.12: https://github.com/dakleyer/unified-rationalization-framework/tree/e412481dede3ffc01c2a0c37a632a7ce303cae02 .
+
+11. Related work and scientific positioning
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.5 | 5 December 2026 | R01 / P5
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.6 | 5 December 2026 | R01 / P5
+```
+
+**Continuidad de edición — antes**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. This v0.5 edition adds the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10.
+```
+
+**Continuidad de edición — después**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. The preserved v0.5 edition added the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10. This v0.6 edition adds the frozen-decision and constructive clarification transfer from the OECD Law as Code and TG4.2 work.
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.

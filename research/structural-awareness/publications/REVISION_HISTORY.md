@@ -1305,3 +1305,483 @@ Se conserva la conversación y todas las propuestas previas en la misma VNext. L
 P1: dos estados con recompensa cero y una acción auto-bucle conservan valor cero y pueden exigir distinta respuesta de autoridad. P3: los cuatro menús de dos consultas se enumeraron; el mínimo para la respuesta es1y para identificar los tres estados es2. R1: esperanza0,1×100=10y coste máximo100no satisfacen el mismo techo10. R3: el conjunto binario constante{0,1}cubre siempre, sin separar episodios. Se trata de construcciones formales, no observaciones de rendimiento desplegado. No se activaron campañas, modelos, comunicaciones externas ni experimentos operativos.
 
 Quince pares literales de cuerpo y edición; fuentes y ejemplos añadidos, modelos anteriores conservados. Las 35 notas, las 34 figuras y las14 tablas anteriores se comprueban en la exportación. Firma: AGENT-IVAN-CODEX-QEA-CLAIMS-20261206; Iván Abril Palma; QEA-T078; SYNC-20261206-QEA-CLAIMS.
+
+
+## Tres revisiones integradas — QEA-T079
+
+Se completan las tres instrucciones de Iván como trabajos distintos: evidencias de las contribuciones IMSV, auditoría de auditorías anteriores y una nueva lectura de argumentos/contrargumentos. Se leen los siete manuscritos vigentes en sus pasajes materiales, sus VNext y los dictámenes identificados abajo. El contraste formal se centra en14 dictámenes previos y14 pruebas adversariales materiales; no representa otra ejecución de todos los programas o una nueva replicación independiente. El objetivo es preservar y hacer más fuerte el resultado que puede sostenerse, con un producto verificable y una aplicación concreta.
+
+### 1. Evidencias IMSV: qué aporta cada contribución
+
+| Fuente | Documento/fecha | Evidencia leída | Uso concreto | Estado y decisión |
+|---|---|---|---|---|
+| IMSV-01 | OCDE: consulta Law as Code,17Sep2026 | Original enviado releído; argumento de reglas/versiones con excepción de aplicabilidad abierta | P1/R1: dos mundos, historial previo y determinación competente | Se cita la contribución de autor y su contexto técnico público; el envío no se usa como revisión científica. |
+| IMSV-02 | OCDE: diálogo de investigación9Ago2026 y URF G0.12 | Original enviado releído; marco público G0.12 y recibo privado de catálogo23Nov separados | P2/R1/R2: dependencias, trabajo de clarificación y supervisión | Se reutiliza el contenido técnico atribuido; no se agrega una nueva cita ornamental por cada evento. |
+| IMSV-03 | FG-AI4SSC I-097 | Documento fuente leído en pasajes de arquitectura, objetivo y caso; PDF/DOCX ya públicos en Contributions | P2: reutilización y objetivo común; P1/P3: suficiencia relativa | No se infiere mínimo universal ni efecto causal regional del caso operacional. |
+| IMSV-04 | FG-AI4SSC WG4-I-008,21Oct | Perfil, P1–P9 y controlesU1–U4 leídos | P2/P3/P4/R3: vínculo, dependencia, autoridad, retorno, continuidad | Propuesta registrada, distinta de adopción; se explican en los artículos las reglas usadas. |
+| IMSV-05 | FG-AI4SSC TG4.1-I-004,29Oct | §§9/10/13/15 y caso de agua releídos | P2/P4/R3: premisas antes de compromiso, receptor y transición | Las cuatro inserciones originales y sus versiones se mantienen intactas. |
+| IMSV-06 | Anexo Cost of Clarity v0.4,29Oct | Flujo, tiempos, estado inicial e indicadoresK01/K06/K12/K19/K22 leídos | P3/P4/R1: precio del conocimiento, disponibilidad y coste de adquisición | Es anexo interno candidato no enviado; las35 pruebas previas verifican aritmética, no verdad de los juicios. |
+| IMSV-07 | TG4.2 método candidatoR1,12Nov | §4.5, alcance de§5.1 y AnexoC WH0–WH3 releídos | P3/R1/R3: lectura sellada, observación/intervención, referencia independiente y devolución | Remitido como propuesta; no se inventa número ni aceptación editorial. |
+| IMSV-08 | TG4.2/Advaya: I-181/I-182 | Evidencia de26Nov y mapa de colaboración releídos | P2/R3: continuidad de la colaboración y caso receptor | Registro comunica números; sin nueva tabla/binario completo no se atribuyen aI-182 frases o resultados no leídos. No se usa como prueba técnica nueva. |
+| IMSV-09 | IEEE P7999 SG2 | Brief y preparación de discusión; correspondencia con fuente pública de5Dic | R2: juicio debido, oportunidad ejercible y control de condiciones | La preparación de autor no acredita presentación/adopción; no se copian materiales licenciados IEEE. |
+| IMSV-10 | Theme16 / Gap-deuda,5Dic;01K/01K-A01 | Registro público completo de comentarios consultado en distinciones y enlaces; contratos semánticos contrastados | R2: demanda/capacidad/aplicación/Gap/deuda; receptorR3 | La integración conserva tiempo, slots, medidas de inteligencia, calidad y causalidad como objetos distintos. |
+| IMSV-11 | UNECE WP.6 ESI | Estrategia vigente leída en rol y alcance | Sin adición a los siete: formación, IMS y rutas de implementación no añaden una prueba matemática | Se conserva en el inventario como fuente evaluada; participación o estrategia no se convierte en validación. |
+| IMSV-12 | WIPO y demás evidencias institucionales | Cribado de inventario y mapas de roles | Sin nueva cita: acreditación, registro, logística o carta no sustituyen evidencia técnica | No se afirma haber leído todos los expedientes legales ni cada documento del repositorio IMSV. |
+
+El original de Law as Code confirma una contribución técnica enviada, además del diálogo previo a OECD.AI; no se niega esa actividad ni se la convierte en validación de los teoremas. Las contribuciones TG4.1/TG4.2 suministran problemas, procedimientos y criterios del receptor. El nuevo registro público Gap/deuda aporta una distinción que faltaba explicar en R2. Las rutas de eventos, acreditación y coordinación se evalúan, pero no se añaden como citas de autoridad vacías. No se publican correos privados, datos personales ni textos licenciados de terceros.
+
+### 2. Auditoría de las auditorías anteriores
+
+Las revisiones T070/T072/T074/T075/T076/T077/T078 conservan sus propios autores, alcance y resultados. Se comparan dictámenes con el pasaje actual y su receptor; el número de agentes o de pruebas no sustituye esa comprobación. Se mantienen los resultados matemáticos en los14 puntos trazados; las lagunas encontradas son de integración de fuentes, cronología explícita y correspondencia Gap/deuda, que ahora reciben adiciones concretas. Se conserva la distinción entre mínimo por inclusión y cardinalidad, oráculo y coste total, candidato suficiente y óptimo, capacidad y contribución aplicada, calibración y prevención.
+
+### 3. Nueva defensa de argumentos y contrargumentos
+
+La lectura adversarial pide el objeto que decide la controversia: par testigo o decodificador, camino conjunto, menú y cota inferior, certificado y sucesor, política que alcanza la frontera, asignación y contribución usada, aviso y respuesta útil. Las comparaciones conservan la tarea y los controles competentes. Los casos con continuidad legítima evitan que abstenerse siempre parezca una solución. La preparación, el acceso, las ramas fallidas y la reparación cargan su coste; una intervención posterior no reescribe el estado inicial. Los cuadros siguientes contienen el contraexamen concreto por artículo y el antes/después aplicado.
+
+## Tres revisiones completadas — QEA-T079 — v1.5
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Convierte Law as Code en un falsificador y una vía verificable de recuperación. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| D3-S1 / T078: factorización exacta y testigo de indistinguibilidad | ¿Un resultado de abstención se vende como imposibilidad general? | Se mantiene el conjunto de mundos y la pregunta explícitos. El par con igual o y distinto r refuta ese resumen; un decodificador correcto en cada fibra lo rehabilita. La nueva aplicación Law as Code entrega ambos objetos sin alterar el teorema. | §§3–4; nueva aplicación antes de §11 |
+| D3-N1 / T076: radio exacto, no promedio | ¿La media numérica se usa como permiso de cruzar un umbral? | La prueba conserva extremos y punto medio. El ejemplo 0,01/0,04 y el umbral 0,05 distinguen error numérico de resolución del predicado. Sigue intacto y es la lectura que recibe P3. | §3.2; receptor P3 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Reglas locales correctas, aplicabilidad global distinta | Construir dos mundos con igual resumen y distinta excepción competente; conservar la diferencia o recuperar la determinación. | El par refuta suficiencia del resumen; un decodificador sobre todas las fibras o una interfaz refinada establece la recuperación. |
+| Misma cantidad de bits, distinto error | Comparar las dos particiones y sus extremos numéricos de §3.2. | El radio exacto distingue qué resumen satisface la tolerancia; el tamaño del mensaje no decide la prueba. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v1.5. Beneficio: Convierte Law as Code en un falsificador y una vía verificable de recuperación. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v1.4.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+11. Conclusión
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Aplicación: una regla computable y una decisión justificable
+
+El caso remitido por el autor a la consulta OECD Law as Code el 17 de septiembre de 2026 hace operativa la pregunta de este artículo: un agente combina reglas de distintas autoridades o versiones mientras una excepción de aplicabilidad sigue abierta. Dos situaciones pueden producir el mismo resultado local y exigir distinta respuesta a la pregunta receptora. D3-S1 entrega la prueba decisiva: mostrar ese par o construir un decodificador que responda correctamente en toda la fibra. Una resolución competente que establece una nueva condición produce otro estado, con su autor, alcance y fecha; D3-C1 y el cociente operativo permiten comprobar qué distinciones y transiciones debe conservar la interfaz. La aportación convierte un problema de aplicabilidad normativa en un objeto verificable: pregunta, mundos admitidos, distinción necesaria y vía cualificada para recuperarla. La comunicación a la OCDE documenta el origen de la aplicación; el argumento matemático y su certificado sostienen la conclusión.
+[IM1] Abril Palma, I. OECD Law as Code — when rule applicability depends on unresolved context, contribución técnica remitida el 17 septiembre 2026. Contexto técnico público: https://github.com/FG-TIDA/themes/issues/13#issuecomment-5585387513 .
+
+11. Conclusión
+```
+
+**Identificación de edición — antes**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.4
+```
+
+**Identificación de edición — después**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.5
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+## Tres revisiones completadas — QEA-T079 — v0.8
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Une testigo conjunto y continuidad legítima con cuatro pruebas concretas. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T075/T078: ruta conjunta y conflicto mínimo | ¿Se ignora que Margrave y un integrador competente ya usan contexto? | La comparación preserva ese motor. El producto adicional es el testigo de la decisión receptora, con controles de continuidad y nueva base. El caso del aviso de agua concreta la diferencia y usa trabajo WG4/TG4.1 existente. | §3.3; aplicación antes de §4 |
+| T075: núcleo mínimo por inclusión y m+1 llamadas | ¿Se promete menor cardinalidad o coste polinómico del problema completo? | No se deriva esa promesa: se comprueba eliminación monotónica y testigo al retirar cada control restante. m+1 cuenta llamadas a factibilidad; se conserva el coste interno del solver. La nueva prueba de servicio no cambia esas garantías. | §3.3; VNext T075/T078 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Un diseño seguro que detiene toda actividad | Exigir U1 con ruta legítima y U2/U3 con premisa material cambiada o autoridad equivocada. | La misma arquitectura debe conservar continuidad cualificada y rechazar la composición indebida; no gana por bloqueo total. |
+| Resolver un control y declarar compuesta toda la ruta | Retener el conjunto completo de condiciones del receptor y comprobar el nuevo testigo conjunto. | La eliminación de un conflicto es local; el testigo de ruta prueba la decisión completa. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.8. Beneficio: Une testigo conjunto y continuidad legítima con cuatro pruebas concretas. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.7.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Del resultado local a la continuidad de un servicio receptor
+
+WG4-I-008 y TG4.1-I-004 convierten la composición en una decisión concreta: un proveedor verifica el detector de agua; otro servicio necesita que el aviso llegue a la escuela correcta, con significado, autoridad y tiempo útiles. El producto arquitectónico de este artículo es la ruta conjunta que enlaza esas condiciones y su testigo de viabilidad. Cuatro casos permiten evaluarlo: continuidad cualificada; cambio de una premisa material; aprobación de un actor que no gobierna la acción requerida; y nueva base competente que permite reanudar. El primero exige conservar una ruta legítima, por lo que parar toda actividad no satisface la prueba; los otros tres exigen localizar la obligación afectada y verificar la reparación antes de declararla lograda. La evaluación conserva los controles competentes y hace observable la composición que el receptor necesita. El recorrido también permite reutilizar capacidades existentes cuando sostienen el objetivo, en vez de imponer una sustitución tecnológica como condición de validez.
+[IM2] Abril Palma, I. WG4-I-008 (21 octubre 2026), TG4.1-I-004 §§9/10/13/15 (29 octubre 2026) y método candidato TG4.2 R1 §4.5 / Anexo C (12 noviembre 2026). Contribuciones técnicas con estado propio; sus reglas operativas se explican aquí. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .
+
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+**Identificación de edición — antes**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.7. 5 de diciembre de 2026.
+```
+
+**Identificación de edición — después**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.8. 5 de diciembre de 2026.
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+## Tres revisiones completadas — QEA-T079 — v0.10
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Separa certificado del menú, coste de ejecución y cambio institucional. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T074: V3 / 43.008 perfiles | ¿Un muestreador variacional recibe la garantía del maestro exacto? | La prueba requiere separador completo y cota inferior. El candidato sirve como proponente; cobertura y cota coincidente certifican los dos resultados distintos. La nueva aplicación explicita el entregable que puede verificar otro solver. | §6.1 V3; nueva aplicación antes de §11 |
+| T076: reserva de fuentes | ¿Contar dos marcas equivale a independencia o crea dos datos gratis? | Se conserva la identidad de raíces y la cobertura después de pérdidas, incluidas dependencias superpuestas. El coste del menú y el de comprobarlo se registran por separado. Los costes desconocidos o retornos ausentes no se convierten en cobertura. | §6.2 V4; recepción de WG4-I-008 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Solución con buena energía pero sin prueba | Decodificar el menú y cubrir todos los pares; comparar una cota inferior de coste. | La primera prueba establece suficiencia; igualdad de la cota con el coste establece optimalidad. |
+| Una consulta crea el hecho que pretende medir | Registrar la transición autorizada y evaluar el coste/tiempo con R1. | La recuperación existe como política sobre estados, no como observación retrospectiva del estado inicial. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.10. Beneficio: Separa certificado del menú, coste de ejecución y cambio institucional. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.9.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+11. Trabajo conjunto y productos normalizables
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Del menú óptimo a una adquisición ejecutable
+
+El método candidato TG4.2 R1 (§4.5) parte de una decisión, sus rutas admitidas, la última hora útil y el trabajo necesario para establecer cada premisa. V1 y V3 precisan el producto que esa adquisición debe entregar: un menú admisible, su coste, la cobertura de cada par relevante y un testigo cuando falta una distinción. El precio optimizado corresponde al contrato de consultas declarado; el registro de ejecución añade acceso, verificación, maestro y separador, y comprueba el retorno útil. Si una consulta crea una autorización u otra condición institucional, se representa como transición de estado y se evalúa con el contrato de R1, en lugar de tratarla como lectura del mundo anterior. Esta separación permite encargar la búsqueda a distintos solvers y aceptar su salida mediante el mismo certificado: cobertura para suficiencia y una cota inferior coincidente para optimalidad. La decisión concreta guía tanto el ahorro informativo como la prueba que debe acompañarlo.
+[IM3] Abril Palma, I. WG4-I-008 (21 octubre 2026), TG4.1-I-004 §§9/10/13/15 (29 octubre 2026) y método candidato TG4.2 R1 §4.5 / Anexo C (12 noviembre 2026). Contribuciones técnicas con estado propio; sus reglas operativas se explican aquí. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .
+
+11. Trabajo conjunto y productos normalizables
+```
+
+**Identificación de edición — antes**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.9
+```
+
+**Identificación de edición — después**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.10
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+## Tres revisiones completadas — QEA-T079 — v0.9
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Ancla el certificado a evidencia disponible y renovación terminada a tiempo. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T074: restricción, transporte y holgura | ¿Un certificado se aplica a otro problema sólo por conservar el número? | Se conservan objeto, F, T, canales y familia cubierta; A4-R2 transporta todos los objetos juntos y A4-R3 acumula los defectos. Las nuevas referencias operativas hacen inspeccionable el perfil sin cambiar su demostración. | A4-R1–R3 |
+| T076: expiración y comienzo de renovación | ¿Una fecha retroactiva o un sello reciente sustituye a la evidencia disponible? | La cota H y el inicio H−ℓ siguen vigentes. La nueva adición distingue emisión/recepción/efectividad y demuestra por qué un dato emitido10:30 no era visible a09:00. El sucesor tiene que terminar a tiempo y sostener el uso. | A4-R4; nueva aplicación antes de §9 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Renovación empieza dentro de H pero termina fuera | Contrastar ℓy el último inicio H−ℓ; ejemplo de inicio9frente10. | La finalización dentro de ventana sostiene continuidad; comenzar tarde deja un intervalo sin esa garantía. |
+| Base efectiva09:00 emitida10:30 | Comparar el historial disponible a09:00 y la nueva base recibida después. | La revisión del pasado y la cualificación del nuevo uso son decisiones separadas con registros auténticos. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.9. Beneficio: Ancla el certificado a evidencia disponible y renovación terminada a tiempo. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.8.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+9. Integración del dossier y siguiente trabajo
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Reloj del certificado y disponibilidad de la evidencia
+
+TG4.1-I-004 y el anexo operativo Cost of Clarity v0.4 separan emisión, verificación, fecha efectiva y última hora útil. Esa distinción hace auditable A4-R4: el registro identifica el estado inicial cualificado, la secuencia W, los defectos admitidos, el horizonte de uso, la ventana restante y la finalización exigida a su sucesor. Una determinación emitida a las 10:30 con efecto declarado desde las 09:00 no era una observación disponible para una política que decidió a las 09:00. Conservar ambos tiempos permite revisar la decisión original y usar la nueva base desde su recepción cualificada. La continuidad se demuestra mediante el margen del certificado y un sucesor terminado dentro de la ventana; un sello reciente o una fecha retroactiva no sustituyen ese cálculo. El anexo de autor suministra el diseño del registro, mientras A4-R1–R4 suministran las condiciones matemáticas de conservación y renovación.
+[IM4] Abril Palma, I. TG4.1-I-004 §§9–15; Cost of Clarity for lifecycle decisions, anexo interno candidato v0.4, 29 octubre 2026, apartados de tiempos y establecimiento de premisas. Referencia pública del contrato receptor: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .
+
+9. Integración del dossier y siguiente trabajo
+```
+
+**Identificación de edición — antes**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.8
+```
+
+**Identificación de edición — después**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.9
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+## Tres revisiones completadas — QEA-T079 — v0.6
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Hace ejecutable el contraste ex ante entre observar y crear estado. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| Revisión v0.2/T078: corte causal y frontera alcanzada | ¿Sólo se compara con políticas débiles o se cobra varias veces el mismo dato? | La lectura conserva historias colectivas, reutilización completa y controles que alcanzan las cotas compartida/independiente. La separación media/por mundo y coste máximo/esperado permanece. Una nueva referencia no reemplaza esos controles. | §§3–7 y apéndices |
+| T075: Bellman con creación autorizada de estado | ¿La reparación cambia silenciosamente la tarea y valida retrospectivamente el pasado? | La tarea y sus alternativas se fijan antes. El Bellman distingue observación, transición y terminal; el testigo cuesta3y necesita3unidades de tiempo. La nueva aplicación enlaza el registro previo y posterior de la contribución TG4.2/Law as Code. | §9.6, Theorem4; transferencia antes de §11 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Evidencia aprendida o creada después del efecto | Sellar el historial previo y el tiempo de retorno/creación autorizado. | La política se compara bajo la información realmente disponible; la reparación demuestra un nuevo recorrido, no otra lectura del pasado. |
+| Aumentar éxito relajando la tarea o escondiendo coste de una rama | Mantener objetivo/violación/entrega y cobrar todas las ramas del Bellman. | La política que alcanza la cota es un testigo constructivo bajo el mismo contrato. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.6. Beneficio: Hace ejecutable el contraste ex ante entre observar y crear estado. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.5.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+11. Related work and scientific positioning
+```
+
+**Texto después — completo, aplicado**
+
+```text
+From a frozen decision to a constructive clarification policy
+
+The author's OECD Law as Code contribution of 17 September 2026 and the TG4.2 R1 method (§4.5, 12 November 2026) supply a concrete transfer problem: an unresolved applicability condition may require a factual observation, a competent determination, or both. Freeze the decision, initial record, admissible alternatives, deadline and complete acquisition charges before clarification. Theorem 4 then supplies the strongest form of the result: an attaining policy when the contract is feasible, and a lower-bound certificate when it is not. Preserve the pre-request state and the authorized transition separately; a later appointment is evidence of a changed state, not retrospective evidence that the earlier policy already had it. A proposed improvement must exhibit the new observation or authorized transition, price every response branch and complete legitimate delivery in time. The same record can test the claimed frontier and the repair that attains it.
+[IM5] Abril Palma, I. OECD Law as Code — when rule applicability depends on unresolved context (technical contribution sent 17 September 2026); Candidate TG4.2 R1, §4.5 (12 November 2026). Public technical context: https://github.com/FG-TIDA/themes/issues/13#issuecomment-5585387513 . Public URF G0.12: https://github.com/dakleyer/unified-rationalization-framework/tree/e412481dede3ffc01c2a0c37a632a7ce303cae02 .
+
+11. Related work and scientific positioning
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.5 | 5 December 2026 | R01 / P5
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.6 | 5 December 2026 | R01 / P5
+```
+
+**Continuidad de edición — antes**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. This v0.5 edition adds the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10.
+```
+
+**Continuidad de edición — después**
+
+```text
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. The preserved v0.5 edition added the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10. This v0.6 edition adds the frozen-decision and constructive clarification transfer from the OECD Law as Code and TG4.2 work.
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+## Tres revisiones completadas — QEA-T079 — v0.7
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Integra Gap/deuda y aplicación ética conservando la distinción de capacidad, contribución y efecto. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T070/T074: coste mínimo y recursos cualificados | ¿Toda hora liberada es un slot adicional compatible o una mejora causal? | La prueba de flujo exige activaciones compatibles; las restricciones conjuntas de §3.3 cubren recursos compartidos. El registro de aplicación y la identificación causal conservan sus propios contratos. La nueva adición los hace una cadena de capacidad, uso y evidencia. | §§3.3/6–9.2 |
+| T076/T078: carga realimentada y HID | ¿El nuevo Gap/deuda de5Dic se está reduciendo a déficit de cola o al cociente ACW? | La revisión anterior no exponía esa correspondencia. Se añade: capacidad factible, contribución aplicada, Gap por ventana y carga compensatoria evitable acumulada son medidas conectadas y distintas. HID_observed conserva su función de proporción del instrumento en un periodo. | §9.1/9.5; nueva sección antes de §12; fuente pública5Dic |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Headcount suficiente, rol incumplible | Comprobar autoridad, competencia, información, plazo y recursos compartidos de cada slot. | Un corte deficiente localiza la oportunidad que falta; el mínimo coste muestra cómo recuperarla con el servicio conservado. |
+| Minutos ahorrados o Gap grande se denominan deuda probada | Conservar asignación aplicada, medida compatible, carga evitable atribuible y comparación longitudinal. | La cadena distingue la capacidad recuperada, la contribución entregada y el mecanismo de deuda; cada uno tiene un registro verificable. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Medio. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.7. Beneficio: Integra Gap/deuda y aplicación ética conservando la distinción de capacidad, contribución y efecto. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.6.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+12. Related work and scientific position
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Demand, capacity, delivered contribution and accumulated debt
+
+The public Human Intelligence Gap record distinguishes demand, effective capacity and applied human intelligence in a decision window. Its momentary Gap is max(0, demand minus applied contribution); cumulative Human Intelligence Debt concerns the avoidable, architecture-attributable compensatory burden carried across decisions. These are complementary questions with distinct evidence. Sections 3–5 certify the feasible qualified opportunities; Section 6 records what actually entered the receiving decision; Sections 7–8 establish what the chosen evidence can identify about contribution; Section 9 repairs capacity while preserving service and accounting for generated work. Together they give the public research line an executable engineering route from a promised human role to a feasible, used and evidenced contribution. Numerical comparisons use compatible, qualified measures within each instrument; slot counts and person-hours do not become a universal intelligence unit.
+
+Section 9.1's HID_observed time share measures qualified avoidable-compensation burden in its declared period. Longitudinal attribution and a matched-service alternative establish the accumulated architectural burden; momentary Gap records retain their own demand and applied-contribution measures.
+
+This also sharpens the ethical application developed for the IEEE P7999 SG2 discussion: identify the judgment owed to an affected person, the qualified opportunity needed to exercise it, the work consuming that opportunity and who can change those conditions. A role assignment establishes accountability; the qualified graph and reservation establish exercisability; the contribution record establishes delivery. The counterfactual, matched-service comparison then decides which released work was avoidable compensation and whether the released opportunity was actually used. This chain makes the architecture, rather than a nominal human presence, the object of diagnosis and repair.
+[IM6] Abril Palma, I. Human Intelligence Gap and cumulative Human Intelligence Debt, public record and full-text research comments, 5 December 2026: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/submissions/itu-fg-tida/2026-theme-contributions/human-intelligence-gap-and-debt/README.md . See also 01K/01K-A01 for the separate runtime-capacity and architecture-measurement contracts. IEEE P7999 SG2 preparation is an author-side application; the public research record supplies the cited definitions.
+
+12. Related work and scientific position
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.6 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.7 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+## Tres revisiones completadas — QEA-T079 — v0.8
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Conecta la frontera estadística con el aviso recibido y la capacidad de respuesta. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T070/T072: prefijo, adquisición y robustez | ¿La política ve el dato antes de pagar o elige una política por ley oculta? | Se conservan q(X), ramas no anticipatorias, coste de todas las consultas y una política compartida entre leyes. El dual finito atestigua el resultado; la aplicación nueva exige observación antes del corte y respuesta todavía útil. | Theorems1–4, §§4–6 |
+| T072/T075: recepción, calibración y diagnóstico | ¿Cobertura, envío al gateway o discrepancia diagnóstica se reportan como prevención? | Se mantienen las garantías separadas y conectadas. El nuevo caso de agua exige destinatario, efecto y recurso disponible; §7 conserva la comparación causal. La muestra finita y la propensión positiva siguen sustentando sus propias inferencias. | Theorem5, §7, §8.5; nueva aplicación antes de §11 |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Detector correcto, aviso inútil | Exigir emisión, recepción y efecto dentro de la ventana con recurso disponible. | La frontera se consume mediante una respuesta cualificada, no mediante la sola salida del detector. |
+| Elegir el caso cambiado tras diseñar una defensa especializada | Fijar políticas y medición, introducir el cambio admitido y mantener un control de continuidad. | El ensayo evalúa la continuidad prospectiva y el valor de la observación o reparación que la restaura. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Bajo. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.8. Beneficio: Conecta la frontera estadística con el aviso recibido y la capacidad de respuesta. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.7.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+11. External neighbours and optional computational acceleration
+```
+
+**Texto después — completo, aplicado**
+
+```text
+A receiving-service test for a useful warning
+
+The TG4.1-I-004 water-service case and the TG4.2 R1 handover tests make the receiving opportunity concrete. A detector can pass its local test and transmit to a gateway while the school-notice obligation remains unresolved. Define the warning event, population and cutoff separately from the required downstream response; qualify the observation before that cutoff, then bind each response to a recipient, authority, useful window and available execution resource. Sections 4–6 compute which detection target and response value that interface can attain, and which observation or receiving repair restores the target. An evaluation can require both an admitted timely route and a changed-context case that defeats an obsolete route while preserving an independently qualified alternative. The outcome record states the delivered effect; the prospective comparison in Section 7 tests prevention. This turns the warning frontier into an end-to-end service design and an inspectable acceptance test.
+[IM7] Abril Palma, I. TG4.1-I-004, §§13/15, water-notice case (29 October 2026); Candidate TG4.2 R1, Annex C, WH0–WH3 (12 November 2026). Public receiving contract: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md .
+
+11. External neighbours and optional computational acceleration
+```
+
+**Identificación de edición — antes**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.7, 6 December 2026P7 / R3
+```
+
+**Identificación de edición — después**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.8, 6 December 2026P7 / R3
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
+
+
+### Balance y cierre de esta incorporación
+
+Siete adiciones y ocho pares de edición/continuidad,15 pares literales en total. Seis cambios de riesgo bajo y uno de riesgo medio por la correspondencia semántica Gap/deuda deR2; todos con impacto esperado alto y esfuerzo medio de lectura, validación y mantenimiento. Los argumentos, pruebas, datos, figuras, tablas, notas y ediciones anteriores se preservan. No se fabrica una nueva prueba matemática a partir de participación institucional. No queda una mejora editorial preparada sin publicar dentro de esta tanda; otras investigaciones y ensayos siguen sus contratos y autorización propios.

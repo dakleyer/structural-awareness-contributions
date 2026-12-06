@@ -89,3 +89,8 @@ The new additions check four bounded mathematical examples without executing ext
 4. The constant binary prediction set {0,1} has coverage one while conveying no distinction between episodes. Marginal coverage alone does not determine detector sensitivity, alert load or qualified response.
 
 [The source and argument audit](../REVISION_HISTORY.md#auditoría-y-contraste-adversarial-de-claims--qea-t078) gives the full claim–objection–resolution ledger, source-read scope and applied passages. These constructions supplement the preserved verification programmes and their results; they do not represent a new operational replication.
+
+
+## IMSV evidence and audit reconciliation — QEA-T079
+
+The [three-part review](../REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079) rechecks14 prior findings and14 adversarial acceptance conditions against the current manuscripts and relevant IMSV source contributions. Seven engineering/source additions preserve all mathematical results and prior programmes. This batch adds no new experiment or claimed independent operational replication. The same owner VNext files contain exact applied passages; the source records identify observed states, authorized state changes, certificate availability and actual receiving effects.

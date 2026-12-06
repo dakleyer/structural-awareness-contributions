@@ -963,3 +963,69 @@ Public preprint v0.6 | 6 December 2026 | R2, second additional article / program
 
 Se conserva la conversación y todas las propuestas previas en la misma VNext. La nueva adición hace explícito el diferencial, sin presentar una técnica clásica como descubrimiento propio ni convertir una hipótesis externa en un resultado adoptado.
 
+
+
+## Tres revisiones completadas — QEA-T079 — v0.7
+
+**Estado: APLICADO.** Continúa la única VNext de este artículo. Se preserva todo el expediente anterior. Las tres instrucciones de Iván se resuelven por separado: fuentes IMSV, auditoría de dictámenes previos y una nueva lectura adversarial. [Revisión conjunta](REVISION_HISTORY.md#tres-revisiones-integradas--qea-t079).
+
+### Evidencias IMSV y utilidad en este artículo
+
+Integra Gap/deuda y aplicación ética conservando la distinción de capacidad, contribución y efecto. La referencia y el desarrollo completos están incluidos en el texto aplicado, con origen, estado y pasajes de uso. La fuerza científica viene del argumento y su evidencia; el foro identifica una aplicación y su procedencia.
+
+### Auditoría de las auditorías anteriores
+
+| Dictamen de origen | Contraexamen | Resolución | Pasaje cotejado |
+|---|---|---|---|
+| T070/T074: coste mínimo y recursos cualificados | ¿Toda hora liberada es un slot adicional compatible o una mejora causal? | La prueba de flujo exige activaciones compatibles; las restricciones conjuntas de §3.3 cubren recursos compartidos. El registro de aplicación y la identificación causal conservan sus propios contratos. La nueva adición los hace una cadena de capacidad, uso y evidencia. | §§3.3/6–9.2 |
+| T076/T078: carga realimentada y HID | ¿El nuevo Gap/deuda de5Dic se está reduciendo a déficit de cola o al cociente ACW? | La revisión anterior no exponía esa correspondencia. Se añade: capacidad factible, contribución aplicada, Gap por ventana y carga compensatoria evitable acumulada son medidas conectadas y distintas. HID_observed conserva su función de proporción del instrumento en un periodo. | §9.1/9.5; nueva sección antes de §12; fuente pública5Dic |
+
+### Nueva pasada de argumentos y contrargumentos
+
+| Objeción más fuerte | Prueba decisiva | Resultado defendido |
+|---|---|---|
+| Headcount suficiente, rol incumplible | Comprobar autoridad, competencia, información, plazo y recursos compartidos de cada slot. | Un corte deficiente localiza la oportunidad que falta; el mínimo coste muestra cómo recuperarla con el servicio conservado. |
+| Minutos ahorrados o Gap grande se denominan deuda probada | Conservar asignación aplicada, medida compatible, carga evitable atribuible y comparación longitudinal. | La cadena distingue la capacidad recuperada, la contribución entregada y el mecanismo de deuda; cada uno tiene un registro verificable. |
+
+### Incorporación quirúrgica
+
+**Impacto esperado:** Alto. **Riesgo:** Medio. **Esfuerzo:** Medio. **Prioridad:** Primera. **Tanda:** QEA-T079. **Estado:** aplicado en v0.7. Beneficio: Integra Gap/deuda y aplicación ética conservando la distinción de capacidad, contribución y efecto. Riesgo material: atribuir a un foro una validación que corresponde al argumento, o confundir versiones/medidas; se conserva el estado de cada fuente y se revalida el texto junto con sus receptores. El coste incluye releer fuentes, comprobar el retorno de enlaces, preservar y revisar las siete ediciones. Decisión: Iván autorizó fortalecer, incorporar y publicar; no se activan experimentos ni se envían contribuciones institucionales.
+
+**Ubicación:** inmediatamente antes del encabezado literal siguiente en la edición de origen v0.6.
+
+**Texto antes — completo del contexto afectado**
+
+```text
+12. Related work and scientific position
+```
+
+**Texto después — completo, aplicado**
+
+```text
+Demand, capacity, delivered contribution and accumulated debt
+
+The public Human Intelligence Gap record distinguishes demand, effective capacity and applied human intelligence in a decision window. Its momentary Gap is max(0, demand minus applied contribution); cumulative Human Intelligence Debt concerns the avoidable, architecture-attributable compensatory burden carried across decisions. These are complementary questions with distinct evidence. Sections 3–5 certify the feasible qualified opportunities; Section 6 records what actually entered the receiving decision; Sections 7–8 establish what the chosen evidence can identify about contribution; Section 9 repairs capacity while preserving service and accounting for generated work. Together they give the public research line an executable engineering route from a promised human role to a feasible, used and evidenced contribution. Numerical comparisons use compatible, qualified measures within each instrument; slot counts and person-hours do not become a universal intelligence unit.
+
+Section 9.1's HID_observed time share measures qualified avoidable-compensation burden in its declared period. Longitudinal attribution and a matched-service alternative establish the accumulated architectural burden; momentary Gap records retain their own demand and applied-contribution measures.
+
+This also sharpens the ethical application developed for the IEEE P7999 SG2 discussion: identify the judgment owed to an affected person, the qualified opportunity needed to exercise it, the work consuming that opportunity and who can change those conditions. A role assignment establishes accountability; the qualified graph and reservation establish exercisability; the contribution record establishes delivery. The counterfactual, matched-service comparison then decides which released work was avoidable compensation and whether the released opportunity was actually used. This chain makes the architecture, rather than a nominal human presence, the object of diagnosis and repair.
+[IM6] Abril Palma, I. Human Intelligence Gap and cumulative Human Intelligence Debt, public record and full-text research comments, 5 December 2026: https://github.com/dakleyer/structural-awareness-contributions/blob/31032a706b7f7ec908114e6423f4177bf617806e/submissions/itu-fg-tida/2026-theme-contributions/human-intelligence-gap-and-debt/README.md . See also 01K/01K-A01 for the separate runtime-capacity and architecture-measurement contracts. IEEE P7999 SG2 preparation is an author-side application; the public research record supplies the cited definitions.
+
+12. Related work and scientific position
+```
+
+**Identificación de edición — antes**
+
+```text
+Public preprint v0.6 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Identificación de edición — después**
+
+```text
+Public preprint v0.7 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Recepción cruzada: P1 conserva la pregunta; P2 el testigo de ruta; P3 la consulta y certificado; P4 la vigencia; R1 el coste y la transición; R2 la contribución cualificada; R3 el aviso y la respuesta. Las siete VNext registran sus dos lados; ningún receptor hereda una garantía distinta por enlazar el resultado.
+
+Firma: AGENT-IVAN-CODEX-QEA-THREE-REVIEWS-20261206; Iván Abril Palma; QEA-T079; SYNC-20261206-QEA-THREE-REVIEWS. Dos lecturas seriales del mismo agente; no se cuentan como nuevos revisores independientes.
