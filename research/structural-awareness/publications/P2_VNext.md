@@ -135,3 +135,11 @@ Justificación: Conserva la firma histórica y añade la procedencia de la incor
 Los 18 pares de cuerpo de esta tanda están aplicados: seis en P2, seis en R1 y seis en R3, incluida la precisión final del ejemplo de muestreo. Dos notas nativas de fuente se añadieron; las seis notas anteriores de R1 y las trece de R3 se conservan. Los tres cuerpos nativos coinciden literalmente con sus predecesores más los pares registrados. Se preservaron los bytes de las trece figuras y el contenido de las siete tablas. Las 74 páginas exportadas fueron revisadas visualmente. El verificador y su salida exacta se publican en [reproducción](reproduction/REPRODUCTION.md#tegrity-articles--three-proved-additions). Las ediciones anteriores conservan sus rutas y sus identidades de Drive. Ningún cambio editorial listo de esta tanda queda pendiente.
 
 Firma: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma.
+
+
+## Recepción de la segunda pasada Tegrity/corpus
+
+R2 v0.4 §9.5 calcula el trabajo total que una coordinación declarada genera antes de ofrecer capacidad. En su ejemplo, 0,6 horas directas por tipo se convierten en 1,2 y exceden una hora disponible; la alternativa con menor feedback necesita 0,75. La trayectoria común de P2 §3.3 sigue requiriendo sus propios controles y resultado aceptable: ninguna suma de OK reemplaza este presupuesto material. El cuerpo de P2 v0.5 se conserva; la relación está también en [R2](R2_VNext.md).
+
+
+Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.

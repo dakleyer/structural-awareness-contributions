@@ -149,3 +149,11 @@ Impacto Medio; riesgo Bajo; esfuerzo Bajo. Atribución y ruta de reproducción s
 Los 18 pares de cuerpo de esta tanda están aplicados: seis en P2, seis en R1 y seis en R3, incluida la precisión final del ejemplo de muestreo. Dos notas nativas de fuente se añadieron; las seis notas anteriores de R1 y las trece de R3 se conservan. Los tres cuerpos nativos coinciden literalmente con sus predecesores más los pares registrados. Se preservaron los bytes de las trece figuras y el contenido de las siete tablas. Las 74 páginas exportadas fueron revisadas visualmente. El verificador y su salida exacta se publican en [reproducción](reproduction/REPRODUCTION.md#tegrity-articles--three-proved-additions). Las ediciones anteriores conservan sus rutas y sus identidades de Drive. Ningún cambio editorial listo de esta tanda queda pendiente.
 
 Firma: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma.
+
+
+## Recepción de la segunda pasada Tegrity/corpus
+
+P3 v0.7 §6.2 conserva un menú pasivo suficiente tras pérdidas de raíces declaradas. Su coste es el del menú precomprometido; no se sustituye por el coste de peor rama, gasto esperado o transiciones de estado de R1. Una política dinámica que use fuentes falibles deberá incluir esa disponibilidad en sus estados y transiciones. El cuerpo de R1 v0.3 se conserva; la relación está también en [P3](P3_VNext.md).
+
+
+Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.

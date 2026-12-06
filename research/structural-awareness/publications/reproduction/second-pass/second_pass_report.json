@@ -1,0 +1,40 @@
+{
+  "scope": "Exact finite reconstructions and declared examples; no operational experiment",
+  "counts": {
+    "numerical_interface_models": 9375,
+    "refinement_comparisons": 37500,
+    "single_group_failure_profiles": 98304,
+    "overlapping_group_profiles": 110592,
+    "certificate_timing_profiles": 720,
+    "absorbing_reuse_cases": 504,
+    "workload_capacity_profiles": 20736,
+    "stable_workload_profiles": 16038,
+    "unstable_workload_profiles": 4698,
+    "workload_monotonicity_checks": 5346
+  },
+  "examples": {
+    "source_diversity": {
+      "copy_count_cost": 2,
+      "one_group_loss_cost": 5
+    },
+    "certificate_age": {
+      "base": "5006322640304958201999/102400000000000000000000",
+      "rate_per_minute": "5006322640304958201999/5120000000000000000000000",
+      "expiry_minutes": "18961289328250696633350/1668774213434986067333",
+      "expiry_decimal": 11.362405516334647,
+      "latency_minutes": 2,
+      "last_start_decimal": 9.362405516334647,
+      "start9_complete11": true,
+      "start10_complete12": false
+    },
+    "workload_feedback": {
+      "direct_hours_each": "3/5",
+      "capacity_hours_each": 1,
+      "before_hours_each": "6/5",
+      "after_hours_each": "3/4",
+      "maximum_symmetric_feedback_for_capacity": "2/5",
+      "hours_released_each": "9/20"
+    }
+  },
+  "failures": []
+}

@@ -7,15 +7,16 @@
   "articles": [
     {
       "id": "P1",
-      "drive": "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8",
-      "version": "v1.1",
+      "drive": "1WKPeaIgqJUv_Q0_zFBJC3MfajXq9y7rFTfKKy2VgC3g",
+      "version": "v1.2",
       "slug": "Obstruction_and_Interface_Sufficiency",
       "title": "El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto",
       "scope": "Static interface sufficiency and the coarsest stable memory for declared future operations.",
       "language": "es",
-      "predecessor_drive_id": "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
+      "predecessor_drive_id": "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8",
       "preserved_predecessor_drive_ids": [
-        "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU"
+        "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
+        "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8"
       ]
     },
     {
@@ -33,28 +34,30 @@
     },
     {
       "id": "P3",
-      "drive": "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0",
-      "version": "v0.6",
+      "drive": "1m5EADsb2l5mJPeHgENuUV_dkEICrqKA8WBAJkkBmvqw",
+      "version": "v0.7",
       "slug": "Minimal_Requalification_QUBO_Ising",
       "title": "De la obstrucción a la recalificación mínima — QUBO/Ising",
       "scope": "Exact minimum-cost query selection with QUBO/Ising encoding and witness-driven global certification.",
       "language": "es",
-      "predecessor_drive_id": "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
+      "predecessor_drive_id": "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0",
       "preserved_predecessor_drive_ids": [
-        "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs"
+        "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
+        "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0"
       ]
     },
     {
       "id": "P4",
-      "drive": "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ",
-      "version": "v0.5",
+      "drive": "1oBksnBiyu6_3LGtUxerAKMtMvPwLHfyHIeaKByCgfyg",
+      "version": "v0.6",
       "slug": "Adaptive_Quantum_Assessment_Requalification",
       "title": "Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto",
       "scope": "Adaptive assessment and quantified reuse of certificates under operator defects.",
       "language": "es",
-      "predecessor_drive_id": "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
+      "predecessor_drive_id": "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ",
       "preserved_predecessor_drive_ids": [
-        "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA"
+        "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
+        "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ"
       ]
     },
     {
@@ -82,15 +85,16 @@
     },
     {
       "id": "P6-R2",
-      "drive": "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA",
-      "version": "v0.3",
+      "drive": "1vAD82X8PRGoWqMnTuqXmmwXBuJIRmdTwqgY8O00Vf1M",
+      "version": "v0.4",
       "slug": "Effective_Human_Contribution",
       "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
       "scope": "Effective human contribution with jointly admissible qualified slots, shared execution resources and atomic reservation.",
       "language": "en",
-      "predecessor_drive_id": "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A",
+      "predecessor_drive_id": "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA",
       "preserved_predecessor_drive_ids": [
-        "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A"
+        "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A",
+        "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA"
       ]
     },
     {
@@ -423,23 +427,23 @@
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 12532,
-      "sha256": "c65a53b540ec58b5f02308c1c819cac2fe13088067e6b5e0fb17fad2d4bc3076"
+      "bytes": 14087,
+      "sha256": "568085f3fb16580ddb02b0fb7ef659b12e1df679f323ffcb1bf848b888bc1c7c"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 76479,
-      "sha256": "4d6ef5ab8b209d0400e37dfaa2af95cd8dbbbca356b054ea6fc691d45ebe15cd"
+      "bytes": 86453,
+      "sha256": "d4cb4d1f57a5b2c094b3ac5d6af2c8eb81f06d59125447938c192643b7f178bf"
     },
     {
       "file": "reproduction/REPRODUCTION.md",
-      "bytes": 8249,
-      "sha256": "f0176ec749ae90c8c1b54563be232d00855f0759266c7fe4856a3f23bf99acff"
+      "bytes": 9409,
+      "sha256": "20992ccad62357cfbcec6d72c5ba760eb4d4351eb68ce1546ee474635a814a23"
     },
     {
       "file": "articles.bib",
       "bytes": 3693,
-      "sha256": "c082cad2f0116d078776dfc631823d3d4d23f8e654110b2899d88f40436a58b4"
+      "sha256": "1fa35f6430e38a8615bdfbd9da88bcbae992d7b9430557def66e4c4ce0215bc9"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.2.md",
@@ -453,13 +457,13 @@
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 79298,
-      "sha256": "80db7263e59db8dacb76dcc2a1511e6dbba79de13714580aac642905378165f8"
+      "bytes": 96206,
+      "sha256": "6af1b845a61a5ee23c358710bfdf3b5feb357e3f8408dc3d5114749c17ce0214"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 178278,
-      "sha256": "47c0c418e8901577981baf4b0cb4dcb31d9653728260a3da13cced8878836df7"
+      "bytes": 179220,
+      "sha256": "58875f343f055fce50ecf5f56f716d1593955386bfb4070a69c1b8cc222373e5"
     },
     {
       "file": "reproduction/R2/verify_r2_strengthening.py",
@@ -578,18 +582,18 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 15521,
-      "sha256": "c2d9e4ea80e5ba15caa4225543aaf92add829192bdee024b5ca9ab770c3510b1"
+      "bytes": 27714,
+      "sha256": "796ed9bd49fa8a6d7d7f3dae3986e85baff73254a29714a5f472ffaf80d2900a"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 15236,
-      "sha256": "649d82d4e62da86ac609b0fa395fec8e3d9d50e9dd79c75346e314faca419b04"
+      "bytes": 28302,
+      "sha256": "a91b0d527e296817a4d5fea84452067f1dfccbe29c7d245b907632b047c40589"
     },
     {
       "file": "P4_VNext.md",
-      "bytes": 13833,
-      "sha256": "fb3512a83410dc528e19b8993d545cbec07a9a562bbbcd5f68d8a950669508a4"
+      "bytes": 27019,
+      "sha256": "98b45840d4dacdaf463418ea3d54a365e2700a4e0bd85b4898635aeb10e697db"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.3.md",
@@ -648,13 +652,13 @@
     },
     {
       "file": "P2_VNext.md",
-      "bytes": 12503,
-      "sha256": "48586a83ef3fe1d4b29c6ff1e11a96a2f79bc03faf0c47be7384573508998d2e"
+      "bytes": 13479,
+      "sha256": "70c6ad00527bdda0c5de8c67a12608379dbe814ecaa0a377d707f76007da93b8"
     },
     {
       "file": "R1_VNext.md",
-      "bytes": 16109,
-      "sha256": "2ac9ef0b23ce9d60c71f6cccc166c1033797e31fc6c6e4d9ec246770cf5a4fdb"
+      "bytes": 17017,
+      "sha256": "7af6d9ed939b75ed75f7b0812d3f7a6426550b207d467ecd75fc1338020b003f"
     },
     {
       "file": "reproduction/tegrity-articles/verify_additions.py",
@@ -700,6 +704,61 @@
       "file": "P7-R3_Prospective_Warning_Frontiers_v0.5.docx",
       "bytes": 2114432,
       "sha256": "b30a118f174b56e124bf1418ba4d30ba27e64480c5c5fb1d07ec3cb9f7f46c3d"
+    },
+    {
+      "file": "reproduction/second-pass/verify_second_pass.py",
+      "bytes": 9852,
+      "sha256": "5e1ce5c99caea488ee19468c5c7ee4320dd92874ca4267e08d4d1f77f46fb854"
+    },
+    {
+      "file": "reproduction/second-pass/second_pass_report.json",
+      "bytes": 1335,
+      "sha256": "344cc0cf1090614c424eb45ab90adff2371926737aaa09c2f934d2019d3f48f5"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.4.md",
+      "bytes": 78480,
+      "sha256": "3969fe04867b3c7e20ec8b8528d47f8a4d0d8951669a4356575dd09fb87d60d1"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.2.pdf",
+      "bytes": 1960964,
+      "sha256": "8e390273e49e970552a1fbb01edaf3eca87dcd54973893640ab20aa6d2542170"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.2.docx",
+      "bytes": 1822404,
+      "sha256": "6ba87020661510bb3d419174d766b1dd4b18e685507f6facec0029af145acfc9"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.7.pdf",
+      "bytes": 1947665,
+      "sha256": "ba7d9395263c3c31a7b95b982bdf8a4ebd9d8a8a56a08c1302a1448e71e61fa2"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.7.docx",
+      "bytes": 1781817,
+      "sha256": "15529c9932745515ca64c2257c23227b96620a26b9d9f82710cbdcabe455141e"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.6.pdf",
+      "bytes": 2182277,
+      "sha256": "e48f9da6fc96ee859128cc19d1bc61533d2d22f056fcc36d67984623523cb33b"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.6.docx",
+      "bytes": 4099577,
+      "sha256": "64abddaca2e735174dddc651a3761d21fb6797da635a860b1f7cd749230a2a35"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.4.pdf",
+      "bytes": 590459,
+      "sha256": "836ee2dcd1fc1b73501cf71f4e34b458cadcb4fe07515399c50887a9241ca88c"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.4.docx",
+      "bytes": 922584,
+      "sha256": "5344116837f812cf03a9ee619ccb75bf0b9dd40c5ae193f9daf9adc191deae0d"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -2021,6 +2080,599 @@
         "file": "reproduction/REPRODUCTION.md",
         "bytes": 7084,
         "sha256": "ab6f5eff4edd8284530c55c0250801706d2e591f49f8722ca9a237ebe6555d8e"
+      }
+    ]
+  },
+  "second_source_pass_strengthening": {
+    "task": "QEA-T076",
+    "reviewer": "AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206",
+    "source_main_commit": "590c284f4694424e440b1fba066d7ae14a4a9e50",
+    "source_pr58_head": "1a26d862b48616a803c577e184132a5714b43fbc",
+    "source_pr58_state": "open, not adopted as canonical by citation",
+    "substantive_units": 4,
+    "body_substitutions": {
+      "P1": 6,
+      "P3": 6,
+      "P4": 6,
+      "P6-R2": 5
+    },
+    "added_native_footnotes": {
+      "P6-R2": 1
+    },
+    "owner_reviews": [
+      "P1_VNext.md",
+      "P3_VNext.md",
+      "P4_VNext.md",
+      "R2_VNext.md"
+    ],
+    "receiver_reviews": [
+      "P2_VNext.md",
+      "R1_VNext.md",
+      "R3_VNext.md"
+    ],
+    "main_review": "REVISION_HISTORY.md#segunda-pasada-de-fortalecimiento--tegrity-y-corpus",
+    "native_review_id": "1sIc8f9ETkdqSJH_uHHrbCvTHAkFWxp3hzo0LK8Sx86c",
+    "native_r2_review_id": "1rCTtBPnBxgoce5kF_PoDSof4LOpVq9atM6aoLQfTBhM",
+    "native_index_id": "1kvoJ9wlb_oFiLvGK3-pdpGvjAR9fSroV9gllujkZWoQ",
+    "applied": true,
+    "ready_editorial_pending": 0,
+    "source_corpus_modified": false,
+    "checks": {
+      "scope": "Exact finite reconstructions and declared examples; no operational experiment",
+      "counts": {
+        "numerical_interface_models": 9375,
+        "refinement_comparisons": 37500,
+        "single_group_failure_profiles": 98304,
+        "overlapping_group_profiles": 110592,
+        "certificate_timing_profiles": 720,
+        "absorbing_reuse_cases": 504,
+        "workload_capacity_profiles": 20736,
+        "stable_workload_profiles": 16038,
+        "unstable_workload_profiles": 4698,
+        "workload_monotonicity_checks": 5346
+      },
+      "examples": {
+        "source_diversity": {
+          "copy_count_cost": 2,
+          "one_group_loss_cost": 5
+        },
+        "certificate_age": {
+          "base": "5006322640304958201999/102400000000000000000000",
+          "rate_per_minute": "5006322640304958201999/5120000000000000000000000",
+          "expiry_minutes": "18961289328250696633350/1668774213434986067333",
+          "expiry_decimal": 11.362405516334647,
+          "latency_minutes": 2,
+          "last_start_decimal": 9.362405516334647,
+          "start9_complete11": true,
+          "start10_complete12": false
+        },
+        "workload_feedback": {
+          "direct_hours_each": "3/5",
+          "capacity_hours_each": 1,
+          "before_hours_each": "6/5",
+          "after_hours_each": "3/4",
+          "maximum_symmetric_feedback_for_capacity": "2/5",
+          "hours_released_each": "9/20"
+        }
+      },
+      "failures": []
+    },
+    "preservation": {
+      "exact_body_readback": true,
+      "previous_figures_same_bytes": 21,
+      "previous_tables_same_content": 7,
+      "old_native_footnotes_preserved": 13,
+      "pdf_pages_reviewed": 64,
+      "pages": {
+        "P1": 13,
+        "P3": 14,
+        "P4": 13,
+        "P6-R2": 24
+      },
+      "predecessors_native_exact": 7,
+      "previous_reading_editions_preserved": true
+    },
+    "source_scope": {
+      "main_files_screened": 72,
+      "main_characters": 2356536,
+      "coverage": "Content/mechanism screening; targeted detailed readings of passages supporting or limiting selected additions, not an exhaustive proof re-audit of every file",
+      "historical_tegrity_scope": "Retained 37-article and 13-UC21 publication catalogue from T075; renewed mechanism reading of selected source field notes and theoretical sources; no live catalogue certification",
+      "sources": [
+        {
+          "path": "research/ecosystem-awareness/baseline/00E_A01_MICROSOFT_AGENT_365_IMPLEMENTATION_PROFILE_v0.1.md",
+          "git_blob": "637ab70886f96250661917ba64727a6a094d8187",
+          "bytes": 30308,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00E_A01_MICROSOFT_AGENT_365_IMPLEMENTATION_PROFILE_v0.2_DRAFT.md",
+          "git_blob": "7ee0e1235bbb04d5a2565c60d503cb2eb44fcf89",
+          "bytes": 34866,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00E_A02_LANGGRAPH_LANGSMITH_IMPLEMENTATION_PROFILE_v0.1.md",
+          "git_blob": "7ddbe204bf2ca55a6c8d98a8303382ae45640121",
+          "bytes": 23387,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00E_A02_LANGGRAPH_LANGSMITH_IMPLEMENTATION_PROFILE_v0.2_DRAFT.md",
+          "git_blob": "b38166654b365d66499b94415fd1855b73bb9426",
+          "bytes": 27053,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00E_CASE_STUDY_EXTENSIBILITY_PROFILE_v0.1.md",
+          "git_blob": "7bdd98694ef48dc96c0158fda3412e36e2bc0617",
+          "bytes": 6176,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00E_FAILURE_MODES_100M_TOKEN_COMPOUNDING_v0.1.md",
+          "git_blob": "4353ca366c601d7b3d12cca8a40f0a567a7d574b",
+          "bytes": 76398,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00E_SUCCESS_MODEL_CASE_QUALIFIED_SYNTHESIS_v0.1.md",
+          "git_blob": "bd0edb2d4cae59ca2f1e33a8aafb04e46b520629",
+          "bytes": 3873,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_A01_FIWARE_NGSI_LD_IMPLEMENTATION_PROFILE_v0.1.md",
+          "git_blob": "8c833c8cd029caded1732c09d4f09e1292320976",
+          "bytes": 26783,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_A01_FIWARE_NGSI_LD_IMPLEMENTATION_PROFILE_v0.2_DRAFT.md",
+          "git_blob": "05ee32c0359eff0631b956f33ee2afa65ee175d9",
+          "bytes": 31623,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_A02_AWS_IOT_TWINMAKER_CORE_IMPLEMENTATION_PROFILE_v0.1.md",
+          "git_blob": "58c6be82a27bc11a04aae23c82f34c34395e449c",
+          "bytes": 27612,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_A02_AWS_IOT_TWINMAKER_CORE_IMPLEMENTATION_PROFILE_v0.2_DRAFT.md",
+          "git_blob": "68f6d039a96142ce9996c27bbd90081a1ad191cf",
+          "bytes": 32444,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_CASE_STUDY_EXTENSIBILITY_PROFILE_v0.1.md",
+          "git_blob": "ece92d65f7be2bfe09989fa6e09642e829fa2552",
+          "bytes": 5048,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_FAILURE_MODE_SMART_CITY_MOBILITY_SYSTEMIC_DIVERGENCE_v0.1.md",
+          "git_blob": "442e205c4ea1a6b79094f81399721f28cbc2f610",
+          "bytes": 32355,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_FAILURE_MODE_SMART_CITY_MOBILITY_SYSTEMIC_DIVERGENCE_v0.2_DRAFT.md",
+          "git_blob": "1fb5bfe1913ae3b4527c0af7acbb2a0f517b57e9",
+          "bytes": 51526,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_FAILURE_MODE_SMART_CITY_MOBILITY_SYSTEMIC_DIVERGENCE_v0.2_FREEZE_EDITION.md",
+          "git_blob": "4f3a054dba0f23a000acc25222c6279ef72e2e7e",
+          "bytes": 59777,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00F_SUCCESS_MODEL_CASE_SHARED_CAPACITY_REQUALIFICATION_v0.1.md",
+          "git_blob": "d4e421f563ceb07b6c86df6e0f2923bd5dc5aee4",
+          "bytes": 2995,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_A01_AWS_STEP_FUNCTIONS_RDS_IMPLEMENTATION_PROFILE_v0.1_DRAFT.md",
+          "git_blob": "894f2b03361d239b1ba5c45b9fd7815b6899b8cc",
+          "bytes": 17673,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_A01_AWS_STEP_FUNCTIONS_RDS_IMPLEMENTATION_PROFILE_v0.2_DRAFT.md",
+          "git_blob": "d9ff4c4fb7bcbdf95f9af489ee977caf743eb3f3",
+          "bytes": 25487,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_CASE_STUDY_EXTENSIBILITY_PROFILE_v0.1.md",
+          "git_blob": "afd146777f3a570b2ac5302487cc2843a3ccce28",
+          "bytes": 4514,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_FAILURE_MODE_SEMANTIC_TOCTOU_v0.1.md",
+          "git_blob": "9b1278aa63b9c602f9f34017ea1229bf54cf6384",
+          "bytes": 27351,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_FAILURE_MODE_SEMANTIC_TOCTOU_v0.2_DRAFT.md",
+          "git_blob": "bea54cfd240383ea6c06720a47dff6ffc24ed8c9",
+          "bytes": 53030,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_FAILURE_MODE_SEMANTIC_TOCTOU_v0.3_DRAFT.md",
+          "git_blob": "4b5460e4579742986dc1b7f9c3627cea50b4de96",
+          "bytes": 58569,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_FAILURE_MODE_SEMANTIC_TOCTOU_v0.4_DRAFT.md",
+          "git_blob": "c5eaf600155f6fb027afd3b3e7848544f24005cc",
+          "bytes": 64161,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_FAILURE_MODE_SEMANTIC_TOCTOU_v0.5_DRAFT.md",
+          "git_blob": "a7326685ad71b8de28c94b79b3058275ffac3366",
+          "bytes": 69641,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_FAILURE_MODE_SEMANTIC_TOCTOU_v0.5_FREEZE_EDITION.md",
+          "git_blob": "9478116e0e7d1ce6d875312f13b52e83cb3685c8",
+          "bytes": 82689,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_FAILURE_MODE_SEMANTIC_TOCTOU_v0.5_READER_EDITION.md",
+          "git_blob": "4e5a2b7693f51d8eb31a776fad105e5a5989fa67",
+          "bytes": 72785,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00I_SUCCESS_MODEL_CASE_ACTION_TIME_REQUALIFICATION_v0.1.md",
+          "git_blob": "20d416a61ba125b0804fa0d01ba12185bda676ee",
+          "bytes": 2658,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00J_A01_PANODYSSEY_TEMS_RIGHTS_PORTABILITY_IMPLEMENTATION_PROFILE_v0.1_DRAFT.md",
+          "git_blob": "fbcaffa0a7097027e3c46271874823e13b9449a5",
+          "bytes": 36965,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00J_CASE_STUDY_EXTENSIBILITY_PROFILE_v0.1.md",
+          "git_blob": "b80969c8be13d7b5b710870457b1474ac8dc9880",
+          "bytes": 8365,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00J_FAILURE_MODE_RIGHTS_PROVENANCE_INVERSION_v0.1_DRAFT.md",
+          "git_blob": "17616f2495ccfc08828fed49d4f566f718e67eee",
+          "bytes": 62811,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00J_SUCCESS_MODEL_CASE_PROPOSITION_SCOPED_PROVENANCE_v0.1.md",
+          "git_blob": "994783f57be89805d3b737c1337af1df0970e4e9",
+          "bytes": 3926,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00M_A01_MECHANISM_TO_REQUIREMENTS_TRACEABILITY_v0.1_WORKING_PROPOSAL.md",
+          "git_blob": "1aafa27b9594ab62c88f6ed770f8cc14685a1e39",
+          "bytes": 7497,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.6_RESEARCH_NOTE.md",
+          "git_blob": "d37d6fea5eb8573eb3a87c013a3294066275add1",
+          "bytes": 41148,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md",
+          "git_blob": "ce1429f3c15102974fe1a1f94e3c1108e2983bc3",
+          "bytes": 45657,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/01E_EA_DAOS_MODEL_CASE_INTERFACE_ANNEX_v0.1.md",
+          "git_blob": "91222e87d2fcc7933af576af4e84674befd2105f",
+          "bytes": 11289,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/01F_EA_FG_TIDA_SPECIFICATION_PREPARATION_ANNEX_v0.1_DRAFT.md",
+          "git_blob": "0057ddae2fcd15bf87cdc17f59cc4dcd6024ce23",
+          "bytes": 38014,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/01F_EA_FG_TIDA_SPECIFICATION_PREPARATION_ANNEX_v0.2_DRAFT.md",
+          "git_blob": "80f5a12889f3d6a83cce0cf158ec2e653ed45111",
+          "bytes": 47274,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/01I_AGENTIC_CITIZENSHIP_CONTRACT_HUMAN_GOVERNED_PARTICIPATION_PROFILE_v0.1.md",
+          "git_blob": "6c3d8f0001b51d2863d39858dd3622556baf9303",
+          "bytes": 17176,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/01K_A01_HUMAN_CAPACITY_HID_COMPONENT_SPEC_v0.1.md",
+          "git_blob": "a60ea6991692dd0666203bb99e89b25564628745",
+          "bytes": 50615,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/01K_A01_HUMAN_CAPACITY_HID_COMPONENT_VERIFICATION_v0.1.md",
+          "git_blob": "a7b92744291f58d27e1dee84dccf0f828c33589d",
+          "bytes": 12083,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/01K_A02_HID_SECOND_ORDER_ECONOMIC_ACCELERATION_RESEARCH_NOTE_v0.1.md",
+          "git_blob": "15c7b37f860c84cb1ba55a2a7488812684b37dc8",
+          "bytes": 25373,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/01K_HUMAN_INTELLIGENCE_CAPACITY_ESCALATION_AND_DEBT_PROFILE_v0.1.md",
+          "git_blob": "fe4830b7dbcf70cc8368fef5b5f4b2f70cf62d5f",
+          "bytes": 46635,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/03_FUNCTIONAL_ARCHITECTURE_v0.4.part01.md",
+          "git_blob": "94c8427bdf9c7c088ff12fba992d440f7636d184",
+          "bytes": 18586,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/03_FUNCTIONAL_ARCHITECTURE_v0.4.part02.md",
+          "git_blob": "611cb11ef172e5d47a7e583149d6c915de268a53",
+          "bytes": 18475,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/03_FUNCTIONAL_ARCHITECTURE_v0.4.part03.md",
+          "git_blob": "b9bdc929a8bde366c0fab20cc4ff43a4082b4454",
+          "bytes": 8724,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/04_EA_ABCD_RECOGNITION_AND_INTERFACE_MAP_v0.1_WORKING_PROPOSAL.md",
+          "git_blob": "63ceba1e68fb500b9b4f32226b1a1b9622705add",
+          "bytes": 19479,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md",
+          "git_blob": "9ff2e7efe32bce55e33d77473b9f832e0a631ab0",
+          "bytes": 96126,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/04_INPUT_INTERFACE_CONTRACT/04_INPUT_INTERFACE_CONTRACT_v0.4.md",
+          "git_blob": "407a009999326cd051cb26e003ad78f8cf8e3162",
+          "bytes": 121045,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/05A_FG_TIDA_CURRENT_STATE_CONFORMANCE_BRIDGE_v0.1.md",
+          "git_blob": "9e45a77ed0093e7e3d9e1c97317cd9a588221e06",
+          "bytes": 22033,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/05_CROSS_THEME_INTERFACE_CONTRACTS_v0.4.part01.md",
+          "git_blob": "a8e3196a6a3be79e3723db44d7f49457d2776f72",
+          "bytes": 13984,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/05_CROSS_THEME_INTERFACE_CONTRACTS_v0.4.part02.md",
+          "git_blob": "b4fe419a370b785df52a201d1381447ae60bacae",
+          "bytes": 13729,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/ecosystem-awareness/baseline/05_CROSS_THEME_INTERFACE_CONTRACTS_v0.4.part03.md",
+          "git_blob": "1e4b66a76a530d5ebd678b35f10592e81618fbf0",
+          "bytes": 9981,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/ARTICLE_REVIEW_ESSENTIALS_v0.1.md",
+          "git_blob": "75b9312561fe7ed75b4176f55a7943ea8dcdd648",
+          "bytes": 30739,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/A_APRIME_OPEN_SEMANTIC_TRANSFER_BETWEEN_AGENT_ECOSYSTEMS_v0.1.md",
+          "git_blob": "66b9f475940de3e3f8322b39ab09404a7b38f055",
+          "bytes": 42393,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/EDITORIAL_MATHEMATICAL_AUDIT_PART_I_II_2026-10-27.md",
+          "git_blob": "23107d050136d491ad655b9dd3cb204b7e47895a",
+          "bytes": 40532,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/MAP_FLOW_EPISTEMIC_DISTANCE_PROGRAMME_BRIDGE_v0.1_DRAFT.md",
+          "git_blob": "0bb97b60253ed856447b8f5d3f1a8e6610a57da1",
+          "bytes": 49482,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/METASYNTACTIC_UTILITY_CLASS_THEOREMS_v0.1.md",
+          "git_blob": "dac2fda85a2c25497c6ad94028104582731eace7",
+          "bytes": 63287,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/METASYNTACTIC_UTILITY_SOURCE_PROVENANCE_v0.1.md",
+          "git_blob": "5436741e581a1c091209bc96a88d2b494bab2126",
+          "bytes": 24306,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/OPEN_WORLD_AGENTIC_INTERACTION_INDETERMINACY_L1_EXTENSION_v0.1.md",
+          "git_blob": "a1c421e033c9e93e0e3b73be60750f660127570c",
+          "bytes": 65101,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/README.md",
+          "git_blob": "9b5974f51fce692e1cbf8238c93d6c659f7ea519",
+          "bytes": 14916,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/SA_COLLECTIVE_RESIDUAL_INTERSECTION_AND_EVENT_PROMOTION_v0.1.md",
+          "git_blob": "b6bd149cb9c770f092cec4e5d41c68c5a2d9712c",
+          "bytes": 19822,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/SA_COLLECTIVE_RESIDUAL_INTERSECTION_AND_OPPORTUNITY_v0.1.md",
+          "git_blob": "4dd6c440e5264aeaccf8055d18ae8c280b840896",
+          "bytes": 17209,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/SA_CROSS_AGENT_RESIDUAL_INTERSECTION_AND_EVOLUTIONARY_OPPORTUNITY_v0.1.md",
+          "git_blob": "e6c8d48b4dc035cccd8d7cf8980312a27764a785",
+          "bytes": 13470,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/SA_METAEXISTENCE_CONTEXT_AND_EVALUABILITY_CALCULUS_v0.1.md",
+          "git_blob": "60a39d24f016b0534600f867c8f386a53c0d95b2",
+          "bytes": 29801,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/SA_META_VALUE_AND_CONTEXT_SYNTAX_REQUALIFICATION_TWO_PHASE_v0.1.md",
+          "git_blob": "4181d7881d125a0bf5f9fb9c93219ddce154c975",
+          "bytes": 41889,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/SA_MULTIAGENT_COMMON_RESIDUAL_AND_ARRIVAL_v0.1.md",
+          "git_blob": "4cb67a291372c2b6342edc3c35ff01bc596f29ea",
+          "bytes": 11550,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "research/structural-awareness/SA_OPERATIONAL_RESIDUAL_AND_ONLINE_CONTEXT_PLASTICITY_v0.1.md",
+          "git_blob": "c6c655cab99ebf4d0d62ba8a87bc453a1e0cd88e",
+          "bytes": 8800,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "standards/minimum-sufficient-control/00_CANONICAL_MSCA_ARCHITECTURE.md",
+          "git_blob": "ab03b11a6b91a156eaa22f76f4959d5ac530f52b",
+          "bytes": 37515,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "standards/minimum-sufficient-control/01_ACC_LINEAGE_IDENTITY_AUTHORITY_BINDING_PROFILE.md",
+          "git_blob": "6059423eb0e2eca5a1281225e117f9f5017e3286",
+          "bytes": 21471,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "standards/minimum-sufficient-control/02_MSCA_ARCHITECTURAL_ROLE.md",
+          "git_blob": "64d521e28eba0d4c751408257cdfaab19879d66e",
+          "bytes": 19628,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "standards/minimum-sufficient-control/03_MSCA_ECOSYSTEM_COMPOSITION_AND_CONTROL.md",
+          "git_blob": "e30c89b0cf4157918088374504941826d7c015a9",
+          "bytes": 28713,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        },
+        {
+          "path": "standards/minimum-sufficient-control/04_CANONICAL_MSCA_OPERATION_AND_REPOSITIONING.md",
+          "git_blob": "9cfd465bf74c968eea92e0ce5f95b91dbd90d1bb",
+          "bytes": 41235,
+          "scope": "Screened for mechanisms, examples and consistency; selected primary passages identified in review"
+        }
+      ],
+      "additional_primary": {
+        "path": "research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/review/incremental-audit-2026-10-26/GENERATIVE_DEVELOPMENT_2026-10-28.md",
+        "commit": "1a26d862b48616a803c577e184132a5714b43fbc",
+        "section": "DG2",
+        "state": "open draft"
+      }
+    },
+    "previous_file_records": [
+      {
+        "file": "PUBLICATIONS.md",
+        "bytes": 12532,
+        "sha256": "c65a53b540ec58b5f02308c1c819cac2fe13088067e6b5e0fb17fad2d4bc3076"
+      },
+      {
+        "file": "P1_VNext.md",
+        "bytes": 15521,
+        "sha256": "c2d9e4ea80e5ba15caa4225543aaf92add829192bdee024b5ca9ab770c3510b1"
+      },
+      {
+        "file": "P3_VNext.md",
+        "bytes": 15236,
+        "sha256": "649d82d4e62da86ac609b0fa395fec8e3d9d50e9dd79c75346e314faca419b04"
+      },
+      {
+        "file": "P4_VNext.md",
+        "bytes": 13833,
+        "sha256": "fb3512a83410dc528e19b8993d545cbec07a9a562bbbcd5f68d8a950669508a4"
+      },
+      {
+        "file": "R2_VNext.md",
+        "bytes": 79298,
+        "sha256": "80db7263e59db8dacb76dcc2a1511e6dbba79de13714580aac642905378165f8"
+      },
+      {
+        "file": "P2_VNext.md",
+        "bytes": 12503,
+        "sha256": "48586a83ef3fe1d4b29c6ff1e11a96a2f79bc03faf0c47be7384573508998d2e"
+      },
+      {
+        "file": "R1_VNext.md",
+        "bytes": 16109,
+        "sha256": "2ac9ef0b23ce9d60c71f6cccc166c1033797e31fc6c6e4d9ec246770cf5a4fdb"
+      },
+      {
+        "file": "R3_VNext.md",
+        "bytes": 178278,
+        "sha256": "47c0c418e8901577981baf4b0cb4dcb31d9653728260a3da13cced8878836df7"
+      },
+      {
+        "file": "REVISION_HISTORY.md",
+        "bytes": 76479,
+        "sha256": "4d6ef5ab8b209d0400e37dfaa2af95cd8dbbbca356b054ea6fc691d45ebe15cd"
+      },
+      {
+        "file": "articles.bib",
+        "bytes": 3693,
+        "sha256": "c082cad2f0116d078776dfc631823d3d4d23f8e654110b2899d88f40436a58b4"
+      },
+      {
+        "file": "reproduction/REPRODUCTION.md",
+        "bytes": 8249,
+        "sha256": "f0176ec749ae90c8c1b54563be232d00855f0759266c7fe4856a3f23bf99acff"
       }
     ]
   }

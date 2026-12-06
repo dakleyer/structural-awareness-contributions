@@ -175,3 +175,143 @@ La reconstrucción estándar comprueba 5.832 modelos de refinamiento (17.496 par
 P2 v0.5 añade la intersección no vacía entre trayectorias aceptables y todos los controles obligatorios, con un núcleo de conflicto mínimo por inclusión. P1 sigue probando suficiencia de una interfaz para la operación declarada y su memoria futura. Una representación suficiente puede describir perfectamente un problema sin solución común; una trayectoria existente no garantiza que la interfaz permita decidirla. Los dos certificados se complementan sin sustituirse. El cuerpo de P1 v1.1 permanece idéntico. Véase [P2 y sus pares aplicados](P2_VNext.md).
 
 Revisión: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma. Comentario de relación registrado también en el documento emisor.
+
+
+## Segunda pasada — v1.2 incorporada
+
+P1-N1 mide precisión de una cantidad numérica con unidades fijadas. P3-V4 compra distinciones resistentes a pérdidas de origen, no una cota numérica gratuita. P4-R4 conserva la cota aplicable durante el uso; sus límites de edad pertenecen a la cualificación del certificado. Se mantienen los roles A/B/C/D y UNKNOWN fuera de cualquier escala ordinal.
+
+### P1-S2-01 — Identifica la edición actual.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P1 v1.1. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.1
+```
+
+Texto después — aplicado completo:
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.2
+```
+
+Justificación: Identifica la edición actual.
+
+### P1-S2-02 — Integra el nuevo resultado en el resumen.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P1 v1.1. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+El desarrollo conecta los resultados del corpus con la reparación diferida y la delegación UC21. Su valor positivo es adquirir la distinción pertinente, conservar pruebas válidas y evitar reconstrucciones innecesarias. La orientación cuántica concreta una familia de selección de consultas que desarrolla el Artículo 3. [1–7,13] Se añade una condición dinámica de suficiencia, un refinamiento finito mínimo de la interfaz y una palabra testigo que identifica la distinción requerida por el siguiente uso.
+```
+
+Texto después — aplicado completo:
+
+```text
+El desarrollo conecta los resultados del corpus con la reparación diferida y la delegación UC21. Su valor positivo es adquirir la distinción pertinente, conservar pruebas válidas y evitar reconstrucciones innecesarias. La orientación cuántica concreta una familia de selección de consultas que desarrolla el Artículo 3. [1–7,13] Se añade una condición dinámica de suficiencia, un refinamiento finito mínimo de la interfaz y una palabra testigo que identifica la distinción requerida por el siguiente uso. La respuesta numérica recibe además un radio de error óptimo por fibra, con un ejemplo de dos resúmenes de igual tamaño que sólo uno satisface la tolerancia.
+```
+
+Justificación: Integra el nuevo resultado en el resumen.
+
+### P1-S2-03 — Añade la sección completa con prueba, ejemplo y contrato de uso.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P1 v1.1. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+4. El teorema de la obstrucción, con dos instancias
+```
+
+Texto después — aplicado completo:
+
+```text
+3.2. Precisión de una respuesta numérica: cuánto pierde exactamente el resumen
+
+D3-S1 caracteriza respuestas exactas. Si la pregunta receptora pide una cantidad q:W→R con valores y unidades definidos sobre un W finito no vacío, puede fijar una tolerancia absoluta η en lugar de exigir igualdad. Esta extensión se refiere a esa cantidad numérica; justified, not-justified y not-evaluable conservan sus significados propios. Para cada salida s de o, sean m_s=min{q(w):o(w)=s} y M_s=max{q(w):o(w)=s}. [4, §§5–6]
+
+Proposición D3-N1 — radio exacto de una interfaz numérica. El menor error absoluto garantizable por un decodificador numérico de o es
+E*(o)=min_d max_w |d(o(w))−q(w)|=(1/2)max_s(M_s−m_s).
+Lo alcanza d*(s)=(m_s+M_s)/2. Por tanto existe una respuesta con error máximo η si y sólo si cada fibra tiene diámetro como máximo 2η.
+
+Prueba. Dentro de una fibra, para cualquier valor comunicado z, |M_s−m_s|≤|M_s−z|+|z−m_s|. Alguno de los dos errores es al menos la mitad del diámetro. El punto medio alcanza exactamente esa mitad para todos los valores de la fibra. Tomar el máximo sobre fibras demuestra la igualdad y el criterio de tolerancia. Si o′ refina o, cada nueva fibra es un subconjunto de una antigua y E*(o′)≤E*(o). ∎
+
+Ejemplo con la misma cantidad de datos. Cuatro estados admitidos tienen riesgos 0,01; 0,03; 0,07; 0,09. Un resumen de dos clases que agrupe {0,01;0,03} y {0,07;0,09} tiene E*=0,01. Otro resumen de dos clases que agrupe {0,01;0,09} y {0,03;0,07} tiene E*=0,04. Ambos entregan una de dos etiquetas; sólo el primero cumple η=0,015. El tamaño del mensaje no decide su suficiencia.
+
+Para la pregunta «¿q≤0,05?», la primera agrupación permite resolver ambas clases. En la segunda, cada clase admite respuestas opuestas. El receptor puede comunicar el intervalo [m_s,M_s], afirmar el umbral si M_s≤τ, rechazarlo si m_s>τ y conservar not-evaluable para esa pregunta cuando el intervalo cruza τ. Una estimación central por sí sola no certifica el umbral. La conclusión sobre riesgo tampoco constituye autorización de la operación.
+
+El resultado ofrece dos productos: una cota cuantitativa del error preservado y un testigo extremo que dirige la siguiente consulta hacia la fibra que impide la tolerancia. El Artículo 3 decide cómo adquirir esa distinción; el Artículo 4 mantiene vigente la cota que la utiliza. Son versiones operativas del principio de relevancia para la pregunta, no una nueva medida global del residual. La reconstrucción enumera decodificadores sobre una rejilla que contiene todos los puntos medios de sus instancias y contrasta además cada refinamiento. [21]
+
+4. El teorema de la obstrucción, con dos instancias
+```
+
+Justificación: Añade la sección completa con prueba, ejemplo y contrato de uso.
+
+### P1-S2-04 — Conecta el resultado con el producto del artículo.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P1 v1.1. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Ecosystem Awareness aporta una capacidad general de conservar fronteras y evidencias revisables, reconocer esa pérdida, conseguir la distinción pertinente y conservar las pruebas que siguen siendo aplicables. El corpus ofrece clases positivas de información, reducción de trabajo y plasticidad operacional que sustentan esa aportación. Su unión con cuántica se vuelve concreta al mantener cualificado el problema que se calcula y al seleccionar, con verificación posterior, la recalificación necesaria. La suficiencia dinámica añade un producto verificable: la memoria estable y la secuencia de uso que justifica cada nueva distinción.
+```
+
+Texto después — aplicado completo:
+
+```text
+Ecosystem Awareness aporta una capacidad general de conservar fronteras y evidencias revisables, reconocer esa pérdida, conseguir la distinción pertinente y conservar las pruebas que siguen siendo aplicables. El corpus ofrece clases positivas de información, reducción de trabajo y plasticidad operacional que sustentan esa aportación. Su unión con cuántica se vuelve concreta al mantener cualificado el problema que se calcula y al seleccionar, con verificación posterior, la recalificación necesaria. La suficiencia dinámica añade un producto verificable: la memoria estable y la secuencia de uso que justifica cada nueva distinción. La respuesta numérica recibe además un radio de error óptimo por fibra, con un ejemplo de dos resúmenes de igual tamaño que sólo uno satisface la tolerancia.
+```
+
+Justificación: Conecta el resultado con el producto del artículo.
+
+### P1-S2-05 — Añade las fuentes y la ruta exacta de reconstrucción.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P1 v1.1. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Anexo B. Versión y firma
+```
+
+Texto después — aplicado completo:
+
+```text
+[21] Reconstrucción exacta de la segunda pasada Tegrity/corpus, QEA-T076: radio numérico, diversidad de fuentes, vida útil y carga realimentada. Código y resultados: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py
+Anexo B. Versión y firma
+```
+
+Justificación: Añade las fuentes y la ruta exacta de reconstrucción.
+
+### P1-S2-06 — Registra la incorporación y conserva la procedencia anterior.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P1 v1.1. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Versión 1.1. Contribution ID QEA-C-CORPUS-P1-11; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida con reconstrucción matemática exacta. Procedencia conservada: v1.0 QEA-C-INTEGRATE-D3-10, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; la reconstrucción anterior mantiene la atribución ya registrada en este anexo. Fuentes y colaboradores conservan su autoría; no se asignan nuevas coautorías.
+```
+
+Texto después — aplicado completo:
+
+```text
+Versión 1.1. Contribution ID QEA-C-CORPUS-P1-11; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida con reconstrucción matemática exacta. Procedencia conservada: v1.0 QEA-C-INTEGRATE-D3-10, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; la reconstrucción anterior mantiene la atribución ya registrada en este anexo. Fuentes y colaboradores conservan su autoría; no se asignan nuevas coautorías.
+
+Edición actual incorporada v1.2: QEA-C-S2-P1-12; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. Se añaden prueba y ejemplo de esta segunda pasada; se conservan todas las figuras, tablas, fuentes y resultados anteriores. Predecesor v1.1: https://docs.google.com/document/d/1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8/edit . Pares aplicados en la misma P1_VNext.
+```
+
+Justificación: Registra la incorporación y conserva la procedencia anterior.
+
+
+Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.
+
+
+### Comprobación de preservación y cierre de esta incorporación
+
+Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.

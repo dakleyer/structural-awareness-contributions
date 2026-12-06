@@ -169,3 +169,150 @@ Se conservaron por identidad binaria las 21 figuras de estas cuatro fuentes y po
 La reconstrucción estándar comprueba 5.832 modelos de refinamiento (17.496 pares), 43.008 modelos de consultas, 11.664 trazas terminales de operadores, 5.625 modelos de recursos (22.500 controles duales) y seis intercalaciones de reserva, sin comprobaciones fallidas. El informe distingue las trazas terminales de la construcción absorbente de primer paso; son reconstrucciones finitas, no nuevas mediciones de campo.
 
 [Programa y resultados](reproduction/REPRODUCTION.md#corpus-to-articles--four-proved-additions). Los enlaces de PR58 y PR60 fijan sus cabezas abiertas: se atribuye su contribución sin presentar esos PR como incorporados al canon. Los cambios listados están aplicados; no constituyen una cola pendiente.
+
+
+## Segunda pasada — v0.6 incorporada
+
+La cota de precisión de P1 se usa sólo si su dominio sigue cualificado. A4-R4 añade el tiempo de terminar la renovación, que una decisión de R3 necesita antes de su corte útil; caducar una garantía no significa predecir que ocurra el fallo. El comentario receptor está en R3. La copia de un certificado no reinicia ni reduce por sí misma la edad o el riesgo.
+
+### P4-S2-01 — Identifica la edición actual.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P4 v0.5. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.5
+```
+
+Texto después — aplicado completo:
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.6
+```
+
+Justificación: Identifica la edición actual.
+
+### P4-S2-02 — Integra el nuevo resultado en el resumen.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P4 v0.5. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Se desarrollan dos vías positivas de conservación: restricción del problema y transporte por reexpresión unitaria fiel. La comparación R2 → congelación → R3 fija el mecanismo general antes del cambio específico y admite evidencia legítima durante la operación. Tres pruebas de cambio y dos controles positivos registran preparación, adaptación, precisión y continuidad. [1–5] Una tercera ruta reutiliza certificados fuera de la cobertura anterior mediante defectos operatoriales verificados y una cota corregida que todavía puede satisfacer el umbral.
+```
+
+Texto después — aplicado completo:
+
+```text
+Se desarrollan dos vías positivas de conservación: restricción del problema y transporte por reexpresión unitaria fiel. La comparación R2 → congelación → R3 fija el mecanismo general antes del cambio específico y admite evidencia legítima durante la operación. Tres pruebas de cambio y dos controles positivos registran preparación, adaptación, precisión y continuidad. [1–5] Una tercera ruta reutiliza certificados fuera de la cobertura anterior mediante defectos operatoriales verificados y una cota corregida que todavía puede satisfacer el umbral. La nueva ventana de continuidad transforma el margen certificado y su deriva en una fecha límite de renovación que incluye la latencia de completar el trabajo.
+```
+
+Justificación: Integra el nuevo resultado en el resumen.
+
+### P4-S2-03 — Añade la sección completa con prueba, ejemplo y contrato de uso.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P4 v0.5. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+5. Actualización selectiva y cálculo variacional
+```
+
+Texto después — aplicado completo:
+
+```text
+4.2. Vida útil del certificado y momento de iniciar su renovación
+
+La garantía de §4.1 permite calcular cuándo debe estar terminada una nueva cualificación. Distínganse el horizonte T del riesgo evaluado y la edad u del certificado en tiempo operativo. Para cada uso a edad u, el perfil debe cubrir el conjunto inicial y todos los canales del horizonte T completo. Supónganse cotas cualificadas
+b(u)≤b₀+L₀u,     ε_t(u)≤ε_t,0+L_tu,     ε_F(u)≤ε_F,0+L_Fu,
+con coeficientes no negativos. b acota el término inicial de A4-R3; las otras cantidades acotan sus defectos de paso y terminal. Son datos que debe establecer la cualificación, no constantes inferidas de que el reloj haya avanzado.
+
+Proposición A4-R4 — ventana de continuidad con latencia. Defínanse β₀=b₀+Σε_t,0+ε_F,0 y L=L₀+ΣL_t+L_F. La misma secuencia W certifica
+R_T(u)≤min{1,β₀+Lu}.
+Si β₀≤τ<1 y L>0, la envolvente mantiene el umbral hasta H=(τ−β₀)/L, inclusive. Si una nueva cualificación tarda como máximo ℓ, debe iniciarse a más tardar en H−ℓ. Para empezar a renovar Δ unidades después de la cualificación actual, la condición suficiente es Δ+ℓ≤H.
+
+Prueba. Sustituir las cotas afines en A4-R3 da β₀+Lu. Esta envolvente es no decreciente. Su última edad certificada se obtiene resolviendo β₀+Lu≤τ, y la cualificación sucesora debe terminar antes de ese límite. La condición temporal se sigue sumando inicio y latencia máxima. ∎
+
+Si L=0, esta envolvente no consume margen con la edad; siguen vigentes las demás condiciones y revocaciones del perfil. Si β₀>τ, el certificado ya no establece el umbral. Si ℓ>H, la ruta de renovación propuesta no garantiza continuidad desde ese punto. La nueva cualificación debe producir un certificado que vuelva a sostener el uso; renovar no reduce por sí solo el riesgo físico.
+
+Ejemplo absorbente. Manténganse T=10 pasos, q₀=0,005 y τ=0,06. Para este ejemplo, una fuente establece que todo el horizonte de uso a edad u minutos tiene tasa a lo sumo q₀+0,0001u; esa envolvente ya incluye cualquier evolución durante la ejecución. Con el W de §4.1,
+β₀=1−0,995¹⁰≈0,04888987,
+L=0,0001Σ_{j=0}^{9}0,995^j≈0,0009777974 por minuto.
+La ventana es H≈11,36241 minutos. Con latencia máxima ℓ=2, el último inicio certificado es aproximadamente 9,36241. Iniciar en el minuto 9 termina a tiempo; iniciar en el 10 termina en el 12 y ya no conserva esta garantía. H es el vencimiento de esta envolvente, no una predicción de fallo en ese instante.
+
+DG2 calcula una vida útil de observación desde una dinámica y su error; el control por eventos de Tabuada aporta un vecino metodológico para programar trabajo según el estado y su margen, incluyendo tiempo de ejecución. A4-R4 aplica esa idea a los defectos explícitos del certificado receptor. [16–17] Su efecto práctico es separar «hay que actualizar» de «hay que empezar antes de esta hora». El coste, la capacidad y el resultado de la renovación se registran; una cola que incumple ℓ no satisface el contrato. La reconstrucción usa fracciones exactas para los plazos, las desigualdades y el ejemplo absorbente. [18]
+
+5. Actualización selectiva y cálculo variacional
+```
+
+Justificación: Añade la sección completa con prueba, ejemplo y contrato de uso.
+
+### P4-S2-04 — Conecta el resultado con el producto del artículo.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P4 v0.5. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+El protocolo hace comprobable la diferencia entre preparar una solución después de conocer el evento y disponer antes de una capacidad general de recalificación. La computación cuántica participa mediante problemas y accesos cualificados, con precisión, coste y condiciones de reutilización explícitos. El cálculo puede seguir siendo preciso; el contrato establece cuándo esa precisión sigue siendo pertinente para la decisión. La cota con holguras verificadas conserva además una secuencia de prueba cuando su defecto medido aún cabe en el margen de política.
+```
+
+Texto después — aplicado completo:
+
+```text
+El protocolo hace comprobable la diferencia entre preparar una solución después de conocer el evento y disponer antes de una capacidad general de recalificación. La computación cuántica participa mediante problemas y accesos cualificados, con precisión, coste y condiciones de reutilización explícitos. El cálculo puede seguir siendo preciso; el contrato establece cuándo esa precisión sigue siendo pertinente para la decisión. La cota con holguras verificadas conserva además una secuencia de prueba cuando su defecto medido aún cabe en el margen de política. La nueva ventana de continuidad transforma el margen certificado y su deriva en una fecha límite de renovación que incluye la latencia de completar el trabajo.
+```
+
+Justificación: Conecta el resultado con el producto del artículo.
+
+### P4-S2-05 — Añade las fuentes y la ruta exacta de reconstrucción.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P4 v0.5. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Anexo. Edición y procedencia
+```
+
+Texto después — aplicado completo:
+
+```text
+[16] Tegrity.AI, Cuatro mecanismos para aumentar el poder explicativo y reutilizable del corpus, DG2: vida útil de observación y renovación calculada. Borrador PR58, corte 1a26d862. https://github.com/dakleyer/structural-awareness-contributions/blob/1a26d862b48616a803c577e184132a5714b43fbc/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/review/incremental-audit-2026-10-26/GENERATIVE_DEVELOPMENT_2026-10-28.md
+[17] Tabuada, P. Event-Triggered Real-Time Scheduling of Stabilizing Control Tasks. Borrador de autor, §§2–4: disparo por estado/error, ejecución y planificación. Fuente primaria: https://www.seas.ucla.edu/~tabuada/Papers/EventTriggered.pdf
+[18] Reconstrucción exacta QEA-T076: ventanas de certificado, latencia y ejemplo absorbente. https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py
+Anexo. Edición y procedencia
+```
+
+Justificación: Añade las fuentes y la ruta exacta de reconstrucción.
+
+### P4-S2-06 — Registra la incorporación y conserva la procedencia anterior.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P4 v0.5. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Versión 0.5. Contribution ID QEA-C-CORPUS-P4-05; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida y prueba algebraica explícita a partir del certificado QAVA. Procedencia conservada: v0.4 QEA-C-INTEGRATE-A4-04, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205. Las atribuciones y el estado de las aportaciones QAVA/Ximo permanecen; no se asignan nuevas coautorías.
+```
+
+Texto después — aplicado completo:
+
+```text
+Versión 0.5. Contribution ID QEA-C-CORPUS-P4-05; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida y prueba algebraica explícita a partir del certificado QAVA. Procedencia conservada: v0.4 QEA-C-INTEGRATE-A4-04, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205. Las atribuciones y el estado de las aportaciones QAVA/Ximo permanecen; no se asignan nuevas coautorías.
+
+Edición actual incorporada v0.6: QEA-C-S2-P4-06; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. Se añaden prueba y ejemplo de esta segunda pasada; se conservan todas las figuras, tablas, fuentes y resultados anteriores. Predecesor v0.5: https://docs.google.com/document/d/1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ/edit . Pares aplicados en la misma P4_VNext.
+```
+
+Justificación: Registra la incorporación y conserva la procedencia anterior.
+
+
+Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.
+
+
+### Comprobación de preservación y cierre de esta incorporación
+
+Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.

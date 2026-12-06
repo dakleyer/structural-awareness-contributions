@@ -555,3 +555,64 @@ Los 18 pares completos y aplicados están en las únicas VNext de [P2](P2_VNext.
 Los 18 pares de cuerpo de esta tanda están aplicados: seis en P2, seis en R1 y seis en R3, incluida la precisión final del ejemplo de muestreo. Dos notas nativas de fuente se añadieron; las seis notas anteriores de R1 y las trece de R3 se conservan. Los tres cuerpos nativos coinciden literalmente con sus predecesores más los pares registrados. Se preservaron los bytes de las trece figuras y el contenido de las siete tablas. Las 74 páginas exportadas fueron revisadas visualmente. El verificador y su salida exacta se publican en [reproducción](reproduction/REPRODUCTION.md#tegrity-articles--three-proved-additions). Las ediciones anteriores conservan sus rutas y sus identidades de Drive. Ningún cambio editorial listo de esta tanda queda pendiente.
 
 Firma: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma.
+
+
+## Segunda pasada de fortalecimiento — Tegrity y corpus
+
+QEA-T076 · AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206 · Iván Abril Palma · SYNC-20261206-QEA-SECOND-PASS
+
+### Qué se buscó y qué se incorporó
+
+Esta pasada busca mecanismos y ejemplos que los siete artículos todavía no desarrollaban, después de las tres incorporaciones de QEA-T075. Se incorporan cuatro unidades sustantivas en P1 v1.2, P3 v0.7, P4 v0.6 y R2 v0.4. Las pruebas completas, modelos, ejemplos y rutas de reproducción acompañan los resultados. P2 v0.5, R1 v0.3 y R3 v0.5 conservan sus cuerpos y reciben comentarios de conciliación en sus VNext. A4-S1 v0.4 conserva su texto.
+
+### Cobertura de la lectura y versiones
+
+Se recorrieron los contenidos y se buscaron mecanismos en 72 archivos textuales de fundamentos, teoría matemática, MSCA, interfaces y 00E/00I/00J/00M/01K del árbol main 590c284f4694424e440b1fba066d7ae14a4a9e50: 2.356.536 caracteres conservados en la lectura de trabajo. Hay versiones, partes y documentos de procedencia; no se cuentan como 72 teorías independientes ni como 72 auditorías completas de demostraciones. La lectura detallada se concentró en los pasajes que sustentan o limitan las cuatro incorporaciones: utilidad relativa a la pregunta, dependencias de fuentes, vigencia de observaciones y trabajo de coordinación. Los localizadores y blobs del corte figuran en el manifiesto de esta publicación.
+
+Se volvió a contrastar el catálogo histórico de Tegrity ya identificado: los artículos de HID, Harvester, Dilemma y Architectural Entropy; Informational Friction; Cost of Clarity; The Given Universe y las notas de evolución/recuperación. Los cuatro textos locales de multiplicación/entropía/evolución/recuperación y el Dilemma se releyeron por sus mecanismos y ejemplos; las afirmaciones no adoptadas se mantienen como fuentes e hipótesis. Las 37 fuentes y trece publicaciones UC21 de la pasada previa siguen siendo el inventario histórico, no una certificación nueva del sitio actual. El dominio devolvía una página de aparcamiento en QEA-T075; esta pasada no lo presenta como catálogo web vigente.
+
+PR58 permanece abierto en 1a26d862b48616a803c577e184132a5714b43fbc; DG2 se cita en ese corte y con ese estado. Las fuentes principales se usan en lectura: no se modifican corpus fuente, programas previos, fixtures, resultados, campañas ni documentos QAVA. Los nuevos programas reconstruyen modelos finitos declarados.
+
+### Resultados y ejemplos
+
+| Artículo | Incorporación | Beneficio concreto | Impacto / riesgo / esfuerzo |
+|---|---|---|---|
+| P1 v1.2, §3.2 | Radio minimax exacto para una respuesta numérica y criterio de tolerancia | Dos resúmenes de dos etiquetas dan error 0,01 o 0,04; sólo uno satisface η=0,015. El extremo conflictivo dirige qué consultar. | Alto / Medio / Medio |
+| P3 v0.7, §6.2 | Cobertura suficiente resistente a pérdidas de grupos de origen, también superpuestos | Dos copias de una raíz cuestan 2 y no resisten su caída; la reserva real exige dos raíces y cuesta 5 en el ejemplo. | Alto / Medio / Medio |
+| P4 v0.6, §4.2 | Vida útil del certificado y último inicio de renovación con latencia | Una ventana de 11,3624055 minutos y renovación de dos minutos obliga a empezar antes de 9,3624055; iniciar en 10 ya no conserva la garantía. | Alto / Medio / Medio |
+| R2 v0.4, §9.5 | Umbral exacto de carga generada por coordinación y recuperación reduciendo feedback | La demanda directa 0,6 cabe; con acoplamiento 0,5 exige 1,2 horas por tipo. Reducirlo a 0,2 conserva el servicio supuesto con 0,75 y misma plantilla. | Alto / Medio / Medio |
+
+El riesgo Medio corresponde a interpretar mal las premisas de un nuevo resultado formal: usar una métrica para categorías no numéricas; declarar raíces independientes por contar copias; extender una cota de deriva fuera del horizonte cualificado; o convertir un modelo de trabajo en datos de HID. Se controla con pruebas explícitas, ejemplos adversos, reconstrucción separada y comentarios receptores. El coste incluye revisar unidades, hipótesis, ejecución, fuentes y mantenimiento, además de redactar. El impacto es beneficio esperado del instrumento explicativo, no eficacia de campo ya medida. La prioridad de estas incorporaciones documentales es Primera; la autorización editorial vigente de Iván cubre su incorporación y publicación.
+
+### Juicio por línea de fuentes
+
+- **P1, Numerical task relevance.** Fuente: SA-U1–U3 and SA-V1–V3; The Given Universe; retained minimal-information programme. Juicio: Adds a sharp finite scalar radius and a same-size counterexample; not an entropy statistic for the open residual.
+- **P3, Dependency diversity.** Fuente: 04 input qualification and source-dependency fields; P4 shared-root test; RFC 4202 §2.3; evolution-of-regime-awareness field note. Juicio: Adds robust query coverage under source-group losses. Known grouping and passive truthful survivors are explicit model inputs.
+- **P4, Useful time and completion.** Fuente: 00I semantic TOCTOU and action-time success case; DG2 in PR58; P4 A4-R3; Tabuada author draft. Juicio: Derives expiry and latest renewal start from the certificate's actual error budget, including completion latency.
+- **P6-R2, Generated workload.** Fuente: 01K profile/A01/A02 H4-IF/H7-C; Harvester; HID Dilemma; Architectural Entropy; Cost of Clarity Paper 4. Juicio: Adds a finite nonnegative feedback-load model and staffing-preserving recovery example. No estimate of real coefficients or proof of deskilling is imported.
+
+Las notas de Architectural Entropy conservan una pregunta empírica sobre pérdida y recuperación de capacidad: no se infiere su coeficiente desde la carga liberada. La multiplicación de aplicaciones no estima K. La advertencia de Cost of Clarity sobre destruir valor no identificado lleva a mantener las fuentes y declarar el servicio que la alternativa preserva; no autoriza a restaurar o retirar sistemas sin evaluar su función. El antecedente WP1 no sustituye The Given Universe ni introduce una imposibilidad universal. La atribución conserva su programa de medición y no se usa como validación del warning.
+
+### Conciliación de los siete artículos
+
+P1 responde cuánto error conserva una representación; P3 responde qué consultas, de qué raíces, conservan suficiencia. P2 sigue preguntando por una trayectoria aceptable común entre controles, aunque la representación sea suficiente. R1 trata adquisición y transiciones autorizadas: la reserva pasiva de P3 es un contrato distinto de la política dinámica. P4 mantiene la garantía en el tiempo e incluye la latencia que R3 necesita antes de su corte útil; no confunde caducidad de una cota con fecha de fallo. R2 calcula trabajo necesario antes de ofrecer recursos y vuelve al grafo de cualificación para competencia, autoridad y plazos. P2 no puede presentar como trayectoria viable un plan cuyo trabajo generado excede su capacidad. Los comentarios se registran en las únicas VNext emisoras y receptoras, sin alterar los tres artículos receptores ni el anexo.
+
+### Verificación
+
+Las pruebas establecen los resultados generales de sus modelos. La reconstrucción finita contrasta 9.375 interfaces numéricas con búsqueda de decodificadores y 37.500 refinamientos; 98.304 perfiles de grupos simples y 110.592 de grupos superpuestos con decodificación tras pérdida; 720 perfiles de vigencia/latencia y 504 casos absorbentes; 20.736 perfiles de carga/capacidad con enumeración independiente de vértices, incluidos 4.698 perfiles inestables, y 5.346 comparaciones de reducción de feedback. No hay fallos. La aritmética es racional. El valor H de la redacción se fijó desde la salida exacta, no desde una aproximación intermedia.
+
+Veintitrés pares literales de cuerpo y una nota nativa adicional están incorporados en las cuatro ediciones. Sus VNext conservan el viejo completo, el nuevo completo, razón, impacto, riesgo, esfuerzo, precedencias y estado aplicado. La nueva sección de P1 no convierte UNKNOWN en una escala; P3 no presupone independencia estadística; P4 exige una envolvente de todo el horizonte; R2 exige medida del trabajo y servicio preservado. Son las condiciones operativas de los resultados, expuestas junto al beneficio.
+
+
+
+### Plan aplicado y receptores
+
+Los 23 pares completos, con viejo literal y nuevo completo, están en [P1](P1_VNext.md), [P3](P3_VNext.md), [P4](P4_VNext.md) y [R2](R2_VNext.md). P2, R1 y R3 conservan sus cuerpos y sus VNext registran las consecuencias receptoras. Las ediciones anteriores quedan disponibles en sus rutas, con sus hashes e identidades. El programa y su salida son parte de la misma publicación.
+
+
+Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.
+
+
+### Comprobación de preservación y cierre de esta incorporación
+
+Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.

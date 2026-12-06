@@ -719,3 +719,149 @@ La reconstrucción estándar comprueba 5.832 modelos de refinamiento (17.496 par
 R3 v0.5 incorpora una adquisición diagnóstica con n exámenes antes del corte, además de la respuesta al aviso. Cuando ambos usan los mismos revisores o recursos, los n exámenes y la intervención deben reservarse en el mismo problema de capacidad de R2 v0.3. El presupuesto estadístico no crea plazas ni capacidad receptora. R2 conserva su cuerpo, costes y cualificación; el cálculo 25/28 pertenece al ejemplo finito de [R3 §8.5](R3_VNext.md), no a una medición de contribución humana.
 
 Revisión: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma. Comentario de relación registrado también en el documento emisor.
+
+
+## Segunda pasada — v0.4 incorporada
+
+La carga generada de Proposition 7 produce una condición de recursos; el grafo y la reserva conjunta siguen comprobando competencia, autoridad y plazos. P2 no puede llamar factible a una trayectoria cuyo trabajo total excede la capacidad. Bajar una matriz de generación sin preservar el servicio no es la alternativa comparada; retirar compensación no prueba automáticamente una mayor contribución efectiva.
+
+### P6-R2-S2-01 — Identifica la edición actual.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P6-R2 v0.3. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Public preprint v0.3 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Texto después — aplicado completo:
+
+```text
+Public preprint v0.4 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Justificación: Identifica la edición actual.
+
+### P6-R2-S2-02 — Integra el nuevo resultado en el resumen.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P6-R2 v0.3. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Effective human contribution can be designed, allocated and tested through a concrete intervention contract. We give an exact route from required judgment to qualified service, least-cost architectural repair and evidence of what the review changed. A Hall-deficiency certificate determines attainable intervention coverage, and a minimum-cost flow identifies the cheapest independently costed repair that restores the complete obligation set. Known and possible eligibility graphs provide matching lower and upper repair-cost bounds. The minimum Hall slack quantifies tolerance to arbitrary slot losses; conditional failure bounds qualify whole-schedule execution. For contribution evidence, all-treated records yield a sharp finite set of compatible causal effects, while randomized comparison supplies an identified estimand. Two attained oracle frontiers distinguish locating a candidate from obtaining its validation. Constructed examples show why cheap generic expansion can leave the binding qualified cut unresolved and how targeted recovery changes that result. Exhaustive finite reconstruction checks allocation, cost, uncertainty and attribution. The method gives a usable sequence: certify the intervention path, select a complete repair, reserve its resources and measure the delivered review, receiving uptake and useful outcomes. A joint resource extension then certifies which individually eligible reviews can execute together, using binary allocation, a weak-dual bound and versioned atomic reservation.
+```
+
+Texto después — aplicado completo:
+
+```text
+Effective human contribution can be designed, allocated and tested through a concrete intervention contract. We give an exact route from required judgment to qualified service, least-cost architectural repair and evidence of what the review changed. A Hall-deficiency certificate determines attainable intervention coverage, and a minimum-cost flow identifies the cheapest independently costed repair that restores the complete obligation set. Known and possible eligibility graphs provide matching lower and upper repair-cost bounds. The minimum Hall slack quantifies tolerance to arbitrary slot losses; conditional failure bounds qualify whole-schedule execution. For contribution evidence, all-treated records yield a sharp finite set of compatible causal effects, while randomized comparison supplies an identified estimand. Two attained oracle frontiers distinguish locating a candidate from obtaining its validation. Constructed examples show why cheap generic expansion can leave the binding qualified cut unresolved and how targeted recovery changes that result. Exhaustive finite reconstruction checks allocation, cost, uncertainty and attribution. The method gives a usable sequence: certify the intervention path, select a complete repair, reserve its resources and measure the delivered review, receiving uptake and useful outcomes. A joint resource extension then certifies which individually eligible reviews can execute together, using binary allocation, a weak-dual bound and versioned atomic reservation. A further exact load model identifies when work generated by coordination exhausts capacity and when reducing that feedback restores feasibility at unchanged staffing.
+```
+
+Justificación: Integra el nuevo resultado en el resumen.
+
+### P6-R2-S2-03 — Añade la sección completa con prueba, ejemplo y contrato de uso.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P6-R2 v0.3. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+10. Reproducible finite reconstruction
+```
+
+Texto después — aplicado completo:
+
+```text
+9.5 Work generated by coordination: a capacity threshold for the feedback itself
+
+The Harvester and HID Dilemma field notes describe work generated between fragmented capabilities; 01K-A02 separately asks when informational feedback increases later obligations. A finite workload model makes one such mechanism testable without assigning every coordination hour to debt. It accounts for the work required before the qualified slots of Sections 3–5 can be offered.
+
+Fix n work types, direct loads d_i>0 in hours per reporting period, and available capacities c_i in the same units. A nonnegative matrix K has entry K_ij equal to type-i hours generated per type-j hour completed. The coefficients and the preservation of the required output belong to the declared comparison. For divisible work with interchangeable capacity within each type and no other constraint, a feasible finite total workload w must satisfy
+w≥d+Kw,     0≤w≤c.
+
+Proposition 7 — exact feedback-load capacity. If the spectral radius spr(K)<1, the componentwise least workload is
+w*=(I−K)⁻¹d=Σ_{j=0}^{∞}K^j d.
+A feasible workload exists if and only if w*≤c. If spr(K)≥1 and every d_i>0, no finite nonnegative w satisfies the load inequality.
+
+Proof. From w≥d+Kw and K≥0, repeated substitution gives w≥Σ_{j=0}^{m}K^j d for every m. When spr(K)<1, the sum converges to w*, which satisfies w*=d+Kw; it is therefore the least workload and proves both capacity directions. If spr(K)≥1, a nonzero nonnegative left Perron vector p satisfies pᵀK=spr(K)pᵀ. The inequality would imply (1−spr(K))pᵀw≥pᵀd>0, which is impossible for w≥0. ∎
+
+Reducing K componentwise, while preserving d and the required service, cannot increase w*: every term of the nonnegative series decreases. This is a mechanism for architectural capacity recovery. The inverse input–output calculation is standard linear algebra; the contribution here is its explicit work-generation contract and connection to qualified human contribution.
+
+Constructed example. Two work types each have one hour of available capacity per period and direct demand 0.6 hours. With zero diagonal and cross-generation K_12=K_21=r, the exact load is 0.6/(1−r) hours per type. At r=0.5 it is 1.2: both direct-demand checks pass, but generated coordination makes the plan infeasible. A service-preserving alternative with r=0.2 requires 0.75 hours per type. The exact feasibility boundary is r≤0.4. The reduction from 1.2 to 0.75 releases 0.45 hours of required work per type in this model; actual redeployment into effective contribution is recorded separately.
+
+For heterogeneous competence, authority or deadlines, w*≤c is an aggregate resource condition and the qualified graph or joint-resource plan must still establish execution. The calculation does not multiply the number of people or reuse an hour in several roles. K must describe material work generation; counting applications, repeated logs or titles does not estimate it. Only a safe matched alternative and the 01K instrument can classify the avoided part as ACW.
+
+This separates a structural recovery lever from adding reviewers: reducing unnecessary work generation can restore feasibility at unchanged staffing. A falsifier is direct measurement showing that the supposed generated work does not occur, that K changes with load enough to invalidate the linear model, or that the alternative loses required service. The exact reconstruction compares the two-type formula with an independent enumeration of feasible-polytope vertices, including unstable cases.
+
+10. Reproducible finite reconstruction
+```
+
+Justificación: Añade la sección completa con prueba, ejemplo y contrato de uso.
+
+### P6-R2-S2-04 — Conecta el resultado con el producto del artículo.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P6-R2 v0.3. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+The qualified graph gives exact intervention coverage, sharp reserve against slot losses and the least cost of a complete independently priced repair. Known and possible versions preserve unresolved eligibility and its repair-cost interval. The recovered assignment can then be checked against whole-schedule execution bounds and followed through review and receiving uptake. Sharp causal identified sets and the prospective comparison state what the outcome evidence can establish. Together these results support a concrete design objective: preserve scarce qualified judgment for the decisions that require it, choose a complete repair with a matching cost certificate, and demonstrate the delivered contribution at the receiving decision. When eligible reviews share an effect resource, a joint allocation and reservation certificate establishes simultaneous feasibility before those slots are counted as delivered capacity.
+```
+
+Texto después — aplicado completo:
+
+```text
+The qualified graph gives exact intervention coverage, sharp reserve against slot losses and the least cost of a complete independently priced repair. Known and possible versions preserve unresolved eligibility and its repair-cost interval. The recovered assignment can then be checked against whole-schedule execution bounds and followed through review and receiving uptake. Sharp causal identified sets and the prospective comparison state what the outcome evidence can establish. Together these results support a concrete design objective: preserve scarce qualified judgment for the decisions that require it, choose a complete repair with a matching cost certificate, and demonstrate the delivered contribution at the receiving decision. When eligible reviews share an effect resource, a joint allocation and reservation certificate establishes simultaneous feasibility before those slots are counted as delivered capacity. A further exact load model identifies when work generated by coordination exhausts capacity and when reducing that feedback restores feasibility at unchanged staffing.
+```
+
+Justificación: Conecta el resultado con el producto del artículo.
+
+### P6-R2-S2-05 — Registra la incorporación y conserva la procedencia anterior.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P6-R2 v0.3. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Original manuscript: QEA-C-R2-ARTICLE01, QEA-T066. Previous strengthened edition v0.2: QEA-C-R2-STRENGTH02, QEA-T070. Current v0.3: QEA-C-CORPUS-P6-03, QEA-T074, AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206, SYNC-20261206-QEA-CORPUS-STRENGTH. Human author and sponsor: Iván Abril Palma. Exact predecessor v0.2: https://docs.google.com/document/d/1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A/edit . The joint-resource extension has an explicit proof and finite reconstruction; all previous figures, table, source notes and results remain. Applied pairs are recorded in the existing R2_VNext.
+```
+
+Texto después — aplicado completo:
+
+```text
+Original manuscript: QEA-C-R2-ARTICLE01, QEA-T066. Previous strengthened edition v0.2: QEA-C-R2-STRENGTH02, QEA-T070. Current v0.3: QEA-C-CORPUS-P6-03, QEA-T074, AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206, SYNC-20261206-QEA-CORPUS-STRENGTH. Human author and sponsor: Iván Abril Palma. Exact predecessor v0.2: https://docs.google.com/document/d/1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A/edit . The joint-resource extension has an explicit proof and finite reconstruction; all previous figures, table, source notes and results remain. Applied pairs are recorded in the existing R2_VNext.
+
+Current incorporated edition v0.4: QEA-C-S2-R2-04; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. Workload-feedback proof and exact reconstruction added; all previous figures, table, source notes and results retained. Predecessor v0.3: https://docs.google.com/document/d/1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA/edit . Applied pairs in the same R2_VNext.
+
+```
+
+Justificación: Registra la incorporación y conserva la procedencia anterior.
+### R2-S2-N1 — nota nativa de fuente
+
+Estado: **aplicado y comprobado**. Contexto anterior completo y ubicación: antes del título “10. Reproducible finite reconstruction”, después del primer párrafo de la sección nueva 9.5.
+
+Texto antes — contexto literal completo:
+
+```text
+10. Reproducible finite reconstruction
+```
+
+Texto después — nota completa añadida en el nuevo párrafo de procedencia:
+
+```text
+Iván Abril Palma, The Harvester Multiplication Problem and The Human Intelligence Debt Dilemma, retained author field-note editions v1.1; Annex 01K-A02, Human Intelligence Debt: economic acceleration and second-order experiments, v0.1, §C H4-IF/H7-C, source cut 590c284. These motivate work generation, not empirical coefficients for K. The finite nonnegative workload model and proof are specified in Section 9.5. Corpus source: https://github.com/dakleyer/structural-awareness-contributions/blob/590c284f4694424e440b1fba066d7ae14a4a9e50/research/ecosystem-awareness/baseline/01K_A02_HID_SECOND_ORDER_ECONOMIC_ACCELERATION_RESEARCH_NOTE_v0.1.md . The retained author editions identify both field notes; the live catalogue is not certified at this source cut. Exact reconstruction: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py
+```
+
+Anclaje completo: The Harvester and HID Dilemma field notes describe work generated between fragmented capabilities; 01K-A02 separately asks when informational feedback increases later obligations. A finite workload model makes one such mechanism testable without assigning every coordination hour to debt. It accounts for the work required before the qualified slots of Sections 3–5 can be offered.
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Atribuye la motivación a los textos fuente y la prueba al modelo explícito; conserva las trece notas anteriores.
+
+
+Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.
+
+
+### Comprobación de preservación y cierre de esta incorporación
+
+Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.

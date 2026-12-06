@@ -173,3 +173,150 @@ La reconstrucción estándar comprueba 5.832 modelos de refinamiento (17.496 par
 R1 v0.3 incorpora consultas que pueden cambiar el estado institucional mediante una transición autorizada. P3 v0.6 ya exige volver a modelar cuando consultar o declarar cambia el mundo: su selección exacta se refiere a un menú pasivo bajo el contrato declarado. No se traslada la garantía estática de P3 a la política dinámica de R1. Se conserva el cuerpo de P3 y sus costes propios; [R1 §9.6 y pares aplicados](R1_VNext.md) especifican estado, tiempo, coste y política.
 
 Revisión: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma. Comentario de relación registrado también en el documento emisor.
+
+
+## Segunda pasada — v0.7 incorporada
+
+La condición de diversidad de raíces conserva suficiencia de P1 tras pérdidas declaradas; no garantiza un error numérico de P1-N1 sin establecer el conjunto de valores de la pregunta. R1 conserva un contrato de políticas con transiciones autorizadas: V4 es una selección pasiva precomprometida. El coste fijo del menú no se convierte en gasto esperado por ejecución. Se registra también la recepción en R1.
+
+### P3-S2-01 — Identifica la edición actual.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P3 v0.6. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.6
+```
+
+Texto después — aplicado completo:
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.7
+```
+
+Justificación: Identifica la edición actual.
+
+### P3-S2-02 — Integra el nuevo resultado en el resumen.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P3 v0.6. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Una instancia de seis estados y tres fuentes produce siete bits y un mínimo único de coste cinco, verificado por enumeración de 128 asignaciones. El algoritmo variacional propone candidatos; la verificación clásica comprueba su cobertura, coste y vigencia. Se distinguen selección de consultas, búsqueda de insuficiencia y reparación controlada, y se establece qué trabajo puede conservarse bajo cambio. Se añade un selector por testigos que genera restricciones conforme las necesita, con terminación finita, certificado de optimalidad y contraste exacto frente al problema completo.
+```
+
+Texto después — aplicado completo:
+
+```text
+Una instancia de seis estados y tres fuentes produce siete bits y un mínimo único de coste cinco, verificado por enumeración de 128 asignaciones. El algoritmo variacional propone candidatos; la verificación clásica comprueba su cobertura, coste y vigencia. Se distinguen selección de consultas, búsqueda de insuficiencia y reparación controlada, y se establece qué trabajo puede conservarse bajo cambio. Se añade un selector por testigos que genera restricciones conforme las necesita, con terminación finita, certificado de optimalidad y contraste exacto frente al problema completo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas.
+```
+
+Justificación: Integra el nuevo resultado en el resumen.
+
+### P3-S2-03 — Añade la sección completa con prueba, ejemplo y contrato de uso.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P3 v0.6. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+7. Cambio de contexto: conservación y reconstrucción selectiva
+```
+
+Texto después — aplicado completo:
+
+```text
+6.2. Consultas suficientes que sobreviven a la pérdida de una raíz común
+
+Una cobertura puede depender de varias copias de una sola fuente. El contrato de procedencia del corpus distingue evidencia directa, heredada y dependencia compartida; la ingeniería de redes trata un problema análogo mediante grupos de riesgo compartido. RFC 4202 §2.3 permite que un enlace pertenezca a varios grupos y mantiene desconocida una agrupación no suministrada. Aquí se fija primero el caso de un grupo g(i) por consulta y pérdidas completas de hasta k grupos conocidos. Las respuestas supervivientes conservan su veracidad y elegibilidad. [17,19]
+
+Proposición V4 — cobertura resistente por grupos. Un menú J sigue siendo suficiente para r tras cualquier pérdida de hasta k grupos si y sólo si, para cada par p∈U,
+|{g(i):i∈J y p∈D_i}|≥k+1.
+
+Prueba. Si los separadores seleccionados de un par pertenecen a k grupos o menos, perder esos grupos deja el par indistinguible. Si pertenecen a k+1 grupos o más, ninguna pérdida de hasta k grupos elimina todos sus separadores. Todo par conflictivo sigue cubierto y V1 establece suficiencia. ∎
+
+La selección de coste mínimo sigue siendo exacta. Para cada par p y grupo g, añádase y_pg binaria con
+y_pg≤Σ_{i:g(i)=g, p∈D_i}x_i,     Σ_g y_pg≥k+1,
+y manténgase el objetivo Σ_i c_i x_i y las demás restricciones del menú. Existe una asignación de y si y sólo si los grupos seleccionados cumplen V4. Las desigualdades pueden convertirse con las holguras y penalizaciones de §4; la cota de penalización se vuelve a establecer para el nuevo objetivo completo. El precio es el del menú precomprometido, sin suponer un reembolso por una consulta caída.
+
+Ejemplo. Dos mundos exigen respuestas 0 y 1. Tres consultas elegibles revelan el bit correcto; cuestan 1, 1 y 4. Las dos baratas dependen de la misma raíz A; la tercera de B. Exigir dos consultas elige las baratas, coste 2, pero perder A elimina ambas. Resistir la pérdida de un grupo exige una consulta de A y la de B: coste mínimo 5. El certificado explica por qué hace falta diversidad de origen en vez de contar copias.
+
+Cuando una consulta depende de varios grupos Γ_i, no se usa el atajo de k+1 etiquetas. La condición exacta es
+Σ_{i:p∈D_i, Γ_i∩F=∅}x_i≥1 para todo p∈U y todo F⊆G con |F|≤k.
+Se deriva aplicando V1 a las consultas que sobreviven a F. El separador puede devolver el par y el conjunto de grupos cuya pérdida lo deja sin resolver; el procedimiento de §6.1 conserva su argumento de cota inferior sobre esta familia finita de restricciones.
+
+El producto arquitectural es un menú con reserva informacional verificable. Una dependencia de origen desconocida sigue siendo una obligación de cualificación; no se transforma en independencia estadística. Los costes de descubrir grupos, verificar elegibilidad y separar fallos se contabilizan junto al cálculo. La reconstrucción contrasta ambas formulaciones con la decodificación directa después de cada pérdida, incluidas dependencias superpuestas. [18]
+
+7. Cambio de contexto: conservación y reconstrucción selectiva
+```
+
+Justificación: Añade la sección completa con prueba, ejemplo y contrato de uso.
+
+### P3-S2-04 — Conecta el resultado con el producto del artículo.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P3 v0.6. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+El beneficio arquitectónico es recuperar y mantener una base suficiente con trabajo dirigido y reutilización verificable. La vía variacional permite estudiar cómo obtener candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan vinculados en un contrato que sobrevive a los cambios sólo cuando sus condiciones siguen establecidas. El selector por testigos conserva ese mismo óptimo con una lista creciente de obligaciones, y hace explícito qué cota y qué comprobación permiten certificarlo.
+```
+
+Texto después — aplicado completo:
+
+```text
+El beneficio arquitectónico es recuperar y mantener una base suficiente con trabajo dirigido y reutilización verificable. La vía variacional permite estudiar cómo obtener candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan vinculados en un contrato que sobrevive a los cambios sólo cuando sus condiciones siguen establecidas. El selector por testigos conserva ese mismo óptimo con una lista creciente de obligaciones, y hace explícito qué cota y qué comprobación permiten certificarlo. La cobertura se extiende a pérdidas de grupos de origen compartido, con condición necesaria y suficiente y un ejemplo donde dos copias baratas no sustituyen dos raíces distintas.
+```
+
+Justificación: Conecta el resultado con el producto del artículo.
+
+### P3-S2-05 — Añade las fuentes y la ruta exacta de reconstrucción.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P3 v0.6. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Anexo B. Versión y firma
+```
+
+Texto después — aplicado completo:
+
+```text
+[17] Kompella, K., y Rekhter, Y., eds. (2005). RFC 4202, Routing Extensions in Support of GMPLS, §2.3: grupos de riesgo compartido y dependencias múltiples. Fuente primaria: https://www.rfc-editor.org/rfc/rfc4202.html#section-2.3
+[18] Reconstrucción exacta QEA-T076: pérdidas por grupo y decodificación tras el fallo, incluidas dependencias superpuestas. https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py
+[19] 04 General Functional Interfaces Agentic Security v0.5 integrated, procedencia directa/heredada, raíz compartida y cualificación del receptor; corte 590c284. https://github.com/dakleyer/structural-awareness-contributions/blob/590c284f4694424e440b1fba066d7ae14a4a9e50/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md
+Anexo B. Versión y firma
+```
+
+Justificación: Añade las fuentes y la ruta exacta de reconstrucción.
+
+### P3-S2-06 — Registra la incorporación y conserva la procedencia anterior.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P3 v0.6. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tanda QEA-T076. Dependencias: prueba, fuentes y conciliación descritas en esta sección; incorporación editorial autorizada por Iván.
+
+Texto antes — viejo literal completo:
+
+```text
+Versión 0.6. Contribution ID QEA-C-CORPUS-P3-06; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida y comprobación exacta. Predecesor v0.5: QEA-C-INTEGRATE-A3-05, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205. La reconstrucción original y el papel de QAVA/Ximo conservan las atribuciones registradas; no se asignan nuevas coautorías.
+```
+
+Texto después — aplicado completo:
+
+```text
+Versión 0.6. Contribution ID QEA-C-CORPUS-P3-06; QEA-T074, madre QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; autor y responsable Iván Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Edición asistida y comprobación exacta. Predecesor v0.5: QEA-C-INTEGRATE-A3-05, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205. La reconstrucción original y el papel de QAVA/Ximo conservan las atribuciones registradas; no se asignan nuevas coautorías.
+
+Edición actual incorporada v0.7: QEA-C-S2-P3-07; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS. Se añaden prueba y ejemplo de esta segunda pasada; se conservan todas las figuras, tablas, fuentes y resultados anteriores. Predecesor v0.6: https://docs.google.com/document/d/1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0/edit . Pares aplicados en la misma P3_VNext.
+```
+
+Justificación: Registra la incorporación y conserva la procedencia anterior.
+
+
+Estado de esta tanda: incorporada. Los 23 pares literales y la nota adicional se aplicaron en sus ediciones; las propuestas y auditorías anteriores permanecen visibles como historia. Las fuentes y pruebas del informe común fijan las dependencias; ninguna incorporación se traslada automáticamente a un contrato distinto. Firma QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iván Abril Palma; SYNC-20261206-QEA-SECOND-PASS.
+
+
+### Comprobación de preservación y cierre de esta incorporación
+
+Los cuatro cuerpos coinciden literalmente con sus predecesores más los 23 pares registrados. Se conservan las 21 figuras por bytes y el contenido de las siete tablas; las trece notas nativas anteriores de R2 permanecen y se añadió una. Las ediciones completas tienen 13 páginas (P1), 14 (P3), 13 (P4) y 24 (R2): 64 páginas revisadas visualmente. Los ajustes de maquetación se limitaron a los pasajes añadidos/reemplazados, la conservación de su alineación original y el párrafo final nuevo; no alteran texto. Los siete predecesores nativos se leyeron de vuelta sin cambios. P2, R1, R3 y A4-S1 conservan sus cuerpos. Las únicas VNext receptoras preservan sus prefijos completos. No queda un cambio editorial listo de esta tanda pendiente de incorporar.
