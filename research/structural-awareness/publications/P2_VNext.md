@@ -1,0 +1,137 @@
+# P2 — VNext acumulativa
+
+Documento propietario: [P2 v0.5](P2_From_Component_Validity_to_Decision_Validity_v0.5.pdf). Esta es la única VNext de este artículo. La fuente histórica D4 conserva su identidad; P2 es el identificador editorial de esta colección.
+
+## Fortalecimiento desde Tegrity.AI
+
+El control local requiere un testigo de trayectoria común para sostener un resultado conjunto. La nueva sección 3.3 prueba el criterio, construye un núcleo de conflicto mínimo por inclusión y distingue ese diagnóstico de una autorización para cambiar mandatos. El ejemplo de tres trayectorias pasa cada pareja de controles pero no la conjunción. La fuente motiva el problema; el argumento matemático y la construcción se especifican en el artículo.
+
+Relación: [P1](P1_VNext.md) trata suficiencia de representación, no la factibilidad conjunta de los controles; [A4-S1](A4-S1_VNext.md) trata otro testigo UC21. No se convierte el ejemplo de P2 en evidencia de una campaña.
+
+### P2-T01 — Identifica la edición fortalecida sin cambiar autoría ni fecha de origen.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P2 v0.4. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.4. 5 de diciembre de 2026.
+```
+
+Texto después — aplicado completo:
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.5. 5 de diciembre de 2026.
+```
+
+Justificación: Identifica la edición fortalecida sin cambiar autoría ni fecha de origen.
+
+### P2-T02 — Presenta la nueva aportación en el resumen.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P2 v0.4. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+La orientación cuántica exige mantener la correspondencia entre la decisión real y el modelo, certificado y artefacto de cálculo que la evalúa. El artículo desarrolla ocho diferenciales acumulativos, diez requisitos de interoperabilidad y cinco familias de prueba, con preparación prospectiva, coste completo y conservación de garantías aplicables. [1–8]
+```
+
+Texto después — aplicado completo:
+
+```text
+La orientación cuántica exige mantener la correspondencia entre la decisión real y el modelo, certificado y artefacto de cálculo que la evalúa. El artículo desarrolla ocho diferenciales acumulativos, diez requisitos de interoperabilidad y cinco familias de prueba, con preparación prospectiva, coste completo y conservación de garantías aplicables. [1–8] Un certificado de testigo conjunto y de conflicto mínimo convierte la compatibilidad entre controles en un diagnóstico reproducible.
+```
+
+Justificación: Presenta la nueva aportación en el resumen.
+
+### P2-T03 — Añade compatibilidad conjunta, prueba, certificado de conflicto y ejemplo sin sustituir el programa previo.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P2 v0.4. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+Texto después — aplicado completo:
+
+```text
+3.3. Un testigo conjunto y un núcleo de conflicto verificable
+La posición receptora también puede identificar por qué varias exigencias defendibles por separado no permiten cumplir juntas el resultado. Informational Friction denomina insolvencia por cumplimiento al caso en que el camino declarado ya no produce el resultado requerido; su variable relevante es la densidad de controles sin integración. La siguiente construcción convierte esa idea en una prueba finita y en un producto de diagnóstico. [44]
+Fíjense una versión, operación y horizonte comunes. Sea Π un conjunto finito de trayectorias admitidas por el modelo; G⊆Π, no vacío, las que cumplen el resultado aguas arriba y sus condiciones materiales; y C₁,…,Cₘ⊆Π las trayectorias que satisfacen cada control obligatorio. Un testigo conjunto es una trayectoria de G∩C₁∩···∩Cₘ. El conjunto G se establece antes de la comparación: una salida con daño material no pasa a ser aceptable porque mantenga la producción.
+Proposición — compatibilidad local y conflicto mínimo. Que cada G∩Cᵢ sea no vacío, incluso que lo sea cada intersección por pares, no implica que exista un testigo conjunto. Si la intersección total es vacía, existe un subconjunto K de controles que sigue siendo incompatible y para el que retirar cualquiera de sus miembros deja una trayectoria aceptable. Se obtiene con una pasada: partir de todos los controles y retirar uno sólo cuando los restantes siguen sin testigo. Son como máximo m+1 comprobaciones de factibilidad, incluida la inicial.
+Prueba. La retirada conserva la intersección vacía y termina porque el conjunto es finito. Si un control se retuvo al examinarlo, quitarlo en aquel momento producía un testigo. Las retiradas posteriores sólo amplían ese conjunto de trayectorias, de modo que aquel testigo sigue sirviendo al finalizar. Por tanto, todos los controles retenidos son necesarios para ese conflicto. El resultado es mínimo por inclusión; otro conflicto puede contener menos controles. ∎
+El certificado entrega K, el alcance/versiones y dos clases de evidencia: para cada trayectoria de G, un control de K que la excluye; y para cada i∈K, una trayectoria que cumple todos los demás controles de K. La primera parte comprueba la incompatibilidad; la segunda permite verificar que ningún miembro sobra. Si G ya era vacío, el diagnóstico corresponde a la especificación o capacidad base, antes de atribuir el problema a los controles.
+Ejemplo construido. Hay tres rutas aceptables a, b y c. El control de plazo admite {a,b}; el de canal admite {b,c}; el de ubicación admite {a,c}. Cada par conserva respectivamente b, a o c; los tres juntos no conservan ninguna ruta. Tres certificados locales correctos, sustentados por trayectorias diferentes, no forman un certificado de entrega conjunta. Los nombres de los controles ilustran restricciones de un perfil concreto, no exigencias universales de un estándar.
+La posición receptora adjunta este conflicto a las mismas versiones y pregunta que cualifica. La autoridad responsable puede entonces coordinar plazos, habilitar una ruta conforme o revisar la especificación mediante su procedimiento competente. Cada alternativa vuelve a comprobarse contra el resultado y los controles vigentes. El valor arquitectónico es localizar la incompatibilidad y su ámbito de reparación, en vez de añadir otra aprobación que tampoco produce una trayectoria.
+La reconstrucción compara el procedimiento con la enumeración independiente de todos los subconjuntos de controles en 69.904 modelos; 54.240 carecen de testigo conjunto. El ejemplo de tres rutas conserva todos los pases por pares y falla sólo en la conjunción. Son construcciones finitas reproducibles del contrato descrito. [45]
+
+4. Posición dentro de FG-TIDA: fuentes, receptor y acción
+```
+
+Justificación: Añade compatibilidad conjunta, prueba, certificado de conflicto y ejemplo sin sustituir el programa previo.
+
+### P2-T04 — Integra el diagnóstico en la conclusión.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P2 v0.4. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+El diferencial de Ecosystem Awareness se sitúa donde resultados producidos bajo contratos independientes pasan a constituir el fundamento de una decisión receptora. Su producto es una cualificación de ese uso conjunto y una ruta de recualificación cuando cambian dependencias, pregunta, representación o capacidad. Las fuentes próximas ya reconocen varias piezas y algunas interfaces de esa responsabilidad; hacerlas interoperables, completas para un perfil y verificables es el trabajo que este artículo propone.
+```
+
+Texto después — aplicado completo:
+
+```text
+El diferencial de Ecosystem Awareness se sitúa donde resultados producidos bajo contratos independientes pasan a constituir el fundamento de una decisión receptora. Su producto es una cualificación de ese uso conjunto y una ruta de recualificación cuando cambian dependencias, pregunta, representación o capacidad. Las fuentes próximas ya reconocen varias piezas y algunas interfaces de esa responsabilidad; hacerlas interoperables, completas para un perfil y verificables es el trabajo que este artículo propone. El testigo conjunto añade una comprobación concreta: cuando no existe, el receptor entrega un núcleo de conflicto con evidencia verificable para coordinar la reparación.
+```
+
+Justificación: Integra el diagnóstico en la conclusión.
+
+### P2-T05 — Atribuye el mecanismo y enlaza su reconstrucción reproducible.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P2 v0.4. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+Anexo B. Control de versión y procedencia
+```
+
+Texto después — aplicado completo:
+
+```text
+[44] Abril Palma, I. Why Selection Cannot See It, Informational Friction, §§2–4; y The Map and the Flow. Textos de autor retenidos; el primer trabajo sitúa la insolvencia por cumplimiento y la densidad de controles sin integración. La prueba finita y el certificado de §3.3 se desarrollan en esta edición.
+[45] Reconstrucción exacta de tres aportaciones de Tegrity.AI a los artículos, QEA-T075. Programa y resultados: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/tegrity-articles/verify_additions.py
+
+Anexo B. Control de versión y procedencia
+```
+
+Justificación: Atribuye el mecanismo y enlaza su reconstrucción reproducible.
+
+### P2-T06 — Conserva la firma histórica y añade la procedencia de la incorporación.
+
+Estado: **aplicado y comprobado**. Precisión sobre el nuevo pasaje, anterior a esta publicación; se conserva el par anterior. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+Versión 0.4. Contribution ID QEA-C-INTEGRATE-D4-04. QEA-T065, relación QEA-T047 / QEA-T048 y madre QEA-T015. AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; responsable Iván Abril Palma; UTC 2026-12-05T19:49:52.387Z; SYNC-20261205-QEA-INTEGRATION-FIVE. Edición de trabajo en Inputs; integración documental y revisión matemática/visual de autor asistida. Las figuras numéricas usan las instancias exactas declaradas. Revisión conjunta y autoría final por acordar.
+```
+
+Texto después — aplicado completo:
+
+```text
+Versión 0.4. Contribution ID QEA-C-INTEGRATE-D4-04. QEA-T065, relación QEA-T047 / QEA-T048 y madre QEA-T015. AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; responsable Iván Abril Palma; UTC 2026-12-05T19:49:52.387Z; SYNC-20261205-QEA-INTEGRATION-FIVE. Edición de trabajo en Inputs; integración documental y revisión matemática/visual de autor asistida. Las figuras numéricas usan las instancias exactas declaradas. Revisión conjunta y autoría final por acordar.
+Edición actual 0.5: P2 / fuente D4. QEA-C-TEGRITY-P2-05; QEA-T075; AGENT-IVAN-CODEX-QEA-TEGRITY-20261206; responsable Iván Abril Palma. Predecesor directo v0.4: https://docs.google.com/document/d/1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc/edit . §3.3 incorpora el testigo y núcleo de conflicto; todo el historial anterior se conserva.
+```
+
+Justificación: Conserva la firma histórica y añade la procedencia de la incorporación.
+
+## Comprobación de incorporación
+
+Los 18 pares de cuerpo de esta tanda están aplicados: seis en P2, seis en R1 y seis en R3, incluida la precisión final del ejemplo de muestreo. Dos notas nativas de fuente se añadieron; las seis notas anteriores de R1 y las trece de R3 se conservan. Los tres cuerpos nativos coinciden literalmente con sus predecesores más los pares registrados. Se preservaron los bytes de las trece figuras y el contenido de las siete tablas. Las 74 páginas exportadas fueron revisadas visualmente. El verificador y su salida exacta se publican en [reproducción](reproduction/REPRODUCTION.md#tegrity-articles--three-proved-additions). Las ediciones anteriores conservan sus rutas y sus identidades de Drive. Ningún cambio editorial listo de esta tanda queda pendiente.
+
+Firma: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma.

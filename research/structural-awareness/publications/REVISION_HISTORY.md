@@ -469,3 +469,89 @@ Se conservaron por identidad binaria las 21 figuras de estas cuatro fuentes y po
 La reconstrucción estándar comprueba 5.832 modelos de refinamiento (17.496 pares), 43.008 modelos de consultas, 11.664 trazas terminales de operadores, 5.625 modelos de recursos (22.500 controles duales) y seis intercalaciones de reserva, sin comprobaciones fallidas. El informe distingue las trazas terminales de la construcción absorbente de primer paso; son reconstrucciones finitas, no nuevas mediciones de campo.
 
 [Programa y resultados](reproduction/REPRODUCTION.md#corpus-to-articles--four-proved-additions). Los enlaces de PR58 y PR60 fijan sus cabezas abiertas: se atribuye su contribución sin presentar esos PR como incorporados al canon. Los cambios listados están aplicados; no constituyen una cola pendiente.
+
+
+## Fortalecimiento desde los artículos de Tegrity.AI
+
+QEA-T075 · AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · Iván Abril Palma · SYNC-20261206-QEA-TEGRITY-ARTICLES
+
+## Resultado
+Tres incorporaciones añaden un instrumento que el artículo anterior no contenía: P2 calcula y explica un conflicto entre controles; P5/R1 construye la política de clarificación cuando obtener una base también exige crear un estado autorizado; P7/R3 calcula el tamaño y coste de una observación diagnóstica por muestreo. Las pruebas completas, ejemplos y reconstrucciones están en cada artículo. P1, P3, P4 y P6/R2 conservan sus textos y se explicita su relación con los nuevos resultados.
+
+## Fuentes, cobertura y corte
+El catálogo histórico D01–D37 y las trece publicaciones del artículo de UC-21/anexos se cribaron contra los siete artículos actuales: 50 entradas fuente, con textos retenidos y huellas identificadas. Se examinaron objetos, versiones y pasajes de afirmación, con lectura focal de las fuentes que sustentan las incorporaciones; no se afirma una nueva auditoría línea por línea de todas las pruebas de cada fuente, ni que cada anexo sea una teoría independiente. Los originales de autor, PDF y capturas públicas se mantienen en su custodia existente. No se descarga ni duplica un repositorio para contar archivos.
+
+La respuesta actual de tegrity.ai devuelve una página de aparcamiento de dominios, con el parámetro openprovider-expired. Por ello no se certifica el catálogo web ni una edición posterior como vigentes. Los cortes de lectura son los originales de autor conservados y las capturas de septiembre/octubre, identificados por fuente en el registro privado. No se siguieron las redirecciones publicitarias ni se modificó el sitio. El trabajo no depende de atribuir actualidad al índice de un buscador.
+
+El flagship actual «The Minimal Information a Transformation Needs» se distingue del anterior «Failing for the Information They Exist to Create»; el anterior es historia, no otro artículo actual. La síntesis del programa se utiliza como índice, no como prueba adicional. WP1 se conserva como antecedente y no sustituye a Given Universe ni a la condición exacta de P1. Las observaciones de una misma fuente y sus versiones no se cuentan como auditorías independientes.
+
+## Qué añade cada incorporación
+
+| Artículo | Adición | Resultado útil | Impacto / riesgo / esfuerzo |
+|---|---|---|---|
+| P2 v0.4 → v0.5 | Testigo de trayectoria común y núcleo mínimo por inclusión | Permite explicar por qué pasan los controles separados y aun así no hay una ruta de entrega; el certificado muestra exactamente qué combinación falla. | Alto / Medio / Medio |
+| P5/R1 v0.2 → v0.3 | Programa finito con observación, transición autorizada, coste y tiempo | Devuelve la política de menor coste garantizado cuando clarificar incluye una decisión que crea estado; distingue el bloqueo por observación del que requiere una transición. | Alto / Medio / Medio |
+| P7/R3 v0.4 → v0.5 | Cota exacta de omisión diagnóstica en un marco finito, con examen falible | Permite fijar antes de medir cuántos exámenes y qué capacidad hacen falta: en la construcción 100/10, 25 perfectos o 28 con e=0.1 para el diseño del 95%. | Alto / Medio / Medio |
+
+El riesgo Medio corresponde a introducir modelos/resultados formales y a trasladar mal sus premisas, no a una edición amplia. Se controla mediante prueba completa, comparador de enumeración separado y conservación literal de los cuerpos no afectados. El coste incluye leer y verificar modelos, notas y compatibilidad, además de redactar. La decisión editorial de Iván autoriza fortalecer y publicar estos artículos; no activa experimentos, campañas, envíos ni cambios en el corpus fuente.
+
+## Conciliación con los siete artículos
+P1 conserva suficiencia de la representación, mientras P2 comprueba existencia de una trayectoria común; son problemas diferentes. P3 mantiene consultas pasivas sobre un estado de referencia, y R1 modela explícitamente cuándo una transición cambia ese estado. P4 conserva el contrato de certificado y su reconstrucción, sin cambio numérico. R2 conserva el contrato de recursos conjuntos: una auditoría de R3 consume capacidad que también puede necesitar la respuesta. R3 distingue encontrar la discrepancia, predecir F y estimar el efecto de una intervención; su nueva cota corresponde al primer objeto y produce una observación con precio para su programa de warning. Estas relaciones se registran también en las VNext receptoras afectadas.
+
+## Decisión por artículo fuente
+
+| Fuente del catálogo | Relación | Decisión de uso y límite material |
+|---|---|---|
+| D01: capability-and-collapse-v8 (1).pdf | P6/R2 | Contribución, dependencia y atribución separadas; R2 ya distingue evidencia, uptake y efecto. La teoría económica conserva su propio programa de prueba. |
+| D02: attribution-gap-measurement-protocol-v2 (1).pdf | P6/R2 | El protocolo exige fuentes independientes y separa fenómeno, valor y mecanismo; se conserva su firewall respecto a la línea de early warning. |
+| D03: Human Intelligence Debt | P6/R2 | La distinción entre juicio efectivo y trabajo compensatorio ya sustenta el ledger de R2; no se añade otra definición de HID. |
+| D04: Measuring Human Intelligence Debt | P6/R2 | Instrumento, fiabilidad y comparador ya incorporados; no se convierte el protocolo de medición en datos observados. |
+| D05: The Harvester Multiplication Problem | P6/R2;P5/R1 | La coordinación entre capas consume trabajo; el contrato de costes incluye producción y absorción, sin usar recuentos de aplicaciones como efecto probado. |
+| D06: The Human Intelligence Debt Dilemma | P6/R2 | La elección de añadir o racionalizar abre una pregunta de incentivos distinta; no se presume resuelta por un certificado de capacidad. |
+| D07: Architectural Entropy | P6/R2 | Recuperabilidad y mantenimiento de capacidad ya tratados; el coeficiente de recuperación y la histéresis siguen siendo hipótesis de medición. |
+| D08: The_Limits_of_AI_Oversight.pdf | P1;P6/R2 | Los límites de la representación y la carga externa ya tienen tratamientos específicos; no se traslada una imposibilidad universal sobre personas o máquinas. |
+| D09: The Map and the Flow | P2;P1 | Mapa como superficie de control y retroacción: fundamento del diagnóstico de trayectorias, distinto del teorema de factorización. |
+| D10: Optimization, Coherence, and the Frame | P2 | Resultado aguas arriba independiente de los objetivos locales: G se fija antes de comprobar los controles. |
+| D11: Why Selection Cannot See It | P2;P7/R3 | Se incorporan el testigo conjunto/núcleo de conflicto y un diseño de adquisición diagnóstica; se prueba el modelo finito, no la tendencia histórica. |
+| D12: The Outlook | P7/R3 | Los pronósticos amplios requieren datos propios. La nueva observación diagnóstica no los convierte en previsiones demostradas. |
+| D13: claim-1-informational-not-technical.md | P5/R1 | Motivación informacional ya existente. Las cifras secundarias de fracaso no se utilizan para validar los nuevos teoremas. |
+| D14: claim-2-asking-changes-the-answer.md | P5/R1 | Se incorpora transición autorizada frente a observación pasiva. La ausencia institucional inicial se establece por evidencia; no se infiere sólo del desacuerdo. |
+| D15: claim-3-decide-before-you-discover.md | P5/R1 | Se incorporan coste, duración, decisión y absorción en una política finita constructiva que permite explorar antes de una decisión vinculante. |
+| D16: claim-4-cleaning-up-means-betting-blind.md | P5/R1;P6/R2 | Preservar valor antes de simplificar coincide con el objetivo fijo de entrega; no se relaja el objetivo para declarar una mejora. |
+| D17: claim-5-measuring-cost-and-risk.md | P7/R3 | Se incorpora muestreo de marco fijo. Encontrados y aún no descubiertos permanecen separados; no se extrapola a una clase de captura cero. |
+| D18: claim-6-is-clarity-getting-more-expensive.md | P5/R1 | El aumento temporal de costes sigue siendo conjetura; J_h calcula una instancia declarada, sin atribuir tendencia universal. |
+| D19: The Minimal Information a Transformation Needs | P2;P5/R1 | Fuente actual de la síntesis de precondiciones; no se confunde con el flagship histórico de título distinto. |
+| D20: bridge-cost-of-clarity-to-human-intelligence-gap.md | P6/R2;P5/R1 | La escasez compartida explica la conexión funcional; costes y constructos conservan unidades y pruebas propias. |
+| D21: The_Given_Universe.md | P1 | La suficiencia relativa a pregunta ya está formalizada; no se extiende a imposibilidad de toda validación de una representación. |
+| D22: WP1_Meta_Discriminator_Exhaustion_Principle.md | P1 | Antecedente histórico: Given Universe retira formulaciones de WP1. No se resucitan sus afirmaciones universales sobre potencia del guardián. |
+| D23: ai-integrity-a-critical-frontier | P2 | Justifica una función operativa integrada; los incidentes y organismos citados no se convierten en validación institucional de los artículos. |
+| D24: the-case-for-ai-integrity-management-as-a-formal-enterprise-function | P2 | Integración y responsabilidad ya presentes. Una referencia bibliográfica cuestionada por el dossier anterior no se importa como aval nuevo. |
+| D25: the-semantic-tug-of-war-the-turf-war-for-ai-oversight-and-the-case-for-ai-integrity-management | P2 | Las especialidades conservan responsabilidades; el certificado conjunto no exige reemplazarlas por un departamento nuevo. |
+| D26: ai-integrity-architecture-toward-expert-system-envelopes-around-statistical-ai | P1;P2 | Trazabilidad del sobre y suficiencia respecto al mundo son obligaciones diferentes, ya tratadas; se evita prometer completitud universal. |
+| D27: Evidence Notes for Human Intelligence Debt Study.pdf | P6/R2 | Las firmas públicas caracterizan déficit y proxies; no se reutilizan como medición causal ni como evidencia de decaimiento acumulado. |
+| D28: 1379-2 | P7/R3 | Contexto, representatividad y suficiencia sirven al contrato de observación; no se importa la dominancia general cuestionada por el contra-modelo anterior. |
+| D29: about-cats-boxes-and-enterprise-management-decisions | P5/R1 | Retrieval, conocimiento tácito y creación institucional orientan la nueva transición. La analogía del gato no es un fundamento cuántico. |
+| D30: bridge-the-attribution-gap-and-capability-loss | P6/R2 | Puente conceptual conservado; coincidencia entre teorías no combina estimandos ni produce corroboración independiente. |
+| D31: from-field-practice-to-pre-standardization-an-extensible-case-study-framework | P2;P7/R3 | Caso → challenge → método → resultados se mantiene como interfaz de prueba; no se inicia una campaña nueva. |
+| D32: minimum-sufficient-control-architecture-for-ai-enabled-urban-systems | P2;P6/R2 | Operación común y recursos compartidos ya sustentan composición y reserva; la historia operativa no sustituye un comparador experimental. |
+| D33: one-function-or-many-the-case-for-and-against-unified-ai-integrity-management | P2 | La responsabilidad receptora coordina funciones existentes; se preserva el alcance técnico de cada especialidad. |
+| D34: structural-limits-of-current-ai-integrity-under-regime-change | P1;P7/R3 | Cambio de régimen y desacople ya representados por familias y versiones; no hace falta duplicar los resultados actuales. |
+| D35: from-complicated-to-complex-the-ai-safety-paradox | P2;P7/R3 | La acumulación de controles se vuelve comprobable mediante el núcleo de conflicto; emergencia por sí sola no acredita una tasa de fallos. |
+| D36: what-cannot-be-recovered-must-be-managed | P6/R2;P5/R1 | Gestión de exposición y restauración mantienen objetivos distintos; no se supone que retirar mediación restaure automáticamente capacidad. |
+| D37: evolution-of-regime-awareness-capability | P3;P4;P7/R3 | Historia de cuatro casos y mecanismos de memoria/estabilidad útiles como rutas de implementación; no se presentan como validación nueva de las fronteras matemáticas. |
+
+Las trece entradas de UC-21 se conservan como caso, fuentes y concordancia, seis challenges/caminos, plausibilidad, fundamentos, contratos, planes positivos, ablación/extensibilidad, arquitectura, significado/límites, evidencia, colaboración y mapa de fuentes. No se reescribe su taxonomía ni se transfieren sus resultados a las nuevas construcciones como si hubieran sido ejecutadas allí. Sus rutas y contenido siguen en las publicaciones y el corpus existentes.
+
+## Verificación y continuidad
+El programa compara la recursión de R1 con evaluación directa de árboles en 9.216 modelos; el núcleo de P2 con todos los subconjuntos de controles en 69.904 modelos; y la fórmula de R3 con enumeración explícita de muestras en 1.536 perfiles y 768 distribuciones de positivos. Cero comprobaciones fallidas. Son tres reconstrucciones finitas; sus teoremas llevan demostración por separado. Los pares siguientes muestran el viejo completo y lo propuesto completo. Los ajustes documentales tienen riesgo y esfuerzo Bajo; cada incorporación formal conserva su riesgo Medio y su ámbito.
+
+
+### Pares e incorporación
+
+Los 18 pares completos y aplicados están en las únicas VNext de [P2](P2_VNext.md), [R1](R1_VNext.md) y [R3](R3_VNext.md). Se añadieron dos notas nativas; las anteriores se preservaron. Los receptores [P1](P1_VNext.md), [P3](P3_VNext.md) y [R2](R2_VNext.md) contienen las conciliaciones correspondientes. La conclusión común conserva siete contribuciones distintas: factibilidad conjunta, suficiencia representacional, selección pasiva, evaluación, clarificación dinámica, capacidad humana y aviso prospectivo.
+
+## Comprobación de incorporación
+
+Los 18 pares de cuerpo de esta tanda están aplicados: seis en P2, seis en R1 y seis en R3, incluida la precisión final del ejemplo de muestreo. Dos notas nativas de fuente se añadieron; las seis notas anteriores de R1 y las trece de R3 se conservan. Los tres cuerpos nativos coinciden literalmente con sus predecesores más los pares registrados. Se preservaron los bytes de las trece figuras y el contenido de las siete tablas. Las 74 páginas exportadas fueron revisadas visualmente. El verificador y su salida exacta se publican en [reproducción](reproduction/REPRODUCTION.md#tegrity-articles--three-proved-additions). Las ediciones anteriores conservan sus rutas y sus identidades de Drive. Ningún cambio editorial listo de esta tanda queda pendiente.
+
+Firma: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma.

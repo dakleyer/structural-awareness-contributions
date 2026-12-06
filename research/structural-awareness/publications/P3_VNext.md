@@ -166,3 +166,10 @@ Se conservaron por identidad binaria las 21 figuras de estas cuatro fuentes y po
 La reconstrucción estándar comprueba 5.832 modelos de refinamiento (17.496 pares), 43.008 modelos de consultas, 11.664 trazas terminales de operadores, 5.625 modelos de recursos (22.500 controles duales) y seis intercalaciones de reserva, sin comprobaciones fallidas. El informe distingue las trazas terminales de la construcción absorbente de primer paso; son reconstrucciones finitas, no nuevas mediciones de campo.
 
 [Programa y resultados](reproduction/REPRODUCTION.md#corpus-to-articles--four-proved-additions). Los enlaces de PR58 y PR60 fijan sus cabezas abiertas: se atribuye su contribución sin presentar esos PR como incorporados al canon. Los cambios listados están aplicados; no constituyen una cola pendiente.
+
+
+## Conciliación con las incorporaciones de Tegrity.AI
+
+R1 v0.3 incorpora consultas que pueden cambiar el estado institucional mediante una transición autorizada. P3 v0.6 ya exige volver a modelar cuando consultar o declarar cambia el mundo: su selección exacta se refiere a un menú pasivo bajo el contrato declarado. No se traslada la garantía estática de P3 a la política dinámica de R1. Se conserva el cuerpo de P3 y sus costes propios; [R1 §9.6 y pares aplicados](R1_VNext.md) especifican estado, tiempo, coste y política.
+
+Revisión: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma. Comentario de relación registrado también en el documento emisor.

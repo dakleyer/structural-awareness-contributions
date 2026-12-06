@@ -20,12 +20,16 @@
     },
     {
       "id": "P2",
-      "drive": "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc",
-      "version": "v0.4",
+      "drive": "15eMPeQiCWM7buIQLLQ-Z5Nese3K9aIZ-kVKZ1PAZJJw",
+      "version": "v0.5",
       "slug": "From_Component_Validity_to_Decision_Validity",
       "title": "De la validez de los componentes a la validez de la decisión",
-      "scope": "Positioning: how component evidence supports a concrete decision.",
-      "language": "es"
+      "scope": "Common acceptable-path witnesses, inclusion-minimal control conflicts and architectural evidence for a concrete decision.",
+      "language": "es",
+      "predecessor_drive_id": "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc",
+      "preserved_predecessor_drive_ids": [
+        "1SPhu9Uneq57UtxYnQPHk_-PnMZ19z-XDr6gM9JIdikc"
+      ]
     },
     {
       "id": "P3",
@@ -65,12 +69,16 @@
     },
     {
       "id": "P5-R1",
-      "drive": "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY",
-      "version": "v0.2",
+      "drive": "1bQX8bNHcO8Yan7ONpLHCTkLnbgI5IMaKXMWl9eb1U1k",
+      "version": "v0.3",
       "slug": "Information_Acquisition_Frontiers",
       "title": "Information Acquisition Frontiers for Safe and Effective Agentic Decisions",
-      "scope": "Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery.",
-      "language": "en"
+      "scope": "Information-acquisition frontiers and finite clarification policies with authorized state creation, cost and time.",
+      "language": "en",
+      "predecessor_drive_id": "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY",
+      "preserved_predecessor_drive_ids": [
+        "1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY"
+      ]
     },
     {
       "id": "P6-R2",
@@ -87,17 +95,18 @@
     },
     {
       "id": "P7-R3",
-      "drive": "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA",
-      "version": "v0.4",
+      "drive": "1SEzQvoSEmr-zd_KA0fl4Xpc_x1t5plLvoKvVwLguO2I",
+      "version": "v0.5",
       "slug": "Prospective_Warning_Frontiers",
       "title": "Prospective Warning of Systemic Failures from Partial Evidence",
-      "scope": "Exact detection and acquisition with source-quality frontiers, qualified weighted receiving and logged-query calibration.",
+      "scope": "Exact detection and acquisition, source-quality and receiving frontiers, logged-query calibration and priced finite-frame diagnosis.",
       "language": "en",
-      "predecessor_drive_id": "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok",
+      "predecessor_drive_id": "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA",
       "preserved_predecessor_drive_ids": [
         "1moSVXNbGUyVF0dtycX5M8dN1f_2b0WZMdKFrVTRm_cE",
         "1lC7D__HoJIzc6m0kuEhdLlSOLTbMxGLBpo0arnNxHkk",
-        "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok"
+        "1gckcxql4dNjsR5GBUKrMJ962qv4LcV7iwGQEgJ1KLok",
+        "1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA"
       ]
     }
   ],
@@ -414,23 +423,23 @@
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 10958,
-      "sha256": "5e1357341efbb847cf8766401b59135442dbbe509c399d682e76d21dc374e735"
+      "bytes": 12532,
+      "sha256": "c65a53b540ec58b5f02308c1c819cac2fe13088067e6b5e0fb17fad2d4bc3076"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 61826,
-      "sha256": "1886a6c1d0831ff273b3fdc4a802406be9f5a04b6b52fe6afba8eb690da120ec"
+      "bytes": 76479,
+      "sha256": "4d6ef5ab8b209d0400e37dfaa2af95cd8dbbbca356b054ea6fc691d45ebe15cd"
     },
     {
       "file": "reproduction/REPRODUCTION.md",
-      "bytes": 7084,
-      "sha256": "ab6f5eff4edd8284530c55c0250801706d2e591f49f8722ca9a237ebe6555d8e"
+      "bytes": 8249,
+      "sha256": "f0176ec749ae90c8c1b54563be232d00855f0759266c7fe4856a3f23bf99acff"
     },
     {
       "file": "articles.bib",
       "bytes": 3693,
-      "sha256": "457be64b86a8a56fba7b3e8179f884e1ae554b10bda9ed85248c499a302e57e3"
+      "sha256": "c082cad2f0116d078776dfc631823d3d4d23f8e654110b2899d88f40436a58b4"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.2.md",
@@ -444,13 +453,13 @@
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 78591,
-      "sha256": "d3b10bc4fbcf4d5712a41ce179f95480697f3ae4d71263d0f631dc47dbc12ae1"
+      "bytes": 79298,
+      "sha256": "80db7263e59db8dacb76dcc2a1511e6dbba79de13714580aac642905378165f8"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 161539,
-      "sha256": "af0cd49440f0af217e5ec5973a232e8dac9f25be6cf799e002a1adf8736b0102"
+      "bytes": 178278,
+      "sha256": "47c0c418e8901577981baf4b0cb4dcb31d9653728260a3da13cced8878836df7"
     },
     {
       "file": "reproduction/R2/verify_r2_strengthening.py",
@@ -569,13 +578,13 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 14742,
-      "sha256": "31cc8b3ccfa60ba4cb9db4dcb2281489bbe9f1ea4668b546b0580f70d5a0f8ad"
+      "bytes": 15521,
+      "sha256": "c2d9e4ea80e5ba15caa4225543aaf92add829192bdee024b5ca9ab770c3510b1"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 14546,
-      "sha256": "a740b813ab1e8549715419b0f63dd02507751854b136a6ed82de845c462adb5c"
+      "bytes": 15236,
+      "sha256": "649d82d4e62da86ac609b0fa395fec8e3d9d50e9dd79c75346e314faca419b04"
     },
     {
       "file": "P4_VNext.md",
@@ -636,6 +645,61 @@
       "file": "P6-R2_Effective_Human_Contribution_v0.3.docx",
       "bytes": 142337,
       "sha256": "d27b69e3e2139bc797be01ab5e89448e8ab8d4658a9812253de912482f4a0a2d"
+    },
+    {
+      "file": "P2_VNext.md",
+      "bytes": 12503,
+      "sha256": "48586a83ef3fe1d4b29c6ff1e11a96a2f79bc03faf0c47be7384573508998d2e"
+    },
+    {
+      "file": "R1_VNext.md",
+      "bytes": 16109,
+      "sha256": "2ac9ef0b23ce9d60c71f6cccc166c1033797e31fc6c6e4d9ec246770cf5a4fdb"
+    },
+    {
+      "file": "reproduction/tegrity-articles/verify_additions.py",
+      "bytes": 5783,
+      "sha256": "7423fcc58a0d5581679284ea2383152e905ff6d9fdb867d6fcc4f53631b90ca3"
+    },
+    {
+      "file": "reproduction/tegrity-articles/exact_report.json",
+      "bytes": 1114,
+      "sha256": "d80f32bf3acf1ce8e2ef0ef343550dbdfa29bd6597f09e7f8d55bd97a7220740"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.5.md",
+      "bytes": 93321,
+      "sha256": "c3144d4fb43f5caa7815f3d1da3610174a9a57cf0b70c0afc80100045397b01b"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.5.pdf",
+      "bytes": 2618823,
+      "sha256": "1cc7b1d55153268d85e56f3df9be450867fdec8b35c81877b273044fed4fc898"
+    },
+    {
+      "file": "P2_From_Component_Validity_to_Decision_Validity_v0.5.docx",
+      "bytes": 4241693,
+      "sha256": "1f9f9cf279ebfd2a7ae6e5b1ac2723f296d56c20d8af0bd426e50e47bb7ad62b"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.3.pdf",
+      "bytes": 508276,
+      "sha256": "1c119f776bf38753bfac3b83914c866c76d08b5b78f4c7093da2461e55b0bb84"
+    },
+    {
+      "file": "P5-R1_Information_Acquisition_Frontiers_v0.3.docx",
+      "bytes": 146045,
+      "sha256": "e8a7cb28253d10c06747ce4d1cc538a48fb4312c2bd5aa10255c19125186730f"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.5.pdf",
+      "bytes": 696470,
+      "sha256": "af72b76d822183696be098a68560f52895535ffc305fc2ada95e95d018de7adc"
+    },
+    {
+      "file": "P7-R3_Prospective_Warning_Frontiers_v0.5.docx",
+      "bytes": 2114432,
+      "sha256": "b30a118f174b56e124bf1418ba4d30ba27e64480c5c5fb1d07ec3cb9f7f46c3d"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -1215,6 +1279,748 @@
         "file": "REVISION_HISTORY.md",
         "bytes": 51783,
         "sha256": "f138944ec5d2c7fe9662a69dcb38ef642d10a5672a4b2ae70ce13fd9ff520565"
+      }
+    ]
+  },
+  "tegrity_to_articles_strengthening": {
+    "task": "QEA-T075",
+    "reviewer": "AGENT-IVAN-CODEX-QEA-TEGRITY-20261206",
+    "source_main_commit": "8f458f22fe9d8508a4d554c386c7c880b587399e",
+    "units": 3,
+    "body_substitutions": {
+      "P2": 6,
+      "P5-R1": 6,
+      "P7-R3": 6
+    },
+    "added_native_footnotes": {
+      "P5-R1": 1,
+      "P7-R3": 1
+    },
+    "main_review": "REVISION_HISTORY.md#fortalecimiento-desde-los-artículos-de-tegrityai",
+    "owner_reviews": [
+      "P2_VNext.md",
+      "R1_VNext.md",
+      "R3_VNext.md"
+    ],
+    "receiver_reviews": [
+      "P1_VNext.md",
+      "P3_VNext.md",
+      "R2_VNext.md"
+    ],
+    "native_review_id": "138_uf-Lg85rvQ06Oe9dD3BipCOVexYsCZDwCnhWx8Kk",
+    "native_r3_review_id": "1Yn22PNG_Wu03Brf6F-TQqk4ZHRUbWXYIlxAkLXVa-DU",
+    "native_index_id": "1OdEnyydBfBGCdTHSAxEdZW1Vsavjr7JWzxwPZj8y0IA",
+    "applied": true,
+    "ready_editorial_pending": 0,
+    "source_corpus_modified": false,
+    "checks": {
+      "scope": "Exact finite reconstructions, not an organizational experiment",
+      "counts": {
+        "clarification_models": 9216,
+        "common_witness_models": 69904,
+        "infeasible_common_witness_models": 54240,
+        "diagnostic_sampling_profiles": 1536,
+        "enumerated_sample_subsets": 9216,
+        "positive_arrangement_profiles": 768
+      },
+      "clarification_example": {
+        "1": null,
+        "2": null,
+        "3": 3,
+        "4": 3
+      },
+      "conflict_example": {
+        "paths": 3,
+        "controls": [
+          3,
+          6,
+          5
+        ],
+        "pairwise_survivors": [
+          2,
+          1,
+          4
+        ],
+        "joint_survivors": 0
+      },
+      "diagnostic_sampling_example": {
+        "0": {
+          "minimum_sample_for_miss_at_most_0.05": 25,
+          "miss_at25": "655281507/13684039096",
+          "detection_at25": 0.9521134438156095,
+          "miss_at_minimum": "655281507/13684039096"
+        },
+        "1/10": {
+          "minimum_sample_for_miss_at_most_0.05": 28,
+          "miss_at25": "52102719126062869837/752622150280000000000",
+          "detection_at25": 0.9307717436874812,
+          "miss_at_minimum": "56305452224959261/1181510440000000000"
+        }
+      },
+      "failures": []
+    },
+    "preservation": {
+      "exact_body_readback": true,
+      "previous_figures_same_bytes": 13,
+      "previous_tables_same_content": 7,
+      "old_native_footnotes_preserved": 19,
+      "pdf_pages_reviewed": 74,
+      "pages": {
+        "P2": 22,
+        "P5-R1": 21,
+        "P7-R3": 31
+      },
+      "previous_reading_editions_preserved": true,
+      "predecessors_readback": true
+    },
+    "source_scope": {
+      "historical_articles": 37,
+      "uc21_publication_entries": 13,
+      "coverage": "Object, version and claim-passage screening against all seven articles; targeted deep reading for selected additions, not a new line-by-line proof audit of every source",
+      "live_domain": "Parked-domain HTML returned at the current check; current live catalogue not certified",
+      "source_records": [
+        {
+          "id": "D01",
+          "title": "capability-and-collapse-v8 (1).pdf",
+          "cut": "2026-06-18T12:17:55.000Z",
+          "kind": "application/pdf",
+          "source_sha256": null,
+          "text_sha256": "c76fdd1f9559da52dcd109e79416e0c8976b9a1e46d2aa2e7e1a92f8d6ebf85b",
+          "characters": 66758,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2",
+          "judgment": "Contribución, dependencia y atribución separadas; R2 ya distingue evidencia, uptake y efecto. La teoría económica conserva su propio programa de prueba."
+        },
+        {
+          "id": "D02",
+          "title": "attribution-gap-measurement-protocol-v2 (1).pdf",
+          "cut": "2026-06-18T12:17:56.000Z",
+          "kind": "application/pdf",
+          "source_sha256": null,
+          "text_sha256": "d5acee427f98e81488a2dfbd31c2d537708bbe1a14f694b1e078d9970217ec55",
+          "characters": 22694,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2",
+          "judgment": "El protocolo exige fuentes independientes y separa fenómeno, valor y mecanismo; se conserva su firewall respecto a la línea de early warning."
+        },
+        {
+          "id": "D08",
+          "title": "The_Limits_of_AI_Oversight.pdf",
+          "cut": "2026-06-14T20:24:35.000Z",
+          "kind": "application/pdf",
+          "source_sha256": null,
+          "text_sha256": "13acdda3f5894274d551c1718040c52f52c28ae4f2d8fb317ded5d3143f5004b",
+          "characters": 25212,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P1;P6/R2",
+          "judgment": "Los límites de la representación y la carga externa ya tienen tratamientos específicos; no se traslada una imposibilidad universal sobre personas o máquinas."
+        },
+        {
+          "id": "D13",
+          "title": "claim-1-informational-not-technical.md",
+          "cut": "2026-06-19T13:49:06.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "873cb6f4cbd9748bf4d0201b6fe460b0c1a90a09fb6001052a11bb5b0c4eed2b",
+          "characters": 12323,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P5/R1",
+          "judgment": "Motivación informacional ya existente. Las cifras secundarias de fracaso no se utilizan para validar los nuevos teoremas."
+        },
+        {
+          "id": "D14",
+          "title": "claim-2-asking-changes-the-answer.md",
+          "cut": "2026-06-19T13:49:06.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "843d2eddae37d3ca7e556e232c493636de6420c29a93eb29d0305554612ea2cc",
+          "characters": 6743,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P5/R1",
+          "judgment": "Se incorpora transición autorizada frente a observación pasiva. La ausencia institucional inicial se establece por evidencia; no se infiere sólo del desacuerdo."
+        },
+        {
+          "id": "D15",
+          "title": "claim-3-decide-before-you-discover.md",
+          "cut": "2026-06-19T13:49:06.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "21d9e93ebfc9ce37b416680d2f7821af97333554c5a9c9491970deedac38a808",
+          "characters": 5235,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P5/R1",
+          "judgment": "Se incorporan coste, duración, decisión y absorción en una política finita constructiva que permite explorar antes de una decisión vinculante."
+        },
+        {
+          "id": "D16",
+          "title": "claim-4-cleaning-up-means-betting-blind.md",
+          "cut": "2026-06-19T13:49:06.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "9f49d2d3980baa6162b4941f404c0d05f6d8e761c30d04bb1fcba71ba1c6439e",
+          "characters": 7196,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P5/R1;P6/R2",
+          "judgment": "Preservar valor antes de simplificar coincide con el objetivo fijo de entrega; no se relaja el objetivo para declarar una mejora."
+        },
+        {
+          "id": "D17",
+          "title": "claim-5-measuring-cost-and-risk.md",
+          "cut": "2026-06-19T13:49:06.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "6a1f7d938feb6b6c7866f817270ce4c2c4033b72972e1dba92251060202b22e1",
+          "characters": 6087,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P7/R3",
+          "judgment": "Se incorpora muestreo de marco fijo. Encontrados y aún no descubiertos permanecen separados; no se extrapola a una clase de captura cero."
+        },
+        {
+          "id": "D18",
+          "title": "claim-6-is-clarity-getting-more-expensive.md",
+          "cut": "2026-06-19T13:49:06.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "2d5aca79555c3038e915f8e2d93c626d8c2e2c34aa9206456161261823a81b8d",
+          "characters": 6644,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P5/R1",
+          "judgment": "El aumento temporal de costes sigue siendo conjetura; J_h calcula una instancia declarada, sin atribuir tendencia universal."
+        },
+        {
+          "id": "D20",
+          "title": "bridge-cost-of-clarity-to-human-intelligence-gap.md",
+          "cut": "2026-06-19T13:49:06.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "4e3060414a46ef31d2d747c56654570a991ed8fc5020d23eb5d0a06d703423cc",
+          "characters": 8831,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2;P5/R1",
+          "judgment": "La escasez compartida explica la conexión funcional; costes y constructos conservan unidades y pruebas propias."
+        },
+        {
+          "id": "D21",
+          "title": "The_Given_Universe.md",
+          "cut": "2026-06-14T19:14:08.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "3ed14f1942ae16dfc72c25a712a3386e45fba2005a0429bcbc0922f18b695855",
+          "characters": 29583,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P1",
+          "judgment": "La suficiencia relativa a pregunta ya está formalizada; no se extiende a imposibilidad de toda validación de una representación."
+        },
+        {
+          "id": "D22",
+          "title": "WP1_Meta_Discriminator_Exhaustion_Principle.md",
+          "cut": "2026-06-14T14:42:32.000Z",
+          "kind": "text/markdown",
+          "source_sha256": null,
+          "text_sha256": "362994d3e4c7a6404cd40a078cf8a646de3c02dcdd1f3f7bbdf466362354cec3",
+          "characters": 43519,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P1",
+          "judgment": "Antecedente histórico: Given Universe retira formulaciones de WP1. No se resucitan sus afirmaciones universales sobre potencia del guardián."
+        },
+        {
+          "id": "D27",
+          "title": "Evidence Notes for Human Intelligence Debt Study.pdf",
+          "cut": "2026-06-15T20:36:31.038Z",
+          "kind": "application/pdf",
+          "source_sha256": null,
+          "text_sha256": "8e7862239d4893c7889aaa286fe31383e2ff020617a51be4e88a1ff3f3519d69",
+          "characters": 21261,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2",
+          "judgment": "Las firmas públicas caracterizan déficit y proxies; no se reutilizan como medición causal ni como evidencia de decaimiento acumulado."
+        },
+        {
+          "id": "D03",
+          "title": "Human Intelligence Debt",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "7c03592b31092b8123d1c96e9603589058aa63cca39ce82c42eb988a1d7dd80f",
+          "text_sha256": "9d3b2779bdcaabb30018e1b30f7020504059ee3daa8e1b84b7e6b714584a80ab",
+          "characters": 30126,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2",
+          "judgment": "La distinción entre juicio efectivo y trabajo compensatorio ya sustenta el ledger de R2; no se añade otra definición de HID."
+        },
+        {
+          "id": "D04",
+          "title": "Measuring Human Intelligence Debt",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "366156205892ae5cb4db3951023e6289f0c8a4067ec3099ff4c671b18330b5bc",
+          "text_sha256": "75c8d424f17e216a4dc3f9ec16d95c33b52480a52ad03adf79134bb84c26ce31",
+          "characters": 44561,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2",
+          "judgment": "Instrumento, fiabilidad y comparador ya incorporados; no se convierte el protocolo de medición en datos observados."
+        },
+        {
+          "id": "D05",
+          "title": "The Harvester Multiplication Problem",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "c23862ec2a5005abeb86fe78a57d23b13ba9fe10c1d55895c851ce0f71aeba09",
+          "text_sha256": "78d15436c974014564ade1ae8e5f3585c7607e411a0d9b40a4a0dfabd0627825",
+          "characters": 17588,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2;P5/R1",
+          "judgment": "La coordinación entre capas consume trabajo; el contrato de costes incluye producción y absorción, sin usar recuentos de aplicaciones como efecto probado."
+        },
+        {
+          "id": "D06",
+          "title": "The Human Intelligence Debt Dilemma",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "b682dde032465ad0c7a35b15d9e3d2758ba3ea3e999495a9753f54481d307b33",
+          "text_sha256": "3395e47f38b0f7aa4be211e4dc321b5a874b208e0a1740de5adbe6f9094aa6e4",
+          "characters": 16859,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2",
+          "judgment": "La elección de añadir o racionalizar abre una pregunta de incentivos distinta; no se presume resuelta por un certificado de capacidad."
+        },
+        {
+          "id": "D07",
+          "title": "Architectural Entropy",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "ed9fffed696fd98924434859262e7d4032c3c20763f3189a4f36211c68abea03",
+          "text_sha256": "7cb0d2b6b6150c8b18abbb1c01e0727eb24dea2a97ae505c21ec1cc509916bf2",
+          "characters": 33661,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2",
+          "judgment": "Recuperabilidad y mantenimiento de capacidad ya tratados; el coeficiente de recuperación y la histéresis siguen siendo hipótesis de medición."
+        },
+        {
+          "id": "D09",
+          "title": "The Map and the Flow",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "bd380afba925f9874c7f473e491540bfd22ee0f015936b0e53ae180b0f82f9d2",
+          "text_sha256": "6378410be289ec89896ef190d67d623e0006907e60ebd2d2919382db8fedd691",
+          "characters": 17146,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2;P1",
+          "judgment": "Mapa como superficie de control y retroacción: fundamento del diagnóstico de trayectorias, distinto del teorema de factorización."
+        },
+        {
+          "id": "D10",
+          "title": "Optimization, Coherence, and the Frame",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "56be79d3b14ceaa806f8a9b7f18d0bef07f85b83166600c24833874fa933f22c",
+          "text_sha256": "7b2b83a46f9f81295969e14739ae399bc29f990325c1f3337a62a6f37f98c86c",
+          "characters": 23415,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2",
+          "judgment": "Resultado aguas arriba independiente de los objetivos locales: G se fija antes de comprobar los controles."
+        },
+        {
+          "id": "D11",
+          "title": "Why Selection Cannot See It",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "63412537fdc4866368953138d7619aac45a47499369304b1f61fcbf81d918353",
+          "text_sha256": "6a4b67402fd94a5cc8bc9af6727d8f4ada43990cd2f07130c2e55645c00f216f",
+          "characters": 33556,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2;P7/R3",
+          "judgment": "Se incorporan el testigo conjunto/núcleo de conflicto y un diseño de adquisición diagnóstica; se prueba el modelo finito, no la tendencia histórica."
+        },
+        {
+          "id": "D12",
+          "title": "The Outlook",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author HTML",
+          "source_sha256": "a5c32b66752fd374cb2d36e4659a0b0e077fe706f4b9b9b99f80b5bb9e9e485d",
+          "text_sha256": "6a1ded2b6c05da81335cd4dda5e4edf60278950d47a54dee73e1b51dc43da140",
+          "characters": 10738,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P7/R3",
+          "judgment": "Los pronósticos amplios requieren datos propios. La nueva observación diagnóstica no los convierte en previsiones demostradas."
+        },
+        {
+          "id": "D19",
+          "title": "The Minimal Information a Transformation Needs",
+          "cut": "preserved author source; published parity not verified this review",
+          "kind": "author Markdown",
+          "source_sha256": "f6c9a53e7509627c1fb5d0805dac82d78613b789289cd35c52c2cfdf7287659f",
+          "text_sha256": "f6c9a53e7509627c1fb5d0805dac82d78613b789289cd35c52c2cfdf7287659f",
+          "characters": 21000,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2;P5/R1",
+          "judgment": "Fuente actual de la síntesis de precondiciones; no se confunde con el flagship histórico de título distinto."
+        },
+        {
+          "id": "D23",
+          "title": "ai-integrity-a-critical-frontier",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "bb005f3aa5171f2c1f0555bb6d3ff15235db68b3bbdb82cddf90ca202304673f",
+          "text_sha256": "c26e661d82aa02ac9bd46530e35a50b6bf656fdc5bce08528cea18243c264fb0",
+          "characters": 7618,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2",
+          "judgment": "Justifica una función operativa integrada; los incidentes y organismos citados no se convierten en validación institucional de los artículos."
+        },
+        {
+          "id": "D24",
+          "title": "the-case-for-ai-integrity-management-as-a-formal-enterprise-function",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "5819e53cb68f7b44e873055d9ce2741a2d7cd86a700043a70d84680919050e1d",
+          "text_sha256": "526dcd90815453d7f1e5c3c30c2da99ea8827bd2f6b0ef706dcf98c2b8aa3634",
+          "characters": 18416,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2",
+          "judgment": "Integración y responsabilidad ya presentes. Una referencia bibliográfica cuestionada por el dossier anterior no se importa como aval nuevo."
+        },
+        {
+          "id": "D25",
+          "title": "the-semantic-tug-of-war-the-turf-war-for-ai-oversight-and-the-case-for-ai-integrity-management",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "3d1b366612ef1410c176adbd9fa282d0d0858f6e51094fe633acece64c2a2b4c",
+          "text_sha256": "d44110380f602eaaecae9db97ef0bb32f3f6a0a8252151de342e94389b79f6b6",
+          "characters": 15085,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2",
+          "judgment": "Las especialidades conservan responsabilidades; el certificado conjunto no exige reemplazarlas por un departamento nuevo."
+        },
+        {
+          "id": "D26",
+          "title": "ai-integrity-architecture-toward-expert-system-envelopes-around-statistical-ai",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "1ab572e1166141dce89abe874d074a365e796e1c2630ce75633aeec0cf888d76",
+          "text_sha256": "98eee4ca2bb8fe6d51d8924c75733db6b60f7fd9977c8aefb28c42077a1e8db1",
+          "characters": 19408,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P1;P2",
+          "judgment": "Trazabilidad del sobre y suficiencia respecto al mundo son obligaciones diferentes, ya tratadas; se evita prometer completitud universal."
+        },
+        {
+          "id": "D28",
+          "title": "1379-2",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "e3b2e2edbde734c37937f6b3ab44fa30fabb94392e94004dbac847bf6ba8a6ad",
+          "text_sha256": "6a5966154cbf4e19d0d097ffaa6d577f65db30aa63b6b8bb54d2c4defd634f38",
+          "characters": 116480,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P7/R3",
+          "judgment": "Contexto, representatividad y suficiencia sirven al contrato de observación; no se importa la dominancia general cuestionada por el contra-modelo anterior."
+        },
+        {
+          "id": "D29",
+          "title": "about-cats-boxes-and-enterprise-management-decisions",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "472b5bc273a12eadbb35ae54b8bf5e3fe61b562fa545ec1b5791fce26ceb6839",
+          "text_sha256": "d8e0e8e4b71d695402dbd9b590b1989c3ae8afe098f412880c2e09cf31463ef3",
+          "characters": 8695,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P5/R1",
+          "judgment": "Retrieval, conocimiento tácito y creación institucional orientan la nueva transición. La analogía del gato no es un fundamento cuántico."
+        },
+        {
+          "id": "D30",
+          "title": "bridge-the-attribution-gap-and-capability-loss",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "2156db79a081346fa6e4733e89bccae00212744bb2ff431f8c5c6f729029d8cd",
+          "text_sha256": "165440fff7775450d2aef8f2c818d2246eb07fb13f2becf3da08f3942e3e76c0",
+          "characters": 9620,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2",
+          "judgment": "Puente conceptual conservado; coincidencia entre teorías no combina estimandos ni produce corroboración independiente."
+        },
+        {
+          "id": "D31",
+          "title": "from-field-practice-to-pre-standardization-an-extensible-case-study-framework",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "34f36c74e1eb1f5566e9ed5e65b154ed6566441f5f19046c85c1252f554a83a3",
+          "text_sha256": "b0f2b11cc27bcbf7dc8a11f0fed5c5a17f95a908fee026485ba98ed8b6a5873c",
+          "characters": 29451,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2;P7/R3",
+          "judgment": "Caso → challenge → método → resultados se mantiene como interfaz de prueba; no se inicia una campaña nueva."
+        },
+        {
+          "id": "D32",
+          "title": "minimum-sufficient-control-architecture-for-ai-enabled-urban-systems",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "8bf0bbf3a551db8447f4624785d6012f3327c3c3afec474695ea9207130c1095",
+          "text_sha256": "2a033dfd7c00e3beddb668af2ab8fe7151b61d97ea952c511efbfd5a4d046ac2",
+          "characters": 24976,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2;P6/R2",
+          "judgment": "Operación común y recursos compartidos ya sustentan composición y reserva; la historia operativa no sustituye un comparador experimental."
+        },
+        {
+          "id": "D33",
+          "title": "one-function-or-many-the-case-for-and-against-unified-ai-integrity-management",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "aaae09008d1ffe8c76ed41a0045625a0fdca83d1362d766a9da7f9a1fb62ecf8",
+          "text_sha256": "589e54ec589b4365da1bdb7476eb5973fe5b2653a280d03c2a2172aa4741a24c",
+          "characters": 17642,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2",
+          "judgment": "La responsabilidad receptora coordina funciones existentes; se preserva el alcance técnico de cada especialidad."
+        },
+        {
+          "id": "D34",
+          "title": "structural-limits-of-current-ai-integrity-under-regime-change",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "2c119325f0d3f0c788037e8cb9c2898b96beec143d26e0f205733877fc397d26",
+          "text_sha256": "1ee58a76576dd10aa42bcf708f857903705e024a86bbddca0a0d47fc268b1f04",
+          "characters": 26134,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P1;P7/R3",
+          "judgment": "Cambio de régimen y desacople ya representados por familias y versiones; no hace falta duplicar los resultados actuales."
+        },
+        {
+          "id": "D35",
+          "title": "from-complicated-to-complex-the-ai-safety-paradox",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "22c9608f7efa7f616f30a406ff28ae7c88bf1280d07f301a55c7c71703268925",
+          "text_sha256": "115759cb5f9fec398b1f86f94f2584c1786a54a0ba4c6e4f0fe77a704de4e4be",
+          "characters": 12045,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P2;P7/R3",
+          "judgment": "La acumulación de controles se vuelve comprobable mediante el núcleo de conflicto; emergencia por sí sola no acredita una tasa de fallos."
+        },
+        {
+          "id": "D36",
+          "title": "what-cannot-be-recovered-must-be-managed",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "4a9c5e9d85e12215f3f4d8f56ded1298586c492914cbeb7904a89ea5363d0727",
+          "text_sha256": "ab6729eae864da4bef39fc5e752a77ffac1705a1a91128496043414bdeb75531",
+          "characters": 27703,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P6/R2;P5/R1",
+          "judgment": "Gestión de exposición y restauración mantienen objetivos distintos; no se supone que retirar mediación restaure automáticamente capacidad."
+        },
+        {
+          "id": "D37",
+          "title": "evolution-of-regime-awareness-capability",
+          "cut": "2026-10-12 source capture; current site unavailable",
+          "kind": "preserved public HTML/text",
+          "source_sha256": "a950d85d7d7f6b41e6b9a5cd9bd2ccc504b04fefc36243db02e759d0bd89f7ca",
+          "text_sha256": "bc7621b037c2df749872765c4036c1991c6e1783c901c3b34ede3ed149eefd59",
+          "characters": 23506,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "P3;P4;P7/R3",
+          "judgment": "Historia de cuatro casos y mecanismos de memoria/estabilidad útiles como rutas de implementación; no se presentan como validación nueva de las fronteras matemáticas."
+        },
+        {
+          "id": "EA-main",
+          "title": "When the Controls Work but the System Fails",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "42382f89bb6b59213badf2b793671e9c20cdc94f051bcf9ced19672f48bf123b",
+          "text_sha256": "e0aa8a26bb3735dab586603be5f349c1f74069edc34e422dfca4472481c3ee23",
+          "characters": 50965,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-0",
+          "title": "Annex 0 — Complete Source and Concordance",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "7e9426e06099027815866899b8cd95205784def7403b69a07b8483a95d8e047c",
+          "text_sha256": "343017907a165793457a9dd821d6fb18d5c50d31c995fcce1daa4bdc3c2a9bc5",
+          "characters": 75540,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-1",
+          "title": "Annex 1 — Six Failure Scenarios",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "20f880ee0404834968da2e73d4832e954499a9f01c024313eeec2538b234541e",
+          "text_sha256": "f0a2052417cf8e2f8937b133e4bf4383395de646283d5ca49f6aa09c23a0835a",
+          "characters": 9988,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-2",
+          "title": "Annex 2 — Plausibility and Technological Comparison",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "29cf4d8766fb532b926e843acb08b1787a21e5bb74842dffc275afa852a2e825",
+          "text_sha256": "dd9e21d839047b5f39900267698fd08bb372212750a1d847801145e0be592575",
+          "characters": 14279,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-3",
+          "title": "Annex 3 — Foundations, Principles and Derivation",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "389de8b87772f04ef1b7e25ef7380e1a5660120c1a90d9b0c2a66fba4f80655e",
+          "text_sha256": "53b7548f8b5c2d421fb3a7189cf6b84d55c626c927b66685eba141e317e1b284",
+          "characters": 15470,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-4",
+          "title": "Annex 4 — Canonical Requirements and Test Contract",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "872dba10f415708ca5f8d6f300a6d02780ec93ec68322b51e409b0f29b89ed79",
+          "text_sha256": "9984eee4d3ac96686f06f45b7234fa8f68c1967dca837449ddcbaf33e17b8f14",
+          "characters": 10018,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-5",
+          "title": "Annex 5 — Six Positive Paths and Quality Plans",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "8c14713d018521e801cd41be73a7b6255adcdb19f3648622869809fcf8dcdfd0",
+          "text_sha256": "80f14f2bd7cf59faf543661c774f3d5d7ab1c15137e804709089d47feb33c3c9",
+          "characters": 15198,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-6",
+          "title": "Annex 6 — Ablation, Sufficiency and Extensibility",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "1ae9bf5fd4d270d8bbc3ba54e7d884ae17e6f79a623e9475fac0bc8f13c81da6",
+          "text_sha256": "3e0df05d1ce640803fb1e5daf70eaea4352072b6f81762fe71983d0cc24266f4",
+          "characters": 19231,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-7",
+          "title": "Annex 7 — Reference Architecture and Implementation",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "4c82584cc2141699879653233295e321d2f27702be482ce75a5f0bd7251fe95e",
+          "text_sha256": "03745d9ede0056662587ded73c5238d6247ffd7199473794d835865bbe965674",
+          "characters": 19996,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-8",
+          "title": "Annex 8 — Meaning, Contribution and Limits",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "34e122df5f0b71cbc04504e4d03f1f99ca0f66d1c7d9a190525b469fa0639b5f",
+          "text_sha256": "9e6ef5ecde59d57413551435322655f9ae52eb0d185c4924b48abaffd21203bc",
+          "characters": 8857,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-9",
+          "title": "Annex 9 — Claims and Evidence Appendix",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "ddbd01262d93380c5c9eb99cdb4fc7b94b85300ef55886b729af5ef4e3d5bf33",
+          "text_sha256": "e10ea8d0cea41dbeb1b1d8e1b9a2b5b7bd45d0223de09742bc85a6718e750807",
+          "characters": 14394,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-10",
+          "title": "Annex 10 — Collaboration Guide",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "8aa09f4f7f587e6a08bed600e3c3084754a788097ec1ded4ca22103cb847c45d",
+          "text_sha256": "977cc73ac85a1d8a3554eaf5dd0b94bad69132b599091c1aef1b302f22a558d4",
+          "characters": 10615,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        },
+        {
+          "id": "EA-annex-11",
+          "title": "Annex 11 — Complete Map of Sources and Links",
+          "cut": "2026-09-27 retained publication carrier; parity with present site not verified",
+          "kind": "retained English public publication",
+          "source_sha256": "afc63ed3cfe2b512a8ab648fef9135c243b4d6203c59836ba11c455b399fb5eb",
+          "text_sha256": "e0cc387e1b6d68584963b9bbdd5e020fac20e3d5b239f4901bab876c36a2bac0",
+          "characters": 67971,
+          "coverage": "Object and source passages screened against seven current articles; targeted deep reading for selected additions",
+          "targets": "UC-21 / DDS integration",
+          "judgment": "Existing case, annex, contract or navigation record; retained and not promoted as a new independent result"
+        }
+      ]
+    },
+    "previous_file_records": [
+      {
+        "file": "R3_VNext.md",
+        "bytes": 161539,
+        "sha256": "af0cd49440f0af217e5ec5973a232e8dac9f25be6cf799e002a1adf8736b0102"
+      },
+      {
+        "file": "P1_VNext.md",
+        "bytes": 14742,
+        "sha256": "31cc8b3ccfa60ba4cb9db4dcb2281489bbe9f1ea4668b546b0580f70d5a0f8ad"
+      },
+      {
+        "file": "P3_VNext.md",
+        "bytes": 14546,
+        "sha256": "a740b813ab1e8549715419b0f63dd02507751854b136a6ed82de845c462adb5c"
+      },
+      {
+        "file": "R2_VNext.md",
+        "bytes": 78591,
+        "sha256": "d3b10bc4fbcf4d5712a41ce179f95480697f3ae4d71263d0f631dc47dbc12ae1"
+      },
+      {
+        "file": "REVISION_HISTORY.md",
+        "bytes": 61826,
+        "sha256": "1886a6c1d0831ff273b3fdc4a802406be9f5a04b6b52fe6afba8eb690da120ec"
+      },
+      {
+        "file": "PUBLICATIONS.md",
+        "bytes": 10958,
+        "sha256": "5e1357341efbb847cf8766401b59135442dbbe509c399d682e76d21dc374e735"
+      },
+      {
+        "file": "articles.bib",
+        "bytes": 3693,
+        "sha256": "457be64b86a8a56fba7b3e8179f884e1ae554b10bda9ed85248c499a302e57e3"
+      },
+      {
+        "file": "reproduction/REPRODUCTION.md",
+        "bytes": 7084,
+        "sha256": "ab6f5eff4edd8284530c55c0250801706d2e591f49f8722ca9a237ebe6555d8e"
       }
     ]
   }

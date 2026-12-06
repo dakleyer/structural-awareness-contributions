@@ -1,0 +1,46 @@
+{
+  "scope": "Exact finite reconstructions, not an organizational experiment",
+  "counts": {
+    "clarification_models": 9216,
+    "common_witness_models": 69904,
+    "infeasible_common_witness_models": 54240,
+    "diagnostic_sampling_profiles": 1536,
+    "enumerated_sample_subsets": 9216,
+    "positive_arrangement_profiles": 768
+  },
+  "clarification_example": {
+    "1": null,
+    "2": null,
+    "3": 3,
+    "4": 3
+  },
+  "conflict_example": {
+    "paths": 3,
+    "controls": [
+      3,
+      6,
+      5
+    ],
+    "pairwise_survivors": [
+      2,
+      1,
+      4
+    ],
+    "joint_survivors": 0
+  },
+  "diagnostic_sampling_example": {
+    "0": {
+      "minimum_sample_for_miss_at_most_0.05": 25,
+      "miss_at25": "655281507/13684039096",
+      "detection_at25": 0.9521134438156095,
+      "miss_at_minimum": "655281507/13684039096"
+    },
+    "1/10": {
+      "minimum_sample_for_miss_at_most_0.05": 28,
+      "miss_at25": "52102719126062869837/752622150280000000000",
+      "detection_at25": 0.9307717436874812,
+      "miss_at_minimum": "56305452224959261/1181510440000000000"
+    }
+  },
+  "failures": []
+}

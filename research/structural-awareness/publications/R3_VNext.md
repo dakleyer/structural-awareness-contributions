@@ -1413,3 +1413,151 @@ H. W. Kuhn, “The Hungarian method for the assignment problem,” Naval Researc
 ```
 
 The receiving relation is recorded in R2's same cumulative VNext. R2's article and all other article bodies remain unchanged. The source-quality figure is delivered with its editable SVG and generator. No ready editorial change from this strengthening batch remains pending. Authenticated DOI deposit and external scientific/empirical evaluation remain their own tasks.
+
+
+## Fortalecimiento desde Tegrity.AI — adquisición diagnóstica
+
+La sección 8.5 prueba la garantía de detección de una muestra sin reemplazo, tanto con examen perfecto como con una cota condicional de omisión. Precia una observación anterior al corte: no transforma una discrepancia en un fallo futuro. En el ejemplo de cien registros y al menos diez positivos, 25 exámenes perfectos bastan para 95%; con omisión condicional 0,1 hacen falta 28. La recepción cualificada y la calibración frente al evento futuro conservan sus contratos.
+
+Relación receptora: [R2](R2_VNext.md) exige reservar de forma conjunta las cargas de auditoría y respuesta cuando usan los mismos recursos.
+
+### P7-R3-T01 — Identifica la edición actual.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P7-R3 v0.4. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.4, 6 December 2026P7 / R3
+```
+
+Texto después — aplicado completo:
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.5, 6 December 2026P7 / R3
+```
+
+Justificación: Identifica la edición actual.
+
+### P7-R3-T02 — Incorpora el resultado de adquisición diagnóstica al resumen.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P7-R3 v0.4. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+Prospective systemic warning depends on the information available before a cutoff and the qualified response that can use it. We give exact finite certificates linking detection, selective acquisition, uncertainty about the event law and receiving capacity. A fixed interface admits a posterior-prefix optimum; finite law sets admit robust detector and query programmes with attained duals. A context-switch construction takes a nominally perfect policy to zero sensitivity, while a robust no-query policy guarantees 50%. Eligible context information restores 100% by querying 2% of episodes at unchanged 1% alert load. We strengthen that recovery to a source that can be wrong or unavailable: its exact frontier depends on timely availability and conditional error, yielding a minimum query budget for each attainable target. A qualified weighted-assignment certificate directs scarce response to expected true warnings without assuming independent future events. Logged randomized-query propensities reconstruct the joint calibration law with an explicit simultaneous bound. The original 60% and 2397/3700 fixed-law examples remain intact. Complete proofs, source-attributed methodological neighbours, exact reconstruction programs and a prospective comparison connect each result to a measurable engineering decision: improve the detector, qualify the information service, select the receiving assignment and verify the delivered effect.
+```
+
+Texto después — aplicado completo:
+
+```text
+Prospective systemic warning depends on the information available before a cutoff and the qualified response that can use it. We give exact finite certificates linking detection, selective acquisition, uncertainty about the event law and receiving capacity. A fixed interface admits a posterior-prefix optimum; finite law sets admit robust detector and query programmes with attained duals. A context-switch construction takes a nominally perfect policy to zero sensitivity, while a robust no-query policy guarantees 50%. Eligible context information restores 100% by querying 2% of episodes at unchanged 1% alert load. We strengthen that recovery to a source that can be wrong or unavailable: its exact frontier depends on timely availability and conditional error, yielding a minimum query budget for each attainable target. A qualified weighted-assignment certificate directs scarce response to expected true warnings without assuming independent future events. Logged randomized-query propensities reconstruct the joint calibration law with an explicit simultaneous bound. The original 60% and 2397/3700 fixed-law examples remain intact. Complete proofs, source-attributed methodological neighbours, exact reconstruction programs and a prospective comparison connect each result to a measurable engineering decision: improve the detector, qualify the information service, select the receiving assignment and verify the delivered effect. A finite-frame diagnostic acquisition bound additionally determines the exact examination budget for detecting a specified pre-cutoff discrepancy, including fallible examination.
+```
+
+Justificación: Incorpora el resultado de adquisición diagnóstica al resumen.
+
+### P7-R3-T03 — Añade un instrumento de observación con tamaño de muestra, error y coste explícitos.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P7-R3 v0.4. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+9. Lead time, versions and qualified architectural recovery
+```
+
+Texto después — aplicado completo:
+
+```text
+8.5 Proposition 5 — A priced diagnostic observation from a finite frame
+Informational Friction proposes inspecting the divergence between the declared process and the work that sustains its output. The Cost of Clarity's measurement paper separately distinguishes sampling a found set from estimating what has never entered the frame. Together they motivate a concrete acquisition instrument: a fixed-frame audit whose probability of finding a specified pre-cutoff discrepancy can be priced before the audit starts.
+Freeze a frame of N eligible pre-cutoff records and an independently adjudicated binary diagnostic criterion. A positive label can mean that the observed path bypasses a specified recorded control; whether that discrepancy preserves or harms the upstream outcome is a separate judgment in the criterion. Let K be the number of positive records. Draw n records uniformly without replacement, with selection independent of their unknown labels. All selected examinations must be authorized, feasible and complete by the observation cutoff.
+If examination identifies positives without error, the probability of missing every positive is exactly
+M(N,K,n,0)=binom(N−K,n)/binom(N,n).
+More generally, suppose that, conditional on the selected sample and every preceding result, each examined positive has probability at most e of being missed. With binom(a,b)=0 outside 0≤b≤a, an upper bound is
+M(N,K,n,e)=Σ_{j=0}^n [binom(K,j)binom(N−K,n−j)/binom(N,n)] e^j.
+Here e⁰=1, including e=0. Equality holds for conditionally independent misses of probability e. The bound itself needs the stated conditional error control, not independence.
+Proof. The sample contains j positives with the hypergeometric probability in brackets. Conditional on such a sample, iterating the error bound makes the probability of missing all j positives at most e^j. Averaging proves the bound; a perfect examination misses precisely when j=0. Under a common random ordering, increasing K or n cannot increase the miss bound for 0≤e≤1. Thus a predeclared design alternative K≥K₀ has worst-case miss bound M(N,K₀,n,e). ∎
+For a constructed frame of 100 records with at least ten positives, 25 perfect examinations detect at least one with probability at least 0.952113. Twenty-four do not reach 95%. If the conditional miss bound is e=0.1, the minimum rises to 28 examinations; 25 then give only 0.930771 detection. These are exact finite-frame calculations, not observed organizational rates.
+For a common per-examination charge c, the acquisition costs nc. Record the corresponding qualified examination slots and completion window as well. If the audit and the eventual response use the same reviewers, the joint resource contract must reserve both workloads; the audit's success does not create response capacity. This makes the instrument usable as a priced observation in Sections 4.3–4.5.
+The probability above concerns finding the declared discrepancy in this frame. Its joint law with the future event F supplies the separate input needed to turn that observation into a prospective warning frontier. A discrepancy is neither a failure nor proof of preventability by definition. Records outside the frame require a distinct discovery design. This distinction keeps diagnostic discovery, forecasting and causal prevention as three observable research objects.
+The companion programme checks 1,536 sampling profiles by explicit sample enumeration and 768 positive-arrangement profiles, including null and complete frames. It preserves the exact miss bounds and the examination counts used above.
+
+9. Lead time, versions and qualified architectural recovery
+```
+
+Justificación: Añade un instrumento de observación con tamaño de muestra, error y coste explícitos.
+
+### P7-R3-T04 — Integra la adquisición diagnóstica en el diseño completo.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P7-R3 v0.4. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+The contract supplies a complete design sequence. Reconstruct the operating law from qualified observations or logged randomized acquisition; solve the strongest permitted detector or robust query policy; qualify the information service's timely availability and conditional error; allocate receiving slots by an explicit value and matching certificate; and verify actual completion and the separately evaluated intervention effect. The imperfect-service frontier gives a source-quality requirement and an exact budget for an attainable target. The weighted receiving problem identifies which useful warnings a scarce qualified slot should serve. These results preserve the original information obstruction and strict recovery while extending the method to an inspectable end-to-end engineering decision.
+```
+
+Texto después — aplicado completo:
+
+```text
+The contract supplies a complete design sequence. Reconstruct the operating law from qualified observations or logged randomized acquisition; solve the strongest permitted detector or robust query policy; qualify the information service's timely availability and conditional error; allocate receiving slots by an explicit value and matching certificate; and verify actual completion and the separately evaluated intervention effect. The imperfect-service frontier gives a source-quality requirement and an exact budget for an attainable target. The weighted receiving problem identifies which useful warnings a scarce qualified slot should serve. These results preserve the original information obstruction and strict recovery while extending the method to an inspectable end-to-end engineering decision. The diagnostic sample design supplies one concrete pre-cutoff acquisition route: its frame, qualified examination budget and miss bound can be specified before collection, then calibrated against the future event law.
+```
+
+Justificación: Integra la adquisición diagnóstica en el diseño completo.
+
+### P7-R3-T05 — Conserva la procedencia y registra la incorporación actual.
+
+Estado: **aplicado y comprobado**. Fuente anterior: P7-R3 v0.4. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+The constructed strict recovery demonstrates the method with a substantial, exact change in attainable sensitivity. The next empirical question is whether a real pre-cutoff dependency signal creates a comparable refinement under realistic acquisition costs and response constraints. That question has a concrete prospective test in Section 10 and a classical reference optimum against which any proposed acceleration can be judged.
+```
+
+Texto después — aplicado completo:
+
+```text
+The constructed strict recovery demonstrates the method with a substantial, exact change in attainable sensitivity. The next empirical question is whether a real pre-cutoff dependency signal creates a comparable refinement under realistic acquisition costs and response constraints. That question has a concrete prospective test in Section 10 and a classical reference optimum against which any proposed acceleration can be judged.
+Current v0.5: QEA-C-TEGRITY-R3-05; QEA-T075; AGENT-IVAN-CODEX-QEA-TEGRITY-20261206; human author/sponsor Iván Abril Palma. Predecessor v0.4: https://docs.google.com/document/d/1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA/edit . The original four figures, table and thirteen source notes are preserved; the cumulative R3_VNext records the applied pairs and exact checks.
+```
+
+Justificación: Conserva la procedencia y registra la incorporación actual.
+
+### P7-R3-T06 — Precisa que el cálculo certifica una garantía de peor caso bajo la cota de omisión, no una tasa empírica ni la eficacia exacta de todo examinador.
+
+Estado: **aplicado y comprobado**. Precisión sobre el nuevo pasaje, anterior a esta publicación; se conserva el par anterior. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera.
+
+Texto antes — viejo literal completo:
+
+```text
+For a constructed frame of 100 records with at least ten positives, 25 perfect examinations detect at least one with probability at least 0.952113. Twenty-four do not reach 95%. If the conditional miss bound is e=0.1, the minimum rises to 28 examinations; 25 then give only 0.930771 detection. These are exact finite-frame calculations, not observed organizational rates.
+```
+
+Texto después — aplicado completo:
+
+```text
+For a constructed frame of 100 records with at least ten positives, 25 perfect examinations detect at least one with probability at least 0.952113. Twenty-four do not certify that guarantee at K=10. If the conditional miss bound is e=0.1, the minimum rises to 28 examinations; 25 certify a worst-case detection probability of at least 0.930771. These are exact finite-frame calculations, not observed organizational rates.
+```
+
+Justificación: Precisa que el cálculo certifica una garantía de peor caso bajo la cota de omisión, no una tasa empírica ni la eficacia exacta de todo examinador.
+### R3-N1 — nota nativa de fuente
+Estado: aplicado y comprobado. Adición al final del primer párrafo de la nueva sección; las notas anteriores no se sustituyen.
+Texto antes — contexto completo en el origen:
+```text
+9. Lead time, versions and qualified architectural recovery
+```
+Texto después — nota completa que acompaña al nuevo pasaje:
+```text
+Iván Abril Palma, “Why Selection Cannot See It,” Informational Friction, §§2–4, retained author HTML; and “How to Measure the Cost of Not Knowing,” The Cost of Clarity, Paper 5, retained author Markdown, 19 June 2026. The first motivates a map–flow diagnostic; the second separates the sampled found set from the undiscovered set. Proposition 5 gives the explicit finite-frame sampling proof and constructed budget calculation. No empirical finding is transferred between the two programmes. Sources: https://tegrity.ai/why-selection-cannot-see-it/ ; https://tegrity.ai/how-to-measure-the-cost-of-not-knowing/ . Exact reconstruction: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/tegrity-articles/verify_additions.py
+```
+Anclaje en el nuevo cuerpo: Informational Friction proposes inspecting the divergence between the declared process and the work that sustains its output. The Cost of Clarity's measurement paper separately distinguishes sampling a found set from estimating what has never entered the frame. Together they motivate a concrete acquisition instrument: a fixed-frame audit whose probability of finding a specified pre-cutoff discrepancy can be priced before the audit starts.
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Atribución y ruta de reproducción sin cambiar fuentes originales.
+
+## Comprobación de incorporación
+
+Los 18 pares de cuerpo de esta tanda están aplicados: seis en P2, seis en R1 y seis en R3, incluida la precisión final del ejemplo de muestreo. Dos notas nativas de fuente se añadieron; las seis notas anteriores de R1 y las trece de R3 se conservan. Los tres cuerpos nativos coinciden literalmente con sus predecesores más los pares registrados. Se preservaron los bytes de las trece figuras y el contenido de las siete tablas. Las 74 páginas exportadas fueron revisadas visualmente. El verificador y su salida exacta se publican en [reproducción](reproduction/REPRODUCTION.md#tegrity-articles--three-proved-additions). Las ediciones anteriores conservan sus rutas y sus identidades de Drive. Ningún cambio editorial listo de esta tanda queda pendiente.
+
+Firma: AGENT-IVAN-CODEX-QEA-TEGRITY-20261206 · QEA-T075 · Iván Abril Palma.

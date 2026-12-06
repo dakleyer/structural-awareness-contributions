@@ -54,3 +54,10 @@ python corpus-to-articles/verify_additions.py
 The standard-library programme writes its JSON result to standard output and returns a failing process if any check fails; it has no external data, service or dependency. Compare it with [the exact recorded output](corpus-to-articles/exact_report.json). It checks stable refinement against pair reachability and witnesses, witness-driven menus against a complete decoder, rational operator-defect bounds against traces, and joint resource assignments against recursive enumeration and dual bounds. The reservation check enumerates six two-transaction interleavings. These are explicit finite constructions; the broader theorems are supported by the proofs in the papers.
 
 [P1 review](../P1_VNext.md), [P3 review](../P3_VNext.md), [P4 review](../P4_VNext.md), [R2 review](../R2_VNext.md). Historical verifiers and their reports remain unchanged. The new operator fixtures test terminal effects; the separate absorbing example establishes first-passage semantics.
+
+
+## Tegrity articles — three proved additions
+
+Run `python tegrity-articles/verify_additions.py` from this reproduction directory; the program uses only the Python standard library. Compare the output with [the published exact report](tegrity-articles/exact_report.json). The [program](tegrity-articles/verify_additions.py) checks 9,216 clarification models against explicit policy trees, 69,904 common-witness models (54,240 infeasible) against separately enumerated control subsets, and 1,536 sampling profiles against 9,216 fully enumerated samples, with 768 positive-arrangement profiles.
+
+P2 §3.3 proves the shared acceptable-path criterion and the inclusion-minimal conflict certificate. R1 §9.6 proves the exact finite clarification recursion, including authorized state transitions and time. R3 §8.5 proves the finite-frame sampling law and conditional-error bound; the 100-record example needs 25 perfect examinations or 28 under a 0.1 conditional miss bound for a 95% guarantee. The theoretical statements follow their proofs; finite checks reconstruct these declared instances. No organizational experiment or new empirical validation is reported.
