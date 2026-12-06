@@ -193,3 +193,38 @@ The six original image digests (unordered set) are retained:
 - SHA256 `f3b2a2b55a63d75156024b542ec2453ef1435201bca87311bdeb8ef4628a7ef2`
 
 Current private working source ID: 1i3VTohp_zUWzz6pIzMr0g4WVS1Ar7YAkFF8CCZ8Gm0w; exact predecessor ID: 1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo. The single cumulative shared review retains its previous v0.1 body as an exact prefix. No original source, result, code, figure or programme was deleted.
+
+
+## Mensaje central y diferencial al comienzo — QEA-T082
+
+**Revisión del propósito:** Se contrastaron §§3.3–4.2, certificado de §6 y §9. El pegado del caso existe y falla A; no se anuncia inexistencia de todo pegado ni un certificado cohomológico ya derivado. La señal recibida sin revisión sigue fallando. El texto sigue siendo el suplemento de P4, no un octavo artículo principal.
+
+El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
+
+### MSG-A4-S1-01 — Apertura propuesta
+
+Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.4, Drive 1i3VTohp_zUWzz6pIzMr0g4WVS1Ar7YAkFF8CCZ8Gm0w. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — propuesto completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. En UC21 pueden seguir siendo válidos la identidad, el mandato y los registros locales mientras una dependencia modificada deja sin justificar la ejecución autorizada.
+
+Aportación específica. El anexo construye un caso finito cuyo pegado existe y viola la condición material de admisibilidad. Un certificado directo identifica la premisa comprometida y verifica cómo la recalificación completada restaura la operación; el control intermedio mantiene visible el fallo cuando sólo se ha recibido la señal.
+
+Idea que debe quedar. La continuidad de la autorización requiere llevar el cambio hasta la decisión afectada y completar su recalificación. El caso muestra exactamente qué información y qué trabajo deben llegar al receptor.
+
+Resumen
+```
+
+Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+
+AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.

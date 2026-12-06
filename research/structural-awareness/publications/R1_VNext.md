@@ -377,3 +377,38 @@ No hay otro teorema por cambiar el nombre a un coste ya incluido en J. Revisión
 ## Recepción de la incorporación ResearchGate — QEA-T081
 
 P3 v0.11 ya incorpora V5 para historias pasivas retenidas. R1 v0.6 conserva el problema más general de aclaración con cambio autorizado; no se transforma una operación que crea estado en una observación histórica. Los siete pares preparados de T080 se incorporaron en sus cinco propietarios; no hay otro cambio de texto pendiente para este receptor. [Registro completo](REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081). QEA-T081, AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, Iván Abril Palma.
+
+
+## Mensaje central y diferencial al comienzo — QEA-T082
+
+**Revisión del propósito:** Se contrastaron I1–I3, Theorems 1–4 y §13. Las fronteras se sostienen con cotas para todas las políticas admitidas y controles que las alcanzan. La entrega legítima bajo coste duro y riesgo de proceso es una pregunta diferente de seleccionar una consulta suficiente en P3.
+
+El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
+
+### MSG-R1-01 — Apertura propuesta
+
+Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.6, Drive 1VmneMK_h6d9Dm5vAItZS9ScSCv6Ozs-iVY1q7rS5gMg. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
+
+**Texto antes — viejo literal completo**
+
+```text
+Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
+```
+
+**Texto después — propuesto completo**
+
+```text
+Central contribution and reading guide
+
+Core claim. The information available before an irreversible effect determines a calculable frontier between cost, process-wide violation risk and legitimate completed delivery.
+
+Distinct contribution. For explicit information contracts, the paper combines bounds covering every admitted adaptive policy with attaining policies that locate exact feasibility boundaries. It prices both the acquisition of missing facts and authorized clarification that creates a required institutional state.
+
+Reader takeaway. A useful frontier identifies the obstruction and the information or authorized operation that restores feasibility at a certified cost. This turns an impossibility statement into a constructive resource decision.
+
+Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
+```
+
+Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+
+AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.

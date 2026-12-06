@@ -1,5 +1,22 @@
 # Research articles
 
+## Reader's map: the point of each paper
+
+The programme develops one connected chain: preserve the decisive information, qualify its joint use, obtain what is missing and maintain its guarantee through change. R1 prices feasible delivery, R2 makes qualified human contribution executable, and R3 makes the warning-and-response contract explicit. The UC21 supplement supplies a finite worked case.
+
+| Paper | Question answered | Distinct information delivered | What the reader should retain |
+|---|---|---|---|
+| P1 | What must the interface preserve for this decision? | An exact sufficiency criterion, separating witnesses, stable memory and numerical error. | Preserve the distinction required by the receiving decision. |
+| P2 | What makes a composed decision justified? | A common witness or an inclusion-minimal conflict, made operational through interoperable contracts. | Qualify the joint use of evidence and its changing dependencies. |
+| P3 | Which missing distinctions should be acquired? | Minimum sufficient queries, exact QUBO/Ising encoding, source-loss reserve and the shortest sufficient history. | Acquire a sufficient information plan with a checkable cost certificate. |
+| P4 | How can a guarantee remain useful after change? | Certificate restriction/transport, verified defect bounds and feasible renewal timing. | Retain valid proof and complete the affected requalification in time. |
+| P5/R1 | When can cost, risk and legitimate delivery be achieved together? | Exact information-resource frontiers with policy-wide bounds and attaining controls. | Price the information or authorized clarification that restores feasibility. |
+| P6/R2 | What makes human contribution deliverable and effective? | Qualified coverage, repair and resource certificates, linked to contribution and causal evidence. | Recover and reserve the qualified capacity that serves the binding obligations. |
+| P7/R3 | What information and response make prospective warning attainable? | Exact detection/acquisition frontiers linked to calibration, useful advance and qualified dispatch. | Identify the limiting evidence and deliver the response that can use it. |
+| A4-S1, P4 supplement | What does the failure and its repair look like in UC21? | A finite compatible gluing that fails admissibility, its direct certificate and the repaired control. | Carry the change to the affected decision and complete its requalification. |
+
+The prepared openings state each paper's central claim, distinct contribution and reader takeaway; incorporation is in progress and the complete candidates are recorded in the existing owner VNext files. The map identifies the contribution within this collection; the proofs and comparisons in each paper establish the scope of its scientific claims.
+
 **Iván Abril Palma — IMSV / Tegrity.AI. Public preprints; current editions incorporate the corpus results, the Tegrity.AI-derived additions and the FG-TIDA source-based strengthening documented below.**
 
 This collection brings the publication programme into the existing Contributions repository. Each PDF is the complete reading edition, including its figures, tables and references; the adjacent DOCX is its editable export. The papers address different questions, from interface sufficiency to optimization, assessment, information acquisition and human contribution.

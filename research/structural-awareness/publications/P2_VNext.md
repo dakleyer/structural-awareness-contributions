@@ -326,3 +326,38 @@ Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nue
 
 
 Edición incorporada: [v0.9](https://docs.google.com/document/d/1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0/edit). Predecesor íntegro: [v0.8](https://docs.google.com/document/d/13CqAWSt0eNRo20llJ5pQj_J5qgXo4JplpwPGn38JfTo/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.
+
+
+## Mensaje central y diferencial al comienzo — QEA-T082
+
+**Revisión del propósito:** Se contrastaron §3.3, el núcleo mínimo por inclusión, los diez requisitos y §10. El foco es la responsabilidad receptora y el producto verificable de composición; no se atribuye a este texto la invención de todas las piezas que compara.
+
+El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
+
+### MSG-P2-01 — Apertura propuesta
+
+Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.9, Drive 1D3zoKb3Zv6_JV6Gs4W0TA_tqaOJQq34_Kdqbal_MWD0. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — propuesto completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. Justificar una decisión compuesta exige comprobar el uso conjunto de sus resultados, las relaciones materiales entre ellos y las condiciones bajo las que la decisión puede ejecutarse.
+
+Aportación específica. El artículo convierte esa responsabilidad receptora en un producto verificable: un testigo que satisface conjuntamente las obligaciones o un núcleo de conflicto mínimo por inclusión que orienta la reparación. Lo desarrolla en requisitos de interoperabilidad, contratos de evaluación y pruebas prospectivas conectados con trabajos internacionales concretos.
+
+Idea que debe quedar. Ecosystem Awareness cualifica cómo la evidencia disponible sostiene esta decisión y cómo mantener esa justificación cuando cambian sus dependencias.
+
+Resumen
+```
+
+Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+
+AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.

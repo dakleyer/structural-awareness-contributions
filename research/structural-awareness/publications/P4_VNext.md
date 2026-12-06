@@ -499,3 +499,38 @@ Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nue
 
 
 Edición incorporada: [v0.10](https://docs.google.com/document/d/10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc/edit). Predecesor íntegro: [v0.9](https://docs.google.com/document/d/1Eg9dVRWsXt9f0DJJtTcMfflcVxFez9tb-i7EZAOIKHw/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.
+
+
+## Mensaje central y diferencial al comienzo — QEA-T082
+
+**Revisión del propósito:** Se contrastaron A4-R1–R4, el calendario conjunto y §10. El foco es continuidad de una garantía bajo cambio, con prueba reutilizable y renovación realizable. La precisión del cálculo y la aplicabilidad del certificado siguen siendo objetos distintos.
+
+El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
+
+### MSG-P4-01 — Apertura propuesta
+
+Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.10, Drive 10GvuXXPJ0c5WQcDBLfFI_mcXTlu3-1WpO6fpmIoOlxc. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — propuesto completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. Una garantía puede conservarse a través del cambio cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que el nuevo uso requiere.
+
+Aportación específica. El artículo da reglas de restricción y transporte de certificados, cotas corregidas para defectos verificados y una fecha límite de renovación que incluye el tiempo y los recursos de completarla. El protocolo prospectivo comprueba la capacidad de responder a cambios futuros con preparación y coste registrados.
+
+Idea que debe quedar. La continuidad se construye conservando prueba válida, identificando el cambio material y completando a tiempo la garantía que necesita la decisión vigente.
+
+Resumen
+```
+
+Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+
+AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.

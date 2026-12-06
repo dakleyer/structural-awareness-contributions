@@ -1752,3 +1752,38 @@ Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nue
 
 
 Edición incorporada: [v0.9](https://docs.google.com/document/d/1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo/edit). Predecesor íntegro: [v0.8](https://docs.google.com/document/d/1aOLuDZ_gzzZkXzPGJ6_h1uMV1lgMrqtigdocsmn83XY/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.
+
+
+## Mensaje central y diferencial al comienzo — QEA-T082
+
+**Revisión del propósito:** Se contrastaron Theorems 1–6, §§8–10 y el contrato receptor. El foco es la alerta prospectiva alcanzable y su uso en plazo bajo una ley de eventos declarada, sin convertir la coincidencia predictiva en una prueba automática de prevención.
+
+El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
+
+### MSG-R3-01 — Apertura propuesta
+
+Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.9, Drive 1SucLvsA7D7o3coikOArE-Szmpbx42pY6lx2sU9VKXyo. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
+
+**Texto antes — viejo literal completo**
+
+```text
+OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
+```
+
+**Texto después — propuesto completo**
+
+```text
+Central contribution and reading guide
+
+Core claim. Prospective warning is determined by the evidence available before the cutoff and the qualified response that can use it in time.
+
+Distinct contribution. For declared finite event laws, the paper gives exact detection and information-acquisition frontiers with primal and dual certificates, including robust policies. It connects those frontiers to source availability, calibration, useful advance and qualified response allocation.
+
+Reader takeaway. The result identifies what limits the warning, which observation can recover it and which receiving capacity makes it actionable. Prediction, timely information and completed response become linked parts of a verifiable warning contract.
+
+OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
+```
+
+Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+
+AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.

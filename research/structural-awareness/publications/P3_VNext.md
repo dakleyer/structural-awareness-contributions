@@ -502,3 +502,38 @@ La prueba de V5 y la reconstrucción exhaustiva cubren 187.240 perfiles. El ejem
 
 
 Edición incorporada: [v0.11](https://docs.google.com/document/d/1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o/edit). Predecesor íntegro: [v0.10](https://docs.google.com/document/d/1omEoD87OsQB_xfNY-SVIEhDJscmZIZgtSdvbyz6nH8o/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.
+
+
+## Mensaje central y diferencial al comienzo — QEA-T082
+
+**Revisión del propósito:** Se contrastaron V1–V5, la instancia completa y §12. El foco es obtener un plan de consultas suficiente con coste y certificado. La codificación exacta y la búsqueda variacional tienen funciones claras; la formulación no se convierte en una afirmación de ventaja cuántica medida.
+
+El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
+
+### MSG-P3-01 — Apertura propuesta
+
+Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v0.11, Drive 1nrWCFUAZwmDjpnSOUTXmtMTAtKGIm4qCEzbnCc_cF1o. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — propuesto completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. La recalificación puede dirigirse a las distinciones exactas que faltan para responder a una pregunta, con un coste de adquisición explícito y un certificado de suficiencia.
+
+Aportación específica. El artículo transforma esas distinciones en selección mínima de consultas, una codificación QUBO/Ising exacta y un procedimiento por testigos que certifica el óptimo. Añade reserva frente a pérdidas de origen y la menor ventana histórica suficiente. La búsqueda variacional propone candidatos que se verifican contra el problema cualificado.
+
+Idea que debe quedar. El producto es un plan de información suficiente y de coste certificado para la decisión concreta: qué adquirir, cuánto cuesta y qué testigo demuestra que basta.
+
+Resumen
+```
+
+Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+
+AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.

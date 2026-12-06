@@ -563,8 +563,8 @@
     },
     {
       "file": "A4-S1_VNext.md",
-      "bytes": 17872,
-      "sha256": "195b6bb5fa6fe0a97f34fbfb9e15c4643364dca006f045c74bc498611ed214e3"
+      "bytes": 20337,
+      "sha256": "14f4e3160eb6e3788e58c357eb28426852ab643e46b4db5a737aca49a53f0818"
     },
     {
       "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.pdf",
@@ -963,48 +963,48 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 47891,
-      "sha256": "d68cbc5d2202e1cdd07f598dada4f4791ae49607398c9c3c154b7e367562b924"
+      "bytes": 50259,
+      "sha256": "ef27c82f6d4ba254ff5df10479c627f459df3bd6af3d9c99c40760098d5fba59"
     },
     {
       "file": "P2_VNext.md",
-      "bytes": 33032,
-      "sha256": "578da5f435b0e7bb54e87c5138ac10336d4bd1d511bc7d0c4eb97b6c5fc6fd7e"
+      "bytes": 35438,
+      "sha256": "9e4146b64c97ac659d1e09848e48b7b624f4be86c4ed5302ad0837c43e75c83e"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 48010,
-      "sha256": "181232e46724efb287a47ea4dee6b1c628f473b25a47e8e5733446c0d41a983f"
+      "bytes": 50453,
+      "sha256": "1e4be159c7c6ed2a5df5bce5faa3bdf01370265e8b06f77a8d14acca3eb61739"
     },
     {
       "file": "P4_VNext.md",
-      "bytes": 45709,
-      "sha256": "8904e0fcfeea912ccbc75eafd5ee6f8d5635d515ff20ae8d8198722af99c9dae"
+      "bytes": 48074,
+      "sha256": "caebd5a7babc6ee2d1bbd202e0661f4444e6cb5468830dac89862bd853f2d94a"
     },
     {
       "file": "R1_VNext.md",
-      "bytes": 38511,
-      "sha256": "79945ae0d522adaf923e7159fe5e96e42260ceb968d427d938d105b8e733ae02"
+      "bytes": 41118,
+      "sha256": "e5efb7cc3410f069eb35d7251680bbf37b5dbcc1adb5e4f2b7cceb45089008cc"
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 118989,
-      "sha256": "d3fb31805c023d7f5a3e37086c19cb7cf811e580fc52d5764344a5ff964e35a1"
+      "bytes": 121753,
+      "sha256": "53d2e8ad6dc7e00f457bb6287e8c2424dac0f91f59565af2d86e15d7979287e9"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 198623,
-      "sha256": "5ddde7990ef3abee9379bd822ff516be64601955364e31ae847a50f792c5abc7"
+      "bytes": 201471,
+      "sha256": "caca2fb0767da93fd1c26ff55bfb3e74f3f7a9e4f93af4a0e6f102f51f68edcf"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 293380,
-      "sha256": "028935705cd00675197d356a85f72d78fd63e6d54bdfb85fc56ea8ea1771dded"
+      "bytes": 296464,
+      "sha256": "ce219e1e9bdb1a9b14f8e730ac78d599fd849ab499a1aefcb031222359c29436"
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 19396,
-      "sha256": "0d7a33f3fa50f589123a99df2f4ece99932e3b5ce86dc1cb7e08d7837d64358e"
+      "bytes": 22175,
+      "sha256": "bfd770730e8acc29c223ddc43ea8fb5899ec38533d12af172127c7ad4c8a773c"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.7.md",
@@ -4840,5 +4840,32 @@
     "core_corpus_sources_modified": 0,
     "review_history": "REVISION_HISTORY.md#incorporación-de-las-propuestas-de-researchgate--qea-t081",
     "queue_cleanup": "Applied literal blocks transferred from active owner VNext queues to the cumulative history; source reviews retained"
+  },
+  "article_message_review": {
+    "task": "QEA-T082",
+    "status": "eight opening pairs prepared and published; authorized incorporation in progress",
+    "source_commit": "d6b9d2bb23efaf47b3b723066214efed45bb5ead",
+    "scope": "seven main papers and the P4 UC21 supplement",
+    "new_vnext": 0,
+    "assessment": {
+      "P1": "Se contrastaron D3-S1, D3-D1/D2, D3-N1 y la conclusión. El foco es suficiencia de la interfaz para la respuesta, no el tamaño del resumen. P3 adquiere información y P4 conserva el certificado: sus productos se distinguen del criterio de P1.",
+      "P2": "Se contrastaron §3.3, el núcleo mínimo por inclusión, los diez requisitos y §10. El foco es la responsabilidad receptora y el producto verificable de composición; no se atribuye a este texto la invención de todas las piezas que compara.",
+      "P3": "Se contrastaron V1–V5, la instancia completa y §12. El foco es obtener un plan de consultas suficiente con coste y certificado. La codificación exacta y la búsqueda variacional tienen funciones claras; la formulación no se convierte en una afirmación de ventaja cuántica medida.",
+      "P4": "Se contrastaron A4-R1–R4, el calendario conjunto y §10. El foco es continuidad de una garantía bajo cambio, con prueba reutilizable y renovación realizable. La precisión del cálculo y la aplicabilidad del certificado siguen siendo objetos distintos.",
+      "R1": "Se contrastaron I1–I3, Theorems 1–4 y §13. Las fronteras se sostienen con cotas para todas las políticas admitidas y controles que las alcanzan. La entrega legítima bajo coste duro y riesgo de proceso es una pregunta diferente de seleccionar una consulta suficiente en P3.",
+      "R2": "Se contrastaron cobertura cualificada, reparación κ, recursos conjuntos, retroacción y §14. La aportación central une capacidad entregable con evidencia de contribución y comparación causal. El grafo no sustituye la observación de lo realizado ni identifica por sí mismo el efecto causal.",
+      "R3": "Se contrastaron Theorems 1–6, §§8–10 y el contrato receptor. El foco es la alerta prospectiva alcanzable y su uso en plazo bajo una ley de eventos declarada, sin convertir la coincidencia predictiva en una prueba automática de prevención.",
+      "A4-S1": "Se contrastaron §§3.3–4.2, certificado de §6 y §9. El pegado del caso existe y falla A; no se anuncia inexistencia de todo pegado ni un certificado cohomológico ya derivado. La señal recibida sin revisión sigue fallando. El texto sigue siendo el suplemento de P4, no un octavo artículo principal."
+    },
+    "opening_words": {
+      "P1": 112,
+      "P2": 106,
+      "P3": 114,
+      "P4": 110,
+      "R1": 98,
+      "R2": 107,
+      "R3": 100,
+      "A4-S1": 114
+    }
   }
 }

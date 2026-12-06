@@ -501,3 +501,38 @@ Revisión serial de AGENT-IVAN-CODEX-QEA-RESEARCHGATE-20261206, QEA-T080; no nue
 
 
 Edición incorporada: [v1.6](https://docs.google.com/document/d/1kTi4OdR0Xj84UJ0FBHZhYM2zIJp-U6J9jUfHMi9rDsk/edit). Predecesor íntegro: [v1.5](https://docs.google.com/document/d/1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E/edit). Autorización de Iván: «publica todo lo pendiente». Aplicación y cotejo: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. No queda ningún par T080 pendiente en esta VNext.
+
+
+## Mensaje central y diferencial al comienzo — QEA-T082
+
+**Revisión del propósito:** Se contrastaron D3-S1, D3-D1/D2, D3-N1 y la conclusión. El foco es suficiencia de la interfaz para la respuesta, no el tamaño del resumen. P3 adquiere información y P4 conserva el certificado: sus productos se distinguen del criterio de P1.
+
+El bloque de apertura entrega tres elementos al lector: tesis, aportación específica e idea que debe retener. Conserva el idioma del artículo y se sitúa después de título/autoría, antes del resumen o de las notas editoriales iniciales. La adición no modifica pruebas, resultados ni el resumen existente.
+
+### MSG-P1-01 — Apertura propuesta
+
+Estado: preparado para incorporación autorizada en esta ejecución. Impacto Alto; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Fuente: v1.6, Drive 1kTi4OdR0Xj84UJ0FBHZhYM2zIJp-U6J9jUfHMi9rDsk. Coincidencia literal única comprobada. Instrucción de Iván: revisar el punto diferencial de cada artículo y poner claramente al comienzo qué comunica y qué debe quedar al lector.
+
+**Texto antes — viejo literal completo**
+
+```text
+Resumen
+```
+
+**Texto después — propuesto completo**
+
+```text
+Contribución central y clave de lectura
+
+Tesis central. Una interfaz permite responder exactamente a una pregunta cuando conserva todas las distinciones que esa respuesta exige. La corrección de los datos adquiere valor para la decisión al conservar esas distinciones.
+
+Aportación específica. El artículo entrega el criterio exacto de suficiencia, un par de estados como testigo cuando falla, la memoria estable necesaria para los usos futuros declarados y el menor error numérico que permite un resumen. Conecta esos resultados con la premisa material y la recalificación de la operación.
+
+Idea que debe quedar. Identificar qué diferencia necesita el receptor permite decidir qué información conseguir, qué prueba conservar y qué uso volver a justificar.
+
+Resumen
+```
+
+Dependencias: el bloque resume los resultados señalados arriba y conserva su alcance. La edición añadirá su identificador de versión. Las secciones y autorías previas permanecen. La revisión de propósito y los pasajes de soporte vuelven al índice común; no se abre otra VNext.
+
+AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206. QEA-T082. Iván Abril Palma. SYNC-20261206-QEA-ARTICLE-MESSAGE.

@@ -2543,3 +2543,19 @@ Incorporated edition v0.9. QEA-T081, authorized by Iván Abril Palma. Adds RG-R3
 Siete pares científicos aplicados, cinco identificadores y cinco adiciones de procedencia: 17 operaciones textuales declaradas. Todos los cuerpos completos coinciden con la transformación prevista; las notas nativas de R3 se conservan. Se publican cinco PDF, cinco DOCX y la edición Markdown de R3; las exportaciones anteriores siguen disponibles. El índice y el manifiesto identifican las nuevas ediciones. La reconstrucción ResearchGate publicada en T080 se conserva sin alterar.
 
 Revisión y aplicación serial: AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206, QEA-T081, SYNC-20261206-QEA-RG-PUBLISH. Autor y responsable: Iván Abril Palma. No quedan propuestas editoriales T080 pendientes. Los estudios prospectivos y el trabajo de campo mantienen su estado de investigación; esta publicación no los ejecuta.
+
+
+## Esquema de mensajes y revisión de propósito — QEA-T082
+
+Iván pide que cada artículo comunique con fuerza su punto diferencial y qué debe quedar al lector. Se releen los ocho textos —siete principales y el suplemento UC21— y se contrasta cada apertura con sus resultados y conclusiones. Se preparan ocho adiciones de 98–114 palabras, en el idioma de la fuente, y este mapa común. Es orientación de lectura; no se formula una nueva demostración ni se cambian resultados.
+
+- **P1:** Se contrastaron D3-S1, D3-D1/D2, D3-N1 y la conclusión. El foco es suficiencia de la interfaz para la respuesta, no el tamaño del resumen. P3 adquiere información y P4 conserva el certificado: sus productos se distinguen del criterio de P1.
+- **P2:** Se contrastaron §3.3, el núcleo mínimo por inclusión, los diez requisitos y §10. El foco es la responsabilidad receptora y el producto verificable de composición; no se atribuye a este texto la invención de todas las piezas que compara.
+- **P3:** Se contrastaron V1–V5, la instancia completa y §12. El foco es obtener un plan de consultas suficiente con coste y certificado. La codificación exacta y la búsqueda variacional tienen funciones claras; la formulación no se convierte en una afirmación de ventaja cuántica medida.
+- **P4:** Se contrastaron A4-R1–R4, el calendario conjunto y §10. El foco es continuidad de una garantía bajo cambio, con prueba reutilizable y renovación realizable. La precisión del cálculo y la aplicabilidad del certificado siguen siendo objetos distintos.
+- **R1:** Se contrastaron I1–I3, Theorems 1–4 y §13. Las fronteras se sostienen con cotas para todas las políticas admitidas y controles que las alcanzan. La entrega legítima bajo coste duro y riesgo de proceso es una pregunta diferente de seleccionar una consulta suficiente en P3.
+- **R2:** Se contrastaron cobertura cualificada, reparación κ, recursos conjuntos, retroacción y §14. La aportación central une capacidad entregable con evidencia de contribución y comparación causal. El grafo no sustituye la observación de lo realizado ni identifica por sí mismo el efecto causal.
+- **R3:** Se contrastaron Theorems 1–6, §§8–10 y el contrato receptor. El foco es la alerta prospectiva alcanzable y su uso en plazo bajo una ley de eventos declarada, sin convertir la coincidencia predictiva en una prueba automática de prevención.
+- **A4-S1:** Se contrastaron §§3.3–4.2, certificado de §6 y §9. El pegado del caso existe y falla A; no se anuncia inexistencia de todo pegado ni un certificado cohomológico ya derivado. La señal recibida sin revisión sigue fallando. El texto sigue siendo el suplemento de P4, no un octavo artículo principal.
+
+Los ocho pares completos se publican primero en sus VNext propietarias. La instrucción del usuario autoriza su incorporación; el cierre posterior identificará las ediciones aplicadas y retirará los pares de la cola activa. Revisión serial del mismo agente. Autor: Iván Abril Palma. QEA-T082, AGENT-IVAN-CODEX-QEA-ARTICLE-MESSAGE-20261206.
