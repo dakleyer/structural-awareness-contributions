@@ -1260,3 +1260,41 @@ Public preprint v0.10 | 6 December 2026 | R2, second additional article / progra
 
 Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
 
+
+
+### Continuidad de lectura: procedencia completa en el anexo existente
+
+Fuente: revisión nativa AHj4eMSavV0HNhUmZXY7K1ruV4xemdc5S6mIP6MSzzFsfIXjzjSQ-e0LSSkzhNDPvRGqriIdRbPre_ExDiQgjqv_KU8ab8Tt4qYi0H7_FCY de la edición sucesora v0.10. Se trasladan 3 párrafos completos,sin cambiar ni un carácter,sus enlaces o su atribución. No se crea un anexo ni un documento nuevo. El comienzo conserva título,autoría,edición,tesis y aportación; el historial y la preparación permanecen íntegros bajo el anexo de procedencia existente.
+
+#### NAR-R2-MOVE-OUT
+
+Ubicación antes: inmediatamente antes de Abstract; índices 1023–1500.
+
+Texto antes — bloque íntegro:
+
+```text
+Strengthening review: five agent perspectives; applied changes and exact checks published with this edition. Predecessor v0.1 preserved under its original Drive identity.
+Prepared for scientific and author review. Drafting, formal reconstruction and exact finite checks assisted by OpenAI Codex.
+Publication programme and companion manuscripts: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md
+```
+
+Texto después — en esta ubicación: bloque trasladado íntegramente al destino del siguiente par; no permanece aquí.
+
+#### NAR-R2-MOVE-IN
+
+Texto antes — contexto literal del destino:
+
+```text
+Appendix B. Reproduction, sources and review agenda
+```
+
+Texto después — contexto y bloque completo:
+
+```text
+Appendix B. Reproduction, sources and review agenda
+Strengthening review: five agent perspectives; applied changes and exact checks published with this edition. Predecessor v0.1 preserved under its original Drive identity.
+Prepared for scientific and author review. Drafting, formal reconstruction and exact finite checks assisted by OpenAI Codex.
+Publication programme and companion manuscripts: https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md
+```
+
+Razón: evitar que el historial de elaboración interrumpa la entrada al argumento,conservar trazabilidad donde el lector la busca. Prioridad Primera; impacto Alto en ritmo de entrada; riesgo Bajo de contenido y Medio de formato/enlaces,verificado mediante texto completo y destinos de enlace; esfuerzo Medio de validación. Condición de ejecución: inserción en destino antes de retirar la ubicación anterior; conservar exactamente las ocho notas de preparación entre los tres artículos. Decisión: edición y reestructuración de lectura autorizadas por Iván.

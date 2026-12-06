@@ -577,3 +577,43 @@ Public preprint v0.9 | 5 December 2026 | R01 / P5
 
 Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
 
+
+
+### Continuidad de lectura: procedencia completa en el anexo existente
+
+Fuente: revisión nativa AHj4eMScNimEWYyAmnLkI96z5F8z8YMQxs0SGYti0GqYhMO_okDWV-y_ahPacpXTvdly0GDbYrbrKEbkgyr-IRnn0NGOmKyjl_6vX_D1Les de la edición sucesora v0.9. Se trasladan 4 párrafos completos,sin cambiar ni un carácter,sus enlaces o su atribución. No se crea un anexo ni un documento nuevo. El comienzo conserva título,autoría,edición,tesis y aportación; el historial y la preparación permanecen íntegros bajo el anexo de procedencia existente.
+
+#### NAR-R1-MOVE-OUT
+
+Ubicación antes: inmediatamente antes de Abstract; índices 1071–2020.
+
+Texto antes — bloque íntegro:
+
+```text
+Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. The preserved v0.5 edition added the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10. This v0.6 edition adds the frozen-decision and constructive clarification transfer from the OECD Law as Code and TG4.2 work.
+Prepared for mathematical and author review. Drafting, proof reconstruction and finite exact-arithmetic checks assisted by OpenAI Codex.
+Working programme and companion articles: https://docs.google.com/document/d/1CQTP1dWb7jpabWNTUi1nhONnrLTwOWO4pcAhwprUAxM/edit?usp=drivesdk
+```
+
+Texto después — en esta ubicación: bloque trasladado íntegramente al destino del siguiente par; no permanece aquí.
+
+#### NAR-R1-MOVE-IN
+
+Texto antes — contexto literal del destino:
+
+```text
+Appendix C. Source lineage and review agenda
+```
+
+Texto después — contexto y bloque completo:
+
+```text
+Appendix C. Source lineage and review agenda
+Predecessor v0.1 preserved: https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section 9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section 10. The preserved v0.5 edition added the explicit expected-versus-hard-cost comparison and the URF clarification example in Section 10. This v0.6 edition adds the frozen-decision and constructive clarification transfer from the OECD Law as Code and TG4.2 work.
+Prepared for mathematical and author review. Drafting, proof reconstruction and finite exact-arithmetic checks assisted by OpenAI Codex.
+Working programme and companion articles: https://docs.google.com/document/d/1CQTP1dWb7jpabWNTUi1nhONnrLTwOWO4pcAhwprUAxM/edit?usp=drivesdk
+```
+
+Razón: evitar que el historial de elaboración interrumpa la entrada al argumento,conservar trazabilidad donde el lector la busca. Prioridad Primera; impacto Alto en ritmo de entrada; riesgo Bajo de contenido y Medio de formato/enlaces,verificado mediante texto completo y destinos de enlace; esfuerzo Medio de validación. Condición de ejecución: inserción en destino antes de retirar la ubicación anterior; conservar exactamente las ocho notas de preparación entre los tres artículos. Decisión: edición y reestructuración de lectura autorizadas por Iván.

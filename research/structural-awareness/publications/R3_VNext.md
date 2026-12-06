@@ -1952,3 +1952,37 @@ Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.12, 6 December 2026P7 / 
 
 Razón: Identificar la edición narrativa manteniendo la fecha original y los antecedentes. Impacto Bajo; riesgo Bajo; coste de redacción Bajo,cotejo Medio. Dependencias: misma pregunta,condiciones,alcance,atribución y conclusión; se coteja el cuerpo completo y los objetos de la exportación. Decisión: edición de estilo autorizada por Iván.
 
+
+
+### Continuidad de lectura: procedencia completa en el anexo existente
+
+Fuente: revisión nativa AHj4eMQsg181Rr1viTy0KnBkFRMMlV6x5QDMhkoTcTaEvfoFtrsUykQBQWm-FWWsKzAybTMPE1TwxuDFA4W3Jx93zWyYuHFsZ1FNoDeXOjQ de la edición sucesora v0.12. Se trasladan 1 párrafos completos,sin cambiar ni un carácter,sus enlaces o su atribución. No se crea un anexo ni un documento nuevo. El comienzo conserva título,autoría,edición,tesis y aportación; el historial y la preparación permanecen íntegros bajo el anexo de procedencia existente.
+
+#### NAR-R3-MOVE-OUT
+
+Ubicación antes: inmediatamente antes de Abstract; índices 958–1219.
+
+Texto antes — bloque íntegro:
+
+```text
+OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
+```
+
+Texto después — en esta ubicación: bloque trasladado íntegramente al destino del siguiente par; no permanece aquí.
+
+#### NAR-R3-MOVE-IN
+
+Texto antes — contexto literal del destino:
+
+```text
+Appendix B. Sources, attribution and rights
+```
+
+Texto después — contexto y bloque completo:
+
+```text
+Appendix B. Sources, attribution and rights
+OpenAI Codex assisted drafting, proof reconstruction and exact finite checks. The author is responsible for this research preprint. The accompanying code evaluates the finite constructions; operational evaluation follows the prospective protocol in Section 10.
+```
+
+Razón: evitar que el historial de elaboración interrumpa la entrada al argumento,conservar trazabilidad donde el lector la busca. Prioridad Primera; impacto Alto en ritmo de entrada; riesgo Bajo de contenido y Medio de formato/enlaces,verificado mediante texto completo y destinos de enlace; esfuerzo Medio de validación. Condición de ejecución: inserción en destino antes de retirar la ubicación anterior; conservar exactamente las ocho notas de preparación entre los tres artículos. Decisión: edición y reestructuración de lectura autorizadas por Iván.

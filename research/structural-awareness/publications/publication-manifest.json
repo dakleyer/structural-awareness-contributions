@@ -5406,6 +5406,17 @@
       "A4-S1": "Las secciones compatibles tienen pegado; ese pegado incumple A. Recibir señal sin revisión sigue fallando, y sólo la recalificación completada restaura el caso definido."
     },
     "new_vnext": 0,
-    "source_results_modified": 0
+    "source_results_modified": 0,
+    "provenance_relocation": {
+      "paragraphs": 8,
+      "articles": [
+        "R1",
+        "R2",
+        "R3"
+      ],
+      "new_appendices": 0,
+      "characters_changed": 0,
+      "link_targets_changed": 0
+    }
   }
 }
