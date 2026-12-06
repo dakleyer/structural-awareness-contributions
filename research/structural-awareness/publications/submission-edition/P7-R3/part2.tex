@@ -1,0 +1,198 @@
+% ================================================================== 4
+\section{The exact warning frontier with two budgets}\label{sec:frontier}
+
+\subsection{A complete finite optimization problem}\label{sec:fixed}
+
+Let $A=\alpha(1-\pi)$. Define the maximum detected failure mass $V(A,b)$ by the following finite linear programme:
+\begin{equation}\label{eq:lp}
+V(A,b)=\max_{a}\;\sum_x f_x a_x\quad\text{subject to}\quad \sum_x s_x a_x\le A,\;\; \sum_x w_x a_x\le b,\;\; 0\le a_x\le 1 .
+\end{equation}
+The maximum sensitivity is $V(A,b)/\pi$. The zero policy is feasible, the feasible set is compact, and the objective is continuous, so an optimum exists. Consequently the target sensitivity $r$ is feasible exactly when $\pi r\le V(A,b)$. This is an existence-and-attainment statement over every admitted policy under the observation contract. A trained model is one member of that policy class.
+
+\begin{theorem}[Dual certificate and attaining policy]\label{thm:dual}
+For $A,b\ge 0$, the exact optimum obeys
+\begin{equation}\label{eq:dual}
+V(A,b)=\min_{\mu,\nu\ge 0}\Bigl[\mu A+\nu b+\sum_x \pos{f_x-\mu s_x-\nu w_x}\Bigr].
+\end{equation}
+An optimal primal policy and optimal dual multipliers satisfy the following rule. A cell with $f_x>\mu s_x+\nu w_x$ is fully alerted; a cell with $f_x<\mu s_x+\nu w_x$ is not alerted. Boundary cells may be randomized to meet the active budgets. Under these two budgets there is an optimal decreasing-posterior prefix policy with at most one fractional cell. Other optimal allocations can randomize across several tied cells.
+\end{theorem}
+\begin{proof}
+Associate $\mu$ and $\nu$ with the two upper resource bounds. The Lagrangian is $\mu A+\nu b+\sum_x (f_x-\mu s_x-\nu w_x)a_x$. Maximizing over the box $[0,1]$ gives the right-hand expression as an upper bound. Finite linear-programming strong duality gives equality and attained primal and dual optima, since the primal is feasible and bounded. Equality of each coordinate's maximization gives the cell rule, and complementary slackness identifies the active budgets.
+
+For the sharper fractional-cell claim, fix a target detected failure mass $v$. Among cells with $f_x>0$, a decreasing-posterior prefix minimizes the safe mass required to reach $v$: exchanging a small amount of detected failure mass from a lower-posterior cell to an unfilled higher-posterior cell decreases $s_x/f_x$. Call that minimum safe mass $H(v)$. The same prefix also minimizes total alert mass, since total mass equals $v+H(v)$. A value $v$ is jointly feasible exactly when $H(v)\le A$ and $v+H(v)\le b$. Both left sides are nondecreasing. The largest common feasible $v$ is therefore attained by that prefix, with at most its final cell fractional. Cells with zero failure mass need not be alerted. This also proves the minimum-of-single-budget formula in Section~\ref{sec:np}.
+\end{proof}
+
+Equation~\eqref{eq:dual} makes the frontier inspectable. The multipliers $\mu$ and $\nu$ give supporting-price bounds for additional tolerated safe mass and alert capacity. A feasible policy and a matching dual value certify optimality. At a kink, several supporting prices may exist, so a multiplier alone is not a finite gain prediction across the kink. The exact piecewise curve in Section~\ref{sec:plateau} determines that investment consequence. A nonbinding budget can have multiplier zero.
+
+\subsection{Relationship to classical detection theory}\label{sec:np}
+
+With only a false-positive constraint, $\nu=0$ and cells are ordered by $f_x/s_x$, with the usual treatment of zero denominators. This is the finite Neyman--Pearson likelihood-ratio construction \citep{NeymanPearson1933}. With only a load constraint, cells are ordered by $f_x/w_x$, their posterior failure probabilities. With one or more linear side constraints, Eq.~\eqref{eq:dual} is a finite-dimensional instance of the generalized Neyman--Pearson lemma \citep{DantzigWald1951}; the contribution of this paper lies in the acquisition, robustness and receiving-capacity architecture built on that certificate, not in the duality itself.
+
+The two budgets use the same posterior ordering. Writing $p_x=f_x/w_x$, the dual coefficient becomes $w_x\bigl[(1+\mu)p_x-\mu-\nu\bigr]$. The operating threshold is therefore $(\mu+\nu)/(1+\mu)$, with possible randomization at the boundary. The budgets set this threshold and its certified value; they do not rank cells in opposite orders.
+
+Classical testing and linear programming thus supply a reference optimum against which a learned or hybrid warning system can be compared \citep{NeymanPearson1933,ScottNowak2005,Tong2018}.
+
+For fixed observations, define $V_{\mathrm{FP}}(A)$ and $V_{\mathrm{Load}}(b)$ as the optimal detected failure masses with only the respective resource constraint. The common-prefix proof gives the exact simplification $V(A,b)=\min\{V_{\mathrm{FP}}(A),V_{\mathrm{Load}}(b)\}$. Sorting by posterior and stopping at the first exhausted budget constructs an optimum; its cost is $O(|\mathcal X|\log|\mathcal X|)$ for the sort followed by a linear scan. This provides the strong fixed-interface reference against which an architectural observation change is assessed.
+
+\subsection{Selective pre-cutoff acquisition and its certificate}\label{sec:acq}
+
+Suppose $X$ is available at $\tbase<t_0$ and an eligible passive query reveals $Z$ before $t_0$. Its complete fixed conditional cost is $\kappa_x\ge 0$, including acquisition, coordination, and timely processing in one declared cost unit. The joint masses $f_{xz},s_{xz},w_{xz}$ are fixed under this observation contract, with $f_x=\sum_z f_{xz}$, $s_x=\sum_z s_{xz}$ and $w_x=\sum_z w_{xz}$. Querying supplies information; the scored event law is the same in both query branches.
+
+The policy first chooses whether to query, before seeing $Z$. Write $q_x=\Prob(\text{query}\mid X=x)$. For the branch without a query, write $u_x=\Prob(\text{no query and alert}\mid X=x)$. For the queried branch, write $v_{xz}=\Prob(\text{query and alert}\mid X=x,Z=z)$.
+
+The variables $u$ and $v$ include both branch selection and alerting. They are not alert probabilities conditional on entering that branch. Under the passive randomized-query contract, the query draw is independent of $(Z,F)$ conditional on $X$. The exact programme maximizes
+\begin{equation}\label{eq:acq}
+T_{\mathrm{acq}}=\sum_x f_x u_x+\sum_{x,z} f_{xz} v_{xz}
+\end{equation}
+subject to
+\begin{align*}
+&\sum_x s_x u_x+\sum_{x,z} s_{xz} v_{xz}\le A, \qquad
+\sum_x w_x u_x+\sum_{x,z} w_{xz} v_{xz}\le b,\\
+&\sum_x w_x\kappa_x q_x\le \bobs,\qquad
+0\le q_x\le 1,\;\; 0\le u_x\le 1-q_x,\;\; 0\le v_{xz}\le q_x .
+\end{align*}
+Here $\bobs$ is the expected acquisition-cost allowance, distinct from the number $K$ of frozen policies in Section~\ref{sec:calibration}. Every query is charged, including those that produce no alert.
+
+The feasible set represents exactly the admitted randomized policies. Query with probability $q_x$. In the no-query branch, alert with probability $u_x/(1-q_x)$; in the query branch, alert with probability $v_{xz}/q_x$. The constraints remove an impossible branch when $q_x$ is zero or one. Conversely, every such nonanticipatory policy defines those feasible variables.
+
+\begin{theorem}[Selective acquisition certificate]\label{thm:acq}
+For $\mu,\nu,\xi\ge 0$, put $r_{xz}=f_{xz}-\mu s_{xz}-\nu w_{xz}$ and $r_x=\sum_z r_{xz}$. The maximum of the programme \eqref{eq:acq} is attained and equals the attained dual value
+\[
+\min_{\mu,\nu,\xi\ge 0}\Bigl[\mu A+\nu b+\xi\bobs+\sum_x \max\Bigl\{\pos{r_x},\;\sum_z\pos{r_{xz}}-\xi\,w_x\kappa_x\Bigr\}\Bigr].
+\]
+\end{theorem}
+\begin{proof}
+Relax the three budgets. For a fixed $q_x$, maximizing $u$ and $v$ gives
+\[
+(1-q_x)\pos{r_x}+q_x\sum_z\pos{r_{xz}}-\xi\,w_x\kappa_x q_x .
+\]
+This expression is affine in $q_x$; its maximum is the greater of the no-query and query values. Finite linear-programming strong duality gives equality and attained primal and dual optima.
+\end{proof}
+
+The dual-weighted refinement gain is $g_x=\sum_z\pos{r_{xz}}-\pos{r_x}\ge 0$. It measures the gain from refining observation $x$ at the operating prices. At an optimal price, $g_x>\xi w_x\kappa_x$ selects a query; the reverse strict inequality omits it; equality permits mixing to meet the primal budgets.
+
+A positive gain requires refined residuals on both sides of zero: the measurement must be able to change the decision at the threshold. A signal may be informative yet have zero acquisition value there if all its posteriors stay on the same side.
+
+Controlled sensing and information-value theory supply established methodological neighbours \citep{Wald1945,Chernoff1959,Nitinawarat2013}, and active feature-value acquisition studies the cost-aware choice of which measurements to buy \citep{SaarTsechansky2009}. This finite certificate answers a concrete warning-design question: which eligible observations make the required target feasible at an acceptable acquisition cost?
+
+A mixed-cell certificate makes the construction inspectable. With one coarse cell, $(f_z,s_z)=\bigl((1/5,\,1/20),\,(1/20,\,7/10)\bigr)$, query cost $2$, $A=1/20$ and $b=\bobs=1/3$, the feasible policy $(q,u,v_1,v_2)=(1/6,\,1/18,\,1/6,\,0)$ detects mass $17/360$. It uses safe mass $1/20$, load $7/72$, and acquisition cost $1/3$. Prices $(\mu,\nu,\xi)=(1/3,\,0,\,11/120)$ give residuals $(11/60,\,-11/60)$, zero no-query residual, and the same dual value $17/360$. The policy and price certificate jointly establish its optimum.
+
+\subsection{One policy for a set of possible event laws}\label{sec:robust}
+
+Let $\Lset=\{1,\dots,m\}$ index admitted joint laws on the same initial observation $X$ and future event $F$. Law $\ell$ has masses $f^\ell_x,s^\ell_x,w^\ell_x$ and prevalence $\pi_\ell=\sum_x f^\ell_x$ with $0<\pi_\ell<1$. The episode definition, observation availability, authority, and useful horizon are common across the laws. A policy cannot choose a different $a_x$ merely because the unobserved law is different.
+
+For declared $\alpha$ and $b$, set $A_\ell=\alpha(1-\pi_\ell)$. The robust attainable sensitivity $R_{\Lset}$ is the value of the linear programme
+\begin{align*}
+\text{maximize } r\quad\text{subject, for every }\ell\text{, to}\quad
+&\sum_x f^\ell_x a_x\ge \pi_\ell r,\\
+&\sum_x s^\ell_x a_x\le A_\ell,\\
+&\sum_x w^\ell_x a_x\le b,\qquad 0\le a_x\le 1 .
+\end{align*}
+The variable $r$ can be free in this LP: the zero policy attains $r=0$, while the detection inequalities imply $r\le 1$. Thus the optimum is the largest sensitivity guaranteed by a single implementable policy under every admitted law. Different prevalences keep their own denominators.
+
+\begin{theorem}[Robust detector certificate]\label{thm:robust}
+For $\lambda_\ell,\mu_\ell,\nu_\ell\ge 0$ satisfying $\sum_\ell\lambda_\ell\pi_\ell=1$, put
+\[
+h_x=\sum_\ell\bigl(\lambda_\ell f^\ell_x-\mu_\ell s^\ell_x-\nu_\ell w^\ell_x\bigr).
+\]
+The robust optimum is attained and equals the attained dual
+\[
+R_{\Lset}=\min\Bigl[\sum_\ell\bigl(\mu_\ell A_\ell+\nu_\ell b\bigr)+\sum_x\pos{h_x}\Bigr].
+\]
+\end{theorem}
+\begin{proof}
+Relax each detection inequality with $\lambda_\ell$ and each upper resource bound with $\mu_\ell,\nu_\ell$. The coefficient of free $r$ is $1-\sum_\ell\lambda_\ell\pi_\ell$, so a finite upper bound requires the stated normalization. Maximizing over the alert box gives $\sum_x\pos{h_x}$. The primal is a feasible, bounded finite LP, so strong duality supplies equality and attained primal and dual solutions.
+\end{proof}
+
+The normalized failure weights $\lambda_\ell\pi_\ell$ sum to one; they certify the binding detection alternatives. The resource prices certify the budgets they consume. The residual $h_x$ supplies the corresponding cell rule. It generally has no single-law posterior interpretation, because the laws can disagree on which observation carries the risk. The common-prefix result of Section~\ref{sec:fixed} remains exact for one fixed law; it is not silently carried across conflicting laws.
+
+A target $r_{\mathrm{req}}$ is robustly feasible exactly when $r_{\mathrm{req}}\le R_{\Lset}$. Adding possible laws can only decrease this frontier; admitting a qualified informative observation can increase it. This separates two useful engineering operations: enlarge the uncertainty description when new evidence demands it, and recover the lost decision capacity through an observation or response change.
+
+\subsection{Robust selective acquisition with an attained certificate}\label{sec:robustacq}
+
+For each law $\ell$, let $f^\ell_{xz},s^\ell_{xz},w^\ell_{xz}$ describe the same eligible passive query and let $\kappa^\ell_x\ge 0$ be its complete conditional cost in one common unit. The query finishes before $t_0$ under every admitted operational condition. One shared policy $(q_x,u_x,v_{xz})$ is chosen with exactly the chronology and branch constraints of Section~\ref{sec:acq}. Define
+\begin{align*}
+T_\ell&=\sum_x f^\ell_x u_x+\sum_{x,z} f^\ell_{xz} v_{xz}, &
+S_\ell&=\sum_x s^\ell_x u_x+\sum_{x,z} s^\ell_{xz} v_{xz},\\
+L_\ell&=\sum_x w^\ell_x u_x+\sum_{x,z} w^\ell_{xz} v_{xz}, &
+C_\ell&=\sum_x w^\ell_x\kappa^\ell_x q_x .
+\end{align*}
+Maximize $r$ subject to $T_\ell\ge\pi_\ell r$, $S_\ell\le A_\ell$, $L_\ell\le b$ and $C_\ell\le\bobs$ for every $\ell$, with $0\le q_x\le 1$, $0\le u_x\le 1-q_x$ and $0\le v_{xz}\le q_x$. This is an exact finite LP, including when the prevalences differ. Acquisition is paid in every queried episode.
+
+\begin{theorem}[Robust selective acquisition certificate]\label{thm:robustacq}
+For nonnegative $\lambda,\mu,\nu,\xi$ with $\sum_\ell\lambda_\ell\pi_\ell=1$, put
+\[
+h_{xz}=\sum_\ell\bigl(\lambda_\ell f^\ell_{xz}-\mu_\ell s^\ell_{xz}-\nu_\ell w^\ell_{xz}\bigr),\qquad
+h_x=\sum_z h_{xz},\qquad d_x=\sum_\ell \xi_\ell w^\ell_x\kappa^\ell_x .
+\]
+The optimum of the robust acquisition programme is attained and equals the attained dual
+\[
+\min\Bigl[\sum_\ell\bigl(\mu_\ell A_\ell+\nu_\ell b+\xi_\ell\bobs\bigr)+\sum_x\max\Bigl\{\pos{h_x},\;\sum_z\pos{h_{xz}}-d_x\Bigr\}\Bigr].
+\]
+\end{theorem}
+\begin{proof}
+The detection normalization eliminates free $r$ exactly as in Theorem~\ref{thm:robust}. After relaxing all model-specific budgets, the remaining maximum for each $x$ and fixed $q_x$ is
+\[
+(1-q_x)\pos{h_x}+q_x\sum_z\pos{h_{xz}}-d_x q_x .
+\]
+Maximizing this affine expression over $q_x\in[0,1]$ gives the displayed block. Finite LP strong duality establishes equality and attainment. The same branch implementation as Section~\ref{sec:acq} constructs a physical randomized policy.
+\end{proof}
+
+The robust refinement gain $g_x=\sum_z\pos{h_{xz}}-\pos{h_x}$ prices a measurement against every binding alternative at once. Strict $g_x>d_x$ selects the query; strict $g_x<d_x$ omits it; equality permits the mixing required by the primal budgets. Thus uncertainty about the event law changes the value assigned to information, without giving the policy advance access to the actual law.
+
+For a fixed law set and costs, the frontier is nondecreasing and concave in the common expected acquisition allowance $\bobs$: mixing two admissible policies mixes their detection and resource bounds under every law. The least acquisition budget for a required robust sensitivity follows from the same LP by fixing $r=r_{\mathrm{req}}$ and minimizing $\bobs$. This produces an investment decision with a feasibility certificate, not an informal recommendation to collect more data. The robust formulation draws on the established robust-testing and robust-optimization literature \citep{HuberStrassen1973,BenTalNemirovski2002,BertsimasSim2004}; the finite proofs above are direct.
+
+% ================================================================== 5
+\section{Alert load and hard response capacity are different contracts}\label{sec:capacity}
+
+An expected alert budget describes average demand; it does not guarantee that every batch can be served. For example, 100 independent episodes that each alert with probability $0.01$ generate one alert in expectation. They still have a positive probability of producing more than one alert. Correlation can concentrate the burden further.
+
+A hard response limit must therefore be checked as its own requirement. Substituting an expected alert budget would change the acceptance contract.
+
+For a realized batch, connect each alert to its eligible qualified response slots before the deadline. An edge means that the named receiver can perform the required response on the identified version and within the available time.
+
+All unit-review alerts can be served exactly when every subset of alerts has at least as many eligible slots as alerts. This is the standard matching condition. Work with other durations, precedence or indivisible resources needs the corresponding scheduling model \citep{Hall1935}.
+
+The warning frontier answers how much future failure mass an observation policy can identify under the declared aggregate budgets. The dispatch model answers which realized warnings can receive a qualified intervention. The two are coupled in design, but neither replaces the other. R2/P6 gives a fuller treatment of eligible human capacity, and of the difference between adding generic capacity and repairing a specific bottleneck \citep{AbrilPalmaR2}.
+
+A useful engineering acceptance criterion therefore reports statistical detection, alert concentration, and qualified completion before the consequence. If the receiver changes, the eligibility graph and response deadline must be requalified. A warning interface preserved byte-for-byte can still lose operational value after that change.
+
+\subsection{Allocate qualified response to the warning value}\label{sec:dispatch}
+
+\begin{theorem}[Qualified dispatch certificate]\label{thm:dispatch}
+This theorem keeps the predictive scoring regime fixed; $F_i$ is its future event. Condition on $D_{\mathrm{batch}}$, all recorded batch information available to the dispatcher before the useful response deadline. For alert $i$, let $p_i=\Prob(F_i=1\mid D_{\mathrm{batch}})$.
+
+Build the eligible unit-slot graph $E$ from that same information, excluding future scoring labels. An edge $(i,s)$ certifies that slot $s$ can complete the response for alert $i$ under the same version, authority, and useful-time contract. Each alert can use one slot; each slot can serve one alert. In this unit-service model, using a reserved qualified slot completes the specified service. Execution assurance is checked against that contract.
+
+For a matching $M$, the conditional expected number of completed true warnings is
+\[
+\Expect\Bigl[\sum_{i\ \text{served by}\ M}F_i\;\Big|\;D_{\mathrm{batch}}\Bigr]=\sum_{i\ \text{served by}\ M}p_i .
+\]
+The optimal qualified dispatch therefore solves the integral assignment programme
+\[
+\max\ \sum_{(i,s)\in E}p_i\,y_{is}\quad\text{subject to}\quad \sum_s y_{is}\le 1\ \ \forall i,\qquad \sum_i y_{is}\le 1\ \ \forall s,\qquad y_{is}\ge 0 .
+\]
+An equal-valued dual is
+\[
+\min\ \sum_i u_i+\sum_s v_s\quad\text{subject to}\quad u_i+v_s\ge p_i\ \text{on every eligible edge},\qquad u_i,v_s\ge 0 .
+\]
+\end{theorem}
+\begin{proof}
+Conditional linearity of expectation gives the objective; independence of the future events is unnecessary. The bipartite matching polytope has integral vertices, so an optimum is a physical assignment. Linear-programming duality supplies the displayed value certificate. Randomized dispatch is a mixture of feasible assignments and cannot exceed their maximum.
+\end{proof}
+
+This uses classical weighted-assignment theory, including Kuhn's Hungarian method \citep{Kuhn1955,Munkres1957}. The engineering addition is the score and its conditioning: useful completion under a qualified receiving contract, with posterior information available to that dispatcher. A marginal score from an earlier context cannot automatically replace $p_i$.
+
+One shared slot and two alerts with conditional failure probabilities $0.9$ and $0.1$ make the distinction concrete. Both choices complete one alert. Selecting the first yields $0.9$ expected completed true warnings; selecting the second yields $0.1$. The maximum served count alone does not choose between them. The 100-episode calculation in Section~\ref{sec:binding} remains unchanged, because all its eligible A alerts have the same conditional score $0.6$.
+
+The scored objective here is true warnings completed under that fixed scoring and unit-service model. A prevention-benefit objective instead needs the separately established intervention effects of Section~\ref{sec:prevention}. A batch that changes after assignment is assessed with its updated information, eligibility, and remaining useful time.
+
+\subsection{Regime awareness, response admissibility and warning value}\label{sec:regime}
+
+A regime detector and a prospective failure detector answer different questions. \emph{Minimalistic Regime-Aware Early Warning Systems} asks whether the observed process remains in its declared regime, then requires a separately admissible response. Its Pointwise Non-Inferiority criterion compares that response with inaction in every admitted state, including the relevant response costs \citep{AbrilPalmaMRAEWS}.
+
+That criterion can qualify the action library before the eligible response edges in Theorem~\ref{thm:dispatch} are constructed. In a finite admitted state set, verify $U(\omega,a)\ge U(\omega,\text{inaction})$ for each required state $\omega$ and proposed action $a$, using a fixed utility unit and recording the evidence behind the bound. A response carrying a positive attention or opportunity cost in a no-harm state fails this strict criterion when it produces no compensating benefit there. It may still be useful under a declared expected-utility criterion; that is a different response contract.
+
+Theorem~\ref{thm:dispatch} optimizes expected completed true warnings over the qualified assignments. To design that system, first choose the response contract, verify its admissible actions, and qualify their delivery. Then optimize the warning value actually defined by the model. Expected harm reduction and net utility are separate objectives.
+
+A context window sufficient for regime classification can help acquire the relevant distinction, but it does not by itself establish the future-event law. The finite context certificate of P3 \citep{Programme2026} offers one constructive route when its observation contract applies.

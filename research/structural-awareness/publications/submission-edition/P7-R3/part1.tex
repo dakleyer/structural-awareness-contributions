@@ -1,0 +1,87 @@
+% ================================================================== 1
+\section{Warning is a property of the information and response architecture}\label{sec:intro}
+
+The credentials are valid. Local executions are correct. Interface versions are current. Yet the receiving decision may combine those observations under a dependency that has changed, and the interaction can fail.
+
+That failure may be predictable. A useful warning must identify it early enough, and with few enough false alarms, for a qualified receiver to respond. Another score over the same observations does not automatically reveal the missing distinction.
+
+What can the system see coming? More precisely, which failures can it detect from the information available before a declared cutoff, under a declared burden on the receiver? The answer is a feasible set (a range of achievable combinations), not a single accuracy score.
+
+A warning can detect many failures and still be unusable. It may raise too many alerts, reach the wrong receiver, or arrive after the last useful intervention. Even a finely calibrated probability cannot supply a useful distinction when all relevant worlds produce the same permitted observation \citep{Brier1950,GneitingRaftery2007}.
+
+The certificate tells the engineer where to look next. Below the current frontier, better processing of the available evidence may help. Outside it, the target requires an eligible observation change or a declared budget change. When a statistically attainable warning misses its receiving opportunity, the repair belongs in dispatch or response.
+
+In each case, the objective is to choose a change that can meet a fixed warning-and-response contract, and to quantify its predicted effect before an operational trial.
+
+The programme's first papers examine interface sufficiency, decision validity, requalification, and finite optimization \citep{Programme2026}. R1/P5 studies the information price of safe and effective action \citep{AbrilPalmaR1}. R2/P6 studies qualified human capacity, contribution evidence, and architectural recovery \citep{AbrilPalmaR2}. R3/P7, the present paper, addresses a different object: forecasting a future systemic event from permitted partial evidence, then transferring that warning into a response opportunity. These objects share an architectural contract while supporting separate mathematical questions.
+
+The research motivation also draws on the QAVA working proposal, \emph{Quantum Foundations of Trust in AI Agent Ecosystems}, v0.4, 1 December 2026 \citep{QAVA2026}. Its outside-observer experiment freezes observations and a cutoff, compares against a strong classical estimator, and separates prediction from the ability to induce a failure. We develop those requirements into a self-contained finite model and an evaluation protocol. The proposal's institutional roles and contemplated quantum experiments are not used as empirical results here.
+
+\paragraph{Notation.} Natural logarithms are written $\ln$. For a real $y$, $\pos{y}=\max\{y,0\}$. Probabilities $\Prob$ refer to the declared joint law of the pre-cutoff observation and the future event; $\ind\{\cdot\}$ is an indicator. Section~\ref{sec:contract} introduces the observation masses $f_x,s_x,w_x$, the rates $\TPR,\FPR,\Load$ and the budgets $\alpha,b$; Section~\ref{sec:acq} adds the query variables $q,u,v$ and the acquisition allowance $\bobs$; Appendix~\ref{app:scope} restates each symbol's role and unit.
+
+% ================================================================== 2
+\section{A prospective observation contract}\label{sec:contract}
+
+\subsection{Event, cutoff and permitted evidence}\label{sec:event}
+
+Fix a forecast cutoff $t_0$, a horizon $H>0$, and a target event $F$ occurring in $(t_0,t_0+H]$. A world $\omega$ includes the relevant system trajectory. The probability law $\Prob$ specifies both the pre-cutoff observation $X$ and the future binary outcome $F$. Assume $0<\pi=\Prob(F=1)<1$.
+
+The finite set of $X$ values partitions the worlds into positive-probability observation cells. A cell contains the worlds that the permitted interface cannot distinguish at $t_0$. A separate scorer keeps the outcome labels; the forecaster cannot see them.
+
+The interface contract records each observation's producer, version, availability time, and receiving operation. Availability at the cutoff is established from the data-generation or logging arrangement, independently of correlation with $F$.
+
+A signal generated after the cutoff cannot be inserted into $X$ to improve prediction. A signal derived from a future label is leakage \citep{Kaufman2012}. Retrospective data therefore need an availability audit: a timestamp written after the event does not reconstruct what was knowable earlier.
+
+A policy is a function $a(x)\in[0,1]$. It raises an alert with probability $a(x)$, using randomization independent of the hidden outcome conditional on $X$. A deterministic policy has only zero and one values. Define
+\[
+f_x=\Prob(X=x,\,F=1),\qquad s_x=\Prob(X=x,\,F=0),\qquad w_x=f_x+s_x .
+\]
+All policy-independent context is part of the stated contract, including the population, horizon, and evidence version. The three rates of a policy are
+\begin{equation}\label{eq:rates}
+\TPR(a)=\frac{\sum_x f_x\,a(x)}{\pi},\qquad
+\FPR(a)=\frac{\sum_x s_x\,a(x)}{1-\pi},\qquad
+\Load(a)=\Prob(\text{alert})=\sum_x w_x\,a(x).
+\end{equation}
+
+The three rates answer different questions. $\TPR$ is sensitivity among episodes that later fail. $\FPR$ is the alert fraction among episodes that do not fail. $\Load$ is the expected number of alerts per episode.
+
+Because their denominators differ, a 1\% false-positive ceiling is not a 1\% alert budget. Precision is $\pi\,\TPR/\Load$ when $\Load>0$. Changing prevalence can therefore change precision even when the conditional detection rates stay fixed \citep{Fawcett2006,SaitoRehmsmeier2015}.
+
+\subsection{Acceptance and useful advance}\label{sec:accept}
+
+The statistical contract requires $\TPR\ge r$, $\FPR\le\alpha$ and $\Load\le b$. An operational contract additionally names the receiver, the authorized response, its latest completion time, and the resource needed to perform it. The statistical target and the operational target can therefore be assessed separately. This separation makes the diagnosis constructive: improve the observation if the target lies outside the attainable set; improve dispatch or response if the warning is attainable but unusable.
+
+We first assume the joint law is known. This is the exact reference frontier and the benchmark oracle, not a claim that deployment probabilities are known. Section~\ref{sec:calibration} supplies a finite-sample certification step, and Section~\ref{sec:experiment} states a prospective experiment that estimates the required quantities without exposing future labels.
+
+Section~\ref{sec:acq} adds a query phase before the forecast cutoff. The initial $X$ is available at $\tbase<t_0$, when the policy decides whether to query. Every admitted query returns its result and completes the charged processing before $t_0$. The future event remains in $(t_0,t_0+H]$.
+
+Initial evidence, query choice, returned signal, and scored consequence thus have separate availability times. A query that cannot finish within this pre-cutoff contract is not an admitted option.
+
+% ================================================================== 3
+\section{What an observation interface can and cannot distinguish}\label{sec:interface}
+
+\subsection{Zero false alerts require a separating observation}\label{sec:pure}
+
+\begin{proposition}[Pure-cell limit]\label{prop:pure}
+Under $\FPR=0$, the maximum sensitivity is $\sum_{x:\,s_x=0} f_x/\pi$. If a load ceiling also applies, the optimum selects the largest permissible failure mass within those pure-failure cells, allowing fractional selection at the boundary. If every failure-bearing cell also has positive safe mass, zero false-positive sensitivity is zero.
+\end{proposition}
+\begin{proof}
+$\FPR=0$ is equivalent to $\sum_x s_x a(x)=0$. Every summand is nonnegative. Hence $a(x)=0$ whenever $s_x>0$. Alerting on all cells with $s_x=0$ attains the stated unrestricted maximum. On those cells $w_x=f_x$, so a load constraint restricts precisely the failure mass that may be selected. Randomization attains any smaller mass up to that maximum.
+\end{proof}
+
+This proposition is a concrete information obstruction. A classifier cannot extract a perfect warning from an interface that conflates every future failure with at least one safe trajectory. A useful design response is to identify a feasible pre-cutoff measurement that splits such a cell. Increasing model size while keeping the cell partition leaves the obstruction unchanged.
+
+\subsection{Refinement can improve the entire feasible set}\label{sec:refine}
+
+\begin{proposition}[Observation refinement]\label{prop:refine}
+Let $Y$ be obtained from $X$ by a stochastic channel $K(y\mid x)$ that is conditionally independent of $F$ given $X$. Every $(\TPR,\FPR,\Load)$ triple attainable from $Y$ is attainable from $X$. If $X$ and $F$ are independent, every permitted policy satisfies $\TPR=\FPR=\Load$. This finite result specializes Blackwell's comparison of experiments: the important design change is an eligible observation that changes the experiment available to the forecaster \citep{Blackwell1953}.
+\end{proposition}
+\begin{proof}
+Given a policy $a_Y$, define $a_X(x)=\sum_y K(y\mid x)\,a_Y(y)$. Conditioning on $X$ shows that $\Prob(\text{alert},F)$, $\Prob(\text{alert},\neg F)$ and $\Prob(\text{alert})$ are identical under the two policies. Thus the attainable set for $Y$ is contained in the one for $X$. Under independence, the distribution of $X$ conditional on $F$ equals its distribution conditional on $\neg F$ and its marginal distribution. The three averages of $a(X)$ are consequently equal.
+\end{proof}
+
+A deterministic coarsening, $Y=g(X)$, is a special case of the result. The same reasoning covers summaries, agent-to-agent relays, and randomized transformations that receive no additional outcome-relevant evidence.
+
+An extra observer reading a previously unavailable dependency changes the information contract. A coordination protocol changing the future system law changes the intervention contract. These changes can matter, and their value must be measured under the corresponding new contract.
+
+For an independent observation, acceptance requires $r\le\min(\alpha,b)$, and this is sufficient by a constant randomized alert. Section~\ref{sec:recovery} constructs a strict recovery: revealing a qualified dependency signal makes $r=0.6$ feasible with $\alpha=b=0.01$, although the coarsened interface permits only $r=0.01$.

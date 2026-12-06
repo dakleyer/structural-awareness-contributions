@@ -212,3 +212,8 @@ The current PDFs and editable DOCX now carry short running heads, carefully styl
 All seven main papers and the UC21 supplement are available in English. P1–P4 and A4-S1 now have complete English text, tables, figure labels, captions and reference metadata. R1–R3 retain their existing English editions. The Spanish predecessors remain preserved under their original version names.
 
 The five new editions account for 1,567 native paragraphs and 32 figures. Their mathematical symbols and scripted indices were checked against the sources; the five embedded programs are identical to the published source programs and were run from the exported DOCX. The [revision history](REVISION_HISTORY.md#complete-english-editions--qea-t092) contains the literal Spanish/English pairs and verification results; each existing VNext records the completed application.
+
+
+## Submission edition (LaTeX)
+
+- P7 / R3 — journal-style typeset edition with redrawn figures and extended bibliography (52 references): [`submission-edition/P7-R3/`](submission-edition/P7-R3/README.md) · [PDF](submission-edition/P7-R3/P7-R3_Prospective_Warning_Submission_Edition_v0.16.pdf)

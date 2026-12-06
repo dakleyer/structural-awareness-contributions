@@ -1,0 +1,145 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------- packages
+\PassOptionsToPackage{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black}{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[final,protrusion=true,expansion=true]{microtype}
+\usepackage[a4paper,left=25mm,right=25mm,top=28mm,bottom=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{bm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{listings}
+\usepackage{tcolorbox}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{xurl}
+\usepackage{doi}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\hypersetup{pdfauthor={Iván Abril Palma},
+  pdftitle={Prospective Warning of Systemic Failures from Partial Evidence},
+  pdfsubject={Exact detection, selective information acquisition and actionable response},
+  pdfkeywords={systemic failure; early warning; partial observation; Neyman-Pearson testing; alert capacity; prospective evaluation; architectural recovery}}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\setstretch{1.07}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\setlist{itemsep=2pt,topsep=4pt}
+
+% ---------------------------------------------------------------- headings
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titleformat{\subsubsection}{\normalsize\itshape}{\thesubsubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus .6ex minus .2ex}{1.1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .5ex minus .2ex}{0.8ex plus .2ex}
+
+% ---------------------------------------------------------------- theorem environments
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}{Proposition}
+\theoremstyle{definition}
+\crefname{theorem}{Theorem}{Theorems}
+\crefname{proposition}{Proposition}{Propositions}
+\crefname{equation}{Eq.}{Eqs.}
+\crefname{figure}{Figure}{Figures}
+\crefname{table}{Table}{Tables}
+\crefname{appendix}{Appendix}{Appendices}
+\renewcommand{\qedsymbol}{$\square$}
+
+% ---------------------------------------------------------------- notation
+\DeclareMathOperator{\TPR}{TPR}
+\DeclareMathOperator{\FPR}{FPR}
+\DeclareMathOperator{\Load}{Load}
+\DeclareMathOperator*{\argmax}{arg\,max}
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Expect}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\pos}[1]{\left[#1\right]_{+}}
+\newcommand{\bobs}{B_{\mathrm{obs}}}
+\newcommand{\tbase}{t_{\mathrm{base}}}
+\newcommand{\Lset}{\mathcal{L}}
+\newcommand{\ctrue}{\mathrm{true}}
+\newcommand{\xor}{\oplus}
+\newcommand{\hatFPR}{\widehat{\mathrm{FPR}}}
+
+% ---------------------------------------------------------------- code listing
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,
+  frame=single,rulecolor=\color{black!35},backgroundcolor=\color{black!3},
+  xleftmargin=0.5em,xrightmargin=0.5em,showstringspaces=false,aboveskip=6pt,belowskip=6pt,
+  commentstyle=\itshape\color{black!60},keywordstyle=\bfseries,language=Python}
+
+% ---------------------------------------------------------------- captions and boxes
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=6pt}
+\tcbuselibrary{skins,breakable}
+\newtcolorbox{keybox}[1][]{enhanced,breakable,colback=black!3,colframe=black!55,boxrule=0.4pt,
+  arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt,fonttitle=\bfseries\small,#1}
+
+% ---------------------------------------------------------------- running heads
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Prospective warning of systemic failures from partial evidence}
+\fancyhead[R]{\small Abril Palma}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% =================================================================== document
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Prospective Warning of Systemic Failures\\[2pt] from Partial Evidence\par}
+\vspace{6pt}
+{\large Exact detection, selective information acquisition and actionable response\par}
+\vspace{14pt}
+{\large Iv\'an Abril Palma\par}
+\vspace{2pt}
+{\small IMSV / Tegrity.AI\par}
+\vspace{4pt}
+{\small Preprint v0.16 (submission edition) \;\textperiodcentered\; 6 December 2026 \;\textperiodcentered\; P7\,/\,R3 of the Structural Awareness programme\par}
+\end{center}
+\vspace{6pt}
+
+\begin{abstract}
+\noindent
+A useful systemic warning needs two things: information available before a cutoff, and a qualified response able to use it. This paper gives exact finite certificates that connect detection, selective information acquisition, uncertainty about the event law, and receiving capacity.
+
+For a fixed observation interface, the optimum gives alert capacity first to the observations with the highest conditional probability of failure. For finite sets of possible event laws, robust detector and query programmes provide one policy that meets its constraints across the declared laws, together with matching dual certificates that prove its optimality. A context-switch example shows the size of the information problem: a nominally perfect policy falls to zero sensitivity, while a robust policy without queries guarantees 50\%. Eligible context information restores 100\% by querying 2\% of episodes, with alert load unchanged at 1\%.
+
+The recovery also has an exact frontier when the information source can be wrong or unavailable. Timely availability and conditional error determine the minimum query budget for each attainable target. A qualified weighted-assignment certificate directs scarce response to expected true warnings without assuming independent future events. Logged randomized-query propensities reconstruct the joint calibration law with an explicit simultaneous bound. The original 60\% and $2397/3700$ fixed-law examples are retained.
+
+Complete proofs, source-attributed methodological neighbours, exact reconstruction programs, and a prospective comparison connect each result to an engineering choice: improve the detector, qualify the information service, select the receiving assignment, and verify the delivered effect. A finite-frame diagnostic bound supplies a further acquisition instrument: the exact examination budget for detecting a specified pre-cutoff discrepancy, including fallible examination.
+\end{abstract}
+
+\noindent\textbf{Keywords:} systemic failure; early warning; partial observation; Neyman--Pearson testing; alert capacity; prospective evaluation; architectural recovery.
+
+\medskip
+\noindent\textbf{2020 Mathematics Subject Classification:} 62F03, 62C20, 62L05, 90C05.
+
+\bigskip
+\begin{keybox}[title={Central contribution and reading guide}]
+\small
+\textbf{Core claim.} A prospective warning depends on what the evidence can reveal before the cutoff, and on a qualified response that is able to use it in time.
+
+\smallskip
+\textbf{Distinct contribution.} For declared finite event laws, the paper gives exact detection and information-acquisition frontiers with primal and dual certificates, including robust policies. It connects those frontiers to source availability, calibration, useful advance, and the allocation of qualified response.
+
+\smallskip
+\textbf{Reader takeaway.} Find what limits the warning, identify the observation that can recover it, and establish the receiving capacity that makes it actionable. Prediction, timely information, and completed response form one verifiable warning contract.
+\end{keybox}
+
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+
+\end{document}
