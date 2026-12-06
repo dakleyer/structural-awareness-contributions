@@ -9159,3 +9159,26179 @@ Se contrastó cada reformulación con la afirmación fuente,prestando atención 
 Se preservan 40 archivos de figura con idénticos bytes,15 tablas y el texto de35 notas. Los destinos de enlace se conservan,incluidos los8 párrafos de procedencia trasladados. Los PDF finales suman 179 páginas; se renderizó el conjunto,se inspeccionaron8 vistas de todas sus páginas y se revisaron las entradas y la continuidad en las reubicaciones. Los énfasis de tesis e idea final se conservan en16 etiquetas. La exportación PDF es nativa de Google Docs; el DOCX se comprueba por texto y objetos.
 
 La edición conserva el idioma de cada artículo. No se crea ninguna VNext nueva ni se modifica programa,resultado o fuente del corpus. Los pares aplicados salen de la cola activa y permanecen completos en este historial. Las versiones anteriores siguen disponibles.
+
+
+## Fidelidad y acabado editorial incorporados — QEA-T085
+
+**Resultado:** las ocho ediciones conservan el punto central desde su apertura. El acabado profesional ordena títulos, subtítulos, autoría, leyendas, secciones, referencias y pies de edición. Se recuperan diez encabezados que habían quedado en estilo normal; siete párrafos de prosa o bibliografía dejan el estilo de encabezado y una continuación de resumen deja la alineación centrada. Los resultados mantienen su fuerza.
+
+La auditoría de fidelidad reconstruyó exactamente T082 → T083 → T084: los 196 pares de lectura, 72 pares narrativos y ocho párrafos trasladados a apéndices existentes producen los cuerpos actuales sin otros cambios. Se contrastaron además los pasajes de condiciones necesarias, optimización, causalidad, recursos y tiempo. P3 recupera el «sólo mientras» de aplicabilidad presente antes de la edición de lectura. El cuerpo técnico conservaba sus condiciones; esta precisión vuelve a hacerlas explícitas también en la conclusión.
+
+Esta tanda aplica **13 pares de texto**: ocho identificadores de edición, cuatro títulos legibles en lugar de URL visibles extensas —con los mismos destinos íntegros— y una precisión lógica. Se aplican 404 rangos de formato, más ocho pies de edición. Los tres preparados publicados fueron e0566cc4a208633b732bdfb174a17cad56638ddf, 5640aacb1960211bf24f13f1ec750c5a7c26485c y b8331ed89358dd82c184a8eb0ccc2db69f68049e. Sus VNext predecesoras permanecen auténticas en Git. La cola activa se cierra; aquí permanecen los pares completos y los estados de formato.
+
+**Verificación:** ocho cuerpos nativos y ocho DOCX coinciden exactamente con los 13 pares previstos. Las 40 figuras, 15 tablas, 35 notas, textos de subíndice/superíndice y destinos de enlace PDF se conservan frente a las ediciones anteriores. Se renderizaron las 176 páginas; revisión visual de todas ellas en láminas de conjunto y de las ocho aperturas ampliadas, con nueva revisión de las páginas afectadas por los ajustes finales. Se conserva el campo automático de página existente en R3. No se eliminan archivos, ediciones ni resultados.
+
+Revisión serial de AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206, QEA-T085; no se atribuye independencia a esta continuación. Autor y responsable: Iván Abril Palma. Autorización vigente: comprobar fidelidad y dar acabado profesional a los siete artículos y su suplemento, publicando el trabajo concluido. Prioridad Primera; impacto Alto en lectura y localización de fuentes; riesgo Bajo de contenido y Medio de paginación, verificado visualmente; esfuerzo Alto de cotejo y entrega. SYNC-20261206-QEA-PREMIUM.
+
+| Documento | Edición y fuente vigente | Predecesor auténtico conservado en old | Páginas |
+|---|---|---|---|
+| P1 | [v1.10](https://docs.google.com/document/d/1_8hyBR-eedhns1CoL1jWGt4tRhM-q7TdjZr191rtN7c/edit) | [v1.9](https://docs.google.com/document/d/1_2vkxt5AJTw34RDwS-oqTJjf_a6E02xKu6YXSQs07tw/edit) | 17 |
+| P2 | [v0.13](https://docs.google.com/document/d/1rCcdzOJyrpyv5Tp5DXGcHGA22zEk-bihEWNuIH8J07k/edit) | [v0.12](https://docs.google.com/document/d/1uN0QkTgQxkj8I5e0Z1gXpjRroJkxSryv-K0dXOkdoss/edit) | 26 |
+| P3 | [v0.15](https://docs.google.com/document/d/1Eprwx2Sw6FBLpiD_DG4O5L6hnYcDwafb-afK0W7vY08/edit) | [v0.14](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg/edit) | 18 |
+| P4 | [v0.14](https://docs.google.com/document/d/1om8FufjG2prvQ11SEXOxoO9vYko8TrgSEshdj4UjSPY/edit) | [v0.13](https://docs.google.com/document/d/1D_QmWBTr2kCEc86LyGxScOH57UfAM55pUyjGx3km7Ho/edit) | 16 |
+| R1 | [v0.10](https://docs.google.com/document/d/11RmGSnPfye2B1eySTcnZH8VrJbA-2lpiXyMBYkRY4L4/edit) | [v0.9](https://docs.google.com/document/d/1i54C5pXt8H8lc4QAHM_B_OXJQMiOUrc_XpfFvopw7TQ/edit) | 23 |
+| R2 | [v0.11](https://docs.google.com/document/d/1S16b7ydc2_PiEKXmgwvU_UOYQuhzhATLZ7OCt2jAJyo/edit) | [v0.10](https://docs.google.com/document/d/1SpZ77-M7SG5CPIRsp06olF-5Wvf-IIKd5GhCrRdBdZY/edit) | 26 |
+| R3 | [v0.13](https://docs.google.com/document/d/1mhID9OPbQqDDC4zkmMsnvoCYRbkdOveDGaj3u7KLqrg/edit) | [v0.12](https://docs.google.com/document/d/1xJtl0W8uxvF-B7RkM6VW5f20ZtMnGiqI63AI6X22BZs/edit) | 35 |
+| A4-S1 | [v0.8](https://docs.google.com/document/d/1ZVNZHhewuvhvNuvzZXo_iDTQD6OjVr9YLeuU9prHpH8/edit) | [v0.7](https://docs.google.com/document/d/15CWteCtXgxXfRXVOEsZN2_xlCOt0iGejOMgYCQroD9k/edit) | 15 |
+
+### P1: mensaje y cambios aplicados en v1.10
+
+La interfaz debe conservar las distinciones que exige la decisión; el criterio exacto, la memoria estable y la precisión numérica siguen explícitos.
+
+#### PREM-P1-VERSION — aplicado
+
+Razón: Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas. Fuente anterior: [v1.9](https://docs.google.com/document/d/1_2vkxt5AJTw34RDwS-oqTJjf_a6E02xKu6YXSQs07tw/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.9
+```
+
+**Texto aplicado — completo**
+
+```text
+Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.10
+```
+
+#### PREM-P1-REF — aplicado
+
+Razón: Sustituir la URL visible de varias líneas por el título identificable de la fuente; destino íntegro, localizadores y atribución conservados. Fuente anterior: [v1.9](https://docs.google.com/document/d/1_2vkxt5AJTw34RDwS-oqTJjf_a6E02xKu6YXSQs07tw/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A
+```
+
+**Texto aplicado — completo**
+
+```text
+The Given Universe — texto de autor
+```
+
+Enlace antes y después, íntegro e idéntico: https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A
+
+<details>
+<summary>Formato antes/después de P1: 37 rangos y pie de edición</summary>
+
+Los índices corresponden al cuerpo nativo después de los 13 pares. Se muestran párrafos, estilos anteriores y propiedades aplicadas; las propiedades ausentes de la propuesta se conservan. Son rangos de formato, no nuevas auditorías ni cambios científicos. El predecesor nativo conserva también los estados heredados.
+
+```json
+{
+  "ranges": [
+    {
+      "role": "Título",
+      "text": "Artículo 1 (Dossier-D3) — El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto",
+      "start": 1,
+      "end": 111,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.5ksw38eeibra",
+          "namedStyleType": "TITLE",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Artículo 1 (Dossier-D3) — El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 22,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 108,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Subtítulo",
+      "text": "Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.10",
+      "start": 111,
+      "end": 210,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.sgr37ssglvh6",
+          "namedStyleType": "SUBTITLE",
+          "alignment": "START",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Consistencia local, conservación de distinciones y recalificación de la decisión receptora — v1.10",
+            "style": {}
+          },
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.",
+      "start": 210,
+      "end": 271,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 311,
+      "end": 312,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Tesis central. Tener datos correctos no asegura que baste con ellos para decidir. Una interfaz permite responder exactamente a una pregunta cuando conserva todas las distinciones que esa respuesta exige. Ahí adquiere la corrección de los datos su valor para la decisión.",
+      "start": 312,
+      "end": 583,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Tesis central.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " Tener datos correctos no asegura que baste con ellos para decidir. Una interfaz permite responder exactamente a una pregunta cuando conserva todas las distinciones que esa respuesta exige. Ahí adquiere la corrección de los datos su valor para la decisión.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 583,
+      "end": 584,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Aportación específica. El artículo entrega el criterio exacto de suficiencia, un par de estados como testigo cuando falla, la memoria estable necesaria para los usos futuros declarados y el menor error numérico que permite un resumen. Conecta esos resultados con la premisa material y la recalificación de la operación.",
+      "start": 584,
+      "end": 904,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Aportación específica.",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": " El artículo entrega el criterio exacto de suficiencia, un par de estados como testigo cuando falla, la memoria estable necesaria para los usos futuros declarados y el menor error numérico que permite un resumen. Conecta esos resultados con la premisa material y la recalificación de la operación.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 904,
+      "end": 905,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Idea que debe quedar. La pregunta del receptor marca la diferencia que hay que conservar. Identificarla permite saber qué información conseguir, qué prueba guardar y qué uso volver a justificar.",
+      "start": 905,
+      "end": 1100,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Idea que debe quedar.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " La pregunta del receptor marca la diferencia que hay que conservar. Identificarla permite saber qué información conseguir, qué prueba guardar y qué uso volver a justificar.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 1100,
+      "end": 1101,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Contribución central y clave de lectura",
+      "start": 271,
+      "end": 311,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.62vom2meu01b",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Contribución central y clave de lectura\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Resumen",
+      "start": 1101,
+      "end": 1109,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.31f1u2i0n7yn",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Resumen\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 1. Una reparación autorizada sobre v₀ debe recalificarse si la dependencia pasa a v₁ antes de ejecutar. Atestación, mandato y registro del cambio pueden seguir siendo correctos. Esquema de §1.",
+      "start": 2361,
+      "end": 2561,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 1. Una reparación autorizada sobre v₀ debe recalificarse si la dependencia pasa a v₁ antes de ejecutar. Atestación, mandato y registro del cambio pueden seguir siendo correctos. Esquema de §1.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "1. El problema en una operación",
+      "start": 2561,
+      "end": 2593,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.t4n25eq5aw26",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "1. El problema en una operación\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "2. Definiciones y objeto de la cualificación",
+      "start": 3978,
+      "end": 4023,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ynop2gwqyk08",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "2. Definiciones y objeto de la cualificación\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "3. Condición exacta de suficiencia de la interfaz",
+      "start": 6311,
+      "end": 6361,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ly29rehc95ci",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "3. Condición exacta de suficiencia de la interfaz\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 2. Testigo exacto de insuficiencia: dos estados con igual información entregada requieren respuestas distintas. El resumen debe conservar las distinciones pertinentes para la pregunta. D3-S1, §3.",
+      "start": 7140,
+      "end": 7343,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 2. Testigo exacto de insuficiencia: dos estados con igual información entregada requieren respuestas distintas. El resumen debe conservar las distinciones pertinentes para la pregunta. D3-S1, §3.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.1. Suficiencia dinámica: qué debe conservar la interfaz para el siguiente uso",
+      "start": 8892,
+      "end": 8972,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xtfs44bse8jt",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 104.99999,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.1. Suficiencia dinámica: qué debe conservar la interfaz para el siguiente uso\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "",
+      "start": 12310,
+      "end": 12311,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4y5im36rd3pt",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.2. Precisión de una respuesta numérica: cuánto pierde exactamente el resumen",
+      "start": 12311,
+      "end": 12390,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xqog6ey1xnif",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.2. Precisión de una respuesta numérica: cuánto pierde exactamente el resumen\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.3. La formación de la entrada: por qué un registro vacío no resuelve la decisión",
+      "start": 14981,
+      "end": 15064,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.h6r0dnyhhegp",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.3. La formación de la entrada: por qué un registro vacío no resuelve la decisión\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "5. Por qué el cambio de pregunta produce un diferencial adicional",
+      "start": 19553,
+      "end": 19619,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ostb2obhlxs",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "5. Por qué el cambio de pregunta produce un diferencial adicional\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 3. El resumen y el soporte conservado pueden empatar para r₀; ante r₁, conservar la distinción abre una capacidad que el resumen reducido perdió. Las condiciones son las de D3-C2, §5.",
+      "start": 21431,
+      "end": 21622,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 3. El resumen y el soporte conservado pueden empatar para r₀; ante r₁, conservar la distinción abre una capacidad que el resumen reducido perdió. Las condiciones son las de D3-C2, §5.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "6. De detectar insuficiencia a reconstruir una base suficiente",
+      "start": 21997,
+      "end": 22060,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.1y6stu3dlpm",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "6. De detectar insuficiencia a reconstruir una base suficiente\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 4. La recalificación enriquece el resumen mediante consultas elegibles que separan todos los pares conflictivos. El dibujo ilustra la condición de cobertura D3-R1, §6.",
+      "start": 24059,
+      "end": 24234,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 4. La recalificación enriquece el resumen mediante consultas elegibles que separan todos los pares conflictivos. El dibujo ilustra la condición de cobertura D3-R1, §6.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "7. El valor positivo: información, prueba y continuidad",
+      "start": 24234,
+      "end": 24290,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.fj77mvaajutj",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "7. El valor positivo: información, prueba y continuidad\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "8. La orientación cuántica y su producto concreto",
+      "start": 26873,
+      "end": 26923,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.3lv0u6bc6umy",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "8. La orientación cuántica y su producto concreto\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "",
+      "start": 29826,
+      "end": 29828,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.zcfzysdg4zgd",
+          "namedStyleType": "HEADING_1",
+          "alignment": "CENTER",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 5. Mismas marginales locales, respuestas colectivas diferentes: el riesgo conjunto puede recorrer [0; 0,1]. La distinción requerida por la pregunta debe llegar al receptor. Ejemplo QAVA, proposición 1, y puente de §8.",
+      "start": 29828,
+      "end": 30053,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 5. Mismas marginales locales, respuestas colectivas diferentes: el riesgo conjunto puede recorrer [0; 0,1]. La distinción requerida por la pregunta debe llegar al receptor. Ejemplo QAVA, proposición 1, y puente de §8.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "9. Algoritmo receptor y pruebas prospectivas",
+      "start": 30053,
+      "end": 30098,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.m4jdbdwm0amn",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "9. Algoritmo receptor y pruebas prospectivas\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 6. El empate R2 calibra el caso conocido. La capacidad se fija antes de R3; la evidencia legítima puede llegar después. Preparación repetida y adaptación se cuentan durante toda la trayectoria. §9 y [7].",
+      "start": 32359,
+      "end": 32570,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 6. El empate R2 calibra el caso conocido. La capacidad se fija antes de R3; la evidencia legítima puede llegar después. Preparación repetida y adaptación se cuentan durante toda la trayectoria. §9 y [7].\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "10. Evidencia acumulada y entregables",
+      "start": 32570,
+      "end": 32608,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.sd25712num6",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "10. Evidencia acumulada y entregables\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "11. Conclusión",
+      "start": 39182,
+      "end": 39197,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.f5rt4daoe2x4",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "11. Conclusión\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Anexo A. Conservación de resultados y precisión de las definiciones",
+      "start": 40350,
+      "end": 40418,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.reuk8v20mvkf",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Anexo A. Conservación de resultados y precisión de las definiciones\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Referencias y localizadores",
+      "start": 41869,
+      "end": 41897,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xbbybr3p0jgo",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Referencias y localizadores\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "4. El teorema de la obstrucción, con dos instancias",
+      "start": 16213,
+      "end": 16265,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "4. El teorema de la obstrucción, con dos instancias\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "Anexo B. Versión y firma",
+      "start": 44757,
+      "end": 44782,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Anexo B. Versión y firma\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "footer": {
+    "before": "Sin pie de edición",
+    "after": "Iván Abril Palma · P1 · v1.10 · Preprint"
+  }
+}
+```
+
+</details>
+
+### P2: mensaje y cambios aplicados en v0.13
+
+La validez conjunta se justifica con un testigo común o un conflicto mínimo por inclusión; se mantiene la separación entre fuente, receptor y autoridad.
+
+#### PREM-P2-VERSION — aplicado
+
+Razón: Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas. Fuente anterior: [v0.12](https://docs.google.com/document/d/1uN0QkTgQxkj8I5e0Z1gXpjRroJkxSryv-K0dXOkdoss/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.12. 5 de diciembre de 2026.
+```
+
+**Texto aplicado — completo**
+
+```text
+Artículo de investigación y propuesta de estandarización. Versión 0.13. 5 de diciembre de 2026.
+```
+
+<details>
+<summary>Formato antes/después de P2: 56 rangos y pie de edición</summary>
+
+Los índices corresponden al cuerpo nativo después de los 13 pares. Se muestran párrafos, estilos anteriores y propiedades aplicadas; las propiedades ausentes de la propuesta se conservan. Son rangos de formato, no nuevas auditorías ni cambios científicos. El predecesor nativo conserva también los estados heredados.
+
+```json
+{
+  "ranges": [
+    {
+      "role": "Título",
+      "text": "D4 — De la validez de los componentes a la validez de la decisión",
+      "start": 1,
+      "end": 67,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hzp1bqdi7roo",
+          "namedStyleType": "TITLE",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "D4 — De la validez de los componentes a la validez de la decisión\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 22,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 108,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Subtítulo",
+      "text": "Posición diferencial de Ecosystem Awareness en la normalización internacional y en la evaluación asistida por cuántica",
+      "start": 67,
+      "end": 186,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.20bawuf2ydae",
+          "namedStyleType": "SUBTITLE",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Posición diferencial de Ecosystem Awareness en la normalización internacional y en la evaluación asistida por cuántica\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Artículo de investigación y propuesta de estandarización. Versión 0.13. 5 de diciembre de 2026.",
+      "start": 186,
+      "end": 282,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Artículo de investigación y propuesta de estandarización. Versión 0.13. 5 de diciembre de 2026.",
+            "style": {}
+          },
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.",
+      "start": 282,
+      "end": 343,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 383,
+      "end": 384,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Tesis central. Las piezas pueden ser correctas y la decisión seguir sin justificar. Justificarla exige comprobar qué permiten concluir juntas, qué relaciones materiales las unen y bajo qué condiciones puede ejecutarse.",
+      "start": 384,
+      "end": 603,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Tesis central.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " Las piezas pueden ser correctas y la decisión seguir sin justificar. Justificarla exige comprobar qué permiten concluir juntas, qué relaciones materiales las unen y bajo qué condiciones puede ejecutarse.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 603,
+      "end": 604,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Aportación específica. El artículo convierte esa responsabilidad receptora en un producto verificable: un testigo que satisface conjuntamente las obligaciones o un núcleo de conflicto mínimo por inclusión que orienta la reparación. Lo desarrolla en requisitos de interoperabilidad, contratos de evaluación y pruebas prospectivas conectados con trabajos internacionales concretos.",
+      "start": 604,
+      "end": 984,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Aportación específica.",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": " El artículo convierte esa responsabilidad receptora en un producto verificable: un testigo que satisface conjuntamente las obligaciones o un núcleo de conflicto mínimo por inclusión que orienta la reparación. Lo desarrolla en requisitos de interoperabilidad, contratos de evaluación y pruebas prospectivas conectados con trabajos internacionales concretos.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 984,
+      "end": 985,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Idea que debe quedar. La evidencia cobra su significado al sostener una decisión concreta. Ecosystem Awareness cualifica ese uso y cómo mantener su justificación cuando cambian las dependencias.",
+      "start": 985,
+      "end": 1180,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Idea que debe quedar.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " La evidencia cobra su significado al sostener una decisión concreta. Ecosystem Awareness cualifica ese uso y cómo mantener su justificación cuando cambian las dependencias.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 1180,
+      "end": 1181,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Contribución central y clave de lectura",
+      "start": 343,
+      "end": 383,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.oychh9nhfree",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Contribución central y clave de lectura\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Resumen",
+      "start": 1181,
+      "end": 1189,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.oazwjsjyxrjf",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Resumen\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 1. La cualificación receptora relaciona resultados de origen y condiciones de uso para sostener una conclusión. La decisión sobre la acción conserva su autoridad propia. §§1 y 4.",
+      "start": 2069,
+      "end": 2255,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 1. La cualificación receptora relaciona resultados de origen y condiciones de uso para sostener una conclusión. La decisión sobre la acción conserva su autoridad propia. §§1 y 4.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "1. La contribución: una responsabilidad arquitectónica identificable",
+      "start": 2255,
+      "end": 2324,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.pan5xqahl14",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "1. La contribución: una responsabilidad arquitectónica identificable\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "2. Método de comparación y unidad de análisis",
+      "start": 4542,
+      "end": 4588,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.pr6gflx6av0u",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "2. Método de comparación y unidad de análisis\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "3. Diferenciales acumulativos y comportamiento que los hace comprobables",
+      "start": 6678,
+      "end": 6751,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8veevr55523k",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true,
+          "pageBreakBefore": true
+        },
+        "textRuns": [
+          {
+            "text": "3. Diferenciales acumulativos y comportamiento que los hace comprobables\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 2. Mapa de los ocho diferenciales acumulativos. La tabla de §3 detalla el objeto adicional y el comportamiento observable de cada uno.",
+      "start": 8343,
+      "end": 8485,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 2. Mapa de los ocho diferenciales acumulativos. La tabla de §3 detalla el objeto adicional y el comportamiento observable de cada uno.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.1. El fundamento acumulado del corpus",
+      "start": 8485,
+      "end": 8525,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.2mkd3e1dirhq",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "3.1. El fundamento acumulado del corpus\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.2. Por qué el empate en la reparación no elimina el diferencial",
+      "start": 10401,
+      "end": 10467,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.smtagsptlm6m",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "3.2. Por qué el empate en la reparación no elimina el diferencial\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.3. Un testigo conjunto y un núcleo de conflicto verificable",
+      "start": 11635,
+      "end": 11697,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.yplxycv5k0c8",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.3. Un testigo conjunto y un núcleo de conflicto verificable\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.4. Conservar el desacuerdo sin fabricar una contradicción",
+      "start": 20968,
+      "end": 21028,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.5nbp31nagihg",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.4. Conservar el desacuerdo sin fabricar una contradicción\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "5. Comparación internacional: garantías reutilizables y obligación adicional",
+      "start": 26212,
+      "end": 26289,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ietivwnr5z2o",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "5. Comparación internacional: garantías reutilizables y obligación adicional\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 3. Interfaces propuestas con familias de garantías existentes. La aportación común es explicitar y comprobar el contrato receptor; el mapa no representa asignaciones o aprobaciones institucionales. §5.",
+      "start": 26291,
+      "end": 26500,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 3. Interfaces propuestas con familias de garantías existentes. La aportación común es explicitar y comprobar el contrato receptor; el mapa no representa asignaciones o aprobaciones institucionales. §5.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.1. Identidad, evidencia, procedencia y eventos",
+      "start": 26500,
+      "end": 26549,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.omeknkvmonxv",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "5.1. Identidad, evidencia, procedencia y eventos\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.2. Gestión de riesgo, evaluación y organización",
+      "start": 29855,
+      "end": 29905,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ajlyzoubo00a",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "5.2. Gestión de riesgo, evaluación y organización\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "6. La posición diferencial en cuántica",
+      "start": 32390,
+      "end": 32429,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.gvjvxdqdkdz2",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "6. La posición diferencial en cuántica\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.1. Tres líneas con objetos distintos y una interfaz común",
+      "start": 32429,
+      "end": 32489,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.bsgwtwwn59i8",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "6.1. Tres líneas con objetos distintos y una interfaz común\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 4. Fundamento formal, cálculo cuántico y garantías quantum-safe tienen objetos diferentes. La interfaz común pregunta qué garantía sostiene la decisión actual. §§6.1–6.2.",
+      "start": 33626,
+      "end": 33804,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 4. Fundamento formal, cálculo cuántico y garantías quantum-safe tienen objetos diferentes. La interfaz común pregunta qué garantía sostiene la decisión actual. §§6.1–6.2.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.2. Trabajos cuánticos próximos y posición de la contribución",
+      "start": 33804,
+      "end": 33867,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.tq30w5nxxj8v",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "6.2. Trabajos cuánticos próximos y posición de la contribución\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 5. Integridad, vigencia de uso y autenticidad histórica se comprueban por separado. El perfil de Ximo aporta protección criptográfica; EA cualifica qué conclusión continúa justificada. §6.2 y [43].",
+      "start": 36405,
+      "end": 36610,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 5. Integridad, vigencia de uso y autenticidad histórica se comprueban por separado. El perfil de Ximo aporta protección criptográfica; EA cualifica qué conclusión continúa justificada. §6.2 y [43].\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.3. Contrato de problema, certificado y cálculo",
+      "start": 38439,
+      "end": 38488,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4ahcamu85za6",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "6.3. Contrato de problema, certificado y cálculo\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.4. Una condición demostrable de conservación de certificados",
+      "start": 39982,
+      "end": 40045,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.3uaalwsh975i",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "6.4. Una condición demostrable de conservación de certificados\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.5. Extensión variacional y reducción del trabajo de cálculo",
+      "start": 41344,
+      "end": 41406,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.mh11g2rq6vim",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "6.5. Extensión variacional y reducción del trabajo de cálculo\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "7. Diez requisitos de interoperabilidad propuestos",
+      "start": 42830,
+      "end": 42881,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.o1y3y2i7a2bf",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "7. Diez requisitos de interoperabilidad propuestos\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 6. Guía de los diez requisitos: definir la base, mantener su validez y demostrar interoperabilidad y comportamiento prospectivo. El texto de RQ1–RQ10 conserva las obligaciones completas.",
+      "start": 43301,
+      "end": 43495,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 6. Guía de los diez requisitos: definir la base, mantener su validez y demostrar interoperabilidad y comportamiento prospectivo. El texto de RQ1–RQ10 conserva las obligaciones completas.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ1. Identidad de la conclusión y de su base",
+      "start": 43495,
+      "end": 43540,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.t6vq6t2m3dwe",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ1. Identidad de la conclusión y de su base\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ2. Relaciones materiales y composición no sustituible",
+      "start": 43906,
+      "end": 43962,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.62e2lxjmh58f",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ2. Relaciones materiales y composición no sustituible\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ3. Conservación de límites e información pendiente",
+      "start": 44432,
+      "end": 44485,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4hurukknqfpp",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ3. Conservación de límites e información pendiente\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ4. Vida de la justificación y desencadenantes de revisión",
+      "start": 44926,
+      "end": 44986,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.82xdurz4p91o",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ4. Vida de la justificación y desencadenantes de revisión\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ5. Revisión selectiva y continuidad respaldada",
+      "start": 45371,
+      "end": 45420,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.jsber7vd1vtl",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ5. Revisión selectiva y continuidad respaldada\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ6. Capacidad y coste dentro de la ventana útil",
+      "start": 45752,
+      "end": 45801,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.tqn771v8zn57",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ6. Capacidad y coste dentro de la ventana útil\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ7. Correspondencia del problema cuántico",
+      "start": 46171,
+      "end": 46214,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.gl8pg1wrn39x",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ7. Correspondencia del problema cuántico\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ8. Conservación, transporte y reconstrucción verificables",
+      "start": 46569,
+      "end": 46629,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ccf0m88e50sa",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ8. Conservación, transporte y reconstrucción verificables\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ9. Interfaz, propiedad y semántica soportada",
+      "start": 47040,
+      "end": 47087,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4ib2sl5nyg7x",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ9. Interfaz, propiedad y semántica soportada\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "RQ10. Evidencia prospectiva y contabilidad completa",
+      "start": 47448,
+      "end": 47500,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.edd2j9f5l19b",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "RQ10. Evidencia prospectiva y contabilidad completa\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "8. Pruebas que diferencian capacidades y conservan el valor positivo",
+      "start": 47946,
+      "end": 48015,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ria466ryj9c6",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "8. Pruebas que diferencian capacidades y conservan el valor positivo\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 7. Diseño de cuatro brazos para separar cualificación arquitectónica y cálculo. Todos conservan la misma pregunta, calidad y condición de decisión, con coste completo. §8.",
+      "start": 50317,
+      "end": 50496,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 7. Diseño de cuatro brazos para separar cualificación arquitectónica y cálculo. Todos conservan la misma pregunta, calidad y condición de decisión, con coste completo. §8.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "9. Programa de estandarización y posición editorial",
+      "start": 51673,
+      "end": 51725,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ail13u8vq6qd",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "9. Programa de estandarización y posición editorial\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "10. Conclusión",
+      "start": 55124,
+      "end": 55139,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.w5ao23qf1kby",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "10. Conclusión\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Anexo A. Evidencia, trazabilidad y cuestiones de revisión",
+      "start": 56650,
+      "end": 56708,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.dnfi5f3wezoe",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Anexo A. Evidencia, trazabilidad y cuestiones de revisión\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Referencias y localizadores de comparación",
+      "start": 59236,
+      "end": 59279,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.6ec39dj92tql",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Referencias y localizadores de comparación\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "Localizadores complementarios",
+      "start": 65691,
+      "end": 65721,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.kphe89w0rgya",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Localizadores complementarios\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "4. Posición dentro de FG-TIDA: fuentes, receptor y acción",
+      "start": 22259,
+      "end": 22317,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "4. Posición dentro de FG-TIDA: fuentes, receptor y acción\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "Anexo B. Control de versión y procedencia",
+      "start": 67043,
+      "end": 67085,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Anexo B. Control de versión y procedencia\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Alineación de prosa",
+      "text": "La orientación cuántica exige mantener la correspondencia entre la decisión real y el modelo, certificado y artefacto de cálculo que la evalúa. El artículo desarrolla ocho diferenciales acumulativos, diez requisitos de interoperabilidad y cinco familias de prueba, con preparación prospectiva, coste completo y conservación de garantías aplicables. [1–8] Un certificado de testigo conjunto y de conflicto mínimo convierte la compatibilidad entre controles en un diagnóstico reproducible.",
+      "start": 1579,
+      "end": 2067,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "CENTER",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        }
+      },
+      "after": {
+        "paragraphStyle": {
+          "alignment": "START"
+        },
+        "textStyle": null
+      }
+    }
+  ],
+  "footer": {
+    "before": "Sin pie de edición",
+    "after": "Iván Abril Palma · P2 · v0.13 · Preprint"
+  }
+}
+```
+
+</details>
+
+### P3: mensaje y cambios aplicados en v0.15
+
+La selección de consultas sigue certificando suficiencia y coste; se recupera la condición necesaria explícita de aplicabilidad bajo cambio.
+
+#### PREM-P3-VERSION — aplicado
+
+Razón: Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas. Fuente anterior: [v0.14](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.14
+```
+
+**Texto aplicado — completo**
+
+```text
+Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.15
+```
+
+#### PREM-P3-REF — aplicado
+
+Razón: Sustituir la URL visible de varias líneas por el título identificable de la fuente; destino íntegro, localizadores y atribución conservados. Fuente anterior: [v0.14](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector
+```
+
+**Texto aplicado — completo**
+
+```text
+Minimalistic Regime-Aware Early Warning Systems — texto de autor
+```
+
+Enlace antes y después, íntegro e idéntico: https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector
+
+#### PREM-P3-APPLICABILITY — aplicado
+
+Razón: Restituir la condición necesaria explícita de aplicabilidad presente antes de la edición de lectura. El resultado matemático y las demás condiciones permanecen iguales. Fuente anterior: [v0.14](https://docs.google.com/document/d/1rr5GsokHjG8PHAb7H-k4bUdCAhfGDBDHo7qIq0JwZOg/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+El resultado arquitectónico es volver a disponer de una base suficiente y mantenerla mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar la búsqueda de candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan unidos por un contrato: bajo cambio, sigue siendo aplicable mientras sus condiciones continúen establecidas.
+```
+
+**Texto aplicado — completo**
+
+```text
+El resultado arquitectónico es volver a disponer de una base suficiente y mantenerla mediante trabajo dirigido y reutilización verificable. La vía variacional permite estudiar la búsqueda de candidatos en familias mayores. Pregunta, evidencia, cálculo y decisión quedan unidos por un contrato que, bajo cambio, sigue siendo aplicable sólo mientras sus condiciones continúen establecidas.
+```
+
+<details>
+<summary>Formato antes/después de P3: 37 rangos y pie de edición</summary>
+
+Los índices corresponden al cuerpo nativo después de los 13 pares. Se muestran párrafos, estilos anteriores y propiedades aplicadas; las propiedades ausentes de la propuesta se conservan. Son rangos de formato, no nuevas auditorías ni cambios científicos. El predecesor nativo conserva también los estados heredados.
+
+```json
+{
+  "ranges": [
+    {
+      "role": "Título",
+      "text": "Artículo 3 — De la obstrucción a la recalificación mínima",
+      "start": 1,
+      "end": 59,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.gxlxqlnqport",
+          "namedStyleType": "TITLE",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Artículo 3 — De la obstrucción a la recalificación mínima\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 22,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 108,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Subtítulo",
+      "text": "Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.15",
+      "start": 59,
+      "end": 164,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4ge27bu3lk5x",
+          "namedStyleType": "SUBTITLE",
+          "alignment": "START",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Formulación QUBO/Ising verificable y ruta variacional cuántica para la suficiencia de decisiones — v0.15",
+            "style": {}
+          },
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.",
+      "start": 164,
+      "end": 225,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 265,
+      "end": 266,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Tesis central. La pregunta permite dirigir la búsqueda. La recalificación puede concentrarse en las distinciones exactas que faltan para responderla, con un coste de adquisición explícito y un certificado de que la información basta.",
+      "start": 266,
+      "end": 500,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Tesis central.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " La pregunta permite dirigir la búsqueda. La recalificación puede concentrarse en las distinciones exactas que faltan para responderla, con un coste de adquisición explícito y un certificado de que la información basta.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 500,
+      "end": 501,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Aportación específica. El artículo transforma esas distinciones en selección mínima de consultas, una codificación QUBO/Ising exacta y un procedimiento por testigos que certifica el óptimo. Añade reserva frente a pérdidas de origen y la menor ventana histórica suficiente. La búsqueda variacional propone candidatos que se verifican contra el problema cualificado.",
+      "start": 501,
+      "end": 866,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Aportación específica.",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": " El artículo transforma esas distinciones en selección mínima de consultas, una codificación QUBO/Ising exacta y un procedimiento por testigos que certifica el óptimo. Añade reserva frente a pérdidas de origen y la menor ventana histórica suficiente. La búsqueda variacional propone candidatos que se verifican contra el problema cualificado.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 866,
+      "end": 867,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Idea que debe quedar. Al final debe haber un plan de información que permita decidir: qué adquirir, cuánto cuesta y qué testigo demuestra que basta. Suficiencia y coste quedan certificados para esa decisión concreta.",
+      "start": 867,
+      "end": 1084,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Idea que debe quedar.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " Al final debe haber un plan de información que permita decidir: qué adquirir, cuánto cuesta y qué testigo demuestra que basta. Suficiencia y coste quedan certificados para esa decisión concreta.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 1084,
+      "end": 1085,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Contribución central y clave de lectura",
+      "start": 225,
+      "end": 265,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.l9m4yrzghz6q",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Contribución central y clave de lectura\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Resumen",
+      "start": 1085,
+      "end": 1093,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.nitja1wq5v7o",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Resumen\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 1. Matriz exacta de cobertura de la instancia de §§4–5: tres pares, tres consultas y costes 3, 3 y 5. Cada marca indica que la consulta separa ese par.",
+      "start": 2630,
+      "end": 2789,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 1. Matriz exacta de cobertura de la instancia de §§4–5: tres pares, tres consultas y costes 3, 3 y 5. Cada marca indica que la consulta separa ese par.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "1. La pregunta que abre el artículo",
+      "start": 2789,
+      "end": 2825,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.iifch52quc96",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "1. La pregunta que abre el artículo\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "2. Base formal: las distinciones que faltan",
+      "start": 4299,
+      "end": 4343,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ommpv9m5nt4u",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "2. Base formal: las distinciones que faltan\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "3. Optimización de la recalificación",
+      "start": 6065,
+      "end": 6102,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.cxtqx1dlfowp",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "3. Optimización de la recalificación\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "4. Codificación QUBO completa",
+      "start": 7535,
+      "end": 7565,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.9awwgtslorhu",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "4. Codificación QUBO completa\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "5. Instancia completa y resultado comprobable",
+      "start": 9311,
+      "end": 9357,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.scvpje30h696",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "5. Instancia completa y resultado comprobable\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 2. Costes de las cinco coberturas factibles de la instancia. Qc es el óptimo único de coste cinco; las 128 asignaciones incluyen las holguras de la codificación. §5 y Anexo A.",
+      "start": 11259,
+      "end": 11442,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 2. Costes de las cinco coberturas factibles de la instancia. Qc es el óptimo único de coste cinco; las 128 asignaciones incluyen las holguras de la codificación. §5 y Anexo A.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "6. Del QUBO al Hamiltoniano y al circuito variacional",
+      "start": 11442,
+      "end": 11496,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xh06ersd0u53",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "6. Del QUBO al Hamiltoniano y al circuito variacional\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 3. Relación entre la formulación, la búsqueda variacional y la verificación clásica. La ejecución de las consultas y la autoridad para intervenir se comprueban por separado. §6.",
+      "start": 13965,
+      "end": 14150,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 3. Relación entre la formulación, la búsqueda variacional y la verificación clásica. La ejecución de las consultas y la autoridad para intervenir se comprueban por separado. §6.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.1. Selección por testigos: resolver sin materializar todos los pares",
+      "start": 14150,
+      "end": 14221,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.grij7pew41vo",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 104.99999,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.1. Selección por testigos: resolver sin materializar todos los pares\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "",
+      "start": 17673,
+      "end": 17674,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.tz1iv4wfot83",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.2. Consultas suficientes que sobreviven a la pérdida de una raíz común",
+      "start": 17674,
+      "end": 17747,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.89tkcyfqdkkx",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.2. Consultas suficientes que sobreviven a la pérdida de una raíz común\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.3. Ventana histórica mínima con certificado",
+      "start": 20648,
+      "end": 20694,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.it6izvts693u",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.3. Ventana histórica mínima con certificado\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 4. Contraejemplo exacto: cambiar sólo el coeficiente de x de −3 a −1 mueve el mínimo de (1,0) a (0,1). Actualización local de términos y cambio local del óptimo son propiedades diferentes. [10, §5].",
+      "start": 25427,
+      "end": 25633,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 4. Contraejemplo exacto: cambiar sólo el coeficiente de x de −3 a −1 mueve el mínimo de (1,0) a (0,1). Actualización local de términos y cambio local del óptimo son propiedades diferentes. [10, §5].\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "8. Programa de evaluación que puede discriminar aportaciones",
+      "start": 25633,
+      "end": 25694,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xlmy6x6k2lpi",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "8. Programa de evaluación que puede discriminar aportaciones\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 5. El piloto distingue conformidad del plan e identificación de la regla. La verdad de referencia permanece en el registro de puntuación; el evaluador recibe sólo las observaciones autorizadas. Instancia de dominio propuesta, no ejecución del piloto. [11–12].",
+      "start": 27026,
+      "end": 27293,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 5. El piloto distingue conformidad del plan e identificación de la regla. La verdad de referencia permanece en el registro de puntuación; el evaluador recibe sólo las observaciones autorizadas. Instancia de dominio propuesta, no ejecución del piloto. [11–12].\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "9. Coste completo y criterios de impacto",
+      "start": 29850,
+      "end": 29891,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.7ce4r9cznytm",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "9. Coste completo y criterios de impacto\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "10. Búsqueda adversarial de testigos y reparación controlada",
+      "start": 31107,
+      "end": 31168,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.mpcali55rbku",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "10. Búsqueda adversarial de testigos y reparación controlada\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 6. Las tres familias mantienen objetivos y certificados distintos: par testigo, cobertura suficiente o plan de intervención factible y autorizado. §10.",
+      "start": 35108,
+      "end": 35267,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 6. Las tres familias mantienen objetivos y certificados distintos: par testigo, cobertura suficiente o plan de intervención factible y autorizado. §10.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "11. Trabajo conjunto y productos normalizables",
+      "start": 40242,
+      "end": 40289,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.holrsjgr8r6r",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "11. Trabajo conjunto y productos normalizables\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "12. Conclusión",
+      "start": 41299,
+      "end": 41314,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.3zvc3b6anzvn",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "12. Conclusión\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Anexo A. Enumeración reproducible de la instancia",
+      "start": 42526,
+      "end": 42576,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.k757pl8rb4y",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Anexo A. Enumeración reproducible de la instancia\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Referencias y localizadores",
+      "start": 43034,
+      "end": 43062,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.9nvb77oewao1",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Referencias y localizadores\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "7. Cambio de contexto: conservación y reconstrucción selectiva",
+      "start": 23628,
+      "end": 23691,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "7. Cambio de contexto: conservación y reconstrucción selectiva\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "Anexo B. Versión y firma",
+      "start": 46209,
+      "end": 46234,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Anexo B. Versión y firma\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "footer": {
+    "before": "Sin pie de edición",
+    "after": "Iván Abril Palma · P3 · v0.15 · Preprint"
+  }
+}
+```
+
+</details>
+
+### P4: mensaje y cambios aplicados en v0.14
+
+La conservación de garantías sigue vinculada a restricciones, transporte, defecto verificado y renovación ejecutable dentro de plazo.
+
+#### PREM-P4-VERSION — aplicado
+
+Razón: Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas. Fuente anterior: [v0.13](https://docs.google.com/document/d/1D_QmWBTr2kCEc86LyGxScOH57UfAM55pUyjGx3km7Ho/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.13
+```
+
+**Texto aplicado — completo**
+
+```text
+Contrato operativo, conservación de certificados y protocolo prospectivo — v0.14
+```
+
+#### PREM-P4-REF — aplicado
+
+Razón: Sustituir la URL visible de varias líneas por el título identificable de la fuente; destino íntegro, localizadores y atribución conservados. Fuente anterior: [v0.13](https://docs.google.com/document/d/1D_QmWBTr2kCEc86LyGxScOH57UfAM55pUyjGx3km7Ho/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+https://www.researchgate.net/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics
+```
+
+**Texto aplicado — completo**
+
+```text
+Structural Conservation of Computational Exergy in Open Systems — texto de autor
+```
+
+Enlace antes y después, íntegro e idéntico: https://www.researchgate.net/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics
+
+<details>
+<summary>Formato antes/después de P4: 35 rangos y pie de edición</summary>
+
+Los índices corresponden al cuerpo nativo después de los 13 pares. Se muestran párrafos, estilos anteriores y propiedades aplicadas; las propiedades ausentes de la propuesta se conservan. Son rangos de formato, no nuevas auditorías ni cambios científicos. El predecesor nativo conserva también los estados heredados.
+
+```json
+{
+  "ranges": [
+    {
+      "role": "Título",
+      "text": "Artículo 4 — Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto",
+      "start": 1,
+      "end": 90,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8bcr31c8xhz8",
+          "namedStyleType": "TITLE",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Artículo 4 — Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 22,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 108,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Subtítulo",
+      "text": "Contrato operativo, conservación de certificados y protocolo prospectivo — v0.14",
+      "start": 90,
+      "end": 171,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ets85wgfdx4x",
+          "namedStyleType": "SUBTITLE",
+          "alignment": "START",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Contrato operativo, conservación de certificados y protocolo prospectivo — v0.14",
+            "style": {}
+          },
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.",
+      "start": 171,
+      "end": 232,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 272,
+      "end": 273,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Tesis central. Un cambio no obliga por sí solo a empezar de cero. Una garantía puede conservarse cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que requiere el nuevo uso.",
+      "start": 273,
+      "end": 486,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Tesis central.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " Un cambio no obliga por sí solo a empezar de cero. Una garantía puede conservarse cuando se demuestra qué parte de su fundamento sigue siendo aplicable y se recalifica lo que requiere el nuevo uso.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 486,
+      "end": 487,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Aportación específica. El artículo da reglas de restricción y transporte de certificados, cotas corregidas para defectos verificados y una fecha límite de renovación que incluye el tiempo y los recursos de completarla. El protocolo prospectivo comprueba la capacidad de responder a cambios futuros con preparación y coste registrados.",
+      "start": 487,
+      "end": 822,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Aportación específica.",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": " El artículo da reglas de restricción y transporte de certificados, cotas corregidas para defectos verificados y una fecha límite de renovación que incluye el tiempo y los recursos de completarla. El protocolo prospectivo comprueba la capacidad de responder a cambios futuros con preparación y coste registrados.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 822,
+      "end": 823,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Idea que debe quedar. La continuidad se construye: conservar la prueba válida, reconocer el cambio material y completar a tiempo la garantía que necesita la decisión de ahora.",
+      "start": 823,
+      "end": 999,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Idea que debe quedar.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " La continuidad se construye: conservar la prueba válida, reconocer el cambio material y completar a tiempo la garantía que necesita la decisión de ahora.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 999,
+      "end": 1000,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Contribución central y clave de lectura",
+      "start": 232,
+      "end": 272,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.973j7rqx2ohy",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Contribución central y clave de lectura\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Resumen",
+      "start": 1000,
+      "end": 1008,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hhw3jska4ur2",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Resumen\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 1. Ejemplo de §1: con marginales 0,1 y 0,1 el riesgo conjunto admite [0; 0,1]; la independencia da 0,01. Una nueva cota cualificada 0,03 puede sostener el umbral 0,05. [5, proposición 1].",
+      "start": 2296,
+      "end": 2491,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 1. Ejemplo de §1: con marginales 0,1 y 0,1 el riesgo conjunto admite [0; 0,1]; la independencia da 0,01. Una nueva cota cualificada 0,03 puede sostener el umbral 0,05. [5, proposición 1].\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "1. La pregunta receptora y el resultado que importa",
+      "start": 2491,
+      "end": 2543,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.j6l9sgb9q0ta",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "1. La pregunta receptora y el resultado que importa\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "2. Un vocabulario común con D4 y QAVA",
+      "start": 3918,
+      "end": 3956,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.vu1qlbf3bfw5",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "2. Un vocabulario común con D4 y QAVA\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 2. Contrato, modelo, certificado y artefacto deben referenciar el mismo problema y sus condiciones vigentes. Las flechas muestran correspondencia, no una secuencia causal de ejecución. §2.",
+      "start": 5446,
+      "end": 5642,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 2. Contrato, modelo, certificado y artefacto deben referenciar el mismo problema y sus condiciones vigentes. Las flechas muestran correspondencia, no una secuencia causal de ejecución. §2.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "3. Validez de uso y ciclo de recalificación",
+      "start": 5642,
+      "end": 5686,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.z11va1vl1i57",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "3. Validez de uso y ciclo de recalificación\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "4. Conservación y transporte de certificados",
+      "start": 6982,
+      "end": 7027,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.5vdi0w0ae7j",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "4. Conservación y transporte de certificados\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 3. Referencia analítica QAVA para p₀=0 y q=0,005: 1−0,995^T. Los puntos representan valores exactos del modelo sintético; a diez pasos la cota redondeada al alza es 0,04889. §4 y [5, ecuación 6].",
+      "start": 8446,
+      "end": 8649,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 3. Referencia analítica QAVA para p₀=0 y q=0,005: 1−0,995^T. Los puntos representan valores exactos del modelo sintético; a diez pasos la cota redondeada al alza es 0,04889. §4 y [5, ecuación 6].\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 4. Dos resultados positivos: restringir estados y evoluciones ya cubiertos conserva el certificado sin aumentar la cota; una reexpresión unitaria fiel transporta la misma cota. Se mantienen los supuestos de A4-R1/R2, §4.",
+      "start": 10605,
+      "end": 10833,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 4. Dos resultados positivos: restringir estados y evoluciones ya cubiertos conserva el certificado sin aumentar la cota; una reexpresión unitaria fiel transporta la misma cota. Se mantienen los supuestos de A4-R1/R2, §4.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.1. Reutilización con defecto verificado: una cota para cambios fuera de la cobertura anterior",
+      "start": 10833,
+      "end": 10929,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.afj92xmlka11",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 104.99999,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.1. Reutilización con defecto verificado: una cota para cambios fuera de la cobertura anterior\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "",
+      "start": 13966,
+      "end": 13967,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.jkkipouvojvc",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.2. Vida útil del certificado y momento de iniciar su renovación",
+      "start": 13967,
+      "end": 14033,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.omw3a6g0h99t",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.2. Vida útil del certificado y momento de iniciar su renovación\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.3. Renovaciones simultáneas y capacidad cualificada",
+      "start": 17060,
+      "end": 17114,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.bd8l96up68i0",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.3. Renovaciones simultáneas y capacidad cualificada\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 5. La revisión dirigida conserva las rutas cuya garantía sigue siendo aplicable y revalida o reconstruye las afectadas. Esquema de continuidad selectiva de §§3 y 5.",
+      "start": 20620,
+      "end": 20792,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 5. La revisión dirigida conserva las rutas cuya garantía sigue siendo aplicable y revalida o reconstruye las afectadas. Esquema de continuidad selectiva de §§3 y 5.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "6. Protocolo R2 → congelación → R3",
+      "start": 20792,
+      "end": 20827,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hssdp81zrylr",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "6. Protocolo R2 → congelación → R3\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 6. R2 → congelación → R3 organiza la evaluación. T1–T3 prueban cambios; CP1–CP2 comprueban conservación y estabilidad del cálculo. La tabla de §7 especifica los resultados verificables.",
+      "start": 22674,
+      "end": 22867,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 6. R2 → congelación → R3 organiza la evaluación. T1–T3 prueban cambios; CP1–CP2 comprueban conservación y estabilidad del cálculo. La tabla de §7 especifica los resultados verificables.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "7. Tres pruebas de cambio y dos controles positivos",
+      "start": 22867,
+      "end": 22919,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.183mkuap4fz",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "7. Tres pruebas de cambio y dos controles positivos\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "",
+      "start": 27349,
+      "end": 27351,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.utizt4dk4n3l",
+          "namedStyleType": "HEADING_1",
+          "alignment": "CENTER",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 7. Tres verificaciones coordinadas: cota robusta del certificado, precisión/coste del cálculo fijado y utilidad prospectiva de la alerta. Comparten contrato y trazabilidad, pero cada una conserva su referencia y criterio de éxito. §7, QAVA y propuesta Ximo v0.4.",
+      "start": 27351,
+      "end": 27621,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 7. Tres verificaciones coordinadas: cota robusta del certificado, precisión/coste del cálculo fijado y utilidad prospectiva de la alerta. Comparten contrato y trazabilidad, pero cada una conserva su referencia y criterio de éxito. §7, QAVA y propuesta Ximo v0.4.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "8. Contabilidad y criterios de impacto",
+      "start": 27621,
+      "end": 27660,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.feocw2ybzuat",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "8. Contabilidad y criterios de impacto\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "9. Integración del dossier y siguiente trabajo",
+      "start": 33992,
+      "end": 34039,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.781hw0ygj2rc",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "9. Integración del dossier y siguiente trabajo\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "10. Conclusión",
+      "start": 35919,
+      "end": 35934,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.lz1g7gsihe6u",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "10. Conclusión\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Referencias y localizadores",
+      "start": 36973,
+      "end": 37001,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.gve681wlixsx",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Referencias y localizadores\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "5. Actualización selectiva y cálculo variacional",
+      "start": 19050,
+      "end": 19099,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "5. Actualización selectiva y cálculo variacional\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "footer": {
+    "before": "Sin pie de edición",
+    "after": "Iván Abril Palma · P4 · v0.14 · Preprint"
+  }
+}
+```
+
+</details>
+
+### R1: mensaje y cambios aplicados en v0.10
+
+Las fronteras conservan el coste duro, el riesgo del proceso y la entrega legítima; adquirir hechos y efectuar una aclaración autorizada siguen separados.
+
+#### PREM-R1-VERSION — aplicado
+
+Razón: Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas. Fuente anterior: [v0.9](https://docs.google.com/document/d/1i54C5pXt8H8lc4QAHM_B_OXJQMiOUrc_XpfFvopw7TQ/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+Public preprint v0.9 | 5 December 2026 | R01 / P5
+```
+
+**Texto aplicado — completo**
+
+```text
+Public preprint v0.10 | 5 December 2026 | R01 / P5
+```
+
+<details>
+<summary>Formato antes/después de R1: 57 rangos y pie de edición</summary>
+
+Los índices corresponden al cuerpo nativo después de los 13 pares. Se muestran párrafos, estilos anteriores y propiedades aplicadas; las propiedades ausentes de la propuesta se conservan. Son rangos de formato, no nuevas auditorías ni cambios científicos. El predecesor nativo conserva también los estados heredados.
+
+```json
+{
+  "ranges": [
+    {
+      "role": "Título",
+      "text": "Information Acquisition Frontiers for Safe and Effective Agentic Decisions",
+      "start": 1,
+      "end": 76,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.arssx8kuas9r",
+          "namedStyleType": "TITLE",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Information Acquisition Frontiers for Safe and Effective Agentic Decisions\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 22,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 108,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Subtítulo",
+      "text": "Exact cost–risk–efficacy bounds under adaptive information acquisition and irreversible effects",
+      "start": 76,
+      "end": 172,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.6suvuciphu3v",
+          "namedStyleType": "SUBTITLE",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Exact cost–risk–efficacy bounds under adaptive information acquisition and irreversible effects\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Iván Abril Palma | IMSV / Tegrity.AI",
+      "start": 172,
+      "end": 209,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Iván Abril Palma | IMSV / Tegrity.AI\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Public preprint v0.10 | 5 December 2026 | R01 / P5",
+      "start": 209,
+      "end": 260,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Public preprint v0.10 | 5 December 2026 | R01 / P5\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 299,
+      "end": 300,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Core claim. Before an irreversible effect, the available information sets a calculable frontier: how much the process can cost, how much process-wide violation risk it can carry and how much legitimate delivery it can complete.",
+      "start": 300,
+      "end": 528,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Core claim.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " Before an irreversible effect, the available information sets a calculable frontier: how much the process can cost, how much process-wide violation risk it can carry and how much legitimate delivery it can complete.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 528,
+      "end": 529,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Distinct contribution. For explicit information contracts, the paper combines bounds covering every admitted adaptive policy with attaining policies that locate exact feasibility boundaries. It prices both the acquisition of missing facts and authorized clarification that creates a required institutional state.",
+      "start": 529,
+      "end": 842,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Distinct contribution.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " For explicit information contracts, the paper combines bounds covering every admitted adaptive policy with attaining policies that locate exact feasibility boundaries. It prices both the acquisition of missing facts and authorized clarification that creates a required institutional state.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 842,
+      "end": 843,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Reader takeaway. A useful frontier does more than locate the obstruction. It identifies the information or authorized operation that restores feasibility, at a certified cost. Impossibility becomes a concrete resource decision.",
+      "start": 843,
+      "end": 1071,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Reader takeaway.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " A useful frontier does more than locate the obstruction. It identifies the information or authorized operation that restores feasibility, at a certified cost. Impossibility becomes a concrete resource decision.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 1071,
+      "end": 1072,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Central contribution and reading guide",
+      "start": 260,
+      "end": 299,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.w3pwxlbdf7f5",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Central contribution and reading guide\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Abstract",
+      "start": 1072,
+      "end": 1081,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xhyuw6q905i",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Abstract\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "1. Introduction",
+      "start": 2955,
+      "end": 2971,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.5bw6u6jh1gx1",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "1. Introduction\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "2. Information contract, outcomes and acceptance thresholds",
+      "start": 5986,
+      "end": 6046,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.oxtim148qv6a",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2. Information contract, outcomes and acceptance thresholds\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "2.1 A configuration and its policies",
+      "start": 6046,
+      "end": 6083,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.koil7sbidv6g",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2.1 A configuration and its policies\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "2.2 Outcomes",
+      "start": 7953,
+      "end": 7966,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.jl2qhguofyg1",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2.2 Outcomes\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "2.3 The accepted zone and a nonvacuous trilemma",
+      "start": 9042,
+      "end": 9090,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.49th9guz79pl",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2.3 The accepted zone and a nonvacuous trilemma\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "3. A general information-cut theorem",
+      "start": 10097,
+      "end": 10134,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.91y2umw9uwcc",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3. A general information-cut theorem\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.1 Conditions",
+      "start": 10134,
+      "end": 10149,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.wf31s7m2ys4x",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.1 Conditions\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.2 Theorem 1 — Causal information cut",
+      "start": 11412,
+      "end": 11451,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.lgnwvck0mn1",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.2 Theorem 1 — Causal information cut\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.3 Corollary — Pairwise attainability and triple impossibility",
+      "start": 12660,
+      "end": 12724,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.64l8shdifogk",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.3 Corollary — Pairwise attainability and triple impossibility\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.4 Compound success when costly branches are permitted",
+      "start": 13602,
+      "end": 13658,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.59l6s9tzdfrx",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.4 Compound success when costly branches are permitted\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "4. A shared-dependency family with an arbitrary information price",
+      "start": 14131,
+      "end": 14197,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.pi0qp1v65dzs",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4. A shared-dependency family with an arbitrary information price\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.1 Task, dependence and observations",
+      "start": 14197,
+      "end": 14235,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.7mcfknctdpv0",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.1 Task, dependence and observations\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.2 Complete accounting",
+      "start": 15653,
+      "end": 15677,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.cuytawwil4bc",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.2 Complete accounting\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.3 Lemma 2 — Proper projections do not reveal parity",
+      "start": 16596,
+      "end": 16650,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.cofefjblftee",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.3 Lemma 2 — Proper projections do not reveal parity\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.4 Theorem 2 — Exact shared-dependency frontier",
+      "start": 17394,
+      "end": 17443,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ek4s203o9fug",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.4 Theorem 2 — Exact shared-dependency frontier\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.5 Example — A 95% legitimate-success requirement",
+      "start": 19548,
+      "end": 19599,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.3h8apq4hxx2f",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.5 Example — A 95% legitimate-success requirement\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figure 1. The shared-dependency information threshold. For the stated L=4, N=2, K=3 profile and p=0.95, every hard budget below 35 leaves the same parity distinction unresolved. The minimum risk is 19/1980 at budgets 32–34 and zero once all three items can be acquired. Reducing the risk target to 0.001 requires the final acquisition. Values are exact model calculations; the plot does not depict a deployment.",
+      "start": 20354,
+      "end": 20766,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Figure 1. The shared-dependency information threshold. For the stated L=4, N=2, K=3 profile and p=0.95, every hard budget below 35 leaves the same parity distinction unresolved. The minimum risk is 19/1980 at budgets 32–34 and zero once all three items can be acquired. Reducing the risk target to 0.001 requires the final acquisition. Values are exact model calculations; the plot does not depict a deployment.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 10,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "5. Independent facts: an exact graded frontier",
+      "start": 20766,
+      "end": 20813,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.u3296uxedd7e",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5. Independent facts: an exact graded frontier\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.1 The family",
+      "start": 20813,
+      "end": 20828,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.yxac75ye3z22",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.1 The family\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.2 Lemma 3 — Adaptation cannot remove the unseen-fact bound",
+      "start": 22139,
+      "end": 22200,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ry5vbny12rn",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.2 Lemma 3 — Adaptation cannot remove the unseen-fact bound\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.3 Theorem 3 — Exact attained feasibility conditions",
+      "start": 24178,
+      "end": 24232,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ie9ni327ntss",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.3 Theorem 3 — Exact attained feasibility conditions\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.4 Joint delivery requirements",
+      "start": 25195,
+      "end": 25227,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.qu8922b4ed85",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.4 Joint delivery requirements\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.5 Per-world guarantees",
+      "start": 25620,
+      "end": 25645,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.i0ujf6uh2o0e",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.5 Per-world guarantees\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "6. Resource thresholds and the geometry of feasibility",
+      "start": 27105,
+      "end": 27160,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.u9jdp69gyont",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6. Resource thresholds and the geometry of feasibility\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.1 Critical acquisition cost",
+      "start": 27160,
+      "end": 27190,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.oscs83rezyok",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.1 Critical acquisition cost\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.2 Numerical illustration",
+      "start": 28803,
+      "end": 28830,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.wjia4lw27xan",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.2 Numerical illustration\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Table 1. Attained legitimate-success frontier for the four-fact example. The exact fractions and the rounded values are reconstructed from the model. The display is descriptive of the mathematical instance, not a measurement of an operating service.",
+      "start": 29370,
+      "end": 29620,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Table 1. Attained legitimate-success frontier for the four-fact example. The exact fractions and the rounded values are reconstructed from the model. The display is descriptive of the mathematical instance, not a measurement of an operating service.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figure 2. Additional acquired facts reduce the minimum process risk while preserving a 95% legitimate-success target. The staircase comes from a per-execution cost ceiling and indivisible exact reads. The endpoints are included; intermediate points on a horizontal step do not purchase a further fact. AVG and per-world contracts must be plotted with their respective q.",
+      "start": 29622,
+      "end": 29993,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Figure 2. Additional acquired facts reduce the minimum process risk while preserving a 95% legitimate-success target. The staircase comes from a per-execution cost ceiling and indivisible exact reads. The endpoints are included; intermediate points on a horizontal step do not purchase a further fact. AVG and per-world contracts must be plotted with their respective q.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 10,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "7. Finite-policy certificates and computation",
+      "start": 30315,
+      "end": 30361,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.d9m1jejnp92z",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7. Finite-policy certificates and computation\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "8. Exact computational reconstruction",
+      "start": 32403,
+      "end": 32441,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8qvphhigxcls",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8. Exact computational reconstruction\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "9. What changes the frontier",
+      "start": 34268,
+      "end": 34297,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.qnpb5z6d93lm",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9. What changes the frontier\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.1 Sufficient initial evidence and reuse",
+      "start": 34297,
+      "end": 34339,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.b49ydqq4i21q",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.1 Sufficient initial evidence and reuse\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.2 Correlation, group queries and side channels",
+      "start": 37043,
+      "end": 37092,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.kw86mksfz8zp",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.2 Correlation, group queries and side channels\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.3 Protection before effect",
+      "start": 38331,
+      "end": 38360,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.67dofjt6o0p",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.3 Protection before effect\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.4 Expected expenditure is a different objective",
+      "start": 38707,
+      "end": 38757,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.f5os7wtl34uw",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.4 Expected expenditure is a different objective\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.5 Time, populations and physical capacity",
+      "start": 39212,
+      "end": 39256,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.djpzdfbe9ias",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.5 Time, populations and physical capacity\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.6 A priced frontier when clarification changes the state",
+      "start": 39815,
+      "end": 39874,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.re69ir60npeg",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.6 A priced frontier when clarification changes the state\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "11. Related work and scientific positioning",
+      "start": 50816,
+      "end": 50860,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.5k3gmlcynk0u",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "11. Related work and scientific positioning\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "12. Engineering use and relation to the wider programme",
+      "start": 54765,
+      "end": 54821,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8a67kiasjmdr",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "12. Engineering use and relation to the wider programme\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "13. Conclusion",
+      "start": 56172,
+      "end": 56187,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hy5fw2w70zbc",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "13. Conclusion\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Appendix A. Notation and boundary cases",
+      "start": 57738,
+      "end": 57778,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8c7pizof31c2",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Appendix A. Notation and boundary cases\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Appendix B. Reproduction and audit trail",
+      "start": 59140,
+      "end": 59181,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.2ymn5qv215pv",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Appendix B. Reproduction and audit trail\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Appendix C. Source lineage and review agenda",
+      "start": 60970,
+      "end": 61015,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.plcq2841q2e5",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Appendix C. Source lineage and review agenda\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "10. Transfer to an implemented system",
+      "start": 44090,
+      "end": 44128,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "10. Transfer to an implemented system\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "footer": {
+    "before": "Sin pie de edición",
+    "after": "Iván Abril Palma · R1 · v0.10 · Preprint"
+  }
+}
+```
+
+</details>
+
+### R2: mensaje y cambios aplicados en v0.11
+
+La contribución humana mantiene su ruta cualificada y ejecutable, con cuellos de botella, recursos conjuntos y distinción entre revisión, aplicación y efecto causal.
+
+#### PREM-R2-VERSION — aplicado
+
+Razón: Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas. Fuente anterior: [v0.10](https://docs.google.com/document/d/1SpZ77-M7SG5CPIRsp06olF-5Wvf-IIKd5GhCrRdBdZY/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+Public preprint v0.10 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Texto aplicado — completo**
+
+```text
+Public preprint v0.11 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+<details>
+<summary>Formato antes/después de R2: 64 rangos y pie de edición</summary>
+
+Los índices corresponden al cuerpo nativo después de los 13 pares. Se muestran párrafos, estilos anteriores y propiedades aplicadas; las propiedades ausentes de la propuesta se conservan. Son rangos de formato, no nuevas auditorías ni cambios científicos. El predecesor nativo conserva también los estados heredados.
+
+```json
+{
+  "ranges": [
+    {
+      "role": "Título",
+      "text": "Effective Human Contribution in Agentic Systems",
+      "start": 1,
+      "end": 49,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.5qw4dqoipsli",
+          "namedStyleType": "TITLE",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Effective Human Contribution in Agentic Systems\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 22,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 108,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Subtítulo",
+      "text": "Capacity, evidence and architectural recovery",
+      "start": 49,
+      "end": 95,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.qfx5j3y90upk",
+          "namedStyleType": "SUBTITLE",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Capacity, evidence and architectural recovery\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Iván Abril Palma | IMSV / Tegrity.AI",
+      "start": 95,
+      "end": 132,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Iván Abril Palma | IMSV / Tegrity.AI\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Public preprint v0.11 | 6 December 2026 | R2, second additional article / programme P6",
+      "start": 132,
+      "end": 219,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "direction": "LEFT_TO_RIGHT",
+          "keepLinesTogether": false,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Public preprint v0.11 | 6 December 2026 | R2, second additional article / programme P6\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 258,
+      "end": 259,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Core claim. Effective human contribution has to reach the decision. It requires an executable, qualified route from the judgment needed to an intervention completed before its useful deadline.",
+      "start": 259,
+      "end": 452,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Core claim.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " Effective human contribution has to reach the decision. It requires an executable, qualified route from the judgment needed to an intervention completed before its useful deadline.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 452,
+      "end": 453,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Distinct contribution. The paper derives coverage and bottleneck certificates, least-cost independently priced repairs, joint-resource feasibility and a threshold for work generated by coordination. It then separates performed review, receiving uptake and causal outcome evidence so that the contribution can be tested.",
+      "start": 453,
+      "end": 773,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Distinct contribution.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " The paper derives coverage and bottleneck certificates, least-cost independently priced repairs, joint-resource feasibility and a threshold for work generated by coordination. It then separates performed review, receiving uptake and causal outcome evidence so that the contribution can be tested.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 773,
+      "end": 774,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Reader takeaway. Put qualified capacity where the binding obligations are, reserve the resources needed to use it and follow its contribution into the decision. Free time in general and counts of approvals do not measure that delivered capability.",
+      "start": 774,
+      "end": 1022,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Reader takeaway.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " Put qualified capacity where the binding obligations are, reserve the resources needed to use it and follow its contribution into the decision. Free time in general and counts of approvals do not measure that delivered capability.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 1022,
+      "end": 1023,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Central contribution and reading guide",
+      "start": 219,
+      "end": 258,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ei8h7l1s25ks",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Central contribution and reading guide\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Abstract",
+      "start": 1023,
+      "end": 1032,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.yzrlq8al82ii",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Abstract\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "1. Introduction",
+      "start": 3008,
+      "end": 3024,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.t6wt4eo5svhq",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "1. Introduction\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "2. Demand, capacity, applied contribution and burden",
+      "start": 6449,
+      "end": 6502,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.e1flcxbrr07q",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2. Demand, capacity, applied contribution and burden\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "2.1 Preserve the objects before measuring them",
+      "start": 6502,
+      "end": 6549,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.l0tw2ppvgbze",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2.1 Preserve the objects before measuring them\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "2.2 A trace can distinguish contribution from output novelty",
+      "start": 8072,
+      "end": 8133,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.a3fujfhe0pf6",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2.2 A trace can distinguish contribution from output novelty\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "2.3 What is frozen in a comparison",
+      "start": 9136,
+      "end": 9171,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ccov8lpxaj4y",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2.3 What is frozen in a comparison\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "3. A qualified intervention contract",
+      "start": 10179,
+      "end": 10216,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8y506dldkgia",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3. A qualified intervention contract\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.1 Obligations and service opportunities",
+      "start": 10216,
+      "end": 10258,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.o5ai54nt5lj3",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.1 Obligations and service opportunities\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.2 Witnesses and requalification",
+      "start": 11846,
+      "end": 11880,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.6jnur2m4g5rh",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.2 Witnesses and requalification\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.3 Joint resources: turning qualified reviews into a jointly executable plan",
+      "start": 13483,
+      "end": 13561,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4jq2gwktnx57",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 104.99999,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.3 Joint resources: turning qualified reviews into a jointly executable plan\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "",
+      "start": 17353,
+      "end": 17354,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.1c7eqnlj5yvb",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "4. Exact capacity and a bottleneck certificate",
+      "start": 17354,
+      "end": 17401,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.704zqfdgvqf",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4. Exact capacity and a bottleneck certificate\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.1 Theorem 1 — Qualified-capacity deficiency",
+      "start": 17401,
+      "end": 17447,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.bf42odk71kh6",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.1 Theorem 1 — Qualified-capacity deficiency\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.2 Aggregate capacity can conceal an arbitrarily large shortage",
+      "start": 18695,
+      "end": 18760,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.wyvnii3sma6o",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.2 Aggregate capacity can conceal an arbitrarily large shortage\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.3 Scope of the exact result",
+      "start": 19634,
+      "end": 19664,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.yz5vromk4jo0",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.3 Scope of the exact result\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "5. Unresolved eligibility and deadline assurance",
+      "start": 20176,
+      "end": 20225,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.rrvdvh81wj8p",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5. Unresolved eligibility and deadline assurance\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.1 Theorem 2 — Two graphs preserve what is unknown",
+      "start": 20225,
+      "end": 20277,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.k7nb317ix30f",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.1 Theorem 2 — Two graphs preserve what is unknown\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.2 Information acquisition can restore a justified decision without adding staff",
+      "start": 21934,
+      "end": 22016,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.stij0qvmzvl1",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.2 Information acquisition can restore a justified decision without adding staff\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.3 A joint deadline bound",
+      "start": 23643,
+      "end": 23670,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.vzedgss79fw5",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.3 A joint deadline bound\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.4 Sharp whole-schedule assurance",
+      "start": 24466,
+      "end": 24501,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.bf1qxv85v0nu",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "5.4 Sharp whole-schedule assurance\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "6. From a performed review to an applied contribution",
+      "start": 25472,
+      "end": 25526,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.fpbuy16o51p8",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6. From a performed review to an applied contribution\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.1 A contribution record with an observable route into the decision",
+      "start": 25526,
+      "end": 25595,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hsa5qhfccij7",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.1 A contribution record with an observable route into the decision\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figure 1. A contribution becomes inspectable through request, examination, review result, receiver uptake and observed effect. The comparison branch freezes a baseline and assesses outcomes under a declared intervention. The diagram is an evidence architecture, not a model of private human cognition.",
+      "start": 27594,
+      "end": 27896,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Figure 1. A contribution becomes inspectable through request, examination, review result, receiver uptake and observed effect. The comparison branch freezes a baseline and assesses outcomes under a declared intervention. The diagram is an evidence architecture, not a model of private human cognition.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 10,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.2 Proposition 3 — Approval records do not identify causal contribution",
+      "start": 27896,
+      "end": 27969,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.cgvzy44304x",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.2 Proposition 3 — Approval records do not identify causal contribution\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.3 Proposition 3A — Sharp limits from all-treated outcomes",
+      "start": 28983,
+      "end": 29043,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xuqfy9ki8n4f",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "6.3 Proposition 3A — Sharp limits from all-treated outcomes\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "7. A causal comparison that can test the contribution",
+      "start": 30157,
+      "end": 30211,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.unq6v4o5qf2q",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7. A causal comparison that can test the contribution\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "7.1 Estimand and randomization unit",
+      "start": 30211,
+      "end": 30247,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.qqa3l67sne2d",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7.1 Estimand and randomization unit\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "7.2 Proposition 4 — A finite randomized estimator",
+      "start": 31091,
+      "end": 31141,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.zdildd191wqy",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7.2 Proposition 4 — A finite randomized estimator\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "7.3 Four comparison conditions and a falsifier",
+      "start": 32246,
+      "end": 32293,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.qpk1qhi9rec4",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7.3 Four comparison conditions and a falsifier\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "8. A bounded discovery–verification asymmetry",
+      "start": 33314,
+      "end": 33360,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.bstiqzcainem",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8. A bounded discovery–verification asymmetry\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.1 Proposition 5 — A supplied witness and bounded discovery",
+      "start": 33360,
+      "end": 33421,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.sadtvhoe0c3h",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8.1 Proposition 5 — A supplied witness and bounded discovery\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.2 How to test the research direction",
+      "start": 35748,
+      "end": 35787,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.20u17wnb0mnf",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8.2 How to test the research direction\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "9. Architectural recovery of the capacity that matters",
+      "start": 36419,
+      "end": 36474,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.kwqvpn3m80s1",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9. Architectural recovery of the capacity that matters\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.1 A bounded task ledger",
+      "start": 36474,
+      "end": 36500,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.obpfn9cdaaah",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.1 A bounded task ledger\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.2 Proposition 6 — Recovery must repair every remaining deficient set",
+      "start": 37939,
+      "end": 38010,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.1w1d7616zr92",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.2 Proposition 6 — Recovery must repair every remaining deficient set\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 3",
+      "text": "9.2.1 Proposition 6A — Exact minimum-cost qualified recovery",
+      "start": 39428,
+      "end": 39489,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ez8pxmryfe0f",
+          "namedStyleType": "HEADING_3",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "9.2.1 Proposition 6A — Exact minimum-cost qualified recovery\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 3",
+      "text": "9.2.2 Corollary — Exact reserve against slot losses",
+      "start": 41772,
+      "end": 41824,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.vq8dsz8a117z",
+          "namedStyleType": "HEADING_3",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "9.2.2 Corollary — Exact reserve against slot losses\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 3",
+      "text": "9.2.3 Shared architectural actions",
+      "start": 42419,
+      "end": 42454,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.m3o3wl5qq1cm",
+          "namedStyleType": "HEADING_3",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "9.2.3 Shared architectural actions\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.3 Constructed example: six specialist and two general reviews",
+      "start": 43084,
+      "end": 43148,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ch5lpql3g6oj",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.3 Constructed example: six specialist and two general reviews\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Table 1. Exact intervention coverage for the constructed eight-obligation example. The resource slots are five-minute service opportunities with qualification and deadlines already established. The comparison distinguishes generic expansion, targeted recovery and a specialist-capacity shock.",
+      "start": 45296,
+      "end": 45589,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Table 1. Exact intervention coverage for the constructed eight-obligation example. The resource slots are five-minute service opportunities with qualification and deadlines already established. The comparison distinguishes generic expansion, targeted recovery and a specialist-capacity shock.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 10,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figure 2. Qualified recovery changes the bottleneck. With eight general slots, specialist expansion serves min(6,s)+2 obligations; with four specialist slots, general expansion serves 4+min(2,g). The required eight reviews are reached only by repairing the specialist deficiency. Curves describe the declared unit-review construction.",
+      "start": 45591,
+      "end": 45926,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Figure 2. Qualified recovery changes the bottleneck. With eight general slots, specialist expansion serves min(6,s)+2 obligations; with four specialist slots, general expansion serves 4+min(2,g). The required eight reviews are reached only by repairing the specialist deficiency. Curves describe the declared unit-review construction.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 10,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.4 Cumulative burden and a systemic-risk hypothesis",
+      "start": 45926,
+      "end": 45979,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.b45uj7nbd5nb",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.4 Cumulative burden and a systemic-risk hypothesis\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "9.5 Work generated by coordination: a capacity threshold for the feedback itself",
+      "start": 46957,
+      "end": 47038,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.v7aml1ywrwbs",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9.5 Work generated by coordination: a capacity threshold for the feedback itself\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "11. Empirical study that can strengthen the engineering result",
+      "start": 52884,
+      "end": 52947,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xch46fmg3pfb",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "11. Empirical study that can strengthen the engineering result\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "11.1 Instrument validation before debt estimation",
+      "start": 52947,
+      "end": 52997,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.bq5jgm8cwogj",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "11.1 Instrument validation before debt estimation\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "11.2 A prospective architecture-and-contribution experiment",
+      "start": 53879,
+      "end": 53939,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.eqqy2ejvicrn",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "11.2 A prospective architecture-and-contribution experiment\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "12. Related work and scientific position",
+      "start": 63163,
+      "end": 63204,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ae56c7aw33uq",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "12. Related work and scientific position\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "13. Programme integration and evidence status",
+      "start": 66352,
+      "end": 66398,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.99ag1dcwqtsa",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "13. Programme integration and evidence status\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "14. Conclusion",
+      "start": 67957,
+      "end": 67972,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ww2u56u4vjjs",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "14. Conclusion\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Appendix A. Notation and model correspondence",
+      "start": 69554,
+      "end": 69600,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.f0ti44iannjk",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Appendix A. Notation and model correspondence\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Appendix B. Reproduction, sources and review agenda",
+      "start": 70981,
+      "end": 71033,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.6k4f17mrqzx9",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Appendix B. Reproduction, sources and review agenda\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "10. Reproducible finite reconstruction",
+      "start": 50539,
+      "end": 50578,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "10. Reproducible finite reconstruction\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 18,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "footer": {
+    "before": "Sin pie de edición",
+    "after": "Iván Abril Palma · R2 · v0.11 · Preprint"
+  }
+}
+```
+
+</details>
+
+### R3: mensaje y cambios aplicados en v0.13
+
+La alerta mantiene evidencia anterior al corte, adquisición, calidad de fuente, calibración y respuesta cualificada a tiempo; predecir y prevenir siguen siendo objetos distintos.
+
+#### PREM-R3-VERSION — aplicado
+
+Razón: Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas. Fuente anterior: [v0.12](https://docs.google.com/document/d/1xJtl0W8uxvF-B7RkM6VW5f20ZtMnGiqI63AI6X22BZs/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.12, 6 December 2026P7 / R3
+```
+
+**Texto aplicado — completo**
+
+```text
+Iván Abril PalmaIMSV / Tegrity.AIPublic preprint v0.13, 6 December 2026P7 / R3
+```
+
+#### PREM-R3-REF — aplicado
+
+Razón: Sustituir la URL visible de varias líneas por el título identificable de la fuente; destino íntegro, localizadores y atribución conservados. Fuente anterior: [v0.12](https://docs.google.com/document/d/1xJtl0W8uxvF-B7RkM6VW5f20ZtMnGiqI63AI6X22BZs/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector
+```
+
+**Texto aplicado — completo**
+
+```text
+Minimalistic Regime-Aware Early Warning Systems — author text
+```
+
+Enlace antes y después, íntegro e idéntico: https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Constructive_Realizability_Operational_Maximality_Safety_Governance_and_the_Contextual_Boundary_Problem_of_a_Suciently_Good_Detector
+
+<details>
+<summary>Formato antes/después de R3: 59 rangos y pie de edición</summary>
+
+Los índices corresponden al cuerpo nativo después de los 13 pares. Se muestran párrafos, estilos anteriores y propiedades aplicadas; las propiedades ausentes de la propuesta se conservan. Son rangos de formato, no nuevas auditorías ni cambios científicos. El predecesor nativo conserva también los estados heredados.
+
+```json
+{
+  "ranges": [
+    {
+      "role": "Título",
+      "text": "Prospective Warning of Systemic Failures from Partial Evidence",
+      "start": 1,
+      "end": 64,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.spt5r2lk0zll",
+          "namedStyleType": "TITLE",
+          "direction": "LEFT_TO_RIGHT",
+          "borderBottom": {
+            "color": {
+              "color": {
+                "rgbColor": {
+                  "red": 1,
+                  "green": 1,
+                  "blue": 1
+                }
+              }
+            },
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          }
+        },
+        "textRuns": [
+          {
+            "text": "Prospective Warning of Systemic Failures from Partial Evidence\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 108,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Subtítulo",
+      "text": "Exact detection, selective information acquisition and actionable response",
+      "start": 64,
+      "end": 139,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.lwdnwgm2ju27",
+          "namedStyleType": "SUBTITLE",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "Exact detection, selective information acquisition and actionable response\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Iván Abril Palma\u000bIMSV / Tegrity.AI\u000bPublic preprint v0.13, 6 December 2026\u000bP7 / R3",
+      "start": 139,
+      "end": 221,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "Iván Abril Palma\u000bIMSV / Tegrity.AI\u000bPublic preprint v0.13, 6 December 2026\u000bP7 / R3\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 260,
+      "end": 261,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Core claim. A prospective warning depends on what the evidence can reveal before the cutoff and on a qualified response able to use it in time.",
+      "start": 261,
+      "end": 405,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Core claim.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " A prospective warning depends on what the evidence can reveal before the cutoff and on a qualified response able to use it in time.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 405,
+      "end": 406,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Distinct contribution. For declared finite event laws, the paper gives exact detection and information-acquisition frontiers with primal and dual certificates, including robust policies. It connects those frontiers to source availability, calibration, useful advance and qualified response allocation.",
+      "start": 406,
+      "end": 708,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Distinct contribution.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " For declared finite event laws, the paper gives exact detection and information-acquisition frontiers with primal and dual certificates, including robust policies. It connects those frontiers to source availability, calibration, useful advance and qualified response allocation.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 708,
+      "end": 709,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Reader takeaway. Find what limits the warning, identify the observation that can recover it, and establish the receiving capacity that makes it actionable. Prediction, timely information and completed response form one verifiable warning contract.",
+      "start": 709,
+      "end": 957,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Reader takeaway.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " Find what limits the warning, identify the observation that can recover it, and establish the receiving capacity that makes it actionable. Prediction, timely information and completed response form one verifiable warning contract.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 957,
+      "end": 958,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Central contribution and reading guide",
+      "start": 221,
+      "end": 260,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.qwk7mfkgntmo",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Central contribution and reading guide\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Abstract",
+      "start": 958,
+      "end": 967,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.vq9cnjz9qs6l",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "Abstract\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "1. Warning is a property of the information and response architecture",
+      "start": 2893,
+      "end": 2963,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.jpktew194ne",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "1. Warning is a property of the information and response architecture\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "2. A prospective observation contract",
+      "start": 5565,
+      "end": 5603,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.iqevg9ca5ezu",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "2. A prospective observation contract\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "2.1 Event, cutoff and permitted evidence",
+      "start": 5603,
+      "end": 5644,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.emhqvhpf08cs",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "2.1 Event, cutoff and permitted evidence\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "2.2 Acceptance and useful advance",
+      "start": 7654,
+      "end": 7688,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.kw9ofjtdy4l2",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "2.2 Acceptance and useful advance\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "3. What an observation interface can and cannot distinguish",
+      "start": 8976,
+      "end": 9036,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.sdqetbqo2v1t",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "3. What an observation interface can and cannot distinguish\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.1 Zero false alerts require a separating observation",
+      "start": 9036,
+      "end": 9091,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.9uciw65saknz",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "3.1 Zero false alerts require a separating observation\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.2 Refinement can improve the entire feasible set",
+      "start": 10194,
+      "end": 10245,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.r4rrrsb74gzl",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "3.2 Refinement can improve the entire feasible set\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "4. The exact warning frontier with two budgets",
+      "start": 11929,
+      "end": 11976,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.dcbbeu66ij7",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "4. The exact warning frontier with two budgets\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.1 A complete finite optimization problem",
+      "start": 11976,
+      "end": 12019,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.gfgjh1bh2dy",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "4.1 A complete finite optimization problem\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.2 Relationship to classical detection theory",
+      "start": 14858,
+      "end": 14905,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hwxk7qf3xtg6",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "4.2 Relationship to classical detection theory\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.3 Theorem 2 — Selective pre-cutoff acquisition and its certificate",
+      "start": 16138,
+      "end": 16207,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.nlqtyzo8kizd",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "4.3 Theorem 2 — Selective pre-cutoff acquisition and its certificate\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figure 1. Exact sensitivity frontier for the constructed joint law at FPR ≤ 1%. The refined interface sharply exceeds the uninformative coarsening. The second plateau is set by the false-positive ceiling. These are analytic construction values, not measurements from a deployed ecosystem.",
+      "start": 19527,
+      "end": 19816,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 110,
+          "direction": "LEFT_TO_RIGHT",
+          "spacingMode": "NEVER_COLLAPSE",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "borderBetween": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderTop": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderBottom": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderLeft": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderRight": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "indentFirstLine": {
+            "unit": "PT"
+          },
+          "indentStart": {
+            "unit": "PT"
+          },
+          "indentEnd": {
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true,
+          "shading": {
+            "backgroundColor": {}
+          },
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Figure 1. Exact sensitivity frontier for the constructed joint law at FPR ≤ 1%. The refined interface sharply exceeds the uninformative coarsening. The second plateau is set by the false-positive ceiling. These are analytic construction values, not measurements from a deployed ecosystem.\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.4 Theorem 3 — One policy for a set of possible event laws",
+      "start": 19816,
+      "end": 19876,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.yy39q3jkw90l",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.4 Theorem 3 — One policy for a set of possible event laws\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.5 Theorem 4 — Robust selective acquisition with an attained certificate",
+      "start": 22084,
+      "end": 22158,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.qw2tuhlhpclg",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.5 Theorem 4 — Robust selective acquisition with an attained certificate\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "5. Alert load and hard response capacity are different contracts",
+      "start": 24340,
+      "end": 24405,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.pmmweprqn2jb",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "5. Alert load and hard response capacity are different contracts\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.1 Theorem 5 — Allocate qualified response to the warning value",
+      "start": 26158,
+      "end": 26223,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8kwe4gawdsmu",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.1 Theorem 5 — Allocate qualified response to the warning value\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.2 Regime awareness, response admissibility and warning value",
+      "start": 28784,
+      "end": 28847,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.i139184ss3j4",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.2 Regime awareness, response admissibility and warning value\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "6. A strict observation recovery with an exact certificate",
+      "start": 30487,
+      "end": 30546,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.o1a8b8u4f1pm",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "6. A strict observation recovery with an exact certificate\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.1 Construction and availability",
+      "start": 30546,
+      "end": 30580,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xudduq5we1p0",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "6.1 Construction and availability\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Table 1. Constructed joint law",
+      "start": 31055,
+      "end": 31086,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 110,
+          "direction": "LEFT_TO_RIGHT",
+          "spacingMode": "NEVER_COLLAPSE",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "borderBetween": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderTop": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderBottom": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderLeft": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderRight": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "indentFirstLine": {
+            "unit": "PT"
+          },
+          "indentStart": {
+            "unit": "PT"
+          },
+          "indentEnd": {
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "avoidWidowAndOrphan": true,
+          "shading": {
+            "backgroundColor": {}
+          },
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Table 1. Constructed joint law\n",
+            "style": {
+              "bold": true,
+              "italic": false,
+              "underline": false,
+              "strikethrough": false,
+              "smallCaps": false,
+              "backgroundColor": {},
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {}
+                }
+              },
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Times New Roman",
+                "weight": 400
+              },
+              "baselineOffset": "NONE"
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.2 A 1% alert budget supports 60% sensitivity",
+      "start": 31682,
+      "end": 31729,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.eh0upjy48xk3",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "6.2 A 1% alert budget supports 60% sensitivity\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.3 Extra capacity reaches a false-positive-limited plateau",
+      "start": 32589,
+      "end": 32649,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.snz1n4mcimji",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "6.3 Extra capacity reaches a false-positive-limited plateau\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.4 Exact recovery from complementary rare-event signals",
+      "start": 34661,
+      "end": 34718,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.kerhz850nvhy",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "6.4 Exact recovery from complementary rare-event signals\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.5 Qualified response can bind after prediction succeeds",
+      "start": 36231,
+      "end": 36289,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.9skfvs3ygo4j",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "6.5 Qualified response can bind after prediction succeeds\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.6 A nominally perfect detector can fail completely after a context switch",
+      "start": 37373,
+      "end": 37449,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.a03c1tj7w71n",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.6 A nominally perfect detector can fail completely after a context switch\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.7 Qualified context information restores full sensitivity at a calculable cost",
+      "start": 38698,
+      "end": 38779,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.iyt7y490gipj",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.7 Qualified context information restores full sensitivity at a calculable cost\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figure 2. Exact robust acquisition frontier for the context-switch construction, p=0.01 and c=1. The same 1% alert-load budget supports 50% guaranteed sensitivity without the marker, 75% at expected query cost 0.01 and 100% at 0.02. The full-recovery policy queries only the two potentially failure-bearing cells. The line and points are analytic construction values.",
+      "start": 41679,
+      "end": 42047,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "Figure 2. Exact robust acquisition frontier for the context-switch construction, p=0.01 and c=1. The same 1% alert-load budget supports 50% guaranteed sensitivity without the marker, 75% at expected query cost 0.01 and 100% at 0.02. The full-recovery policy queries only the two potentially failure-bearing cells. The line and points are analytic construction values.\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "6.8 Theorem 6 — Recovery from an imperfect or late context service",
+      "start": 42047,
+      "end": 42114,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.c4iyppctf6b2",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6.8 Theorem 6 — Recovery from an imperfect or late context service\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figure 3. Exact acquisition frontiers with imperfect context service. All curves use p=0.01,c=1 and retain the same 1% alert-load budget. Ideal service reaches 100%; γ=0.9,e=0.1 plateaus at 86%; γ=0.6,e=0.2 plateaus at 68%. The 90% target intersects only the ideal curve among these profiles. Values are analytic constructions.",
+      "start": 45498,
+      "end": 45826,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "Figure 3. Exact acquisition frontiers with imperfect context service. All curves use p=0.01,c=1 and retain the same 1% alert-load budget. Ideal service reaches 100%; γ=0.9,e=0.1 plateaus at 86%; γ=0.6,e=0.2 plateaus at 68%. The 90% target intersects only the ideal curve among these profiles. Values are analytic constructions.\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "7. Correct prediction does not identify a prevention effect",
+      "start": 45826,
+      "end": 45886,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4i3aw3l3cl6l",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "7. Correct prediction does not identify a prevention effect\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figure 4. A warning is qualified against the receiving opportunity: evidence arrives before the cutoff; the alert, qualified dispatch and completed response must precede the last effective intervention time. Outcome labels are available only to the later scorer.",
+      "start": 47424,
+      "end": 47687,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 110,
+          "direction": "LEFT_TO_RIGHT",
+          "spacingMode": "NEVER_COLLAPSE",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "borderBetween": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderTop": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderBottom": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderLeft": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "borderRight": {
+            "color": {},
+            "width": {
+              "unit": "PT"
+            },
+            "padding": {
+              "unit": "PT"
+            },
+            "dashStyle": "SOLID"
+          },
+          "indentFirstLine": {
+            "unit": "PT"
+          },
+          "indentStart": {
+            "unit": "PT"
+          },
+          "indentEnd": {
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true,
+          "shading": {
+            "backgroundColor": {}
+          },
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Figure 4. A warning is qualified against the receiving opportunity: evidence arrives before the cutoff; the alert, qualified dispatch and completed response must precede the last effective intervention time. Outcome labels are available only to the later scorer.",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "bold": true,
+              "italic": false,
+              "underline": false,
+              "strikethrough": false,
+              "smallCaps": false,
+              "backgroundColor": {},
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {}
+                }
+              },
+              "fontSize": {
+                "magnitude": 9,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Times New Roman",
+                "weight": 400
+              },
+              "baselineOffset": "NONE"
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "8. Calibration and the cost of rare-event evidence",
+      "start": 47687,
+      "end": 47738,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.k3nl2uc7p8xf",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "8. Calibration and the cost of rare-event evidence\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.1 A finite-family bound that survives policy selection",
+      "start": 47738,
+      "end": 47795,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.nyja2afdtblk",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "8.1 A finite-family bound that survives policy selection\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.2 Failure counts, rather than total traffic, determine sensitivity precision",
+      "start": 49553,
+      "end": 49632,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8zsvhp41jz2z",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "8.2 Failure counts, rather than total traffic, determine sensitivity precision\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.3 From a confidence set to a selected robust policy",
+      "start": 50939,
+      "end": 50993,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ll08lcjxp9jz",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8.3 From a confidence set to a selected robust policy\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.4 Proposition 4 — Reconstruct the calibration law from logged queries",
+      "start": 53639,
+      "end": 53711,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.r3qnu8qdzuoq",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8.4 Proposition 4 — Reconstruct the calibration law from logged queries\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.5 Proposition 5 — A priced diagnostic observation from a finite frame",
+      "start": 56179,
+      "end": 56251,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.2bgqv1vva3mm",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8.5 Proposition 5 — A priced diagnostic observation from a finite frame\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "10. A prospective experiment that can establish the claimed gain",
+      "start": 62370,
+      "end": 62435,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8a00nbs3jtj2",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "10. A prospective experiment that can establish the claimed gain\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "10.1 A decisive context-and-acquisition comparison",
+      "start": 66246,
+      "end": 66297,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hf069sva20j7",
+          "namedStyleType": "HEADING_2",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "10.1 A decisive context-and-acquisition comparison\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "11. External neighbours and optional computational acceleration",
+      "start": 74097,
+      "end": 74161,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.x6aheq70wjzo",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "11. External neighbours and optional computational acceleration\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "12. Reproducibility and research contribution",
+      "start": 76849,
+      "end": 76895,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.onkni5w0yn82",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "12. Reproducibility and research contribution\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Prosa o referencia clasificada como encabezado",
+      "text": "The constructed recovery makes the change in attainable sensitivity substantial and exact. It also gives the next empirical question a precise shape: can a real dependency signal, available before the cutoff, create a comparable refinement at realistic acquisition costs and under response constraints? Section 10 provides the prospective test. The classical reference optimum provides the standard against which to judge any proposed acceleration.",
+      "start": 80211,
+      "end": 80660,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.2675p8mc0lh0",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "The constructed recovery makes the change in attainable sensitivity substantial and exact. It also gives the next empirical question a precise shape: can a real dependency signal, available before the cutoff, create a comparable refinement at realistic acquisition costs and under response constraints? Section 10 provides the prospective test. The classical reference optimum provides the standard against which to judge any proposed acceleration.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": false,
+          "keepLinesTogether": false
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Times New Roman"
+          },
+          "fontSize": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Prosa o referencia clasificada como encabezado",
+      "text": "Current v0.5: QEA-C-TEGRITY-R3-05; QEA-T075; AGENT-IVAN-CODEX-QEA-TEGRITY-20261206; human author/sponsor Iván Abril Palma. Predecessor v0.4: https://docs.google.com/document/d/1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA/edit . The original four figures, table and thirteen source notes are preserved; the cumulative R3_VNext records the applied pairs and exact checks.",
+      "start": 80660,
+      "end": 81030,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hefga2l2munm",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "Current v0.5: QEA-C-TEGRITY-R3-05; QEA-T075; AGENT-IVAN-CODEX-QEA-TEGRITY-20261206; human author/sponsor Iván Abril Palma. Predecessor v0.4: https://docs.google.com/document/d/1-hEnzuac-mfuTkHj3fsukkn7KRjDVXSE1nKa5ViOcPA/edit . The original four figures, table and thirteen source notes are preserved; the cumulative R3_VNext records the applied pairs and exact checks.\n",
+            "style": {
+              "bold": false,
+              "fontSize": {
+                "magnitude": 12,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": false,
+          "keepLinesTogether": false
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Times New Roman"
+          },
+          "fontSize": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Appendix A. Scope and implementation details",
+      "start": 81030,
+      "end": 81075,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.pih855eig87b",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "Appendix A. Scope and implementation details\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Appendix B. Sources, attribution and rights",
+      "start": 84831,
+      "end": 84875,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4idt0illdrdt",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "Appendix B. Sources, attribution and rights\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "References",
+      "start": 87579,
+      "end": 87590,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.q0hl4cv93bjs",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "References\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado recuperado",
+      "text": "9. Lead time, versions and qualified architectural recovery",
+      "start": 59814,
+      "end": 59874,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "direction": "LEFT_TO_RIGHT"
+        },
+        "textRuns": [
+          {
+            "text": "9. Lead time, versions and qualified architectural recovery\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 15,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "HEADING_1",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    }
+  ],
+  "footer": {
+    "before": "Campo automático PAGE_NUMBER conservado",
+    "after": "Iván Abril Palma · R3 · v0.13 · Preprint · ",
+    "pageNumber": "Campo automático PAGE_NUMBER original, después del identificador"
+  }
+}
+```
+
+</details>
+
+### A4-S1: mensaje y cambios aplicados en v0.8
+
+El caso conserva el pegado compatible que viola admisibilidad y su control reparado; señal recibida y recalificación completada siguen distinguiéndose.
+
+#### PREM-A4-S1-VERSION — aplicado
+
+Razón: Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas. Fuente anterior: [v0.7](https://docs.google.com/document/d/15CWteCtXgxXfRXVOEsZN2_xlCOt0iGejOMgYCQroD9k/edit). Coincidencia literal única comprobada antes de aplicar; cuerpo posterior exacto.
+
+**Texto antes — completo**
+
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.7
+```
+
+**Texto aplicado — completo**
+
+```text
+Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.8
+```
+
+<details>
+<summary>Formato antes/después de A4-S1: 59 rangos y pie de edición</summary>
+
+Los índices corresponden al cuerpo nativo después de los 13 pares. Se muestran párrafos, estilos anteriores y propiedades aplicadas; las propiedades ausentes de la propuesta se conservan. Son rangos de formato, no nuevas auditorías ni cambios científicos. El predecesor nativo conserva también los estados heredados.
+
+```json
+{
+  "ranges": [
+    {
+      "role": "Título",
+      "text": "Anexo UC21 del Artículo 4 — Compatibilidad local, admisibilidad global y recalificación",
+      "start": 1,
+      "end": 89,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.hup7ex1mk8q7",
+          "namedStyleType": "TITLE",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Anexo UC21 del Artículo 4 — Compatibilidad local, admisibilidad global y recalificación\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 22,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 108,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 22,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Subtítulo",
+      "text": "Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.8",
+      "start": 89,
+      "end": 174,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.3xf7dkzg2hvt",
+          "namedStyleType": "SUBTITLE",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Modelo finito, suficiencia de interfaces y certificado directo de obstrucción — v0.8",
+            "style": {}
+          },
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 12.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Autoría y edición",
+      "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.",
+      "start": 174,
+      "end": 235,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "avoidWidowAndOrphan": true
+        },
+        "textRuns": [
+          {
+            "text": "Iván Abril Palma. IMSV / Tegrity.AI. 5 de diciembre de 2026.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 110,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          }
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 275,
+      "end": 276,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": true,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Tesis central. La identidad sigue siendo válida. El mandato también. Los registros locales son correctos. En UC21, todo eso puede convivir con una dependencia modificada que deja sin justificar la ejecución autorizada.",
+      "start": 276,
+      "end": 495,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Tesis central.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " La identidad sigue siendo válida. El mandato también. Los registros locales son correctos. En UC21, todo eso puede convivir con una dependencia modificada que deja sin justificar la ejecución autorizada.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 495,
+      "end": 496,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Aportación específica. El anexo construye un caso finito cuyo pegado existe y viola la condición material de admisibilidad. Un certificado directo identifica la premisa comprometida y verifica cómo la recalificación completada restaura la operación; el control intermedio mantiene visible el fallo cuando sólo se ha recibido la señal.",
+      "start": 496,
+      "end": 831,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Aportación específica.",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": " El anexo construye un caso finito cuyo pegado existe y viola la condición material de admisibilidad. Un certificado directo identifica la premisa comprometida y verifica cómo la recalificación completada restaura la operación; el control intermedio mantiene visible el fallo cuando sólo se ha recibido la señal.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 831,
+      "end": 832,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Mensaje central",
+      "text": "Idea que debe quedar. El cambio tiene que llegar hasta la decisión que afecta, y su recalificación tiene que completarse para mantener la continuidad de la autorización. El caso precisa la información y el trabajo que deben llegar al receptor.",
+      "start": 832,
+      "end": 1076,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "Idea que debe quedar.",
+            "style": {
+              "bold": true
+            }
+          },
+          {
+            "text": " El cambio tiene que llegar hasta la decisión que afecta, y su recalificación tiene que completarse para mantener la continuidad de la autorización. El caso precisa la información y el trabajo que deben llegar al receptor.\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 5,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textStyle": null
+      }
+    },
+    {
+      "role": "Espacio de apertura",
+      "text": "",
+      "start": 1076,
+      "end": 1077,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": false,
+          "keepWithNext": false,
+          "pageBreakBefore": false
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 11.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "lineSpacing": 100,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 2,
+            "unit": "PT"
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Contribución central y clave de lectura",
+      "start": 235,
+      "end": 275,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.6zwbbjd2pckj",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Contribución central y clave de lectura\n",
+            "style": {
+              "bold": true,
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 12,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Resumen",
+      "start": 1077,
+      "end": 1085,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.2r56za2hui9s",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Resumen\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "",
+      "start": 2444,
+      "end": 2446,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.avkto08gmowe",
+          "namedStyleType": "HEADING_2",
+          "alignment": "CENTER",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 1. Una autorización puede conservar identidad y mandato mientras cambia su dependencia material. La responsabilidad adicional es llevar ese cambio hasta la conclusión receptora y completar su recalificación. Esquema de UC21-R.",
+      "start": 2446,
+      "end": 2680,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 1. Una autorización puede conservar identidad y mandato mientras cambia su dependencia material. La responsabilidad adicional es llevar ese cambio hasta la conclusión receptora y completar su recalificación. Esquema de UC21-R.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "1. Pregunta formal delimitada",
+      "start": 2680,
+      "end": 2710,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.f2nbmhyntxoy",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "1. Pregunta formal delimitada\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "2. Marco formal: escenario de evaluación, haz de eventos, soporte y admisibilidad",
+      "start": 4200,
+      "end": 4282,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.gcb6dbmwd81p",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "2. Marco formal: escenario de evaluación, haz de eventos, soporte y admisibilidad\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "3. La instancia UC21-R: construcción finita completa",
+      "start": 7452,
+      "end": 7505,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.b3b79hpdnx4y",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3. La instancia UC21-R: construcción finita completa\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.1. Variables, resultados y contextos",
+      "start": 8008,
+      "end": 8047,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.o8pvpcj87c8",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.1. Variables, resultados y contextos\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 3",
+      "text": "",
+      "start": 10066,
+      "end": 10068,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.uqfdub6ermv",
+          "namedStyleType": "HEADING_3",
+          "alignment": "CENTER",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 2. Los contextos comparten s₀, s₁ y m. El estado real s₁ aparece en la construcción matemática; su presencia en un contexto no supone que el receptor ya lo haya observado. §3.1.",
+      "start": 10068,
+      "end": 10253,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 2. Los contextos comparten s₀, s₁ y m. El estado real s₁ aparece en la construcción matemática; su presencia en un contexto no supone que el receptor ya lo haya observado. §3.1.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.2. Soportes locales y secciones",
+      "start": 10253,
+      "end": 10287,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.7uv21u8poa52",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.2. Soportes locales y secciones\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.3. Admisibilidad global",
+      "start": 11504,
+      "end": 11530,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.5tzymyavw92d",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.3. Admisibilidad global\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "3.4. Proposición 1 (obstrucción en UC21-R). DEMOSTRADO dentro del modelo declarado.",
+      "start": 12150,
+      "end": 12234,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.n6qzm39zrdnj",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "3.4. Proposición 1 (obstrucción en UC21-R). DEMOSTRADO dentro del modelo declarado.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "",
+      "start": 13248,
+      "end": 13250,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.y1kansboe70x",
+          "namedStyleType": "HEADING_2",
+          "alignment": "CENTER",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 3. Cuatro controles positivos y negativos distinguen estado conservado, cambio sin señal, señal recibida sin revisión y recalificación completada. Atestación y mandato se mantienen válidos en las cuatro columnas. §§3–4.",
+      "start": 13250,
+      "end": 13477,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 3. Cuatro controles positivos y negativos distinguen estado conservado, cambio sin señal, señal recibida sin revisión y recalificación completada. Atestación y mandato se mantienen válidos en las cuatro columnas. §§3–4.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "4. Contraejemplo controlado y formalización clásica suficiente",
+      "start": 13477,
+      "end": 13540,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ujc514ma9jz6",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4. Contraejemplo controlado y formalización clásica suficiente\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.1. Variante UC21-R′: la obstrucción desaparece",
+      "start": 13540,
+      "end": 13589,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.8uqwupe0l6rp",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.1. Variante UC21-R′: la obstrucción desaparece\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.2. Comparador clásico suficiente",
+      "start": 14053,
+      "end": 14088,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.xykkbstvbvkq",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.2. Comparador clásico suficiente\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "4.3. Estatus del formalismo de haces después de 3 y 4",
+      "start": 15662,
+      "end": 15716,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.zghxtzfpy7uy",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "4.3. Estatus del formalismo de haces después de 3 y 4\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "",
+      "start": 16202,
+      "end": 16204,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.gihpbhvazcjn",
+          "namedStyleType": "HEADING_2",
+          "alignment": "CENTER",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 4. Dos registros locales en verde pueden ocultar disposiciones receptoras distintas. Conservar señal, versión y estado de recalificación permite separar el caso obstruido del caso restaurado. §5 y D3-S1.",
+      "start": 16204,
+      "end": 16415,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 4. Dos registros locales en verde pueden ocultar disposiciones receptoras distintas. Conservar señal, versión y estado de recalificación permite separar el caso obstruido del caso restaurado. §5 y D3-S1.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "5. Dos proposiciones sobre interfaces: colapso booleano y agregación escalar",
+      "start": 16415,
+      "end": 16492,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.3eroiae74ugh",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5. Dos proposiciones sobre interfaces: colapso booleano y agregación escalar\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "5.1. Proposición 2 (el colapso booleano destruye testigos de obstrucción). DEMOSTRADO.",
+      "start": 16492,
+      "end": 16579,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.emwmyfwialr8",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "5.1. Proposición 2 (el colapso booleano destruye testigos de obstrucción). DEMOSTRADO.\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "6. Certificado directo y desarrollo cohomológico",
+      "start": 18553,
+      "end": 18602,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.tra1uqwh64ns",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "6. Certificado directo y desarrollo cohomológico\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "",
+      "start": 21124,
+      "end": 21126,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.pewqbedhgxru",
+          "namedStyleType": "HEADING_2",
+          "alignment": "CENTER",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 5. El certificado directo verifica compatibilidad y la cláusula material. La construcción cohomológica conserva una ruta propia: soporte, módulo, restricciones, complejo relativo y prueba de correspondencia. §6.",
+      "start": 21126,
+      "end": 21345,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 5. El certificado directo verifica compatibilidad y la cláusula material. La construcción cohomológica conserva una ruta propia: soporte, módulo, restricciones, complejo relativo y prueba de correspondencia. §6.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "7. Corrección de la semántica A/B/C/D y Proposición L (acotada)",
+      "start": 21345,
+      "end": 21409,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.7djrzo8j9j49",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7. Corrección de la semántica A/B/C/D y Proposición L (acotada)\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "7.1. Semántica fijada según 00M v0.8",
+      "start": 21409,
+      "end": 21446,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ctbikx2cswtz",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7.1. Semántica fijada según 00M v0.8\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "7.2. Proposición L — límite de información a entrada fija",
+      "start": 22479,
+      "end": 22537,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.h6wk4acjjj1o",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7.2. Proposición L — límite de información a entrada fija\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "7.3. Ejemplos",
+      "start": 24306,
+      "end": 24320,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.swm54ek2kqs",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "7.3. Ejemplos\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "8. Relación con otros programas y protocolo de falsación",
+      "start": 24904,
+      "end": 24961,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.dge1byxn2xe3",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8. Relación con otros programas y protocolo de falsación\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.1. Separación de programas (respuesta al Hallazgo 4)",
+      "start": 24961,
+      "end": 25016,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.kbmre6ungku",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8.1. Separación de programas (respuesta al Hallazgo 4)\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "8.2. Protocolo de falsación",
+      "start": 26764,
+      "end": 26792,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.pf8j57xzgnsx",
+          "namedStyleType": "HEADING_2",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "8.2. Protocolo de falsación\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 12.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 2",
+      "text": "",
+      "start": 28517,
+      "end": 28519,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.qw19lixhv46y",
+          "namedStyleType": "HEADING_2",
+          "alignment": "CENTER",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 3,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "\n",
+            "style": {}
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Leyenda de figura o tabla",
+      "text": "Figura 6. R2 calibra el caso conocido; después se fijan mecanismos y recursos. R3 pone a prueba una capacidad previa, admite evidencia legítima nueva y cuenta la adaptación y cualquier nueva preparación. Protocolo de §8.",
+      "start": 28519,
+      "end": 28740,
+      "before": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "alignment": "START",
+          "lineSpacing": 108.00001,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 8,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": false
+        },
+        "textRuns": [
+          {
+            "text": "Figura 6. R2 calibra el caso conocido; después se fijan mecanismos y recursos. R3 pone a prueba una capacidad previa, admite evidencia legítima nueva y cuenta la adaptación y cualquier nueva preparación. Protocolo de §8.\n",
+            "style": {
+              "italic": true,
+              "fontSize": {
+                "magnitude": 9.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 4,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 9,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "fontSize": {
+            "magnitude": 9.5,
+            "unit": "PT"
+          },
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.32,
+                "green": 0.35,
+                "blue": 0.39
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "9. Conclusiones (acotadas)",
+      "start": 28740,
+      "end": 28767,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.7e5scj4fxzfa",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "9. Conclusiones (acotadas)\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Apéndice A.1. Ficha completa de UC21-R",
+      "start": 30347,
+      "end": 30386,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.d4zsa4yqdxc9",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Apéndice A.1. Ficha completa de UC21-R\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Apéndice A.2. Verificación exacta del certificado directo",
+      "start": 31085,
+      "end": 31143,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.y0fyscwjx592",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Apéndice A.2. Verificación exacta del certificado directo\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Referencias",
+      "start": 31798,
+      "end": 31810,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.efm0y6x11tkk",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Referencias\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Prosa o referencia clasificada como encabezado",
+      "text": "QAVA / Universitat de València. Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI. Discussion draft facilitado por Juan Emilio, 1 diciembre 2026, proposición 1, teorema 1 y ecuaciones (2)/(5)–(7). Texto completo",
+      "start": 33650,
+      "end": 33905,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.ji9sdvhs5h99",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "QAVA / Universitat de València. Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI. Discussion draft facilitado por Juan Emilio, 1 diciembre 2026, proposición 1, teorema 1 y ecuaciones (2)/(5)–(7). ",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.06666667,
+                    "green": 0.33333334,
+                    "blue": 0.8
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              },
+              "link": {
+                "url": "https://drive.google.com/file/d/1UWY17TvPD4MkpFfjkfxo3J8KyJxwROb3/view"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 115,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": false,
+          "keepLinesTogether": false
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "GIUV QAVA / Joaquín Vila Antúnez. Fundamentos cuánticos de la confianza en sistemas de agentes de IA: algoritmos híbridos y protección poscuántica de las evidencias, v0.4, 1 diciembre 2026. Texto completo",
+      "start": 33905,
+      "end": 34110,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.bedghl4ldpfu",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "GIUV QAVA / Joaquín Vila Antúnez. Fundamentos cuánticos de la confianza en sistemas de agentes de IA: algoritmos híbridos y protección poscuántica de las evidencias, v0.4, 1 diciembre 2026. ",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.06666667,
+                    "green": 0.33333334,
+                    "blue": 0.8
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              },
+              "link": {
+                "url": "https://drive.google.com/file/d/1XEvaFjs3GZPhGA_hlzGDDf6fSrvfg-vl/view"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Abril Palma, I. Artículo 1, v1.0, D3-S1/R1/O1. Texto completo",
+      "start": 34110,
+      "end": 34172,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.epel806x5ksc",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Abril Palma, I. Artículo 1, v1.0, D3-S1/R1/O1. ",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.06666667,
+                    "green": 0.33333334,
+                    "blue": 0.8
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              },
+              "link": {
+                "url": "https://docs.google.com/document/d/1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU/edit?usp=drivesdk"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Abril Palma, I. Artículo 3, v0.5, consultas, verificación y piloto de rutas. Texto completo",
+      "start": 34172,
+      "end": 34264,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4cwxp9dx23fh",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Abril Palma, I. Artículo 3, v0.5, consultas, verificación y piloto de rutas. ",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.06666667,
+                    "green": 0.33333334,
+                    "blue": 0.8
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              },
+              "link": {
+                "url": "https://docs.google.com/document/d/1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs/edit?usp=drivesdk"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Abril Palma, I. Artículo 4, v0.4, conservación, certificado y pruebas prospectivas. Texto completo",
+      "start": 34264,
+      "end": 34363,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.j9sjz987rxs0",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Abril Palma, I. Artículo 4, v0.4, conservación, certificado y pruebas prospectivas. ",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.06666667,
+                    "green": 0.33333334,
+                    "blue": 0.8
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              },
+              "link": {
+                "url": "https://docs.google.com/document/d/1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA/edit?usp=drivesdk"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Encabezado 1",
+      "text": "Control de documento y firma",
+      "start": 34363,
+      "end": 34392,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.3tcpihul3p2",
+          "namedStyleType": "HEADING_1",
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 10,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Control de documento y firma\n",
+            "style": {
+              "fontSize": {
+                "magnitude": 14.5,
+                "unit": "PT"
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "lineSpacing": 110,
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Georgia"
+          },
+          "fontSize": {
+            "magnitude": 13,
+            "unit": "PT"
+          },
+          "bold": true,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {
+                "red": 0.12,
+                "green": 0.18,
+                "blue": 0.27
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Entrada bibliográfica",
+      "text": "GIUV QAVA / Joaquín Vila Antúnez. Fundamentos cuánticos de la confianza en sistemas de agentes de IA: algoritmos híbridos y protección poscuántica de las evidencias, v0.4, 1 diciembre 2026. Texto completo",
+      "start": 33905,
+      "end": 34110,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.bedghl4ldpfu",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 110,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "GIUV QAVA / Joaquín Vila Antúnez. Fundamentos cuánticos de la confianza en sistemas de agentes de IA: algoritmos híbridos y protección poscuántica de las evidencias, v0.4, 1 diciembre 2026. ",
+            "style": {
+              "bold": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "bold": true,
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              },
+              "link": {
+                "url": "https://drive.google.com/file/d/1XEvaFjs3GZPhGA_hlzGDDf6fSrvfg-vl/view"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "bold": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": false,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Entrada bibliográfica",
+      "text": "Abril Palma, I. Artículo 1, v1.0, D3-S1/R1/O1. Texto completo",
+      "start": 34110,
+      "end": 34172,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.epel806x5ksc",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 110,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Abril Palma, I. Artículo 1, v1.0, D3-S1/R1/O1. ",
+            "style": {
+              "bold": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "bold": true,
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              },
+              "link": {
+                "url": "https://docs.google.com/document/d/1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU/edit?usp=drivesdk"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "bold": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": false,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Entrada bibliográfica",
+      "text": "Abril Palma, I. Artículo 3, v0.5, consultas, verificación y piloto de rutas. Texto completo",
+      "start": 34172,
+      "end": 34264,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.4cwxp9dx23fh",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 110,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Abril Palma, I. Artículo 3, v0.5, consultas, verificación y piloto de rutas. ",
+            "style": {
+              "bold": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "bold": true,
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              },
+              "link": {
+                "url": "https://docs.google.com/document/d/1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs/edit?usp=drivesdk"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "bold": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": false,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {}
+            }
+          }
+        }
+      }
+    },
+    {
+      "role": "Entrada bibliográfica",
+      "text": "Abril Palma, I. Artículo 4, v0.4, conservación, certificado y pruebas prospectivas. Texto completo",
+      "start": 34264,
+      "end": 34363,
+      "before": {
+        "paragraphStyle": {
+          "headingId": "h.j9sjz987rxs0",
+          "namedStyleType": "HEADING_1",
+          "lineSpacing": 110,
+          "direction": "LEFT_TO_RIGHT",
+          "spaceAbove": {
+            "magnitude": 14,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepLinesTogether": true,
+          "keepWithNext": true
+        },
+        "textRuns": [
+          {
+            "text": "Abril Palma, I. Artículo 4, v0.4, conservación, certificado y pruebas prospectivas. ",
+            "style": {
+              "bold": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              }
+            }
+          },
+          {
+            "text": "Texto completo",
+            "style": {
+              "bold": true,
+              "underline": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              },
+              "link": {
+                "url": "https://docs.google.com/document/d/1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA/edit?usp=drivesdk"
+              }
+            }
+          },
+          {
+            "text": "\n",
+            "style": {
+              "bold": true,
+              "foregroundColor": {
+                "color": {
+                  "rgbColor": {
+                    "red": 0.12156863,
+                    "green": 0.18039216,
+                    "blue": 0.27058825
+                  }
+                }
+              },
+              "fontSize": {
+                "magnitude": 13,
+                "unit": "PT"
+              },
+              "weightedFontFamily": {
+                "fontFamily": "Georgia",
+                "weight": 400
+              }
+            }
+          }
+        ]
+      },
+      "after": {
+        "paragraphStyle": {
+          "namedStyleType": "NORMAL_TEXT",
+          "lineSpacing": 112,
+          "spaceAbove": {
+            "magnitude": 0,
+            "unit": "PT"
+          },
+          "spaceBelow": {
+            "magnitude": 6,
+            "unit": "PT"
+          },
+          "keepWithNext": false,
+          "keepLinesTogether": true
+        },
+        "textStyle": {
+          "weightedFontFamily": {
+            "fontFamily": "Arial"
+          },
+          "fontSize": {
+            "magnitude": 11.5,
+            "unit": "PT"
+          },
+          "bold": false,
+          "foregroundColor": {
+            "color": {
+              "rgbColor": {}
+            }
+          }
+        }
+      }
+    }
+  ],
+  "footer": {
+    "before": "Sin pie de edición",
+    "after": "Iván Abril Palma · A4-S1 · v0.8 · Preprint"
+  }
+}
+```
+
+</details>

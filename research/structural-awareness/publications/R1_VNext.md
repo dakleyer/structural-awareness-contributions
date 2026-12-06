@@ -417,38 +417,12 @@ Los textos antes/aplicado completos y la reubicación exacta se conservan en el 
 AGENT-IVAN-CODEX-QEA-NARRATIVE-20261206. QEA-T084. Iván Abril Palma. SYNC-20261206-QEA-NARRATIVE.
 
 
-## Fidelidad y acabado editorial — QEA-T085 · preparado
+## Fidelidad y acabado editorial incorporados — QEA-T085
 
-Revisión de AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206, en continuidad con T082–T084; no es una auditoría independiente. Se ha reconstruido exactamente la edición actual desde la apertura de T082, las 196 sustituciones de T083, las 72 de T084 y los traslados íntegros a apéndices existentes. La comprobación de parches se ha complementado con lectura de los pasajes de condiciones, optimización, causalidad, recursos y tiempo. El punto central sigue explícito en las tres piezas iniciales: tesis, diferencial y conclusión que el lector debe retener.
+Las fronteras conservan el coste duro, el riesgo del proceso y la entrega legítima; adquirir hechos y efectuar una aclaración autorizada siguen separados. El mensaje de apertura conserva tesis, aportación específica e idea que debe retener el lector.
 
-Prioridad Primera; impacto Alto en lectura, localización de fuentes e identificación de edición; riesgo Bajo de contenido y Medio de paginación, sujeto a revisión visual completa; esfuerzo Alto por cotejo de fuentes y objetos y verificación de ocho exportaciones. Autorización de Iván: revisar fidelidad y dar acabado profesional a todos los artículos, publicando el trabajo concluido. No se añaden avales, revistas, DOI, coautores o resultados.
+Edición vigente: [v0.10](https://docs.google.com/document/d/11RmGSnPfye2B1eySTcnZH8VrJbA-2lpiXyMBYkRY4L4/edit). Predecesor íntegro: [v0.9](https://docs.google.com/document/d/1i54C5pXt8H8lc4QAHM_B_OXJQMiOUrc_XpfFvopw7TQ/edit), conservado en old. Se han aplicado los 1 pares de texto de este documento, su jerarquía editorial y el pie de identificación. Los pares completos y el formato antes/después están en el [historial acumulativo](REVISION_HISTORY.md#fidelidad-y-acabado-editorial-incorporados--qea-t085). No quedan pares T085 pendientes en esta VNext.
 
-### PREM-R1-VERSION
+El cuerpo coincide con las sustituciones previstas; figuras, tablas, notas, subíndices y destinos de enlace se conservan. La edición forma parte del cotejo de 176 páginas, con lectura visual de todas las páginas y apertura ampliada. Prioridad Primera; impacto Alto en claridad y presentación; riesgo Bajo de contenido y Medio de paginación, verificado; esfuerzo Alto de validación. Los preparados anteriores siguen visibles en los commits e0566cc4a208633b732bdfb174a17cad56638ddf, 5640aacb1960211bf24f13f1ec750c5a7c26485c y b8331ed89358dd82c184a8eb0ccc2db69f68049e.
 
-**Fuente:** edición v0.9, [documento nativo](https://docs.google.com/document/d/1i54C5pXt8H8lc4QAHM_B_OXJQMiOUrc_XpfFvopw7TQ/edit); coincidencia única comprobada. **Razón:** Identificar la nueva edición editorial; fechas y procedencia anteriores conservadas.
-
-**Texto antes — completo**
-
-```text
-Public preprint v0.9 | 5 December 2026 | R01 / P5
-```
-
-**Texto después — propuesto completo**
-
-```text
-Public preprint v0.10 | 5 December 2026 | R01 / P5
-```
-
-### Presentación antes/después
-
-Antes: tipografía de títulos y subtítulos desigual entre las ediciones; blancos de apertura acumulados; encabezados y leyendas con espaciados heredados; sin pie identificador de edición.
-
-Después: título Georgia 22, subtítulo Arial 12,5, identificación Arial 9,5; encabezados Georgia 13/11,5/11 según nivel; color de tinta oscuro discreto y leyendas 9,5; blancos compactos en la guía inicial sin borrar párrafos; conservación de bloques y control de viudas/huérfanas según el formato existente. Se corrigen sólo las clasificaciones de prosa citadas. El cuerpo, los subíndices, ecuaciones, demostraciones, listas, figuras, notas, tablas y datos no reciben una sustitución tipográfica global. Pie a añadir: «Iván Abril Palma · R1 · v0.10 · Preprint», sin atribuir una revista o aprobación externa.
-
-56 rangos de formato delimitados por sus párrafos nativos; estados anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. Dependencia: estos 13 pares y el formato se aplican contra las versiones identificadas, no contra otra revisión concurrente. La versión anterior nativa se conserva en old y la VNext en el commit predecesor; no se crea otro expediente.
-
-SYNC-20261206-QEA-PREMIUM. Estado: preparado para aplicar y verificar bajo la autorización vigente de Iván.
-
-### Ajuste de jerarquía identificado en el cotejo visual
-
-Los siguientes títulos conservaban todas sus palabras pero habían quedado como párrafo normal al editar sus vecinos. Se recupera su condición de encabezado de nivel 1 y el formato de sección ya descrito, sin sustituir texto: «10. Transfer to an implemented system». Antes: párrafo normal heredado. Después: HEADING_1, Georgia 13, negrita, tinta oscura, 14/6 puntos de espacio, bloque conservado con el siguiente. Los estados de estilo completos se registran en el historial acumulativo. Prioridad Primera, impacto Alto en navegación y lectura, riesgo Bajo de contenido y sujeto al mismo control de paginación.
+AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206. QEA-T085. Iván Abril Palma. SYNC-20261206-QEA-PREMIUM. Revisión serial de fidelidad y edición.
