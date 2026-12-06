@@ -401,3 +401,11 @@ SYNC-20261206-QEA-PREMIUM. Estado: preparado para aplicar y verificar bajo la au
 ### Ajuste de jerarquía identificado en el cotejo visual
 
 Los siguientes títulos conservaban todas sus palabras pero habían quedado como párrafo normal al editar sus vecinos. Se recupera su condición de encabezado de nivel 1 y el formato de sección ya descrito, sin sustituir texto: «4. Posición dentro de FG-TIDA: fuentes, receptor y acción»; «Anexo B. Control de versión y procedencia». Antes: párrafo normal heredado. Después: HEADING_1, Georgia 13, negrita, tinta oscura, 14/6 puntos de espacio, bloque conservado con el siguiente. Los estados de estilo completos se registran en el historial acumulativo. Prioridad Primera, impacto Alto en navegación y lectura, riesgo Bajo de contenido y sujeto al mismo control de paginación.
+
+### Cierre visual de formato
+
+Un párrafo de continuación del resumen estaba centrado. Se alinea al inicio, como la prosa del resumen, conservando todas sus palabras.
+
+- Párrafo: «La orientación cuántica exige mantener la correspondencia entre la decisión real y el modelo, certificado y artefacto de cálculo que la evalúa. El artículo desarrolla ocho diferenciales acumulativos, diez requisitos de interoperabilidad y cinco familias de prueba, con preparación prospectiva, coste completo y conservación de garantías aplicables. [1–8] Un certificado de testigo conjunto y de conflicto mínimo convierte la compatibilidad entre controles en un diagnóstico reproducible.». Antes: alineación CENTER. Después: alineación START.
+
+Ajustes de formato, sin nuevo par científico; incluidos en la autorización editorial vigente y en la verificación final de paginación.

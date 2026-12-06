@@ -264,3 +264,14 @@ Después: título Georgia 22, subtítulo Arial 12,5, identificación Arial 9,5; 
 55 rangos de formato delimitados por sus párrafos nativos; estados anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. Dependencia: estos 13 pares y el formato se aplican contra las versiones identificadas, no contra otra revisión concurrente. La versión anterior nativa se conserva en old y la VNext en el commit predecesor; no se crea otro expediente.
 
 SYNC-20261206-QEA-PREMIUM. Estado: preparado para aplicar y verificar bajo la autorización vigente de Iván.
+
+### Cierre visual de formato
+
+Cuatro entradas de referencias breves conservaban estilo de encabezado. Pasan a párrafo normal Arial 11,5; se conservan todas sus palabras, cursivas pertinentes y destinos de enlace.
+
+- Párrafo: «GIUV QAVA / Joaquín Vila Antúnez. Fundamentos cuánticos de la confianza en sistemas de agentes de IA: algoritmos híbridos y protección poscuántica de las evidencias, v0.4, 1 diciembre 2026. Texto completo». Antes: HEADING heredado, Georgia y negrita. Después: NORMAL_TEXT, Arial 11,5, sin negrita de encabezado.
+- Párrafo: «Abril Palma, I. Artículo 1, v1.0, D3-S1/R1/O1. Texto completo». Antes: HEADING heredado, Georgia y negrita. Después: NORMAL_TEXT, Arial 11,5, sin negrita de encabezado.
+- Párrafo: «Abril Palma, I. Artículo 3, v0.5, consultas, verificación y piloto de rutas. Texto completo». Antes: HEADING heredado, Georgia y negrita. Después: NORMAL_TEXT, Arial 11,5, sin negrita de encabezado.
+- Párrafo: «Abril Palma, I. Artículo 4, v0.4, conservación, certificado y pruebas prospectivas. Texto completo». Antes: HEADING heredado, Georgia y negrita. Después: NORMAL_TEXT, Arial 11,5, sin negrita de encabezado.
+
+Ajustes de formato, sin nuevo par científico; incluidos en la autorización editorial vigente y en la verificación final de paginación.
