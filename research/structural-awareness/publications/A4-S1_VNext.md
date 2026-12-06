@@ -439,3 +439,45 @@ Fuente completa y comprobación conjunta: a4_s1.py y run_all.py en el paquete re
 El código mostrado es el archivo Python completo; no hay funciones ocultas ni dependencias externas. El ejecutor común corre los ocho ejemplos, rechaza aserciones desactivadas y contrasta 4.096 mapas de interfaz, 4.096 casos de reglas, 128 asignaciones QUBO, 401 edades del certificado, 80 ramas mundo/política, 81 perfiles de plazas, 90 perfiles modo/servicio y las 128 asignaciones UC21. Además, se ejecutaron los trece verificadores anteriores: los trece informes coinciden con sus referencias publicadas. Son reconstrucciones finitas de los modelos declarados; las demostraciones generales permanecen en el artículo.
 
 Estado: preparado y contrastado, incorporación autorizada por Iván. Antes de dar por aplicada la tanda se comprobarán texto, imágenes, tablas, notas, enlaces, lectura remota y PDF completo. Tras aplicar, el plan literal se conserva en REVISION_HISTORY y esta VNext mantiene sólo su resultado de cierre, sin propuesta pendiente ya ejecutada.
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Las notas históricas finales se presentan a diez puntos; se evita que dos líneas queden aisladas en otra página.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepLinesTogether": false,
+    "keepWithNext": false,
+    "avoidWidowAndOrphan": true
+  },
+  "textStyle": {}
+}
+```
+
+**Después — estilo**
+```json
+{
+  "textStyle": {
+    "fontSize": {
+      "magnitude": 10,
+      "unit": "PT"
+    }
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 36375–37534. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.

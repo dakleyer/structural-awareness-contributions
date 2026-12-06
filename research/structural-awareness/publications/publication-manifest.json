@@ -1274,43 +1274,43 @@
     },
     {
       "file": "P1_VNext.md",
-      "bytes": 67123,
-      "sha256": "ddb24d33076dadee009f4de67f0505da84f047b14c9b6ba13bc14170c085752a"
+      "bytes": 68147,
+      "sha256": "5ed9bb35e622f2a14efdc86580ecc19e10f6f6ee57b70e94697b24693e00a208"
     },
     {
       "file": "P2_VNext.md",
-      "bytes": 52858,
-      "sha256": "75c35adf2d7be5c1da9bb7224807c4ba1b03b6e2dd6790baa22f22f9a715744d"
+      "bytes": 53834,
+      "sha256": "a4742ab9b342ea6d2c52257e79dd29d37c55b5e27435e04c9d38bf64074db3b0"
     },
     {
       "file": "P3_VNext.md",
-      "bytes": 67978,
-      "sha256": "5555eeb584f3de654ee451792dbfc21a84e168b91f7f81c01813a30655e6970a"
+      "bytes": 69919,
+      "sha256": "82b0a110e2f637226bb2712d1aa3617cbadc2a509d699913d70fe5d447a4693c"
     },
     {
       "file": "P4_VNext.md",
-      "bytes": 61813,
-      "sha256": "7f6e4431094a2838c8b54350aae9b7b06c33306556fe8791b2520662653c5c9f"
+      "bytes": 62837,
+      "sha256": "3b3d4472d1a00a521ff809a03b76633aef8a45d3d3701735e1090ae375c75afe"
     },
     {
       "file": "R1_VNext.md",
-      "bytes": 55898,
-      "sha256": "7c73425fad6f408a4732dee307d3e6a35675c064053b5941f98c3faa8ac7dad2"
+      "bytes": 56874,
+      "sha256": "a597ea8b3d890ee1013c787ce022051c46e69af7c23b93efba4fd4d9edb1c2ee"
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 137020,
-      "sha256": "01f0c196d99d25b01e89db9fc4b98d1d7b1e90684f7a72e473d932dedbd2f2e1"
+      "bytes": 139016,
+      "sha256": "85265a994c6fd567b1953144049d465904f68b94f48bee0661f55897107533ea"
     },
     {
       "file": "R3_VNext.md",
-      "bytes": 214975,
-      "sha256": "57aef58e3c7e7f82da5e71ee504cec959eca7a210f2f667b568dda4ed38dab25"
+      "bytes": 215951,
+      "sha256": "80e38c101f0a99e993c9cb9e08446004ed02eceae7c74742e7459d7712002286"
     },
     {
       "file": "A4-S1_VNext.md",
-      "bytes": 36185,
-      "sha256": "6a3a4781d60d34cae698fe5570a99a9a930b6cb4afb2676c8ace20f5e03a55be"
+      "bytes": 37082,
+      "sha256": "510402d1ce8883239372e3ab3ba504298e2f4a3f8fcf6165b8a141cb75cca686"
     },
     {
       "file": "REVISION_HISTORY.md",

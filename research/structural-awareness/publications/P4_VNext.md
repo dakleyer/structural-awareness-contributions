@@ -733,3 +733,51 @@ Se conserva el texto completo. La única propiedad nueva es «mantener con el si
   "pageBreakBefore": false
 }
 ```
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 32752–32753. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.

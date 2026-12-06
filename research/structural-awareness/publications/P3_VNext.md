@@ -803,3 +803,93 @@ Se conserva el texto completo. La única propiedad nueva es «mantener con el si
 ```
 
 La comprobación de conservación detectó subíndices perdidos al expandir QAOA. Se restaura en su posición original la propiedad de subíndice de los siete tramos de la fórmula y su continuación; no cambia ninguna letra ni expresión matemática. La comparación posterior exige igualdad de todos los subíndices del predecessor.
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 112,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 6,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 38941–38942. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+El párrafo final vacío conserva su salto de línea y pasa a un punto para evitar una página que contiene sólo el pie.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT"
+  },
+  "textStyle": {}
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "lineSpacing": 100,
+    "spaceAbove": {
+      "magnitude": 0,
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 0,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  },
+  "textStyle": {
+    "fontSize": {
+      "magnitude": 1,
+      "unit": "PT"
+    }
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 50174–50175. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.

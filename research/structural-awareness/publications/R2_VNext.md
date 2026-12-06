@@ -1379,3 +1379,96 @@ Se conserva el texto completo. La única propiedad nueva es «mantener con el si
   "pageBreakBefore": false
 }
 ```
+
+
+### Última comprobación de paginación — sin cambios de texto
+
+
+Se enlaza también el párrafo vacío entre el encabezado y el primer párrafo con contenido.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 2,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "pageBreakBefore": false
+  }
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "direction": "LEFT_TO_RIGHT",
+    "spaceAbove": {
+      "unit": "PT"
+    },
+    "spaceBelow": {
+      "magnitude": 2,
+      "unit": "PT"
+    },
+    "keepWithNext": true,
+    "pageBreakBefore": false
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 61267–61268. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
+
+El párrafo final vacío conserva su salto de línea y pasa a un punto para evitar una página que contiene sólo el pie.
+
+**Antes — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 104.99999,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceBelow": {
+      "unit": "PT"
+    },
+    "keepWithNext": false
+  },
+  "textStyle": {}
+}
+```
+
+**Después — estilo**
+```json
+{
+  "paragraphStyle": {
+    "namedStyleType": "NORMAL_TEXT",
+    "lineSpacing": 100,
+    "direction": "LEFT_TO_RIGHT",
+    "spaceBelow": {
+      "magnitude": 0,
+      "unit": "PT"
+    },
+    "keepWithNext": false,
+    "spaceAbove": {
+      "magnitude": 0,
+      "unit": "PT"
+    },
+    "pageBreakBefore": false
+  },
+  "textStyle": {
+    "fontSize": {
+      "magnitude": 1,
+      "unit": "PT"
+    }
+  }
+}
+```
+
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Localización en la edición de trabajo: índices 77560–77561. Se conserva cada carácter y la comparación completa del cuerpo sigue siendo obligatoria.
