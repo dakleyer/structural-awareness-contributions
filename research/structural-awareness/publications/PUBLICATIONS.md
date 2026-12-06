@@ -1,6 +1,6 @@
 # Research articles
 
-**Iván Abril Palma — IMSV / Tegrity.AI. Public preprints; R2 and R3 strengthened 6 December 2026.**
+**Iván Abril Palma — IMSV / Tegrity.AI. Public preprints; current editions include the four corpus-derived additions documented below.**
 
 This collection brings the publication programme into the existing Contributions repository. Each PDF is the complete reading edition, including its figures, tables and references; the adjacent DOCX is its editable export. The papers address different questions, from interface sufficiency to optimization, assessment, information acquisition and human contribution.
 
@@ -8,26 +8,26 @@ This collection brings the publication programme into the existing Contributions
 
 **Reading key.** The protocol labels “R2 → freeze → R3” mean the repaired known case and a later changed case; they are not the P6/R2 and P7/R3 manuscripts. Editorial article IDs P1–P7 are distinct from the corpus's six principles P1–P6. P3's additive menu cost, P5's hard per-execution cost and P7's expected query cost are different contracts.
 
-[The cross-article audit](REVISION_HISTORY.md#cross-article-review--seven-main-papers-and-the-uc21-supplement) examines all 28 pairs of the seven papers and supplement, identifies reused results and explains the distinct contribution of each. The [single A4-S1 VNext](A4-S1_VNext.md) records the exact applied correction to its information-limit proposition and its consistency with 00M. The seven main papers retain their current text; A4-S1 v0.4 incorporates the bounded correction.
+[The cross-article audit](REVISION_HISTORY.md#cross-article-review--seven-main-papers-and-the-uc21-supplement) examines all 28 pairs of the seven papers and supplement, identifies reused results and explains the distinct contribution of each. The [single A4-S1 VNext](A4-S1_VNext.md) records the exact applied correction to its information-limit proposition and its consistency with 00M. That cross-article audit preserved the seven main papers and incorporated the bounded A4-S1 v0.4 correction. The later corpus-derived additions are recorded below.
 
 | Article | Complete paper | Editable source | Focus |
 |---|---|---|---|
-| P1: El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto (v1.0; es) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.0.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.0.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
+| P1: El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto (v1.1; es) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.1.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.1.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
 | P2: De la validez de los componentes a la validez de la decisión (v0.4; es) | [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.4.pdf) | [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.4.docx) | Positioning: how component evidence supports a concrete decision. |
-| P3: De la obstrucción a la recalificación mínima — QUBO/Ising (v0.5; es) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.5.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.5.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
-| P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.4; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.4.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.4.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
+| P3: De la obstrucción a la recalificación mínima — QUBO/Ising (v0.6; es) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.6.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.6.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
+| P4: Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto (v0.5; es) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.5.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.5.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
 | A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.4; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
 | P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.2; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.2.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.2.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
-| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.2; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.2.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.2.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
+| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.3; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.3.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.3.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
 | P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.4; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.4.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.4.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
 
-**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.2.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.4.md).
+**All seven main articles and the P4 supplement are now public.** R2 and R3 are also available as complete texts with figures: [R2](P6-R2_Effective_Human_Contribution_v0.3.md), [R3](P7-R3_Prospective_Warning_Frontiers_v0.4.md).
 
 ## Revisions and reproducibility
 
 R1 v0.2 incorporates the ten reconciled improvements across twelve source passages. [The application record](REVISION_HISTORY.md) contains the literal previous and revised text, with every change marked applied. Previous Drive editions retain their original identities and content.
 
-[Reproduction instructions](reproduction/REPRODUCTION.md) link the R1, R2 and R3 verification programs, exact outputs and figures. R3 v0.4 has 29 pages; R2 v0.2 has 21. Their new companion programs check the added cost, evidence, acquisition and response results; the original verification reports remain preserved. R1's new signal result is checked on 12 parameter profiles and 48 target comparisons.
+[Reproduction instructions](reproduction/REPRODUCTION.md) link the R1, R2 and R3 verification programs, exact outputs and figures. R3 v0.4 has 29 pages; the current R2 v0.3 has 23. Their new companion programs check the added cost, evidence, acquisition and response results; the original verification reports remain preserved. R1's new signal result is checked on 12 parameter profiles and 48 target comparisons.
 
 [The file manifest](publication-manifest.json) records article editions, source identities and file hashes. The papers are preprints for scientific review; their proofs and finite constructions carry the scope stated in each manuscript. No DOI or journal acceptance is asserted by this repository publication.
 
@@ -60,3 +60,15 @@ The [same cumulative R3 VNext](R3_VNext.md) contains fifteen complete applied be
 The complete paper now includes an exact frontier for imperfect or unavailable context information, a posterior-weighted qualified-response assignment and a logged-query calibration reconstruction. It has 29 pages, four figures and thirteen native source notes. The [same R3 VNext](R3_VNext.md) contains the five documented review readings, sixteen complete applied before/after pairs and the verification receipt. The [R2 cross-review](R2_VNext.md) records the receiving relationship; R2's article remains unchanged.
 
 The new [exact reconstruction and service-quality figure](reproduction/REPRODUCTION.md#r3-v04-strengthening-audit) support those additions. All previous reading editions, source illustrations and reproduction records remain preserved. The audit is an author-side strengthening review; its distinct readings are not represented as independent auditors.
+
+
+## Four corpus-derived additions incorporated
+
+The new complete editions turn four source contracts into proved and reproducible article results:
+
+- **P1 v1.1:** synthesize the coarsest stable interface memory for declared future operations and return a distinguishing action word when more information is necessary.
+- **P3 v0.6:** select a globally sufficient minimum-cost query menu by adding uncovered-pair witnesses, with a complete separation certificate and a finite termination bound.
+- **P4 v0.5:** reuse assessment certificates under quantified operator defects; the absorbing example retains a 6% threshold after the context changes.
+- **P6/R2 v0.3:** certify joint reviewer and execution-resource capacity, expose fractional overestimation and preserve capacity through version-checked atomic reservation.
+
+[The source and incorporation report](REVISION_HISTORY.md#fortalecimiento-de-los-artículos-desde-el-corpus) explains the search, PR attribution and exact checks. Complete applied pairs are in the single [P1](P1_VNext.md), [P3](P3_VNext.md), [P4](P4_VNext.md) and [R2](R2_VNext.md) reviews. [The reconstruction programme](reproduction/REPRODUCTION.md#corpus-to-articles--four-proved-additions) and exact output accompany the proofs. The previous complete reading editions remain available under their original names and hashes.

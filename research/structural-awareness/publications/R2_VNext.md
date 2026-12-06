@@ -579,3 +579,136 @@ All bounded editorial changes in this record are incorporated in v0.2. The befor
 The strengthened R3 [Theorem 5 and audit](R3_VNext.md) add a value-directed choice when several warnings compete for qualified unit slots. The assignment uses failure probabilities conditioned on recorded dispatch information, with scorer labels excluded, under a fixed predictive scoring regime and modeled slot completion. Its weighted matching and dual certificate supplement R2's count/feasibility question. They leave R2's eligible-capacity theorem, cost-repair construction, timing assurance, contribution record and causal design intact. A selected service still needs its execution record; prevention benefits retain their own comparison.
 
 This cross-reading is received in both existing VNext records. R2's article body, original figures, empirical status and v0.2 publication files are unchanged. The new R3 source-quality and inverse-propensity results concern the observation/calibration side of that chain. No R2 article change is proposed by this note. State: cross-review received; R3 changes incorporated in its v0.4 edition.
+
+
+# Fortalecimiento desde el corpus — R2 v0.3
+
+Se añade §3.3 con asignación conjunta de revisores y recursos compartidos, cota dual, ejemplo de brecha de integralidad y reserva atómica con versión. DG3/PR58 y MSCA §8 aportan el contrato; la formulación, prueba y reconstrucción quedan explícitas en esta edición. El resultado previo de matching sigue aplicándose cuando esas dependencias están representadas o reservadas.
+
+Predecesor íntegro: [v0.2](https://docs.google.com/document/d/1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A/edit). Fuente actual: [v0.3](https://docs.google.com/document/d/1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA/edit). [Búsqueda y fuentes comunes](REVISION_HISTORY.md#fortalecimiento-de-los-artículos-desde-el-corpus). Mismo autor de revisión, AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206, QEA-T074; no es una auditoría independiente.
+
+### P6-C04 — Identifica la nueva edición y conserva el predecesor auténtico.
+
+Estado: aplicado y comprobado. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tipo: documentary. Ubicación: párrafo 3 del predecesor; coincidencia literal única comprobada antes de sustituir.
+
+**Texto antes — viejo completo**
+
+```text
+Public preprint v0.2 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+**Texto después — aplicado completo**
+
+```text
+Public preprint v0.3 | 6 December 2026 | R2, second additional article / programme P6
+```
+
+Justificación: Identifica la nueva edición y conserva el predecesor auténtico.
+
+### P6-C23 — Añade capacidad conjunta al resumen sin reemplazar los resultados existentes.
+
+Estado: aplicado y comprobado. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tipo: scientific. Ubicación: párrafo 8 del predecesor; coincidencia literal única comprobada antes de sustituir.
+
+**Texto antes — viejo completo**
+
+```text
+Effective human contribution can be designed, allocated and tested through a concrete intervention contract. We give an exact route from required judgment to qualified service, least-cost architectural repair and evidence of what the review changed. A Hall-deficiency certificate determines attainable intervention coverage, and a minimum-cost flow identifies the cheapest independently costed repair that restores the complete obligation set. Known and possible eligibility graphs provide matching lower and upper repair-cost bounds. The minimum Hall slack quantifies tolerance to arbitrary slot losses; conditional failure bounds qualify whole-schedule execution. For contribution evidence, all-treated records yield a sharp finite set of compatible causal effects, while randomized comparison supplies an identified estimand. Two attained oracle frontiers distinguish locating a candidate from obtaining its validation. Constructed examples show why cheap generic expansion can leave the binding qualified cut unresolved and how targeted recovery changes that result. Exhaustive finite reconstruction checks allocation, cost, uncertainty and attribution. The method gives a usable sequence: certify the intervention path, select a complete repair, reserve its resources and measure the delivered review, receiving uptake and useful outcomes.
+```
+
+**Texto después — aplicado completo**
+
+```text
+Effective human contribution can be designed, allocated and tested through a concrete intervention contract. We give an exact route from required judgment to qualified service, least-cost architectural repair and evidence of what the review changed. A Hall-deficiency certificate determines attainable intervention coverage, and a minimum-cost flow identifies the cheapest independently costed repair that restores the complete obligation set. Known and possible eligibility graphs provide matching lower and upper repair-cost bounds. The minimum Hall slack quantifies tolerance to arbitrary slot losses; conditional failure bounds qualify whole-schedule execution. For contribution evidence, all-treated records yield a sharp finite set of compatible causal effects, while randomized comparison supplies an identified estimand. Two attained oracle frontiers distinguish locating a candidate from obtaining its validation. Constructed examples show why cheap generic expansion can leave the binding qualified cut unresolved and how targeted recovery changes that result. Exhaustive finite reconstruction checks allocation, cost, uncertainty and attribution. The method gives a usable sequence: certify the intervention path, select a complete repair, reserve its resources and measure the delivered review, receiving uptake and useful outcomes. A joint resource extension then certifies which individually eligible reviews can execute together, using binary allocation, a weak-dual bound and versioned atomic reservation.
+```
+
+Justificación: Añade capacidad conjunta al resumen sin reemplazar los resultados existentes.
+
+### P6-C24 — Añade sección 3.3 con contrato conjunto, cota dual y reserva atómica.
+
+Estado: aplicado y comprobado. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tipo: addition. Ubicación: párrafo 37 del predecesor; coincidencia literal única comprobada antes de sustituir.
+
+**Texto antes — viejo completo**
+
+```text
+4. Exact capacity and a bottleneck certificate
+```
+
+**Texto después — aplicado completo**
+
+```text
+3.3 Joint resources: turning qualified reviews into a jointly executable plan
+
+Two reviews can each have an eligible human slot and still compete for the same effect gateway, protected evidence session or other exclusive resource before the deadline. The slot graph remains useful, while a joint resource certificate establishes which eligible assignments can be committed together. MSCA's dependency channel and DG3's resource-vector construction provide the source route for this extension.
+
+For every eligible edge e=(i,s), let a_ke≥0 be its declared consumption of resource k, and let b_k≥0 be the jointly available amount of that resource in the same interval and version. Each resource retains its own unit. With x_e∈{0,1}, the exact finite allocation problem maximizes Σ_e x_e subject to Σ_{e incident to i}x_e≤1 for every obligation, Σ_{e incident to s}x_e≤1 for every human slot, and Σ_e a_ke x_e≤b_k for every additional resource. These are simultaneous commitments; an eligibility edge does not create another copy of a shared capacity.
+
+Proposition 1J — allocation and an independent upper certificate. Any feasible binary vector supplies a joint assignment under the declared resource model. If u_i,v_s,λ_k≥0 satisfy u_i+v_s+Σ_k λ_k a_ke≥1 for every eligible edge e=(i,s), then every joint assignment serves at most Σ_i u_i+Σ_s v_s+Σ_k b_k λ_k obligations. Proof. Multiply each edge inequality by x_e, sum, and apply the obligation, slot and resource constraints. A feasible assignment reaching that upper value certifies optimality. This is the weak dual bound of the linear relaxation; the binary problem supplies the actual assignment.
+
+The resource formulation need not retain matching's integrality. Three distinct task-slot pairs can consume resource pairs AB, BC and CA, each resource having capacity one. Every two assignments conflict, so the integer optimum is one. Assigning one half to each edge is fractionally feasible with value 3/2; resource prices λ_A=λ_B=λ_C=1/2 give the same upper value. Thus that dual certifies the fractional bound, while a separate integer argument establishes the realizable optimum.
+
+A smaller engineering example shows the repair directly. Two qualified human slots serve two distinct reviews, but both effects require the same gateway with one available service opportunity. Matching covers two; joint executable coverage is one. A price of one on that gateway and zero on the other constraints certifies the upper value one. Reserving a second gateway opportunity restores coverage two without adding a reviewer or weakening the required endpoint.
+
+The certificate is committed against the same snapshot used to construct it. In a single linearizable reservation record, compare the expected version, check the complete consumption vector and atomically subtract it; increment the version after success. A repeated action identifier reuses the same recorded reservation only when its scope and vector agree. A stale version must refresh before commitment. By induction, accepted consumption plus remaining capacity equals the initial capacity and no component becomes negative. This is a joint reservation invariant; execution and useful effect retain their separate records.
+
+The original matching and minimum-cost-flow results apply when shared resources have already been reserved or their couplings are represented by the admitted slot model. The new binary programme handles the explicitly added couplings. It preserves those results and supplies the next model when their reservation premise is not yet established. Exact reconstruction compares subset enumeration with an independent resource-state recursion on 5,625 finite two-task/two-slot profiles, checks 22,500 feasible weak-dual certificates and the three-resource integrality witness, and enumerates all six two-client read/commit interleavings.
+
+4. Exact capacity and a bottleneck certificate
+```
+
+Justificación: Añade sección 3.3 con contrato conjunto, cota dual y reserva atómica.
+
+### P6-C25 — Integra el contrato conjunto en la conclusión.
+
+Estado: aplicado y comprobado. Impacto Alto; riesgo Medio; esfuerzo Medio; prioridad Primera. Tipo: scientific. Ubicación: párrafo 210 del predecesor; coincidencia literal única comprobada antes de sustituir.
+
+**Texto antes — viejo completo**
+
+```text
+The qualified graph gives exact intervention coverage, sharp reserve against slot losses and the least cost of a complete independently priced repair. Known and possible versions preserve unresolved eligibility and its repair-cost interval. The recovered assignment can then be checked against whole-schedule execution bounds and followed through review and receiving uptake. Sharp causal identified sets and the prospective comparison state what the outcome evidence can establish. Together these results support a concrete design objective: preserve scarce qualified judgment for the decisions that require it, choose a complete repair with a matching cost certificate, and demonstrate the delivered contribution at the receiving decision.
+```
+
+**Texto después — aplicado completo**
+
+```text
+The qualified graph gives exact intervention coverage, sharp reserve against slot losses and the least cost of a complete independently priced repair. Known and possible versions preserve unresolved eligibility and its repair-cost interval. The recovered assignment can then be checked against whole-schedule execution bounds and followed through review and receiving uptake. Sharp causal identified sets and the prospective comparison state what the outcome evidence can establish. Together these results support a concrete design objective: preserve scarce qualified judgment for the decisions that require it, choose a complete repair with a matching cost certificate, and demonstrate the delivered contribution at the receiving decision. When eligible reviews share an effect resource, a joint allocation and reservation certificate establishes simultaneous feasibility before those slots are counted as delivered capacity.
+```
+
+Justificación: Integra el contrato conjunto en la conclusión.
+
+### P6-C26 — Firma actual con reconocimiento de las ediciones previas.
+
+Estado: aplicado y comprobado. Impacto Medio; riesgo Bajo; esfuerzo Bajo; prioridad Primera. Tipo: documentary. Ubicación: párrafo 226 del predecesor; coincidencia literal única comprobada antes de sustituir.
+
+**Texto antes — viejo completo**
+
+```text
+Original manuscript: QEA-C-R2-ARTICLE01, QEA-T066, 5 December 2026. Strengthened edition: QEA-C-R2-STRENGTH02, QEA-T070, AGENT-IVAN-CODEX-QEA-R2R3-STRENGTH-20261205. Human author and sponsor: Iván Abril Palma. 6 December 2026. Predecessor v0.1: https://docs.google.com/document/d/1uVwn7LmmdAT24X64_CKM3f6DbqJo9KXeItfdunPFdtA/edit . Review and applied pairs accompany the public edition.
+```
+
+**Texto después — aplicado completo**
+
+```text
+Original manuscript: QEA-C-R2-ARTICLE01, QEA-T066. Previous strengthened edition v0.2: QEA-C-R2-STRENGTH02, QEA-T070. Current v0.3: QEA-C-CORPUS-P6-03, QEA-T074, AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206, SYNC-20261206-QEA-CORPUS-STRENGTH. Human author and sponsor: Iván Abril Palma. Exact predecessor v0.2: https://docs.google.com/document/d/1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A/edit . The joint-resource extension has an explicit proof and finite reconstruction; all previous figures, table, source notes and results remain. Applied pairs are recorded in the existing R2_VNext.
+```
+
+Justificación: Firma actual con reconocimiento de las ediciones previas.
+
+
+
+### P6-N1 — nota de fuente añadida
+Se añade una nota nativa al primer párrafo de la nueva sección 3.3, después de «source route for this extension.»; no sustituye ninguna nota anterior. Contexto de fuente previo: «4. Exact capacity and a bottleneck certificate». La sección 3.3 incorporada precede a ese encabezado conservado.
+Texto completo de la nota a añadir:
+Tegrity.AI, Cuatro mecanismos para aumentar el poder explicativo y reutilizable del corpus, DG3, PR58 head 1a26d862b48616a803c577e184132a5714b43fbc (open at the source cut); MSCA Ecosystem Composition & Control, §8. The joint-resource formulation and weak-dual proof in this edition are reconstructed from those contracts. Exact reconstruction: corpus-to-articles verification programme.
+Impacto Medio; riesgo Bajo; esfuerzo Bajo. Enlaces: DG3 y MSCA §8 en los cortes fijados y programa de reconstrucción publicado.
+
+Estado de P6-N1: aplicado; doce notas anteriores conservadas y trece actuales.
+
+## Comprobación de incorporación
+
+Las cuatro ampliaciones están incorporadas en P1 v1.1, P3 v0.6, P4 v0.5 y P6/R2 v0.3. Son cuatro unidades sustantivas, documentadas mediante 26 sustituciones literales de pasajes y una nota nativa adicional. Cada cuerpo final coincide exactamente con su predecesor más las sustituciones registradas; las doce notas anteriores de R2 se conservan y la nueva queda atribuida a DG3/MSCA.
+
+Se conservaron por identidad binaria las 21 figuras de estas cuatro fuentes y por contenido sus siete tablas. Se revisó la maquetación de las 59 páginas PDF (12, 12, 12 y 23). Las ediciones precedentes siguen íntegras tanto en GitHub como en la carpeta privada old; no se modificaron los programas, resultados ni documentos fuente del corpus.
+
+La reconstrucción estándar comprueba 5.832 modelos de refinamiento (17.496 pares), 43.008 modelos de consultas, 11.664 trazas terminales de operadores, 5.625 modelos de recursos (22.500 controles duales) y seis intercalaciones de reserva, sin comprobaciones fallidas. El informe distingue las trazas terminales de la construcción absorbente de primer paso; son reconstrucciones finitas, no nuevas mediciones de campo.
+
+[Programa y resultados](reproduction/REPRODUCTION.md#corpus-to-articles--four-proved-additions). Los enlaces de PR58 y PR60 fijan sus cabezas abiertas: se atribuye su contribución sin presentar esos PR como incorporados al canon. Los cambios listados están aplicados; no constituyen una cola pendiente.

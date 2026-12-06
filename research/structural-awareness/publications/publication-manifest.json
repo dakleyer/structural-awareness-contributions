@@ -7,12 +7,16 @@
   "articles": [
     {
       "id": "P1",
-      "drive": "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
-      "version": "v1.0",
+      "drive": "1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8",
+      "version": "v1.1",
       "slug": "Obstruction_and_Interface_Sufficiency",
       "title": "El teorema de la obstrucción y la suficiencia de interfaces bajo cambio de contexto",
-      "scope": "Foundations: local validity, receiving operation and interface sufficiency.",
-      "language": "es"
+      "scope": "Static interface sufficiency and the coarsest stable memory for declared future operations.",
+      "language": "es",
+      "predecessor_drive_id": "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU",
+      "preserved_predecessor_drive_ids": [
+        "1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU"
+      ]
     },
     {
       "id": "P2",
@@ -25,21 +29,29 @@
     },
     {
       "id": "P3",
-      "drive": "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
-      "version": "v0.5",
+      "drive": "1BQMLjAbSSrCr6luDB0WMONZJc5UQ_HF38mzMmmMGWu0",
+      "version": "v0.6",
       "slug": "Minimal_Requalification_QUBO_Ising",
       "title": "De la obstrucción a la recalificación mínima — QUBO/Ising",
-      "scope": "Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding.",
-      "language": "es"
+      "scope": "Exact minimum-cost query selection with QUBO/Ising encoding and witness-driven global certification.",
+      "language": "es",
+      "predecessor_drive_id": "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs",
+      "preserved_predecessor_drive_ids": [
+        "1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs"
+      ]
     },
     {
       "id": "P4",
-      "drive": "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
-      "version": "v0.4",
+      "drive": "1HHkpa8FVxfgvu-4AjtHCzASxstxpBFQXoDbrpgSBKCQ",
+      "version": "v0.5",
       "slug": "Adaptive_Quantum_Assessment_Requalification",
       "title": "Recalificación adaptativa de la evaluación cuántica bajo cambio de contexto",
-      "scope": "Certification: preserving or reconstructing assessment evidence after context change.",
-      "language": "es"
+      "scope": "Adaptive assessment and quantified reuse of certificates under operator defects.",
+      "language": "es",
+      "predecessor_drive_id": "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA",
+      "preserved_predecessor_drive_ids": [
+        "1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA"
+      ]
     },
     {
       "id": "A4-S1",
@@ -62,13 +74,16 @@
     },
     {
       "id": "P6-R2",
-      "drive": "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A",
-      "version": "v0.2",
+      "drive": "1GFm00suF21_QdmVrVfXRToej0WUJIZsSQeK0YAu-_uA",
+      "version": "v0.3",
       "slug": "Effective_Human_Contribution",
       "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
-      "scope": "Least-cost qualified recovery, exact reserve and sharp contribution-evidence bounds.",
+      "scope": "Effective human contribution with jointly admissible qualified slots, shared execution resources and atomic reservation.",
       "language": "en",
-      "predecessor_drive_id": "1uVwn7LmmdAT24X64_CKM3f6DbqJo9KXeItfdunPFdtA"
+      "predecessor_drive_id": "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A",
+      "preserved_predecessor_drive_ids": [
+        "1T6HNSoHVXts6cpjEJXpMdnswDgjZIAbpOUPJanSDp5A"
+      ]
     },
     {
       "id": "P7-R3",
@@ -399,23 +414,23 @@
     },
     {
       "file": "PUBLICATIONS.md",
-      "bytes": 9494,
-      "sha256": "8b3a4dce15fd05fbaab67ad0df052c3d18e3e82ead56dd6ac1d7f8af64ac0e9c"
+      "bytes": 10958,
+      "sha256": "5e1357341efbb847cf8766401b59135442dbbe509c399d682e76d21dc374e735"
     },
     {
       "file": "REVISION_HISTORY.md",
-      "bytes": 51783,
-      "sha256": "f138944ec5d2c7fe9662a69dcb38ef642d10a5672a4b2ae70ce13fd9ff520565"
+      "bytes": 61826,
+      "sha256": "1886a6c1d0831ff273b3fdc4a802406be9f5a04b6b52fe6afba8eb690da120ec"
     },
     {
       "file": "reproduction/REPRODUCTION.md",
-      "bytes": 5868,
-      "sha256": "e6e1cf41325eaacd9771855e9e39d96ad5af9d013bd288f4bcebd5e8377cb300"
+      "bytes": 7084,
+      "sha256": "ab6f5eff4edd8284530c55c0250801706d2e591f49f8722ca9a237ebe6555d8e"
     },
     {
       "file": "articles.bib",
       "bytes": 3693,
-      "sha256": "65084c0fd7a98e97ea9a4c6e66dc3bf05823543f97c10eccab9c35a8c00e3755"
+      "sha256": "457be64b86a8a56fba7b3e8179f884e1ae554b10bda9ed85248c499a302e57e3"
     },
     {
       "file": "P6-R2_Effective_Human_Contribution_v0.2.md",
@@ -429,8 +444,8 @@
     },
     {
       "file": "R2_VNext.md",
-      "bytes": 63155,
-      "sha256": "40b29e6c2ea4221393814a98455a92f308c5280b587c7924bbd9e16ad16f5e45"
+      "bytes": 78591,
+      "sha256": "d3b10bc4fbcf4d5712a41ce179f95480697f3ae4d71263d0f631dc47dbc12ae1"
     },
     {
       "file": "R3_VNext.md",
@@ -551,6 +566,76 @@
       "file": "A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.docx",
       "bytes": 2419991,
       "sha256": "2562a58c7b2f198e1393ad58437085e01c79a42abb8690e8fac3cf6828ec68e0"
+    },
+    {
+      "file": "P1_VNext.md",
+      "bytes": 14742,
+      "sha256": "31cc8b3ccfa60ba4cb9db4dcb2281489bbe9f1ea4668b546b0580f70d5a0f8ad"
+    },
+    {
+      "file": "P3_VNext.md",
+      "bytes": 14546,
+      "sha256": "a740b813ab1e8549715419b0f63dd02507751854b136a6ed82de845c462adb5c"
+    },
+    {
+      "file": "P4_VNext.md",
+      "bytes": 13833,
+      "sha256": "fb3512a83410dc528e19b8993d545cbec07a9a562bbbcd5f68d8a950669508a4"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.3.md",
+      "bytes": 72659,
+      "sha256": "317d9b8733803018b504171f21633855b7dec1aea41eb51a59476b4323027701"
+    },
+    {
+      "file": "reproduction/corpus-to-articles/exact_report.json",
+      "bytes": 1788,
+      "sha256": "a03d05635fee56dbaa1b2c4c0d97271a37b1cae16b58470910591e93cf3626c6"
+    },
+    {
+      "file": "reproduction/corpus-to-articles/verify_additions.py",
+      "bytes": 8875,
+      "sha256": "c24b9a6794a4e1c0cd80243cc0c2538660607f1095488e1b15256c8c4b3b493c"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.1.pdf",
+      "bytes": 1939033,
+      "sha256": "861146657f8982b000d83f2708c8cece88784d3fbf456972b402fb529c356954"
+    },
+    {
+      "file": "P1_Obstruction_and_Interface_Sufficiency_v1.1.docx",
+      "bytes": 1820265,
+      "sha256": "b13703583e5ce8d9cd747d26105556142328bc516ff7edaefc4853a95eb18a95"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.6.pdf",
+      "bytes": 1917133,
+      "sha256": "58074adfdbb0219317e2fb5e661976c6c4c46cf591bdf9c8cdd1ed5ac176290b"
+    },
+    {
+      "file": "P3_Minimal_Requalification_QUBO_Ising_v0.6.docx",
+      "bytes": 1779078,
+      "sha256": "e6dacdfd10fda98e1d2dabf35a22d981215ed2b6e5511e5d3b67c8aede360f2a"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.5.pdf",
+      "bytes": 2149928,
+      "sha256": "57a3d05039cd6757f79eaed7b06f1992b38ce29e5ca6aa1a2f9e2cf6bb30b45a"
+    },
+    {
+      "file": "P4_Adaptive_Quantum_Assessment_Requalification_v0.5.docx",
+      "bytes": 4096445,
+      "sha256": "2bff5ea7b24d9f7fa0a106533ca61fc5e3bf274d9cd447a36cd6ccb87078041b"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.3.pdf",
+      "bytes": 563168,
+      "sha256": "d5e25ec5cd5f373ba61f6e0ebadcb6f5fd30744bb3c1229ff1c56a0f2b536b7c"
+    },
+    {
+      "file": "P6-R2_Effective_Human_Contribution_v0.3.docx",
+      "bytes": 142337,
+      "sha256": "d27b69e3e2139bc797be01ab5e89448e8ab8d4658a9812253de912482f4a0a2d"
     }
   ],
   "source_corpus_commit": "4e58ed8f8797ea1a9cfe899614e01a68077bf98a",
@@ -979,5 +1064,158 @@
       "uc21_coherent_states": 48,
       "uc21_admissible_states": 8
     }
+  },
+  "corpus_to_articles_strengthening": {
+    "task": "QEA-T074",
+    "reviewer": "AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206",
+    "source_main_commit": "cc5a1d4c75aec064891fbdb0b42b2b93c4bea986",
+    "source_pr58_head": "1a26d862b48616a803c577e184132a5714b43fbc",
+    "source_pr60_head": "7fc88e2e6970f1d20224bd6e8be08f853255ae79",
+    "source_pr_state": "open, not merged into the source main cut",
+    "units": 4,
+    "body_substitutions": {
+      "P1": 7,
+      "P3": 7,
+      "P4": 7,
+      "R2": 5
+    },
+    "added_native_footnotes": {
+      "R2": 1
+    },
+    "old_native_footnotes_preserved": {
+      "R2": 12
+    },
+    "main_review": "REVISION_HISTORY.md#fortalecimiento-de-los-artículos-desde-el-corpus",
+    "owner_reviews": [
+      "P1_VNext.md",
+      "P3_VNext.md",
+      "P4_VNext.md",
+      "R2_VNext.md"
+    ],
+    "native_review_id": "1PqqW-0oBlSa7ijS67WUlhosaiIbUHTKF82ZnqhHH0kU",
+    "native_r2_review_id": "1Nqd3rzHr_BgeyARMZsy1I8R2JJ8bfTVE74fTWDPzb4M",
+    "native_index_id": "124pQfxVBIIw8jicvnoZY2CvKwmjeGCAHs68Qk05G4JQ",
+    "applied": true,
+    "ready_editorial_pending": 0,
+    "predecessors_preserved": true,
+    "source_corpus_modified": false,
+    "checks": {
+      "scope": "Exact finite mathematical reconstructions; no operational campaign",
+      "counts": {
+        "dynamic_pair_checks": 17496,
+        "dynamic_models": 5832,
+        "lazy_models": 43008,
+        "operator_terminal_traces": 11664,
+        "resource_dual_checks": 22500,
+        "resource_models": 5625,
+        "reservation_interleavings": 6
+      },
+      "dynamic_example": {
+        "initial_blocks": 2,
+        "stable_blocks": 4,
+        "strict_steps": 1,
+        "witness_00_01": [
+          1
+        ]
+      },
+      "lazy_example": {
+        "minimum_cost": 5,
+        "master_solves": 3,
+        "trace": [
+          {
+            "chosen": [],
+            "cost": 0,
+            "witness": [
+              0,
+              1
+            ]
+          },
+          {
+            "chosen": [
+              0
+            ],
+            "cost": 3,
+            "witness": [
+              4,
+              5
+            ]
+          },
+          {
+            "chosen": [
+              2
+            ],
+            "cost": 5,
+            "witness": null
+          }
+        ],
+        "max_solves_in_grid": 5
+      },
+      "certificate_reuse_example": {
+        "old_hazard": "1/200",
+        "new_hazard": "3/500",
+        "old_bound": "5006322640304958201999/102400000000000000000000",
+        "residual_sum": "5006322640304958201999/512000000000000000000000",
+        "corrected_bound": "15018967920914874605997/256000000000000000000000",
+        "actual_new_risk": "57036767372839606287105951/976562500000000000000000000",
+        "corrected_decimal": 0.05866784344107373,
+        "actual_decimal": 0.05840564978978776,
+        "tolerance": "3/50"
+      },
+      "joint_resource_example": {
+        "two_eligible_human_slots": 2,
+        "shared_effect_capacity": 1,
+        "joint_capacity": 1,
+        "after_effect_capacity_expansion": 2
+      },
+      "resource_integrality_gap": {
+        "integral_optimum": 1,
+        "fractional_optimum": "3/2",
+        "dual_prices": [
+          "1/2",
+          "1/2",
+          "1/2"
+        ]
+      },
+      "failures": []
+    },
+    "preservation": {
+      "exact_body_readback": true,
+      "previous_figures_same_bytes": 21,
+      "previous_tables_same_content": 7,
+      "pdf_pages_reviewed": 59,
+      "pages": {
+        "P1": 12,
+        "P3": 12,
+        "P4": 12,
+        "R2": 23
+      }
+    },
+    "previous_file_records": [
+      {
+        "file": "articles.bib",
+        "bytes": 3693,
+        "sha256": "65084c0fd7a98e97ea9a4c6e66dc3bf05823543f97c10eccab9c35a8c00e3755"
+      },
+      {
+        "file": "PUBLICATIONS.md",
+        "bytes": 9494,
+        "sha256": "8b3a4dce15fd05fbaab67ad0df052c3d18e3e82ead56dd6ac1d7f8af64ac0e9c"
+      },
+      {
+        "file": "R2_VNext.md",
+        "bytes": 63155,
+        "sha256": "40b29e6c2ea4221393814a98455a92f308c5280b587c7924bbd9e16ad16f5e45"
+      },
+      {
+        "file": "reproduction/REPRODUCTION.md",
+        "bytes": 5868,
+        "sha256": "e6e1cf41325eaacd9771855e9e39d96ad5af9d013bd288f4bcebd5e8377cb300"
+      },
+      {
+        "file": "REVISION_HISTORY.md",
+        "bytes": 51783,
+        "sha256": "f138944ec5d2c7fe9662a69dcb38ef642d10a5672a4b2ae70ce13fd9ff520565"
+      }
+    ]
   }
 }

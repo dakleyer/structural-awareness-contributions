@@ -408,3 +408,64 @@ Text after — complete applied passage:
 ```text
 | A4-S1: Compatibilidad local, admisibilidad global y recalificación — suplemento UC21 (v0.4; es) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.4.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
 ```
+
+
+# Fortalecimiento de los artículos desde el corpus
+QEA-T074 · AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206 · Iván Abril Palma · SYNC-20261206-QEA-CORPUS-STRENGTH
+Fuente pública fijada: cc5a1d4c75aec064891fbdb0b42b2b93c4bea986. Esta revisión aprovecha y conserva la comparación previa de siete artículos y anexo.
+
+## Resultado de la búsqueda
+Cuatro ampliaciones tienen un objeto nuevo respecto de las ediciones leídas y una prueba completa: suficiencia dinámica para P1; selección por testigos para P3; conservación con holguras verificadas para P4; y capacidad conjunta con recursos compartidos para P6/R2. Se mantienen los otros tres artículos y el anexo. No se repiten sus resultados para aumentar el número de aportaciones.
+
+| Destino | Qué faltaba en su edición anterior | Incorporación que lo fortalece | Beneficio verificable |
+|---|---|---|---|
+| P1 v1.0 → v1.1 | La condición exacta se aplicaba a la pregunta actual; el cambio futuro se explicaba sin síntesis de una memoria estable. | Cociente dinámico, refinamiento más grueso de la interfaz y palabra testigo. | Identifica la distinción que necesita un uso futuro y cómo justificar pedirla. |
+| P3 v0.5 → v0.6 | U/D se construían explícitamente y podían dominar el coste. | Maestro con restricciones generadas por pares conflictivos; terminación y óptimo. | Un certificado une cota inferior, menú suficiente y separación completa sin exigir materializar U. |
+| P4 v0.4 → v0.5 | Restricción y transporte unitario dejaban abierta la reutilización fuera de la cobertura anterior. | Desigualdades con defecto verificado y suma telescópica. | En el ejemplo, la tasa pasa de 0,005 a 0,006 y la prueba reutilizada todavía establece el umbral 0,06. |
+| P6/R2 v0.2 → v0.3 | El contrato exigía reservar o representar recursos compartidos, pero no desarrollaba esa composición. | Asignación binaria con recursos, cota dual, contraejemplo fraccional y reserva por versión. | Distingue dos revisores disponibles de dos intervenciones conjuntamente ejecutables. |
+
+Impacto esperado Alto en las cuatro unidades; riesgo Medio por ampliar resultados matemáticos y sus interfaces; esfuerzo Medio de prueba, contraste, edición y preservación. Los ajustes de edición y procedencia tienen riesgo Bajo. El beneficio se demuestra para los modelos declarados; sus mejoras de rendimiento operacional se comprueban por la ruta de evaluación de cada artículo.
+
+## Cobertura de la búsqueda
+Se examinó el inventario completo del árbol (3247 entradas) y se clasificaron 1886 archivos candidatos de texto, código y datos tras separar publicaciones, snapshots y rutas históricas. Se consultó el catálogo vivo de 53 PR abiertos. La lectura profunda se centró en pruebas y mecanismos pertinentes; el inventario no se presenta como lectura científica de cada fixture.
+Las rutas cubiertas incluyen Ecosystem Positioning, EA/DDS, Structural Awareness, MSCA, Regime Awareness/EWS, contribuciones FG-TIDA/NIST, fuentes QAVA de Drive y PR58/60/72/73/108. Los originales y resultados permanecen en lectura.
+
+## Fuentes contrastadas y decisión de incorporación
+| Fuente y corte | Pasaje/objeto examinado | Decisión |
+|---|---|---|
+| PR60, 7fc88e2e6970f1d20224bd6e8be08f853255ae79 | Formal core §§2–4.1; algoritmos §§2–3: cocientes, refinamiento y separación condicional | Base directa de la ampliación dinámica y del contrato del separador. Sigue abierto, no se promueve como canon. |
+| PR58, 1a26d862b48616a803c577e184132a5714b43fbc | DG1, DG3; API de refinamiento y reserva en el código | Reconstrucción propia de los argumentos y ejemplos en P1/P6; no se importa ni ejecuta el helper externo. |
+| 00M v0.8 y SA-V1–V7, fuente principal fijada | Suficiencia, cambio de pregunta y pares conflictivos ya usados por P1/P3 | Se conserva su función; la iteración por testigos es la ampliación algorítmica explícita. |
+| SA-U5, Mathematical Utility §8 | Ahorro de prueba cualificada, costes de revalidación e integración | Puente económico para P4; no se vuelve a presentar como teorema nuevo de P1/P5. |
+| QAVA, Hilbert-Space Foundations..., 2 páginas, Drive 1UWY17TvPD4MkpFfjkfxo3J8KyJxwROb3 | Teorema 1, ecuaciones 5/6 y significado del registro de fallo | Fuente directa de P4; la holgura es una derivación explícita de esta edición, con atribución. |
+| MSCA Composition & Control §§8–11 | Dependencias materiales, recursos/capacidad y actualización | Contrato material de la composición conjunta de P6. |
+| 00F Success Model Case | Dos posturas locales compiten por capacidad compartida; recorrido positivo de recalificación | Caso operacional que la nueva asignación conjunta puede representar. |
+| 00G Success Model Case | Dependencia de fuentes y control positivo de cambio legítimo | Ya cubierto en la cualificación de evidencia; no se convierte repetición en observación independiente. |
+| SA-E, SA-U, SA-V, SA-O; lectura de rutas, estados y pasajes pertinentes | Existencia/exclusión, coste, fronteras y plasticidad | Se separan capas informacionales, computacionales y de autoridad; no se añade una puntuación universal. |
+| SA-CR §§2–4 y notas de oportunidad colectiva | Conjunción de propiedades, certificado de mejora y evento recibido | Un certificado de oportunidad no determina probabilidad de llegada ni riesgo de fallo; no se inserta en P7 como evidencia predictiva. |
+| Regime Awareness/EWS, índice y contexto | Ventana, observación y cambio de régimen | Orientación de aplicación; no aporta una nueva ley estadística calibrada para P7. |
+| PR108, 8617f0ed29ffe19eb57fb349b9812d928900972f, §§3–5; Theme16 completo | Descubrimiento frente a validación y frontera B/C | R2 ya incorpora la separación y sus fuentes; no se duplica como otra contribución. |
+| PR73, d37545493c1ddc2e90e555a10e58dcbab9e23f7b | Observaciones de auditoría falibles y controles emparejados | Candidato para futuras comparaciones, manteniendo su estado de borrador y sus observaciones adversas; no se transforma en validación de los artículos. |
+| EP Strategy, Gradient Law, Map–Flow y NIST v0.14 | Introducciones, estructura, tesis y secciones de composición/uso | Mantienen contexto, no sustituyen las pruebas de las cuatro ampliaciones. |
+| Dean–Givan 1997; Clarke et al. 2003 | Refinamiento/minimización y marco de contraejemplos de las fuentes primarias | Vecinos metodológicos con atribución; no se publica código, figura o texto extenso de terceros. |
+
+## Contraste y reconstrucción
+Un único programa de reconstrucción, escrito para estas ampliaciones y separado de los programas originales, usa aritmética exacta. Contrasta métodos independientes: partición frente a búsqueda de palabras; maestro por testigos frente a decodificación global; cotas operatoriales frente a trayectorias; enumeración de asignaciones frente a recursión de recursos. Incluye la brecha fraccional de tres recursos y las seis intercalaciones de dos reservas.
+Resultados: {"dynamic_pair_checks":17496,"dynamic_models":5832,"lazy_models":43008,"operator_terminal_traces":11664,"resource_dual_checks":22500,"resource_models":5625,"reservation_interleavings":6}. Cero comprobaciones fallidas. El caso absorbente corregido da cota 0,0586678434410738 redondeada al alza, frente a riesgo exacto aproximado 0,0584056497897878. Se conservan el registro absorbente del ejemplo y la distinción con las comprobaciones generales de efectos terminales no conmutativos.
+
+## Instrucción y orden
+Iván pidió buscar en todas las partes del corpus adiciones que fortalezcan los artículos y mantiene la instrucción de incorporar/publicar las mejoras terminadas. Cada unidad tiene sus textos viejos y propuestos completos, origen, prueba, prioridades y dependencias. Se aplica en nueva edición conservando la fuente exacta y se comprueba que todo lo restante siga igual. Los pares de una misma unidad se incorporan juntos; ningún cambio de fuente canónica, permiso, campaña ni autoría se deduce de esta revisión.
+
+## Pares y fuentes vigentes
+
+Los pares completos están en las únicas VNext propietarias: [P1](P1_VNext.md), [P3](P3_VNext.md), [P4](P4_VNext.md) y [R2](R2_VNext.md#fortalecimiento-desde-el-corpus--r2-v03). La revisión cruzada privada conserva igualmente los 26 pares y la nota, con el predecessor auténtico en old. P2, P5/R1, P7/R3 y A4-S1 mantienen sus ediciones, cuerpos y resultados; el informe explica los candidatos reutilizados y los no incorporados para evitar duplicar aportaciones.
+
+## Comprobación de incorporación
+
+Las cuatro ampliaciones están incorporadas en P1 v1.1, P3 v0.6, P4 v0.5 y P6/R2 v0.3. Son cuatro unidades sustantivas, documentadas mediante 26 sustituciones literales de pasajes y una nota nativa adicional. Cada cuerpo final coincide exactamente con su predecesor más las sustituciones registradas; las doce notas anteriores de R2 se conservan y la nueva queda atribuida a DG3/MSCA.
+
+Se conservaron por identidad binaria las 21 figuras de estas cuatro fuentes y por contenido sus siete tablas. Se revisó la maquetación de las 59 páginas PDF (12, 12, 12 y 23). Las ediciones precedentes siguen íntegras tanto en GitHub como en la carpeta privada old; no se modificaron los programas, resultados ni documentos fuente del corpus.
+
+La reconstrucción estándar comprueba 5.832 modelos de refinamiento (17.496 pares), 43.008 modelos de consultas, 11.664 trazas terminales de operadores, 5.625 modelos de recursos (22.500 controles duales) y seis intercalaciones de reserva, sin comprobaciones fallidas. El informe distingue las trazas terminales de la construcción absorbente de primer paso; son reconstrucciones finitas, no nuevas mediciones de campo.
+
+[Programa y resultados](reproduction/REPRODUCTION.md#corpus-to-articles--four-proved-additions). Los enlaces de PR58 y PR60 fijan sus cabezas abiertas: se atribuye su contribución sin presentar esos PR como incorporados al canon. Los cambios listados están aplicados; no constituyen una cola pendiente.

@@ -1,0 +1,79 @@
+{
+  "scope": "Exact finite mathematical reconstructions; no operational campaign",
+  "counts": {
+    "dynamic_pair_checks": 17496,
+    "dynamic_models": 5832,
+    "lazy_models": 43008,
+    "operator_terminal_traces": 11664,
+    "resource_dual_checks": 22500,
+    "resource_models": 5625,
+    "reservation_interleavings": 6
+  },
+  "dynamic_example": {
+    "initial_blocks": 2,
+    "stable_blocks": 4,
+    "strict_steps": 1,
+    "witness_00_01": [
+      1
+    ]
+  },
+  "lazy_example": {
+    "minimum_cost": 5,
+    "master_solves": 3,
+    "trace": [
+      {
+        "chosen": [],
+        "cost": 0,
+        "witness": [
+          0,
+          1
+        ]
+      },
+      {
+        "chosen": [
+          0
+        ],
+        "cost": 3,
+        "witness": [
+          4,
+          5
+        ]
+      },
+      {
+        "chosen": [
+          2
+        ],
+        "cost": 5,
+        "witness": null
+      }
+    ],
+    "max_solves_in_grid": 5
+  },
+  "certificate_reuse_example": {
+    "old_hazard": "1/200",
+    "new_hazard": "3/500",
+    "old_bound": "5006322640304958201999/102400000000000000000000",
+    "residual_sum": "5006322640304958201999/512000000000000000000000",
+    "corrected_bound": "15018967920914874605997/256000000000000000000000",
+    "actual_new_risk": "57036767372839606287105951/976562500000000000000000000",
+    "corrected_decimal": 0.05866784344107373,
+    "actual_decimal": 0.05840564978978776,
+    "tolerance": "3/50"
+  },
+  "joint_resource_example": {
+    "two_eligible_human_slots": 2,
+    "shared_effect_capacity": 1,
+    "joint_capacity": 1,
+    "after_effect_capacity_expansion": 2
+  },
+  "resource_integrality_gap": {
+    "integral_optimum": 1,
+    "fractional_optimum": "3/2",
+    "dual_prices": [
+      "1/2",
+      "1/2",
+      "1/2"
+    ]
+  },
+  "failures": []
+}
