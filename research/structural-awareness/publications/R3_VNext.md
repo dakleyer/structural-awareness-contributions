@@ -1947,3 +1947,14 @@ Iván Abril Palma · R3 · v0.15 · Preprint ·
 ```
 
 AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206. Iván Abril Palma. QEA-T088. SYNC-20261206-QEA-SCIENTIFIC-VISUALS. La revisión visual es serial del mismo agente; no se presenta como auditoría científica independiente.
+
+
+### Refinamiento de tipografía matemática — misma tanda QEA-T088
+
+Antes de la exportación definitiva se sustituyen únicamente los subíndices escritos con guion bajo por subíndices tipográficos en R3_F02, R3_F03 y R3_F05. Los valores, coordenadas, curvas, unidades, fórmulas y leyendas conservan su significado. El cuerpo del artículo no cambia. Preparación de referencia: 4732d00af878c84828cc6c997f0ca6dee4fe3d57.
+
+| Figura | PNG antes SHA256 | PNG después SHA256 |
+|---|---|---|
+| R3_F02 | `81485a64eea62353d8652430cd3112151bcab60290f5fb543bb41d4ca97b9fd5` | `839ef994f91a27830d9706402195d7c020d9983208f48a9a883484f2796222d9` |
+| R3_F03 | `8ffbd82cd4d8f5db644460f5e9d94aa29825faf93a8ee924bfac7f88db54190d` | `ea8ea8108d69bc24fe851f63a6c44b01866277575ba46f354b9af5ea79203bd1` |
+| R3_F05 | `1e63dcd9a5f2fa5a5726d51e94c2a6b995d0bc75529bfe8d8a2cbcf317760c80` | `0c79e84740e1d16220d050c4e8748977c08ea7f5e95380d660b0a47c656fddbf` |

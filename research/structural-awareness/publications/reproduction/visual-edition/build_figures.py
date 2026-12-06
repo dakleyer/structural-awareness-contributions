@@ -58,7 +58,10 @@ class SVG:
   self.line(38,111,1162,111,C['grid'],1.4)
  def add(self,x):self.s.append(x)
  def text(self,x,y,t,size=25,color=None,weight=400,anchor='start'):
-  self.add(f'<text x="{x}" y="{y}" fill="{color or C["ink"]}" font-family="Arial, DejaVu Sans, sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{escape(str(t))}</text>')
+  label=escape(str(t))
+  for token,base,sub in [('R_quality','R','quality'),('R_acq','R','acq'),('B_obs','B','obs'),('n_F','n','F')]:
+   label=label.replace(token,base+'<tspan baseline-shift="sub" font-size="75%">'+sub+'</tspan>')
+  self.add(f'<text x="{x}" y="{y}" fill="{color or C["ink"]}" font-family="Arial, DejaVu Sans, sans-serif" font-size="{size}" font-weight="{weight}" text-anchor="{anchor}">{label}</text>')
  def multi(self,x,y,lines,size=24,color=None,weight=400,anchor='start',leading=1.35):
   for i,t in enumerate(lines):self.text(x,y+i*size*leading,t,size,color,weight,anchor)
  def rect(self,x,y,w,h,fill=None,stroke=None,r=5,lw=1.5):

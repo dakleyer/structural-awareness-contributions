@@ -324,13 +324,13 @@
       "key": "R3_F02",
       "paper": "R3",
       "role": "redrawn exact construction",
-      "svg_sha256": "99387ed2f736b075e91e919cec6ff68bdbd582215627196d7df686950f0a9436"
+      "svg_sha256": "7f841dfc624e53a9da175c776cc044f74742d29c0ebb49c92f182c898504e5ca"
     },
     {
       "key": "R3_F03",
       "paper": "R3",
       "role": "redrawn exact construction",
-      "svg_sha256": "85f8b177b198c68ab6ccd4fb6df02fcb293fafd95d01d7d36457b532597fa555"
+      "svg_sha256": "829176a2dfd586d04274ad5f74871c16130a306fee5f7899720ced023ebdabbb"
     },
     {
       "key": "R3_F04",
@@ -354,7 +354,7 @@
       "key": "R3_F05",
       "paper": "R3",
       "role": "new scientific exhibit",
-      "svg_sha256": "af4c99d30531cf0490dacc8ef1e24d5328e2cd68efd8a46b2ef184f8cfbe48ef"
+      "svg_sha256": "0d4035fe174858ffd5a164ce43f94c6b628768e941184d3320feaea1c1845fb8"
     }
   ],
   "total": 43,
