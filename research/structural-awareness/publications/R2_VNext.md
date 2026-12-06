@@ -1111,48 +1111,10 @@ El cuerpo coincide con las sustituciones previstas; figuras, tablas, notas, sub�
 AGENT-IVAN-CODEX-QEA-EDITORIAL-PREMIUM-20261206. QEA-T085. Iván Abril Palma. SYNC-20261206-QEA-PREMIUM. Revisión serial de fidelidad y edición.
 
 
-## Composición editorial premium — QEA-T087 · preparada
+## Composición premium aplicada — QEA-T087
 
-Iván solicita una nueva pasada de composición, con bloques y recuadros bien resueltos, para los siete artículos y el suplemento. Se trabaja sobre [v0.11](https://docs.google.com/document/d/1S16b7ydc2_PiEKXmgwvU_UOYQuhzhATLZ7OCt2jAJyo/edit), cuyo cuerpo coincide con la edición publicada 1abf68ea508fab3a838c18045eef62f8e0eef31d. Se conserva el predecesor auténtico en old antes de crear la nueva edición y esta VNext en el commit anterior. Se reutiliza este expediente.
+6 de diciembre de 2026. Edición v0.12: [PDF completo](P6-R2_Effective_Human_Contribution_v0.12.pdf), [DOCX editable](P6-R2_Effective_Human_Contribution_v0.12.docx), [fuente nativa actual](https://docs.google.com/document/d/1GkbJISg1E_Rya7pv7pMpAYtwVd2hnNQzY-pHaxineRQ/edit). Se conserva el [predecessor auténtico v0.11](https://docs.google.com/document/d/1S16b7ydc2_PiEKXmgwvU_UOYQuhzhATLZ7OCt2jAJyo/edit) con su identidad original.
 
-**Antes:** guía inicial en párrafos abiertos; entradas de resultados sin marcador lateral común; tablas con estilos de cabecera y alineación diferentes; anclaje de figuras y leyendas desigual.
+La tesis y la aportación existentes quedan reunidas en un recuadro de apertura. Los resultados seleccionados se distinguen con una regla lateral discreta; las tablas usan cabecera oscura, filas alternas y cabecera repetida; las figuras mantienen su relación con las leyendas. Se revisó el PDF completo y se comprobó la igualdad del cuerpo científico, tablas, figuras, notas, subíndices y destinos de enlaces. Los únicos reemplazos de texto identifican la nueva edición en la apertura y el pie.
 
-**Después:** un recuadro inicial con borde fino y fondo claro que conserva tesis, aportación y conclusión; entrada de los resultados distinguida por línea lateral discreta; tablas de cabecera oscura y texto blanco, bandas suaves, padding uniforme y cabecera repetida; números alineados al final y prosa al inicio; figuras conservadas con sus leyendas. Se mantienen los márgenes y las familias del cuerpo de cada artículo, los subíndices, fuentes y objetos originales. Los cambios de contenido se limitan a identificar la edición en cabecera y pie.
-
-**Prioridad Primera. Impacto Alto** en orientación y lectura; **riesgo Bajo de contenido y Medio de paginación**, resuelto con cotejo literal y revisión visual de todas las páginas; **esfuerzo Alto** de verificación y entrega. Dependencia: aplicar contra la fuente identificada, preservar sus objetos y revisar el nuevo flujo de tablas, figuras y recuadros. Autorización de Iván: pasada de edición premium y publicación de los artículos terminados.
-
-### LAYOUT-R2-EDITION
-
-Identificar la nueva composición editorial sin cambiar su contenido científico. Ubicación: párrafo identificador inicial, con coincidencia literal única comprobada.
-
-**Texto antes — completo**
-
-```text
-Public preprint v0.11 | 6 December 2026 | R2, second additional article / programme P6
-```
-
-**Texto después — propuesto completo**
-
-```text
-Public preprint v0.12 | 6 December 2026 | R2, second additional article / programme P6
-```
-
-### LAYOUT-R2-FOOTER
-
-Mantener la identificación del pie consistente con la edición; conservar el campo de página existente. Ubicación: pie de edición; el campo automático de página no se sustituye.
-
-**Texto antes — completo**
-
-```text
-Iván Abril Palma · R2 · v0.11 · Preprint
-```
-
-**Texto después — propuesto completo**
-
-```text
-Iván Abril Palma · R2 · v0.12 · Preprint
-```
-
-15 objetos/rangos de composición delimitados en el modelo nativo. Sus estilos anteriores y posteriores completos se incorporarán al historial acumulativo tras aplicación. No se modifica la formulación, prueba, cifra, referencia ni interpretación de los resultados.
-
-AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206. QEA-T087. Iván Abril Palma. SYNC-20261206-QEA-PREMIUM-LAYOUT. Estado: preparado para aplicar y verificar bajo autorización vigente.
+Los pares literales y los estilos anteriores/posteriores aplicados pasan al [historial acumulativo](REVISION_HISTORY.md#premium-composition--qea-t087). Esta tanda está aplicada y verificada; no queda en la cola pendiente. Las auditorías y propuestas anteriores ajenas a esta tanda permanecen visibles. Autor/revisor de esta pasada: AGENT-IVAN-CODEX-QEA-PREMIUM-LAYOUT-20261206 (misma revisión serial, no auditor independiente). Iván Abril Palma. QEA-T087. SYNC-20261206-QEA-PREMIUM-LAYOUT.
