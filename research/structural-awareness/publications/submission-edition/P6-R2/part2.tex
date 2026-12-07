@@ -1,0 +1,132 @@
+% ================================================================== 4
+\section{Exact capacity and a bottleneck certificate}\label{sec:capacity}
+
+\subsection{Theorem 1 --- Qualified-capacity deficiency}\label{sec:thm1}
+
+For $T\subseteq J$, let $N_E(T)$ be all slots adjacent to at least one obligation in $T$. Define the largest capacity deficiency and the maximum number of served obligations:
+\begin{equation}\label{eq:def}
+\defi(E)=\max_{T\subseteq J}\bigl(|T|-|N_E(T)|\bigr),\qquad \nu(E)=\text{maximum matching size.}
+\end{equation}
+
+\begin{theorem}[Qualified-capacity deficiency]\label{thm:hall}
+The empty set makes $\defi(E)\ge 0$. Under the unit-review contract:
+\begin{equation}\label{eq:hall}
+\begin{gathered}\nu(E)=|J|-\defi(E).\\ \text{Full intervention coverage exists exactly when } |N_E(T)|\ge|T| \text{ for every } T\subseteq J.\end{gathered}
+\end{equation}
+\end{theorem}
+\begin{proof}
+Every matching leaves at least $|T|-|N_E(T)|$ obligations unmatched within $T$, so $\nu(E)\le|J|-\defi(E)$. Add $\defi(E)$ artificial slots adjacent to every obligation. Each nonempty $T$ then has at least $|T|$ neighbours. Hall's theorem gives a matching covering $J$ in the augmented graph. Removing the artificial slots leaves at least $|J|-\defi(E)$ real assignments. Both bounds coincide~\citep{Hall1935}.\footnote{Philip Hall, ``On Representatives of Subsets,'' Journal of the London Mathematical Society s1-10, no.~1 (1935):26--30, \url{https://doi.org/10.1112/jlms/s1-10.37.26}; original paper scan, \url{https://deltadbu.github.io/UCAS_algorithm_course/Lectures/Hall1935.pdf}, Theorem 1. Equation (2) is a deficiency application of the classical result, with proof supplied in the text.}
+\end{proof}
+
+A deficient subset is a decision-relevant certificate: it names obligations competing for too few compatible opportunities. A system can have more total person-minutes than review demand and still fail that certificate. Conversely, an explicit matching supplies an executable allocation under the declared slot model. Classical network-flow methods can produce both the assignment and a cut witness~\citep{FordFulkerson1956,Kuhn1955,EdmondsKarp1972}.\footnote{L.~R. Ford, Jr., and D.~R. Fulkerson, ``Maximal Flow Through a Network,'' Canadian Journal of Mathematics 8 (1956):399--404, \url{https://doi.org/10.4153/CJM-1956-045-5}; original paper, \url{https://www.cs.yale.edu/homes/lans/readings/routing/ford-max_flow-1956.pdf}, \S1. The source supplies the classical flow--cut method.}
+
+\subsection{Aggregate capacity can conceal an arbitrarily large shortage}\label{sec:aggregate}
+
+Consider $n$ specialist obligations, one eligible specialist slot, and any number $m$ of general slots that cannot serve them. The total nominal slot count $1+m$ can exceed $n$ by an arbitrary factor, while $\nu(E)=1$ and $\defi(E)=n-1$. Increasing only the general pool leaves the exact shortage unchanged. This separation is a property of qualification and allocation, rather than a failure to count enough people.
+
+The design consequence is precise: capacity expansion must increase the eligible slots available to a deficient set of obligations. This set and its eligible slots are the graph's deficient neighbourhood.
+
+More dashboards, acknowledgements or unqualified reviewers leave the missing constraint unchanged. Better context packaging, a qualified specialist, an earlier reserved slot or a permitted effect path can change an edge or a slot---and therefore change the certificate.
+
+\subsection{Scope of the exact result}\label{sec:scope}
+
+Equation~\eqref{eq:hall} is a Hall-deficiency application, not a new general matching theorem. The paper's intervention contract determines which graph is legitimate: an edge must mean a whole useful intervention can fit its information, authority and timing conditions. This contract makes a familiar exact result usable without interpreting a workload estimate as a complete scheduling proof. For richer workloads, the component should report the schedule it actually proves, a conservative bound or an unresolved result.
+
+% ================================================================== 5
+\section{Unresolved eligibility and deadline assurance}\label{sec:unresolved}
+
+\subsection{Theorem 2 --- Two graphs preserve what is unknown}\label{sec:thm2}
+
+Let $E^-$ contain established eligible edges and let $E^+$ additionally contain all materially possible edges in the declared candidate universe. The actual graph $E^*$ satisfies $E^-\subseteq E^*\subseteq E^+$. An unknown competence, authority, input or timing fact may prevent an edge from entering $E^-$ without establishing its absence from $E^+$. For an unrestricted edgewise-uncertainty model every intermediate graph is admitted. Known dependencies between unresolved facts may instead restrict that family; the two bounds remain sound but need not give a complete uncertainty characterization.
+
+\begin{theorem}[Two graphs preserve what is unknown]\label{thm:twographs}
+\begin{equation}\label{eq:twographs}
+\nu(E^-)\le\nu(E^*)\le\nu(E^+).
+\end{equation}
+Therefore: if $\nu(E^-)=|J|$, the known witness establishes full coverage; if $\nu(E^+)<|J|$, even the most favourable resolution cannot cover $J$; otherwise these certificates leave coverage unresolved.
+\end{theorem}
+\begin{proof}
+A matching in a subgraph is also a matching in every containing graph. Apply this twice. Under unrestricted edgewise uncertainty, the endpoint graphs themselves are admitted, so the intermediate case permits both insufficient and complete coverage. With additional dependence constraints, those constraints may strengthen the conclusion.
+\end{proof}
+
+Under unrestricted edgewise uncertainty, the third case preserves both alternatives: insufficient coverage and full coverage. It is not a synonym for absence. A material option outside the candidate universe also prevents a proven-unavailability conclusion unless the model justifies excluding it. AVAILABLE versus DEGRADED is then a receiving-policy distinction based on margins, fallback and other established conditions; equation~\eqref{eq:twographs} does not invent another runtime state.
+
+\subsection{Information acquisition can restore a justified decision without adding staff}\label{sec:acquisition}
+
+Suppose the known graph covers six of eight obligations, while the possible graph covers all eight. Now establish that two existing specialist slots have valid authority and current context. Promoting the required edges into $E^-$ establishes a complete route without adding staff.
+
+Investigation may instead rule out those edges. If the upper graph then falls short, unavailability is established. Either finding is more informative than assigning unknown eligibility an arbitrary zero or one.
+
+Evidence acquisition itself consumes time and work. A qualification obtained after the slot's start may no longer establish that slot. Recompute the graph against the remaining window and record the acquisition cost. This is the connection to R01: information can be the scarce resource that determines which apparently available human capacity can actually be used.
+
+The useful acquisition target is the unresolved fact that changes a binding neighbourhood. In the eight-obligation construction, four specialist slots are established and two further fixed slots, $[5,10]$ and $[10,15]$, depend on one unresolved authority record; both are five-minute opportunities and the inquiry has its own reserved resource.
+
+Evidence completed at minute 1 can establish both and raise known coverage from six to eight. Evidence completed at minute 6 cannot establish the already-started first slot, leaving coverage at seven. Resolving an unrelated general-pool fact leaves coverage at six.
+
+The acquisition plan compares the updated matching bounds after paying its own time and resource costs and removing opportunities that expire during the inquiry.
+
+\subsection{A joint deadline bound}\label{sec:deadline}
+
+Suppose queue, service and downstream effect delays have upper bounds $q_i$, $s_i$ and $a_i$, with failure probabilities at most $\varepsilon_Q$, $\varepsilon_S$ and $\varepsilon_A$ under a shared conditioning model. The union bound gives
+\begin{equation}\label{eq:deadline}
+\Prob(\text{queue}+\text{service}+\text{effect}\le q_i+s_i+a_i)\ge 1-\varepsilon_Q-\varepsilon_S-\varepsilon_A.
+\end{equation}
+
+No independence is required. A useful edge may be certified at the receiving assurance level when its start plus the summed bound fits the effect deadline and the declared total failure allowance is acceptable. Two marginal 95\% timing bounds alone supply only a 90\% guaranteed joint coverage by this argument. Deterministic slot reservations or a dependence-aware joint model can give a stronger witness. A review-completion estimate still needs the downstream effect allowance where the operation requires an effect.
+
+\subsection{Sharp whole-schedule assurance}\label{sec:schedule}
+
+Let $M$ be a complete matching selected using frozen pre-outcome information $D$. Suppose each chosen route has a conditional execution-failure bound $\Prob(\text{failure on }e\mid D)\le\varepsilon_e$ valid for that selection. Then
+\[
+\Prob(\text{all selected interventions complete usefully}\mid D)\ge\max\Bigl\{0,\;1-\sum_{e\in M}\varepsilon_e\Bigr\}.
+\]
+\begin{proof}
+A failure of complete useful execution lies in the union of the selected route failures. The conditional union bound proves the result. Its lower bound is sharp with only these marginal restrictions: disjoint failure events attain $1-\sum\varepsilon_e$ when the sum is at most one; failure events covering the whole probability space attain zero when the sum is at least one.
+\end{proof}
+
+Two individual 95\% guarantees permit only 90\% guaranteed joint completion, and eight permit only 60\%. A complete matching certifies allocation; the conditional execution bounds certify the reliability claimed for that allocation. Deterministic reservations and stronger joint evidence can improve the latter certificate.
+
+% ================================================================== 6
+\section{From a performed review to an applied contribution}\label{sec:contribution}
+
+\subsection{A contribution record with an observable route into the decision}\label{sec:record}
+
+A contribution record connects five events. The request states the distinction or judgment required. The examination records alternatives explored, evidence obtained or challenged, assumptions tested and relevant context. The review result then states what is confirmed, revised, blocked or unresolved, with reasons.
+
+The receiving decision records how it used that result under its own authority and scope. Finally, the action and effect record establishes whether the intervention reached the relevant operation within its useful horizon. Together, these events let a reader follow the contribution from request to effect.
+
+This record can support several real forms of contribution. A reviewer may add a new observation, expose a dependence between supposedly independent assessments, identify a material context change, recover a legitimate alternative, or give a reasoned confirmation after disconfirming tests. A HOLD can be the appropriate review result, while still failing a separate delivery target. The record preserves these outcomes instead of reducing them to a changed answer string.
+
+A reusable record contains the decision and input-version references; the review question; source and alternative references; the proposed distinction or confirmation; receiving uptake or the reason for rejection; authority and validity; review, action and effect timestamps; and the human and machine work charged.
+
+This can be a concise structured record. Its purpose is to show the contribution's path. Word count, disagreement with a model and the length of a reasoning transcript are not the target variables.
+
+Provenance establishes who or what supplied an item under a declared process. Content assessment establishes its evidential and contextual support. Uptake establishes a relation to a decision. A causal comparison evaluates what difference the review process made. Maintaining these links supports credit without treating identity, permission or originality as interchangeable findings.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/R2_fig1.pdf}
+\caption{A contribution becomes inspectable through request, examination, review result, receiver uptake and observed effect. The comparison branch freezes a baseline and assesses outcomes under a declared intervention. The diagram is an evidence architecture, not a model of private human cognition.}\label{fig:record}
+\end{figure}
+
+\subsection{Proposition 3 --- Approval records do not identify causal contribution}\label{sec:prop3}
+
+\begin{propn}{3}\label{prop:3}
+Consider the restricted observation $O$ consisting of a reviewer identity, an approval event and the final accepted outcome $Y=1$, with the human route always used. Two potential-outcome models produce that same observation. In model A, $Y(0)=Y(1)=1$: removing the route would leave the outcome unchanged. In model B, $Y(0)=0$ and $Y(1)=1$: the route changes it. Thus the same observed record is compatible with a causal difference of zero or one. No statistic of that restricted record identifies which effect occurred.
+\end{propn}
+
+A richer trace can establish what review was performed and what evidence entered the decision. Its causal interpretation still depends on the comparison assumptions. A supplied final answer's rarity or coherence cannot repair a missing counterfactual merely by being multiplied into a score. The constructive response is to specify the intervention and preserve an appropriate alternative process, rather than equating a signature with a contribution or equating agreement with an absence of thought.
+
+\subsection{Proposition 3A --- Sharp limits from all-treated outcomes}\label{sec:prop3a}
+
+\begin{propn}{3A}\label{prop:3A}
+Suppose all $N$ units receive the review process and their actual binary outcomes $Y_i(1)$ are scored, with $S_1=\sum_i Y_i(1)$. Under the potential-outcome contract of Section~\ref{sec:causal}, the exact compatible finite-population effects are
+\[
+\bigl\{(S_1-k)/N:\ k=0,\dots,N\bigr\}.
+\]
+\end{propn}
+\begin{proof}
+The untreated binary outcomes have a sum $k$ between zero and $N$. Every such $k$ is attainable by assigning exactly $k$ untreated outcomes equal to one, while leaving every observed treated outcome unchanged.
+\end{proof}
+
+Writing $q=S_1/N$, the interval $[q-1,q]$ is the convex hull of that finite set, and both endpoints are attained. For $N=4$ and three treated successes the exact effects are $-1/4$, $0$, $1/4$, $1/2$ and $3/4$. Even complete treated success permits zero causal benefit. In a population-law formulation with observed treated mean $q$, the sharp identified interval is $[q-1,q]$. If independent comparator evidence bounds the untreated mean in $[\ell,u]$, it sharpens to $[q-u,q-\ell]$. These are bounded-outcome identification results in the tradition of Manski~\citep{Manski1990}.\footnote{Charles F. Manski, ``Nonparametric Bounds on Treatment Effects,'' American Economic Review 80, no.~2 (May 1990): 319--323. \url{https://ipcid.org/evaluation/outros_temas/Manski\%20-\%20Nonparametric\%20Bounds.pdf}} Scored useful outcomes establish $q$; an approval event alone does not. This makes the missing comparison quantitatively explicit.

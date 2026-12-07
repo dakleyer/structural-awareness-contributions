@@ -218,4 +218,5 @@ The five new editions account for 1,567 native paragraphs and 32 figures. Their 
 
 - P7 / R3 — journal-style typeset edition with redrawn figures and extended bibliography (52 references): [`submission-edition/P7-R3/`](submission-edition/P7-R3/README.md) · [PDF](submission-edition/P7-R3/P7-R3_Prospective_Warning_Submission_Edition_v0.16.pdf)
 - P5 / R1 — journal-style typeset edition, author's text unchanged, redrawn figures, verified references: [`submission-edition/P5-R1/`](submission-edition/P5-R1/README.md) · [PDF](submission-edition/P5-R1/P5-R1_Information_Acquisition_Frontiers_Submission_Edition_v0.13.pdf)
+- P6 / R2 — journal-style typeset edition, author's text unchanged, redrawn figures, verified references: [`submission-edition/P6-R2/`](submission-edition/P6-R2/README.md) · [PDF](submission-edition/P6-R2/P6-R2_Effective_Human_Contribution_Submission_Edition_v0.14.pdf)
 - Edit log of every change made by Claude (readable and submission editions): [`readable-edition/EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf`](readable-edition/EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf)

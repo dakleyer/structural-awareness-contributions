@@ -1,0 +1,209 @@
+% ================================================================== 7
+\section{A causal comparison that can test the contribution}\label{sec:causal}
+
+\subsection{Estimand and randomization unit}\label{sec:estimand}
+
+For an eligible experimental population of $N$ units, define $Y_i(1)$ and $Y_i(0)$ for a predeclared outcome under a specified human-review process and its frozen comparator. A unit may be a task, team or complete shift. Shared reviewers create interference between tasks through queues and availability, so randomization should use a cluster that contains the material capacity interactions, or model them explicitly~\citep{HudgensHalloran2008}.
+
+For binary or numerical outcomes on an agreed scale, the finite-population average treatment effect is $\tau=N^{-1}\sum_i[Y_i(1)-Y_i(0)]$. It measures the effect of the complete assigned process, including its access and workflow. An exclusive cognitive effect of the human requires a more specific design that separates those ingredients. Both the human-only and AI-only comparators can be needed to assess complementary team performance~\citep{Rubin1974,SplawaNeyman1990,ImbensRubin2015}.\footnote{Donald B. Rubin, ``Estimating Causal Effects of Treatments in Randomized and Nonrandomized Studies,'' Journal of Educational Psychology 66, no.~5 (1974):688--701, \url{https://doi.org/10.1037/h0037350}; Harvard repository record \url{https://dash.harvard.edu/entities/publication/73120378-82c0-6bd4-e053-0100007fdf3b}. The potential-outcome distinction is classical; the finite estimator proof is stated here.}
+
+\subsection{Proposition 4 --- A finite randomized estimator}\label{sec:prop4}
+
+\begin{propn}{4}\label{prop:4}
+Assume consistent observation of the assigned outcome, no unmodelled cross-unit interference and assignment $Z_i$ independent of potential outcomes, with known probability $0<e_i<1$. Then
+\begin{equation}\label{eq:ipw}
+\hat\tau=N^{-1}\sum_i\Bigl[\frac{Z_iY_i}{e_i}-\frac{(1-Z_i)Y_i}{1-e_i}\Bigr]\ \text{is unbiased for }\tau.
+\end{equation}
+\end{propn}
+\begin{proof}
+Consistency gives $Z_iY_i=Z_iY_i(1)$. Independence and $\Expect[Z_i]=e_i$ imply $\Expect[Z_iY_i/e_i]=Y_i(1)$. The corresponding control expectation is $Y_i(0)$. Subtract and average.
+\end{proof}
+The estimator supplies an explicit identification route; observational implementations must state the additional assumptions supporting their alternative identification strategy~\citep{Horvitz1952}.
+
+Outcomes should separately retain decision quality, material violations, change detection, requalification, successful recovery, delay and human burden. A declared utility may summarize compatible outcomes after hard constraints have been checked. The comparison reports both actual workload and error exposure; a shorter review trace alone is not a benefit. Human review that increases overreliance or uses scarce specialist time without improving the required outcome must remain visible.
+
+\subsection{Four comparison conditions and a falsifier}\label{sec:conditions}
+
+A bounded study can compare: the frozen AI-only process; nominal confirmation; independently evidenced human examination; and unusual but incoherent candidate responses as a noise control. Where justified, a competent non-human information or verification route is an additional peer. Equal opportunities, preparation and budgets are specified, with route-specific capabilities identified rather than hidden.
+
+A result supports a distinct contribution when the documented mechanism adds a relevant basis, that basis is used appropriately, and the controlled outcome improves or an important assurance requirement is met under the declared comparison. If a matched AI-only route routinely supplies equivalent coherent alternatives at the same or lower full burden, the claimed human-route differential is reduced. If a human review independently confirms an already sound decision, the trace can evidence that examination even when the average outcome effect is zero. These are different conclusions, both worth recording.
+
+% ================================================================== 8
+\section{A bounded discovery--verification asymmetry}\label{sec:discovery}
+
+\subsection{Proposition 5 --- A supplied witness and bounded discovery}\label{sec:prop5}
+
+The fourth Theme 16 comment motivates a testable distinction between finding a relevant candidate and verifying a supplied one. An elementary oracle model makes one version precise. There are $M$ candidate locations and one valid target chosen uniformly. A classical discovery procedure can query candidates; a failed test reveals only that candidate's failure. Before the target is found, the remaining locations are symmetric. A supplied candidate is checked by one call to the same validity oracle.
+
+\begin{propn}{5}\label{prop:5}
+For oracle-confirmed discovery, success requires a positive validity response. Any adaptive procedure allowed at most $b$ distinct tests, with $0\le b\le M$, succeeds with probability at most $b/M$; testing $b$ distinct locations attains equality. If the endpoint instead allows one final untested candidate identification, the sharp success bound is $\min\{1,(b+1)/M\}$.
+\end{propn}
+\begin{proof}
+Fix the world-independent random seed and follow the all-failure history. At most $b$ locations are tested. Only targets in that list can produce a positive response. A final untested output can add at most one further successful world. Testing $b$ distinct locations and returning another location after all failures attains the identification bound. With $b=M-1$, the last remaining location is identified with certainty; a positive oracle confirmation has a different endpoint. Averaging over the seed proves both bounds. For a known nonuniform prior, the corresponding optima are the sums of the $b$ and $\min(M,b+1)$ largest target probabilities. A supplied valid target requires one validation call.
+\end{proof}
+
+The route comparison preserves the same endpoint and charges witness production or retrieval as well as validation. The two exact frontiers isolate what a supplied candidate changes without attributing a general complexity law to human thought.
+
+This is a black-box search illustration, not a computational-complexity lower bound for human thought or a cryptographic claim. It isolates the information advantage of a supplied witness. A fair route comparison also charges its production or retrieval cost, and another machine or authoritative source may supply it. The empirical question is whether a human review supplies a useful candidate within the declared budget that the matched baseline fails to discover, and whether the validity checks themselves are adequate.
+
+\subsection{How to test the research direction}\label{sec:testdirection}
+
+Before receiving the human candidate, freeze the generative baseline, retrieval access, sampling policy, candidate-equivalence criterion and compute/time budget. Then assess distinctiveness and coherence using separately declared instruments.
+
+Measure the work needed for verification, the baseline's discovery of an equivalent candidate, receiving uptake and decision outcomes. A string's likelihood alone does not measure semantic novelty, human origin or value. The supplied-witness comparison gives the proposed playground a concrete cost-and-outcome question, while the broader measurement constructs remain open to validation.
+
+% ================================================================== 9
+\section{Architectural recovery of the capacity that matters}\label{sec:recovery}
+
+\subsection{A bounded task ledger}\label{sec:ledger}
+
+Within a validated scope, $H_{\mathrm{total}}=H_{\mathrm{GIC}}+H_{\mathrm{NEO}}+H_{\mathrm{ACW}}$ records mutually exclusive person-time. Modifiers such as avoidable AI-output validation, waiting/rework or transitional compensation annotate episodes; they do not add another copy of their hours. The corresponding source measures include $\mathrm{HICR}_{\mathrm{time}}=H_{\mathrm{GIC}}/H_{\mathrm{total}}$ and $\mathrm{HID}_{\mathrm{observed}}=H_{\mathrm{ACW}}/H_{\mathrm{total}}$. Raw hours remain visible so an unrelated increase in the denominator cannot manufacture an improvement.
+
+A bounded counterfactual identifies which ACW can actually be removed under current quality, authority, legal and safety requirements. The source programme grades evidence from demonstrated operational benchmarks, working prototypes and qualified expert attestations. Necessary oversight is preserved. If the recoverable amount lies in $[L,U]$, the analysis retains that interval instead of supplying an unsupported midpoint.
+
+Time saved becomes effective capacity only if it can be used. The source coefficient $\rho_{\mathrm{inf}}$ tracks this distinction: it separates releasable time from capacity actually returned to genuine contribution. The F-HICT expression adds $\rho_{\mathrm{inf}}H_{\mathrm{releasable}}/H_{\mathrm{total}}$ to the observed contribution share.
+
+An intervention may free time that remains idle, moves to another burden or cannot be used for the required skill. A measured recovery claim therefore follows released capacity through qualification, allocation and application, beyond the initial automation time saving.
+
+\subsection{Proposition 6 --- Recovery must repair every remaining deficient set}\label{sec:prop6}
+
+\begin{propn}{6}\label{prop:6}
+Let $E$ be the base intervention graph and $E'$ an extended graph after a redesign, with the original obligations retained. Removing compensatory work preserves intervention feasibility if every original eligible slot remains reproducible with its previous authority, information and useful timing, so that $E$ is a subgraph of $E'$ on those resources. Then $\nu(E')\ge\nu(E)$. Full recovery occurs exactly when $\defi(E')=0$.
+
+For an original deficient set $T$, any successful repair must supply at least $|T|-|N_E(T)|$ additional distinct eligible slots in its expanded neighbourhood, or legitimately change the original task contract.
+\end{propn}
+\begin{proof}
+Monotonicity follows by retaining an original matching. Full recovery is equation~\eqref{eq:hall}. If the repaired neighbourhood of $T$ still has fewer than $|T|$ distinct slots, its obligations cannot all be assigned.
+\end{proof}
+Satisfying one old bottleneck alone is not a universal sufficiency test: the repaired graph must satisfy every subset constraint.
+
+This gives a direct engineering criterion for selecting a repair. Release or create qualified time at a binding bottleneck; improve information or applicability so an existing slot becomes eligible; or redesign the service so the same required outcome needs less compensatory work. A different mandate or a weaker quality target is a different comparison. A mandatory new review can also remove usable time; its overhead is included before claiming preservation.
+
+\subsubsection{Proposition 6A --- Exact minimum-cost qualified recovery}\label{sec:prop6a}
+
+Let $S_0$ be the existing slots and $S_+$ independently activatable candidate slots. The complete candidate calendar is physically compatible, eligibility is established, and activating a slot preserves the other admitted opportunities. Charge each candidate a nonnegative cost $c_s$ in one declared unit, including its activation work; existing slots have incremental cost zero. For target cardinality $m$, define $\kappa_m(E)$ as the least total slot cost of an eligible matching of size $m$, with $+\infty$ when none exists.
+
+\begin{propn}{6A}\label{prop:6A}
+$\kappa_m(E)$ is the value of an integral minimum-cost flow: source\,$\to$\,\allowbreak obligations\,$\to$\,\allowbreak slots\,$\to$\,\allowbreak sink, unit capacities, and cost $c_s$ on slot$\to$sink. Full recovery is feasible within budget $B$ exactly when $\kappa_{|J|}(E)\le B$.
+\end{propn}
+\begin{proof}
+Every eligible matching gives a unit flow of the same cardinality and cost. Integral flow decomposition gives the converse. Unit capacities and integral network-flow constraints admit an integral optimum. Thus a least-cost flow is an executable assignment. This uses classical minimum-cost-flow theory, including Ford and Fulkerson's primal--dual allocation method~\citep{FordFulkerson1957}.\footnote{L.~R. Ford Jr. and D.~R. Fulkerson, ``A Primal--Dual Algorithm for the Capacitated Hitchcock Problem,'' Naval Research Logistics Quarterly 4, no.~1 (1957): 47--54, \url{https://doi.org/10.1002/nav.3800040109}. Original RAND research memorandum RM-1798 (1956): \url{https://www.rand.org/pubs/research_memoranda/RM1798.html}.}
+\end{proof}
+
+For full coverage, a cost certificate is
+\[
+\text{maximize}\ \sum_i u_i-\sum_s v_s,\quad\text{subject to}\ u_i-v_s\le c_s\ \text{on eligible edges},\ v_s\ge 0\ \text{and}\ u_i\ \text{unrestricted.}
+\]
+
+A matching and feasible dual with the same value certify minimum repair cost. With fixed slots and costs and $E^-\subseteq E^*\subseteq E^+$, $\kappa_m(E^+)\le\kappa_m(E^*)\le\kappa_m(E^-)$. Hence $\kappa_m(E^-)\le B$ establishes budget-feasible recovery, while $\kappa_m(E^+)>B$ rules it out; the remaining case preserves unresolved eligibility.
+
+For activated candidates $U\subseteq S_+$, the equivalent full-recovery condition is $|N_0(T)|+|N_+(T)\cap U|\ge|T|$ for every $T\subseteq J$. Original nondeficient sets cannot deteriorate under this extension, so every originally deficient set must receive its missing distinct neighbours.
+
+Consider two A obligations and two B obligations, with one existing slot for each type. New slots $A_1,A_2$ each cost 1 and $B_1$ costs 3. The exact cost curve for serving $m=0,\dots,4$ is $(0,0,0,1,4)$. Buying both A slots costs 2 and leaves the B pair with one neighbour, so maximum coverage remains three. Buying one A and one B slot costs 4 and covers all four. Set $u=1$ for each A obligation, $u=3$ for each B obligation, $v=1$ and $3$ on the existing A and B slots, and $v=0$ on the candidates. The dual value is $8-4=4$, matching that complete repair.
+
+\subsubsection{Corollary --- Exact reserve against slot losses}\label{sec:reserve}
+
+\begin{corollary*}
+For a nonempty obligation set with full coverage, let $\sigma(E)=\min_{\varnothing\ne T\subseteq J}(|N_E(T)|-|T|)$. Coverage survives every loss of at most $r$ slots exactly when $\sigma(E)\ge r$. The smallest number of slot losses that can destroy coverage is $\sigma(E)+1$.
+\end{corollary*}
+\begin{proof}
+Removing $r$ slots reduces each neighbourhood by at most $r$, so Hall's inequalities remain valid when $r\le\sigma$. For a set attaining $\sigma$, removing $\sigma+1$ of its neighbours leaves only $|T|-1$ and destroys coverage.
+\end{proof}
+
+This certificate counts physical service opportunities. A person's absence can remove several correlated slots and must be represented by that resource group.
+
+\subsubsection{Shared architectural actions}\label{sec:shared}
+
+The exact flow problem above applies to independently priced unit opportunities. Shared actions need a different cost record: training may change several edges at once, calendars may overlap, or several opportunities may share overhead.
+
+Represent these dependencies in a finite catalogue of compatible changes. For each admitted combination, recompute the complete post-change graph and charged cost. Retain complete-coverage candidates, then compare their costs or Pareto set. Enumerating this declared finite catalogue gives a checkable choice and charges shared activation costs once, rather than repeatedly to selected edges.
+
+\subsection{Constructed example: six specialist and two general reviews}\label{sec:example}
+
+There are eight unit obligations: six require a specialist, two can use a separate general pool. A slot lasts five minutes. Four established specialist slots and eight general slots provide twelve nominal opportunities, yet only six obligations can be served. The specialist subset has six obligations and four neighbours, certifying a deficiency of two. Adding four general slots leaves that deficiency unchanged.
+
+A targeted repair that releases two additional specialist slots raises coverage from six to eight. One specialist slot raises it only to seven. A context shock that removes one specialist slot lowers it to five. These are exact schedule-model results. The two recovered slots represent ten qualified person-minutes at the required location and time; they are not ten abstract units of human intelligence.
+
+The base profile can be realized by two specialist reviewers with four five-minute opportunities each in a twenty-minute window, four of which are reserved for compensatory work. Releasing two of those reserved opportunities produces the six-slot specialist profile without changing the window. The extra-general scenario can instead add a general reviewer. Whether compensatory work is genuinely avoidable requires the separate counterfactual and measurement evidence; the constructed example assumes that classification rather than reporting an organisational HID measurement.
+
+The repair's own burden can determine whether recovery is complete. Releasing ten appropriately placed specialist person-minutes while adding five minutes of mandatory specialist validation yields one net five-minute slot and raises coverage from six to seven. Releasing fifteen such minutes with the same overhead yields two net slots and coverage eight. The matching witness retains their actual non-overlapping intervals; a net sum of fragmented or late minutes is not that witness.
+
+\begin{table}[t]
+\centering
+\caption{Exact intervention coverage for the constructed eight-obligation example. The resource slots are five-minute service opportunities with qualification and deadlines already established. The comparison distinguishes generic expansion, targeted recovery and a specialist-capacity shock.}\label{tab:coverage}
+\small
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Profile & Specialist slots & General slots & Total slots & Served & Unserved\\
+\midrule
+Base & 4 & 8 & 12 & 6 & 2\\
+More general slots & 4 & 12 & 16 & 6 & 2\\
+Targeted partial recovery & 5 & 8 & 13 & 7 & 1\\
+Targeted complete recovery & 6 & 8 & 14 & 8 & 0\\
+Specialist shock & 3 & 8 & 11 & 5 & 3\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\textwidth]{figs/R2_fig2.pdf}
+\caption{Qualified recovery changes the bottleneck. With eight general slots, specialist expansion serves $\min(6,s)+2$ obligations; with four specialist slots, general expansion serves $4+\min(2,g)$. The required eight reviews are reached only by repairing the specialist deficiency. Curves describe the declared unit-review construction. Values are recomputed by exact matching and checked against the Hall deficiency; solid, specialist pool $s$ expanded with the general pool fixed at 8; dashed, general pool $g$ expanded with the specialist pool fixed at 4.}\label{fig:recovery}
+\end{figure}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/R2_fig3.pdf}
+\caption{A Hall certificate makes the qualified-capacity bottleneck visible. Six specialist obligations share four eligible slots; two general obligations have eight separate general slots. The twelve nominal opportunities serve six of eight obligations, and the specialist deficiency is two. Two additional compatible specialist slots restore full coverage; four additional general slots leave coverage unchanged. The graph and profile bars reproduce the unit-review construction in \S\S4 and 9.3. \textbf{a}, The deficient neighbourhood: six specialist obligations $j_1$--$j_6$ and their four eligible slots $s_1$--$s_4$. \textbf{b}, Obligations served in each profile of \cref{tab:coverage}.}\label{fig:hall}
+\end{figure}
+
+\subsection{Cumulative burden and a systemic-risk hypothesis}\label{sec:burden}
+
+The third Theme 16 comment connects recurring avoidable burden with lost capacity for independent challenge, recognition of context change and requalification. Its proposed systemic-risk mechanism is a hypothesis, with evaluator dependence, residual indeterminacy, context change and nonlinear exposure as separate factors. The exact graph result identifies one operational link: burden that consumes a binding qualified neighbourhood can reduce feasible intervention coverage.
+
+It does not supply a universal conversion from HID to failure probability. A useful study tests whether a measured burden change alters timely qualified intervention, change detection and recovery under matched conditions. Repeated outputs or reviewers sharing the same basis do not automatically add independent evidence. The prospective-alert article in the publication programme can investigate those population and signal mechanisms while R2 retains the human-capacity and contribution question.
+
+\subsection{Work generated by coordination: a capacity threshold for the feedback itself}\label{sec:feedback}
+
+The Harvester and HID Dilemma field notes describe work generated between fragmented capabilities; 01K-A02 separately asks when informational feedback increases later obligations. A finite workload model makes one such mechanism testable without assigning every coordination hour to debt. It accounts for the work required before the qualified slots of Sections~\ref{sec:contract}--\ref{sec:unresolved} can be offered~\citep{AbrilPalmaHarvester}.\footnote{Iv\'an Abril Palma, The Harvester Multiplication Problem and The Human Intelligence Debt Dilemma, retained author field-note editions v1.1; Annex 01K-A02, Human Intelligence Debt: economic acceleration and second-order experiments, v0.1, \S C H4-IF/H7-C, source cut 590c284. These motivate work generation, not empirical coefficients for $K$. The finite nonnegative workload model and proof are specified in Section 9.5. Corpus source: \url{https://github.com/dakleyer/structural-awareness-contributions/blob/590c284f4694424e440b1fba066d7ae14a4a9e50/research/ecosystem-awareness/baseline/01K_A02_HID_SECOND_ORDER_ECONOMIC_ACCELERATION_RESEARCH_NOTE_v0.1.md}. The retained author editions identify both field notes; the live catalogue is not certified at this source cut. Exact reconstruction: \url{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py}}
+
+Fix $n$ work types, direct loads $d_i>0$ in hours per reporting period, and available capacities $c_i$ in the same units. A nonnegative matrix $K$ has entry $K_{ij}$ equal to type-$i$ hours generated per type-$j$ hour completed. The coefficients and the preservation of the required output belong to the declared comparison. For divisible work with interchangeable capacity within each type and no other constraint, a feasible finite total workload $w$ must satisfy
+\[
+w\ge d+Kw,\qquad 0\le w\le c.
+\]
+
+\begin{propn}[exact feedback-load capacity]{7}\label{prop:7}
+If the spectral radius $\spr(K)<1$, the componentwise least workload is
+\[
+w^*=(I-K)^{-1}d=\sum_{j=0}^{\infty}K^jd.
+\]
+A feasible workload exists if and only if $w^*\le c$. If $\spr(K)\ge 1$ and every $d_i>0$, no finite nonnegative $w$ satisfies the load inequality.
+\end{propn}
+\begin{proof}
+From $w\ge d+Kw$ and $K\ge 0$, repeated substitution gives $w\ge\sum_{j=0}^{m}K^jd$ for every $m$. When $\spr(K)<1$, the sum converges to $w^*$, which satisfies $w^*=d+Kw$; it is therefore the least workload and proves both capacity directions. If $\spr(K)\ge 1$, a nonzero nonnegative left Perron vector $p$ satisfies $p^{\mathsf T}K=\spr(K)p^{\mathsf T}$. The inequality would imply $(1-\spr(K))p^{\mathsf T}w\ge p^{\mathsf T}d>0$, which is impossible for $w\ge 0$.
+\end{proof}
+
+Reducing $K$ componentwise, while preserving $d$ and the required service, cannot increase $w^*$: every term of the nonnegative series decreases. This is a mechanism for architectural capacity recovery. The inverse input--output calculation is standard linear algebra; the contribution here is its explicit work-generation contract and connection to qualified human contribution~\citep{BermanPlemmons1994}.
+
+\paragraph{Constructed example.} Two work types each have one hour of capacity per period and direct demand of 0.6 hours. They generate work for each other: $K_{12}=K_{21}=r$, with zero diagonal. The exact load is $0.6/(1-r)$ hours per type.
+
+At $r=0.5$, the load is 1.2 hours. Both checks of direct demand pass, but generated coordination makes the plan infeasible. A service-preserving alternative with $r=0.2$ needs 0.75 hours per type. The exact feasibility boundary is $r\le 0.4$.
+
+Reducing the load from 1.2 to 0.75 releases 0.45 hours of required work per type in this model. Whether that released time is redeployed into effective contribution is recorded separately.
+
+For heterogeneous competence, authority or deadlines, $w^*\le c$ is an aggregate resource condition and the qualified graph or joint-resource plan must still establish execution. The calculation does not multiply the number of people or reuse an hour in several roles. $K$ must describe material work generation; counting applications, repeated logs or titles does not estimate it. Only a safe matched alternative and the 01K instrument can classify the avoided part as ACW.
+
+This separates a structural recovery lever from adding reviewers: reducing unnecessary work generation can restore feasibility at unchanged staffing. A falsifier is direct measurement showing that the supposed generated work does not occur, that $K$ changes with load enough to invalidate the linear model, or that the alternative loses required service. The exact reconstruction compares the two-type formula with an independent enumeration of feasible-polytope vertices, including unstable cases.
+
+% ================================================================== 10
+\section{Reproducible finite reconstruction}\label{sec:reproducible}
+
+The accompanying standard-library implementation checks the formal constructions independently by several finite methods. It compares exhaustive assignment search, augmenting-path matching and the maximum Hall deficiency on every binary 4-by-3 eligibility graph: 4,096 graphs. No sampled graph or fitted parameter enters that comparison.
+
+For three obligations and three slots, it enumerates all $3^9=19{,}683$ false/true/unknown edge profiles and all 262,144 compatible binary completions across them. The known graph proves coverage for 3,619 profiles; the possible graph excludes full coverage for 4,051; the remaining 12,013 are unresolved by the two-graph certificate. Every completion respects the lower and upper matching values. These counts apply to unrestricted edgewise uncertainty and the fixed unit-review model.
+
+The five constructed recovery profiles in \cref{tab:coverage} are recomputed by matching and subset deficiency. A separate exact-rational check evaluates all sixteen randomized assignments for four artificial units with potential outcomes $Y(0)=(0,1,1,0)$ and $Y(1)=(1,1,0,1)$. The average treatment effect and the mean of estimator~\eqref{eq:ipw} both equal $1/4$. The example includes a unit harmed by the review condition; the calculation does not assume that contribution must be positive.
+
+Finally, the supplied-witness illustration checks 46,232 combinations of candidate ordering and budget for $M\le 7$. Every oracle-confirmed success fraction equals $b/M$. The executable source and JSON report state these scopes. They are new finite mathematical reconstructions by the drafting assistant, not a human-subject study, a calibration of human judgment or a production evaluation. The general claims are supported by the analytic arguments.
+
+The v0.2 companion verifier adds 1,536 weighted eligibility graphs, comparing exhaustive assignment with an independently implemented minimum-cost flow; 2,048 activation/cut cases; 27,648 cost-monotonicity comparisons; 221 feasible robustness graphs with 3,536 slot-loss subsets; 5,460 binary causal completions; and 70 prior/budget cases for both oracle endpoints. Its two-group repair has cost curve $(0,0,0,1,4)$, with an equal-valued dual. The new report contains no failed check. These finite reconstructions support the stated models and leave the general proofs visible~\citep{Sandve2013}.
