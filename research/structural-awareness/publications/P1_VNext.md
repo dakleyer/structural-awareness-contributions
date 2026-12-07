@@ -605,3 +605,65 @@ The complete manuscript, tables, figure labels, captions and reference metadata 
 17 pages and 6 figures verified. The exported body matches the final English text exactly. Mathematical symbols and scripted indices were checked against the source; source link targets remain intact. The embedded program is identical to its published source and runs with the same result. This translation has been applied and leaves no T092 candidate pending; earlier audits and unrelated proposals remain visible.
 
 Priority First; expected impact High for international readership; translation risk Medium, checked against source; preservation risk Low because the Spanish source remains intact; validation effort High. Iván Abril Palma; AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; serial same-agent review. SYNC-20261206-QEA-ENGLISH-EDITIONS.
+
+## Claude edition audit — 7 December 2026
+
+**QEA-T094. Reviewer: Codex, same-agent serial preservation and semantic review, at Iván Abril Palma's request.** Source cut: [2a1ce1717843b647af5c1b129afec3319032aa1f](https://github.com/dakleyer/structural-awareness-contributions/commit/2a1ce1717843b647af5c1b129afec3319032aa1f). This cumulative VNext remains the review record for this logical paper, not another article. Its exact predecessor is Git blob `36bea0b5151cfc4cada55ae9a979b4f3d1e7aced` at that cut; this audit appends to it without replacing earlier work.
+
+### Preservation and meaning
+
+Compared [the English source DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.14.docx) with [Claude's readable DOCX](readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.docx), [readable PDF](readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.pdf), and the paragraph entries in the [edit log](readable-edition/EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf) and [CSV](readable-edition/EDIT_LOG_Claude_Readable_and_Submission_Editions.csv). Both DOCX files contain 197 nonempty main-body paragraphs. The log lists 97 edited passages: 13 were restored to the author text and 84 rewrites remain. Actual changed paragraphs match the log exactly, with no unlogged paragraph change or mismatched before/current passage.
+
+Tables, native footnote/endnote XML, native mathematics, subscript/superscript run sequences and embedded images are unchanged in the DOCX comparison. The Greek and mathematical-operator sequences in the rewritten paragraphs are preserved. The 17-page readable PDF accounts for the prose after resolving caption styling, running headers, page breaks and footnote calls; all external URL targets found in the original PDF remain in the readable PDF. Mathematical typesetting and redrawn figures are not byte-identical PDF objects.
+
+Read the word-level changes, then the surrounding source and revised passages where agency, modality or mathematical language could shift. Three local precision proposals follow below; retain the broader readability improvements. Abstract/reading-guide/conclusion restoration is reflected in the current files. This is a preservation and editorial-semantic audit; it does not purport to be an independent reproof of every theorem.
+
+### Edition and reader route
+
+This work remains one of the seven principal articles; A4-S1 is P4's supplement. The versioned source remains unchanged relative to the 6 December English publication. The readable and editorial files are derivatives within the same Contributions repository. Their README distinguishes reading from authoritative source wording. The current native Google manuscript still contains the pre-Claude author text; Git publication has not synchronized the readable rewrite into that manuscript. For the common index, manifest and log-coverage findings, see [the companion audit in P2](P2_VNext.md#claude-edition-audit--7-december-2026). No file move, deletion, article promotion or manuscript edit is performed by this audit.
+
+### Three bounded precision candidates — not applied
+
+Target only the readable edition, not the unchanged versioned source or the original-wording editorial edition. Paragraph numbers below count nonempty DOCX main-body paragraphs, as in Claude's CSV. Each current passage was checked literally at the audited cut; its proposed replacement is the complete author passage. Apply an accepted pair to both readable DOCX and its generated PDF, then verify the isolated text change, pagination and caption linkage. Iván requested the present review; no concrete decision to apply these pairs has been received.
+
+#### CL-P1-01 — paragraph 28
+
+**Before — current readable wording, complete**
+
+> Figure 2. Exact witness of insufficiency: two states that receive the same information require different responses. The summary must keep the distinctions that matter for the question. D3-S1, §3.
+
+**After — proposed author wording, complete**
+
+> Figure 2. Exact witness of insufficiency: two states with the same information provided require different responses. The summary must retain the distinctions relevant to the question. D3-S1, §3.
+
+**Reason:** The states are the indistinguishable alternatives behind the delivered observation, whereas the receiver gets that observation. “States that receive” blurs these roles in the main insufficiency witness. Restore the author caption without weakening the result.
+
+**Priority:** First, one small editorial wave. **Expected impact:** High. **Risk:** Low; restores the preserved author text and leaves formal results and numerical data unchanged. **Effort:** Low for the wording, plus regeneration/readback of the two readable formats. **Dependencies:** same exact readable version and isolated regeneration; retain other Claude improvements. **State:** proposed, awaiting Iván's decision. No claim of a newly proved result.
+
+#### CL-P1-02 — paragraph 64
+
+**Before — current readable wording, complete**
+
+> C₂ contains both versions, so it can establish that a change occurred. For this to help the recipient, the change must be linked to the authorization that was used and must reach the process responsible for requalifying it.
+
+**After — proposed author wording, complete**
+
+> C₂ contains both versions and allows it to be established that a change occurred. For this to be helpful to the recipient, the change must be linked to the authorization used and reach the process responsible for requalifying it.
+
+**Reason:** “It can establish” gives the context C₂ the role of an epistemic agent. The author wording keeps the distinction between what the context contains and what can be established and delivered to the recipient. This is a local precision repair, not evidence that the underlying result was removed.
+
+**Priority:** First, one small editorial wave. **Expected impact:** Medium. **Risk:** Low; restores the preserved author text and leaves formal results and numerical data unchanged. **Effort:** Low for the wording, plus regeneration/readback of the two readable formats. **Dependencies:** same exact readable version and isolated regeneration; retain other Claude improvements. **State:** proposed, awaiting Iván's decision. No claim of a newly proved result.
+
+#### CL-P1-03 — paragraph 75
+
+**Before — current readable wording, complete**
+
+> The capability is installed before the event is known: capturing an authorized trace, preserving its origin and unresolved status, and reviewing its relevance when the question changes. The positive result is holding a useful distinction that an irreversible formalization would have eliminated. It does not require knowing in advance which future event will occur, nor closing the entire residual.
+
+**After — proposed author wording, complete**
+
+> The capability is installed before the event is known: capturing an authorized trace, preserving its origin and unresolved status, and reviewing its relevance when the question changes. The positive result is having a useful distinction that an irreversible formalization eliminated. It does not require knowing in advance what future event will occur, nor closing the entire residual.
+
+**Reason:** The author's comparison says the irreversible formalization eliminated the useful distinction. “Would have eliminated” recasts that comparison as counterfactual. Preserve the author's original modality and positive result rather than introducing that editorial interpretation.
+
+**Priority:** First, one small editorial wave. **Expected impact:** Medium. **Risk:** Low; restores the preserved author text and leaves formal results and numerical data unchanged. **Effort:** Low for the wording, plus regeneration/readback of the two readable formats. **Dependencies:** same exact readable version and isolated regeneration; retain other Claude improvements. **State:** proposed, awaiting Iván's decision. No claim of a newly proved result.
