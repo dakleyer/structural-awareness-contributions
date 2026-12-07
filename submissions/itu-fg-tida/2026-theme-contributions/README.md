@@ -5,6 +5,10 @@
 
 These records preserve bounded contributions and working material connected with the public theme-development repository of the ITU-T Focus Group on Trustworthy Intelligent Digital Agents.
 
+## Submitted P1–P5 and D2 record
+
+Five contributor inputs were recorded as Submitted on 26 November 2026: [P1 INCUBATION-020 v0.5](https://tida-datatracker.org/doc/fg-tida-contribution-98/revision/0.5/), [P2 WG2-010 v0.8](https://tida-datatracker.org/doc/fg-tida-contribution-99/revision/0.8/), [P3 INCUBATION-021 v0.6](https://tida-datatracker.org/doc/fg-tida-contribution-100/revision/0.6/), [P4 WG1-008 v0.5](https://tida-datatracker.org/doc/fg-tida-contribution-101/revision/0.5/), and [P5 WG0-058 v0.7](https://tida-datatracker.org/doc/fg-tida-contribution-102/revision/0.7/). The [D2 work and attribution record](./ECOSYSTEM_AWARENESS_D2_WORK_COMMUNITY_ATTRIBUTION_v0.2.md) reconciles their distinct purposes, interface status, cited-source count and participant roles. A separate [Panodyssey-led WG0-057](https://tida-datatracker.org/doc/fg-tida-contribution-97/revision/0.5/) names Iván as a contributor; it is not P1–P5. The [05AA reviewer history](../../../research/ecosystem-awareness/fg-tida/provenance/05AA_FG_TIDA_PUBLIC_HISTORY_AND_INTERFACE_EVIDENCE_v0.1_DRAFT.md) connects filings to issue/PR exchanges, the dated 501-object census and the distinct 595 cited-permalink annex union. The [full author/date ledger](../../../research/ecosystem-awareness/fg-tida/provenance/FG_TIDA_501_PUBLIC_OBJECTS_AUTHOR_DATE_LEDGER_2026-12-05_DRAFT.md) links each selected public object. The package READMEs below describe their historical 24 November preparation state; the filed versions and D2 supersede those preparation-status sentences for filing status only.
+
 ## Contributions
 
 - [`operational-human-oversight.md`](./operational-human-oversight.md) — Regime Awareness as a Precondition for Trust and Human Oversight, linked to [theme issue #16](https://github.com/FG-TIDA/themes/issues/16) and its [public discussion entry](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5462496736).
@@ -19,4 +23,4 @@ These records preserve bounded contributions and working material connected with
 
 ## Status and claim boundary
 
-These records include public working contributions and a public pre-freeze review package. They are not formal ITU input documents, official ITU contribution numbers, adopted text, endorsement or acceptance. The identifier `FG-TIDA-T16-TEGRITY-01` is self-assigned solely for public traceability.
+The five linked P1–P5 revisions are formally recorded contributor submissions in DataTracker. Other theme comments and public working records in this folder retain their own stated status. Submission and public discussion do not establish adoption, endorsement or acceptance of any clause or of a new Working Group. The identifier `FG-TIDA-T16-TEGRITY-01` is self-assigned solely for public traceability.

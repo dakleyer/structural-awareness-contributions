@@ -35,6 +35,8 @@ Finally read:
 3. [**05A — FG-TIDA Current-State Interface and Conformance Bridge v0.1**](./05A_FG_TIDA_CURRENT_STATE_CONFORMANCE_BRIDGE_v0.1.md) — dated 19 September current-state snapshot.
 4. [**05A Current-State vNext Review & Delta v0.1 Draft**](./05A_FG_TIDA_CURRENT_STATE_CONFORMANCE_BRIDGE_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md) — updates the current-state mask as public FG-TIDA evidence changes.
 
+The [05AA public history and interface evidence companion](../provenance/05AA_FG_TIDA_PUBLIC_HISTORY_AND_INTERFACE_EVIDENCE_v0.1_DRAFT.md) gives the dated filing, issue, PR, contributor-role and commit trail for this current-state reading. It is an evidence route, not a fourth architecture layer.
+
 05A is **not a separate architecture**. It starts from 05 Ideal and asks:
 
 > **Which parts of that ideal architecture are actually defensible from the public FG-TIDA state now?**
