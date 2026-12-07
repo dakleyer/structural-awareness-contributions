@@ -3,7 +3,7 @@
 
 \subsection{Construction and availability}\label{sec:construct}
 
-Consider the four observation cells in \cref{tab:law}. All entries are probability masses out of 1000. The total failure mass is 10, so $\pi=0.01$. The construction is generated in prospective order: draw $X$ with masses $(10,40,150,800)/1000$, reveal $X$ at $t_0$, then draw the future event with conditional probabilities $(3/5,\,3/40,\,1/150,\,0)$. Thus the feature precedes the outcome by design. The names describe a possible measurement arrangement; they are not labels mined from operational data.
+Consider the four observation cells in \cref{tab:law}. All entries are probability masses out of 1000. The total failure mass is 10, so $\pi=0.01$. The construction is generated in prospective order: draw $X$ with masses $(10,40,150,800)/1000$, reveal $X$ at $t_0$, then draw the future event with conditional probabilities $(3/5,\,3/40,\,1/150,\,0)$. Thus the feature precedes the outcome by design. Names describe a possible measurement arrangement; they are not labels mined from operational data.
 
 \begin{table}[ht]
 \centering
@@ -25,7 +25,7 @@ The coarsened interface maps all four cells to the same observation. \cref{prop:
 
 \subsection{A 1\% alert budget supports 60\% sensitivity}\label{sec:budget60}
 
-Set $a_A=1$ and $a_B=a_C=a_D=0$. Load is $10/1000=0.01$. $\FPR$ is $(4/1000)/(990/1000)=2/495\approx 0.00404$. $\TPR$ is $6/10=0.6$. The policy meets both 1\% ceilings.
+Set $a_A=1$ and $a_B=a_C=a_D=0$. Load is $10/1000=0.01$. $\FPR$ is $(4/1000)/(990/1000)=2/495$, approximately $0.00404$. $\TPR$ is $6/10=0.6$. The policy meets both 1\% ceilings.
 
 Optimality is certified by $\mu=0$ and $\nu=3/5$. Every coefficient $f_x-\nu w_x$ is nonpositive, including equality at A. The dual value is $\nu b=3/500$, equal to the detected failure mass $6/1000$. The 60\% sensitivity is therefore the exact optimum under these budgets, not the result of a convenient choice of classifier.
 
@@ -40,7 +40,7 @@ Keep $\alpha=0.01$ and raise $b$ to $0.02$. Alert fully on A and with probabilit
 \begin{equation}\label{eq:load-plateau}
 \Load=\tfrac{1}{100}+\tfrac{1}{25}\cdot\tfrac{59}{370}=\tfrac{303}{18500}\approx 0.016378 .
 \end{equation}
-The load stays below $0.02$. Set $\mu=3/37$ and $\nu=0$. The only positive dual residual is at A; B is a boundary cell. Substitution into \eqref{eq:dual} gives $2397/370000$, equal to the primal detected failure mass. This certifies the optimum. Additional response capacity alone cannot raise sensitivity above that value while the observation and the 1\% false-positive ceiling stay fixed.
+The load stays below $0.02$. Set $\mu=3/37$ and $\nu=0$. The only positive dual residual is at A; B is a boundary cell. Substitution into \eqref{eq:dual} gives $2397/370000$, equal to the primal detected failure mass. This certifies the optimum. Additional response capacity alone cannot raise sensitivity above that value while the observation and 1\% false-positive ceiling stay fixed.
 
 For this joint law at $\FPR\le 0.01$ the complete sensitivity frontier is
 \begin{equation}\label{eq:frontier}
@@ -56,12 +56,12 @@ Each segment follows from the same posterior prefix and its binding budget (\cre
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figs/R3_fig1.pdf}
-\caption{Exact sensitivity frontier for the constructed joint law at $\mathrm{FPR}\le 1\%$. \textbf{a}, Maximum sensitivity against the alert-load budget $b$ (solid), from \eqref{eq:frontier}: slope 60 up to $b=1\%$ (sensitivity 60\%), slope 7.5 up to $b=303/18500$, then the plateau $2397/3700\approx 64.8\%$ set by the false-positive ceiling. The dashed line is the uninformative coarsening, $\min\{\alpha,b\}$. \textbf{b}, Operating characteristic of the refined interface: cumulative true- against false-positive rate when cells are admitted in decreasing posterior order. The square (A) is the 1\%-load policy, the diamond (P) the point at $\mathrm{FPR}=1\%$ (vertical line), and the small circle (B) the policy that alerts on A and B in full. Dotted lines are the iso-load lines $b=1\%$ and $b=2\%$; the dashed diagonal is the coarsening. The refined interface sharply exceeds the uninformative coarsening. These are analytic construction values, not measurements from a deployed ecosystem.}\label{fig:frontier}
+\caption{Exact sensitivity frontier for the constructed joint law at $\mathrm{FPR}\le 1\%$. The refined interface sharply exceeds the uninformative coarsening. The second plateau is set by the false-positive ceiling. These are analytic construction values, not measurements from a deployed ecosystem. \textbf{a}, Maximum sensitivity against the alert-load budget $b$ (solid), from \eqref{eq:frontier}: slope 60 up to $b=1\%$ (sensitivity 60\%), slope 7.5 up to $b=303/18500$, then $2397/3700\approx 64.8\%$; dashed, the coarsening $\min\{\alpha,b\}$. \textbf{b}, Cumulative true- against false-positive rate when cells are admitted in decreasing posterior order; square (A), the 1\%-load policy; diamond (P), the point at $\mathrm{FPR}=1\%$ (vertical line); circle (B), alerting on A and B in full; dotted, the iso-load lines $b=1\%$ and $b=2\%$; dashed diagonal, the coarsening.}\label{fig:frontier}
 \end{figure}
 
-Per 10,000 episodes, the coarsened 1\% randomized policy and the refined A-only policy each generate 100 expected alerts. The coarsened policy gives one expected true warning and 99 safe alerts; the refined policy gives 60 true warnings and 40 safe alerts. The measurement adds 59 expected true warnings while removing 59 safe alerts at the same alert load. The acquisition ledger and the qualified response opportunity then determine whether that gain is worth implementing.
+Per 10,000 episodes, the coarsened 1\% randomized policy and refined A-only policy each generate 100 expected alerts. The coarsened policy gives one expected true warning and 99 safe alerts; the refined policy gives 60 true warnings and 40 safe alerts. The measurement adds 59 expected true warnings while removing 59 safe alerts at the same alert load. The acquisition ledger and qualified response opportunity then determine whether that gain is worth implementing.
 
-No failure-bearing cell is pure: A, B, and C each contain safe mass. \cref{prop:pure} therefore gives zero attainable sensitivity at zero false-positive tolerance. This same small example exhibits an information obstruction, a strict recovery, and a residual frontier after recovery.
+No failure-bearing cell is pure: A, B and C each contain safe mass. \cref{prop:pure} therefore gives zero attainable sensitivity at zero false-positive tolerance. This same small example exhibits an information obstruction, a strict recovery and a residual frontier after recovery.
 
 \subsection{Exact recovery from complementary rare-event signals}\label{sec:precursor}
 
@@ -77,15 +77,15 @@ If $U$ is already available under the common initial-observation contract and qu
 Without a query, both future outcomes remain possible in each $U$ cell, so no alert is admitted at zero false-positive tolerance. Querying a mean fraction $q$ of episodes captures at most that fraction of failures, costs $cq$, and, when all queried positive precursors are alerted, produces load $\varepsilon q$ and sensitivity $q$. Choosing $q=\min\{1,\bobs/c,b/\varepsilon\}$ attains all bounds.
 \end{proof}
 
-Taking $\varepsilon=0.001$ makes the target rare while keeping that strict recovery. The cost of the common $U$ channel belongs to every compared route; $\bobs$ prices the additional eligible $V$ query.
+Taking $\varepsilon=0.001$ makes the target rare while preserving that strict recovery. The cost of the common $U$ channel belongs to every compared route; $\bobs$ prices the additional eligible $V$ query.
 
 \subsection{Qualified response can bind after prediction succeeds}\label{sec:binding}
 
 The four-cell policy has a separate receiving-capacity frontier. Suppose 100 independent episodes share one response slot and a common useful deadline. Each raises its eligible A alert with probability $0.01$.
 
-Expected arrivals equal one, but the probability of exceeding the single slot is $1-0.99^{100}-100(0.01)(0.99)^{99}\approx 0.264238$. The expected completed count is only $1-0.99^{100}\approx 0.633968$. The example shows why the expected alert count and the deliverable response count need separate checks.
+Expected arrivals equal one, but the probability of exceeding the single slot is $1-0.99^{100}-100(0.01)(0.99)^{99}\approx 0.264238$. The expected completed count is only $1-0.99^{100}\approx 0.633968$. The example shows why the expected alert count and deliverable response count need separate checks.
 
-Each A alert has future failure probability $0.6$. A response choice made without the hidden future labels therefore gives about $0.380381$ expected qualified true detections per batch, against one expected target failure. Across these batches the pooled actionable sensitivity is about 38.04\%, below the statistical 60\%. Three interchangeable slots reduce overflow to about 1.84\%; qualification restrictions require the full matching graph of R2 \citep{AbrilPalmaR2}. This calculation changes the receiving opportunity while keeping the forecasting law fixed. It measures completed qualified warnings, not prevented failures.
+Each A alert has future failure probability $0.6$. A response choice made without the hidden future labels therefore gives about $0.380381$ expected qualified true detections per batch, against one expected target failure. Across these batches the pooled actionable sensitivity is about 38.04\%, below the statistical 60\%. Three interchangeable slots reduce overflow to about 1.84\%; qualification restrictions require the full matching graph of R2 \citep{AbrilPalmaR2}. This calculation changes the receiving opportunity while preserving the forecasting law. It measures completed qualified warnings, not prevented failures.
 
 \subsection{A nominally perfect detector can fail completely after a context switch}\label{sec:ctxswitch}
 
@@ -99,11 +99,11 @@ At $p=0.01$ and $\alpha=0.01$, the strongest robust no-query detector therefore 
 
 \subsection{Qualified context information restores full sensitivity at a calculable cost}\label{sec:ctxrecovery}
 
-Now admit a query that reveals the current source mode before $t_0$ at complete cost $c>0$. The answer concerns a pre-cutoff configuration fact, rather than a future outcome label. Its contract records source, version, authority, validity, and timely return.
+Now admit a query that reveals the current source mode before $t_0$ at complete cost $c>0$. The answer concerns a pre-cutoff configuration fact, rather than a future outcome label. Its contract records source, version, authority, validity and timely return.
 
 The mode may change between episodes, so the query is episode-specific. If a valid cached answer were freely available, it would belong in the common initial $X$ and define a different instance.
 
-Querying C cannot improve the warning, because it is safe under both modes. An optimal symmetric policy queries each A or B episode with probability $q$. If queried, it alerts exactly when the returned mode makes that cell a future failure. If not queried, it alerts with probability $1/2$. In the joint-probability notation, $q_A=q_B=q$, $u_A=u_B=(1-q)/2$, and the matching queried branches have $v=q$.
+Querying C cannot improve the warning because it is safe under both modes. An optimal symmetric policy queries each A or B episode with probability $q$. If queried, it alerts exactly when the returned mode makes that cell a future failure. If not queried, it alerts with probability $1/2$. In the joint-probability notation, $q_A=q_B=q$, $u_A=u_B=(1-q)/2$, and the matching queried branches have $v=q$.
 
 The resulting worst-mode sensitivity, load, false-positive mass and expected acquisition cost are
 \[
@@ -121,42 +121,42 @@ B_{\min}(r_{\mathrm{req}})=4pc\,\bigl(r_{\mathrm{req}}-\tfrac12\bigr).
 Remove alerts in always-safe C and in queried branches known to be safe; this preserves detections and only reduces resource use. Write $U=u_A+u_B$ and $V=v_A+v_B$ for the remaining policy, without imposing symmetry. The two mode-specific load inequalities imply $U+v_A\le 1$ and $U+v_B\le 1$, hence $2U+V\le 2$. The two sensitivity inequalities give $2r\le U+V$. Thus $r\le 1/2+V/4$. The branch and acquisition constraints give $V\le q_A+q_B\le\bobs/(pc)$. Together with $r\le 1$, this proves the bound. The symmetric policy above attains it for $q=\min\{1,\bobs/(2pc)\}$.
 \end{proof}
 
-An equal-valued \cref{thm:robustacq} dual makes the certificate independently inspectable. In the unsaturated range choose $\lambda_1=\lambda_2=1/(2p)$, $\mu_1=\mu_2=0$, $\nu_1=\nu_2=1/(4p)$, $\xi_1=1/(4pc)$, $\xi_2=0$. Each A/B block has refined residuals $+1/4$ and $-1/4$, zero coarse residual, and priced query cost $1/4$. Its block contribution is zero. The dual value is therefore $1/2+\bobs/(4pc)$, exactly the policy value. In the saturated range, keeping $\lambda_1=\lambda_2=1/(2p)$ and setting the resource prices to zero gives dual value 1.
+An equal-valued \cref{thm:robustacq} dual makes the certificate independently inspectable. In the unsaturated range choose $\lambda_1=\lambda_2=1/(2p)$, $\mu_1=\mu_2=0$, $\nu_1=\nu_2=1/(4p)$, $\xi_1=1/(4pc)$, $\xi_2=0$. Each A/B block has refined residuals $+1/4$ and $-1/4$, zero coarse residual and priced query cost $1/4$. Its block contribution is zero. The dual value is therefore $1/2+\bobs/(4pc)$, exactly the policy value. In the saturated range, keeping $\lambda_1=\lambda_2=1/(2p)$ and setting the resource prices to zero gives dual value 1.
 
-For $p=0.01$ and $c=1$, spending $0.01$ query-cost units per episode raises the guaranteed sensitivity from 50\% to 75\%; $0.016$ reaches 90\%; $0.02$ restores 100\% (\cref{fig:acq}). Full recovery queries only the 2\% A/B episodes and keeps the original 1\% alert load. A source contract that narrows the possible context modes therefore has a direct, quantified warning value.
+For $p=0.01$ and $c=1$, spending $0.01$ query-cost units per episode raises the guaranteed sensitivity from 50\% to 75\%; $0.016$ reaches 90\%; $0.02$ restores 100\% (\cref{fig:acq}). Full recovery queries only the 2\% A/B episodes and retains the original 1\% alert load. A source contract that narrows the possible context modes therefore has a direct, quantified warning value.
 
 This is a constructed recoverability result. In an implementation, an imperfect or uncertain context marker belongs in the joint-law set with its actual error and availability conditions; \cref{thm:robustacq} then computes its value. Its claimed reliability is an input to establish, not an outcome inferred from the ideal example.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figs/R3_fig2.pdf}
-\caption{Exact robust acquisition frontier for the context-switch construction, $p=0.01$ and $c=1$. \textbf{a}, Guaranteed worst-mode sensitivity against the expected query-cost allowance $\bobs$, \eqref{eq:racq}; the top axis gives the corresponding query probability $q$ for A/B episodes. The same 1\% alert-load budget supports 50\% guaranteed sensitivity without the marker (dashed), 75\% at expected query cost $0.01$, 90\% at $0.016$ and 100\% at $0.02$ (circles). The nominal fixed-mode policy has worst-mode sensitivity zero (dotted). \textbf{b}, Sensitivity in each source mode for the nominal detector, the strongest robust no-query policy and the selective-query policy at $q=\tfrac12$ and $q=1$. The full-recovery policy queries only the two potentially failure-bearing cells. The line and points are analytic construction values.}\label{fig:acq}
+\caption{Exact robust acquisition frontier for the context-switch construction, $p=0.01$ and $c=1$. The same 1\% alert-load budget supports 50\% guaranteed sensitivity without the marker, 75\% at expected query cost 0.01 and 100\% at 0.02. The full-recovery policy queries only the two potentially failure-bearing cells. The line and points are analytic construction values. \textbf{a}, Guaranteed worst-mode sensitivity against $\bobs$, \eqref{eq:racq}, with the corresponding A/B query probability $q$ on the top axis; dashed, the robust no-query level; dotted, the nominal fixed-mode policy. \textbf{b}, Sensitivity in each source mode for the nominal detector, the robust no-query policy and the selective-query policy at $q=\tfrac12$ and $q=1$.}\label{fig:acq}
 \end{figure}
 
 \subsection{Recovery from an imperfect or late context service}\label{sec:quality}
 
-Keep the two-mode construction and $b=p$. A query must resolve by $t_0$ either to a usable mode indication or to an explicit unavailable symbol $\bot$. Let $\gamma\in[0,1]$ be the probability of a usable answer before the cutoff. Conditional on such an answer, let $e\in[0,1/2]$ be its symmetric mode-error probability.
+Retain the two-mode construction and $b=p$. A query must resolve by $t_0$ either to a usable mode indication or to an explicit unavailable symbol $\bot$. Let $\gamma\in[0,1]$ be the probability of a usable answer before the cutoff. Conditional on such an answer, let $e\in[0,1/2]$ be its symmetric mode-error probability.
 
-The same channel applies to both modes and to the A/B cells. A late answer is recorded as $\bot$ and excluded from the forecast. Every attempted query incurs the complete charge $c$, including an unavailable return.
+The same channel applies to both modes and A/B cells. A late answer is recorded as $\bot$ and excluded from the forecast. Every attempted query incurs the complete charge $c$, including an unavailable return.
 
-\begin{theorem}[Imperfect or late context service]\label{thm:quality}
+\begin{theorem}\label{thm:quality}
 For $\alpha\ge p/[2(1-p)]$, the exact robust sensitivity is
 \begin{equation}\label{eq:rquality}
 R_{\mathrm{quality}}(\bobs)=\frac12+\gamma\Bigl(\frac12-e\Bigr)\min\Bigl\{1,\;\frac{\bobs}{2pc}\Bigr\}.
 \end{equation}
 \end{theorem}
 
-Thus the useful information quantity for this family is $\gamma(1-2e)$. It combines timely availability and conditional accuracy, while their separate measurements stay visible.
+Thus the useful information quantity for this family is $\gamma(1-2e)$. It combines timely availability and conditional accuracy while retaining their separate measurements.
 
 An attaining policy sets $q=\min\{1,\bobs/(2pc)\}$ and queries each A/B episode with probability $q$. It alerts when a usable mode indication identifies that cell as failure-bearing; it alerts with probability $1/2$ when it does not query or receives $\bot$. The policy has
 \[
 r=\frac12+\gamma\Bigl(\frac12-e\Bigr)q,\qquad L=p,\qquad
 S=p\Bigl[\frac12-\gamma\Bigl(\frac12-e\Bigr)q\Bigr],\qquad C=2pc\,q .
 \]
-The false-positive ceiling is satisfied because $S\le p/2$. Ideal availability and accuracy, $\gamma=1$ and $e=0$, recover \cref{sec:ctxrecovery} exactly; $\gamma=0$ or $e=1/2$ gives no gain over the robust no-query reference in this family.
+The false-positive ceiling is satisfied because $S\le p/2$. Ideal availability and accuracy, $\gamma=1,e=0$, recover \cref{sec:ctxrecovery} exactly; $\gamma=0$ or $e=1/2$ gives no gain over the robust no-query reference in this family.
 
 \begin{proof}[Proof of optimality]
-Swapping the A/B cells, the two modes, and the two resolved marker labels preserves the problem. Mixing any feasible policy with its swapped version preserves its guaranteed sensitivity and budgets, and yields a symmetric policy. Alerts and queries in always-safe C can be removed. In the remaining policy, write $q$ for the common query probability, $u$ for the no-query-and-alert probability, $v_+,v_-$ for queried alert probabilities after matching and opposite resolved labels, and $v_\bot$ for the unavailable branch. Put $U=u+(1-\gamma)v_\bot$. Then
+Swapping the A/B cells, the two modes and the two resolved marker labels preserves the problem. Mixing any feasible policy with its swapped version preserves its guaranteed sensitivity and budgets and yields a symmetric policy. Alerts and queries in always-safe C can be removed. In the remaining policy, write $q$ for the common query probability, $u$ for the no-query-and-alert probability, $v_+,v_-$ for queried alert probabilities after matching/opposite resolved labels, and $v_\bot$ for the unavailable branch. Put $U=u+(1-\gamma)v_\bot$. Then
 \[
 r=U+\gamma\bigl[(1-e)v_++e\,v_-\bigr],\qquad
 \frac{L}{p}=2U+\gamma(v_++v_-)\le 1,
@@ -174,14 +174,14 @@ For a target $r_{\mathrm{req}}>1/2$, write $G=\gamma(1/2-e)$. The target is atta
 \begin{equation}\label{eq:bminq}
 B_{\min}=\frac{2pc\,(r_{\mathrm{req}}-1/2)}{G}.
 \end{equation}
-At $p=0.01$ and $c=1$, a service with $\gamma=0.9$ and $e=0.05$ supports a maximum sensitivity of 90.5\%; reaching 90\% costs $8/405\approx 0.019753$ query units per episode. With the same 90\% timely availability but $e=0.1$, the exact plateau is 86\%. This identifies the source-quality improvement needed for a 90\% target, rather than spending on queries beyond their attainable plateau (\cref{fig:quality}).
+At $p=0.01,c=1$, a service with $\gamma=0.9$ and $e=0.05$ supports a maximum sensitivity of 90.5\%; reaching 90\% costs $8/405\approx 0.019753$ query units per episode. With the same 90\% timely availability but $e=0.1$, the exact plateau is 86\%. This identifies the source-quality improvement needed for a 90\% target, rather than spending on queries beyond their attainable plateau (\cref{fig:quality}).
 
 The formula also gives a tight robust service guarantee when the admitted family is the full rectangle $\gamma\in[\gamma_{\min},1]$, $e\in[0,e_{\max}]$ with $e_{\max}\le 1/2$ and fixed $c$. The same policy attains the worst endpoint $(\gamma_{\min},e_{\max})$; that endpoint supplies the matching upper bound. Availability and error must use this declared channel and conditioning; a different failure mechanism is represented through the general joint-law programme.
 
 \begin{figure}[t]
 \centering
 \includegraphics[width=\textwidth]{figs/R3_fig3.pdf}
-\caption{Exact acquisition frontiers with imperfect context service. \textbf{a}, Guaranteed sensitivity against $\bobs$ for four service profiles $(\gamma,e)$; all curves use $p=0.01$ and $c=1$ and keep the same 1\% alert-load budget. Ideal service reaches 100\%; $\gamma=0.9,\,e=0.05$ plateaus at 90.5\%; $\gamma=0.9,\,e=0.1$ at 86\%; $\gamma=0.6,\,e=0.2$ at 68\%. Open circles mark the plateau onset $\bobs=2pc=0.02$; filled circles and dotted drop lines mark the least budget for a 90\% target, $B_{\min}=0.016$ (ideal) and $8/405$ ($\gamma=0.9,\,e=0.05$); the other two profiles never reach 90\%. \textbf{b}, Plateau sensitivity $\tfrac12+\gamma(\tfrac12-e)$ over the $(\gamma,e)$ plane with the 60, 70, 80 and 90\% contours; the four profiles of panel a are marked in the same colours. Values are analytic constructions.}\label{fig:quality}
+\caption{Exact acquisition frontiers with imperfect context service. All curves use $p=0.01$, $c=1$ and retain the same 1\% alert-load budget. Ideal service reaches 100\%; $\gamma=0.9$, $e=0.1$ plateaus at 86\%; $\gamma=0.6$, $e=0.2$ plateaus at 68\%. The 90\% target intersects only the ideal curve among these profiles. Values are analytic constructions. \textbf{a}, Guaranteed sensitivity against $\bobs$ for the three profiles $(\gamma,e)$; open circles mark the plateau onset $\bobs=2pc=0.02$; the filled circle and dotted drop line mark the least ideal-service budget for the 90\% target, $0.016$. \textbf{b}, Plateau sensitivity $\tfrac12+\gamma(\tfrac12-e)$ over the $(\gamma,e)$ plane, with the 60, 70, 80 and 90\% contours; the three profiles of panel a are marked in the same colours.}\label{fig:quality}
 \end{figure}
 
 % ================================================================== 7
@@ -194,6 +194,12 @@ The complete joint distribution of pre-cutoff $X$ and future $F$ does not, by it
 Let $F(0)$ denote the event without the proposed response and $F(1)$ the event with it. Fix any joint law of $(X,F(0))$. Model $M_0$ sets $F(1)=F(0)$: the response has no effect. Model $M_1$ sets $F(1)=0$: the response prevents every event. If the observational record contains only the untreated process, the two models produce exactly the same $(X,F)$, every warning policy has the same $\TPR$, $\FPR$ and load, yet their prevention effects differ. Hence the observational law does not identify that effect.
 \end{proof}
 
-This result identifies the next evidence requirement. After establishing prospective warning, test a defined response with a causal design or a justified intervention model \citep{Rubin1974,Holland1986,Pearl1995}. Randomized response allocation is one option when ethically and operationally appropriate; a documented natural experiment or verified mechanism can support a different design. The treatment, eligible population, observation opportunity, and response timing must be explicit.
+This result identifies the next evidence requirement. After establishing prospective warning, test a defined response with a causal design or a justified intervention model \citep{Rubin1974,Holland1986,Pearl1995}. Randomized response allocation is one option when ethically and operationally appropriate; a documented natural experiment or verified mechanism can support a different design. The treatment, eligible population, observation opportunity and response timing must be explicit.
 
-The proposition also separates predictive visibility from attackability. An external observer may anticipate failure while having no authority or capacity to cause it. Conversely, an actor may be able to induce failure without an externally predictive signature. Claims about inducing, preventing, or attributing a systemic event require their own intervention or mechanism evidence.
+The proposition also separates predictive visibility from attackability. An external observer may anticipate failure while having no authority or capacity to cause it. Conversely, an actor may be able to induce failure without an externally predictive signature. Claims about inducing, preventing or attributing a systemic event require their own intervention or mechanism evidence.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/R3_fig4.pdf}
+\caption{A warning is qualified against the receiving opportunity: evidence arrives before the cutoff; the alert, qualified dispatch and completed response must precede the last effective intervention time. Outcome labels are available only to the later scorer. \textbf{a}, Chronology: initial evidence $X$ and any admitted query result before the cutoff $t_0$ (blue); alert $T_A$, dispatch, review and authorized effect before $T_D$ (vermilion), which precedes the first event time $T_F$. \textbf{b}, The worked example of \cref{sec:lead}, in minutes: dispatch 3, review 3 and effect 2 after an alert at minute 1 complete at minute 9, after $T_D=8$; a reserved route with one-minute dispatch completes at minute 7.}\label{fig:chronology}
+\end{figure}

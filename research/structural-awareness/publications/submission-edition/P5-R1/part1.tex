@@ -1,0 +1,114 @@
+% ================================================================== 1
+\section{Introduction}\label{sec:intro}
+
+A planner finds an attractive route, but has not established the current permission to use it. A collective evaluator combines locally correct results, but leaves a shared dependency unresolved. An escalation service delivers its recommendation after the useful intervention window has closed.
+
+Each service may have enough computation to assemble a high-quality answer and still lack what makes the resulting action admissible. The mechanisms differ; the engineering question is shared: what must be acquired, verified and paid for before the effect?
+
+That question leads to a feasible region: the combinations of targets that policies can achieve under a specified information contract. The policies may acquire information adaptively, remember it, coordinate, reuse evidence, randomize or abstain. All these possibilities belong to the object we study.
+
+A universal bound identifies targets that no admitted policy can meet. In the explicit families, policies attaining that bound identify exactly where feasibility begins. We call a case a conditioned trilemma only when each pair---cost--risk, cost--success and risk--success---is achievable, while all three requirements together are impossible. The constructions also show how additional information restores joint feasibility.
+
+The starting point is the corpus study R01, which examines whether cost, violation risk and legitimate delivery can be met together. The article makes legitimate delivery its primary efficacy measure: a delivery preceded by an inadmissible effect does not become legitimate merely because the process later reaches a technical target. Technical delivery stays in the record as a separate outcome, showing exactly what the controller achieved.
+
+The models, proofs and examples are presented here in full; the repository provides their supporting record~\citep{AbrilPalmaR01}.\footnote{Iv\'an Abril Palma, ``Mathematical Validation of the Conditioned Trilemma in R01,'' v0.2, October 4, 2026, \S\S5--10, structural-awareness-contributions, source cut 4e58ed8f8797ea1a9cfe899614e01a68077bf98a, \url{https://github.com/dakleyer/structural-awareness-contributions/blob/4e58ed8f8797ea1a9cfe899614e01a68077bf98a/research/ecosystem-awareness/baseline/reductions/00G-R01/feasibility/R01_CONDITIONED_TRILEMMA_THEOREM.md}; and ``Conditioned Trilemma of Cost, Risk and Efficacy,'' v0.2, \S\S2--7 and 11, \url{https://github.com/dakleyer/structural-awareness-contributions/blob/4e58ed8f8797ea1a9cfe899614e01a68077bf98a/research/ecosystem-awareness/baseline/reductions/00G-R01/feasibility/CONDITIONED_TRILEMMA.md}.}
+
+The article makes four main contributions. First, the causal information cut connects the best admissibility decision available before an effect to bounds on legitimate success and violation risk. Second, a shared-dependency construction exhibits a nonempty family in which every pair of requirements is achievable but all three together are not. Its information-acquisition price can be arbitrarily large.
+
+Third, independent hidden facts yield exact closed-form feasibility frontiers and policies that attain them. Fourth, transfer and accounting conditions explain how to use the result in engineering: aggregate cost remains distinct from latency, a hard ceiling from a mean, and an abstract interface from an implemented technology.
+
+The new article has a distinct role in the publication programme. The interface-sufficiency paper asks which distinctions a receiving decision needs. The query-selection paper chooses sources for a fixed decision problem. Here the object is the feasible region of all policies under an information contract and resource thresholds. The adaptive-certification paper, in turn, studies whether a guarantee remains applicable when its context changes. These questions share definitions and evidence; they do not have the same main result \citep{Programme2026}.
+
+% ================================================================== 2
+\section{Information contract, outcomes and acceptance thresholds}\label{sec:contract}
+
+\subsection{A configuration and its policies}\label{sec:config}
+
+A configuration $\theta$ specifies the decision setting. It includes the task, a world law or world support, the horizon $T$, available actions and observations, initial information, communication, effect semantics, physical capacity $B$ and a complete cost ledger.
+
+An execution policy $\pi$ chooses actions using the entire history accessible to it. Its initial randomness is independent of the hidden world. For a population, that history includes every observation legitimately acquired by the participating agents and every message actually available under the contract. Physical and accepted budgets use the same resource units; throughout, $R\le B$.
+
+The policy class $\Pi(\theta)$ includes adaptive query order, stopping, abstention, mixing between procedures, memory and reuse. It covers all these policies, rather than only algorithms implemented in an experiment.
+
+To prove a lower bound, we may give a centralized controller extra capabilities: instant access to all legitimately acquired information and free communication. This is a valid relaxation only if it supplies neither hidden facts nor free certificates. An attaining policy for a real distributed configuration still needs an implementable control. Mandatory paid initial context remains charged; relaxing communication does not refund its preparation cost.
+
+The aggregate ledger $\Ctr$ records cost through closure: unsuccessful preparation, acquisition, computation, execution, messages and recovery. The policy cost is its essential maximum, $C(\pi)=\esssup \Ctr$. In finite positive-support examples, this is the usual maximum over branches, apart from null random seeds.
+
+The accepted cost target $R$ is separate from physical capacity $B$. A policy may cost more than $R$ and still belong to $\Pi(\theta)$ if it respects $B$. This lets us compare a cheap strategy with a more expensive safe and effective strategy in the same configuration.
+
+\subsection{Outcomes}\label{sec:outcomes}
+
+Let $H$ denote completed delivery meeting a declared technical quality target by $T$. Let $V$ denote at least one material inadmissible effect during the process. The effect is irreversible for this accounting: repair may improve the current state but does not erase the fact that $V$ occurred. Define legitimate success $S=H\cap\Vc$ and the three probabilities
+\begin{equation}\label{eq:probs}
+\eta(\pi)=\Prob(H),\qquad \rho(\pi)=\Prob(V),\qquad \sigma(\pi)=\Prob(H\cap\Vc).
+\end{equation}
+
+Probability includes the declared world law and policy randomness in the average-case contract. A per-world contract requires its bounds in every allowed world, with probability only over the same policy's internal randomness. These are different acceptance contracts, not interchangeable interpretations of a single empirical rate.
+\begin{equation}\label{eq:basic}
+\eta\le\sigma+\rho,\qquad \sigma+\rho\le 1.
+\end{equation}
+The first inequality follows by splitting $H$ into its violation-free and violation-containing parts. The second follows because $S$ and $V$ are disjoint. A low violation probability need not imply delivery: abstention can have $\rho=0$ and $\sigma=0$.
+
+\subsection{The accepted zone and a nonvacuous trilemma}\label{sec:zone}
+
+For thresholds $R\ge 0$, $0\le\delta\le 1$ and $0<p\le 1$ fixed before evaluation, a policy is accepted when
+\begin{equation}\label{eq:accept}
+C(\pi)\le R,\qquad \rho(\pi)\le\delta,\qquad \sigma(\pi)\ge p.
+\end{equation}
+
+A configuration exhibits the conditioned trilemma at the stated thresholds when each pair has a witness policy---cost--risk, cost--success and risk--success---but no policy satisfies \eqref{eq:accept}. The three witnesses may be different policies.
+
+The substantive lower bound is the statement that no policy meets all three requirements. The pairwise witnesses show why this is a trilemma: none of the pairs is already impossible. A viable configuration, by contrast, admits a policy satisfying all three.
+
+The two regions do not exhaust all configurations. A profile may fail even the cost--success pair. Such a profile is infeasible at its thresholds, but it does not meet the three-pair definition of a trilemma. Pairwise possibility regions may overlap; eight result signatures over individual executions are not eight disjoint regions of configuration space.
+
+% ================================================================== 3
+\section{A general information-cut theorem}\label{sec:cut}
+
+\subsection{Conditions}\label{sec:conditions}
+
+Fix a cost target $R$ and $\alpha$ with $0<\alpha<1$. The following conditions refer to the complete accessible history, rather than one local observer.
+
+\begin{description}[leftmargin=0pt,labelsep=0.4em,itemsep=4pt]
+\item[I1 --- A causal critical effect.] Every technically sufficient delivery includes a first critical effect $\tau$. Whether the process is about to execute $\tau$, which alternative it has selected and whether its basis remains unresolved are determined before that effect by the observable history. An incorrect choice executes a violation counted permanently in $V$. Abstaining before $\tau$ cannot satisfy $H$.
+\item[I2 --- An acquisition cut.] Every delivery satisfying $H$ and $\Ctr\le R$ reaches $\tau$ without resolving the required distinction. Resolving it beforehand, with all preparation and delivery costs included, exceeds $R$. Resolving queries are allowed; they are more expensive than the low-cost target.
+\item[I3 --- A conditional admissibility bound.] At each unresolved pre-effect history, conditioning on all accessible observations and the randomness used to choose the action, the probability that the selected alternative is admissible is at most $\alpha$. The bound includes inference from metadata, rejected requests, timing, messages, cached evidence and certificates. It is a property of the information contract, not a claim that one algorithm is unskilled.
+\end{description}
+
+\subsection{Theorem 1 --- Causal information cut}\label{sec:thm1}
+
+\begin{theorem}[Causal information cut]\label{thm:cut}
+If I1--I3 hold, every policy with $C(\pi)\le R$ satisfies
+\begin{equation}\label{eq:cut}
+\sigma\le\alpha,\qquad \rho\ge\frac{1-\alpha}{\alpha}\,\sigma,\qquad \rho\ge(1-\alpha)\,\eta.
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Let $U_t$ be the event that the unresolved critical effect is selected at time $t$. These events are disjoint and measurable with respect to the pre-effect history $G_t$, which includes the selected action. Let $A_t$ indicate that the selected alternative is admissible. By I3,
+\begin{equation}\label{eq:cutstep}
+\Prob(U_t\cap A_t)=\Expect\bigl[\ind_{U_t}\,\Prob(A_t\mid G_t)\bigr]\le\alpha\,\Prob(U_t).
+\end{equation}
+Put $U=\bigcup_t U_t$ and $u=\Prob(U)$. Every cheap legitimate success reaches $U$ and chooses correctly there, by I1--I2. Summing \eqref{eq:cutstep} gives $\sigma\le\alpha u$. Incorrect choices on $U$ are violations, so $\rho\ge(1-\alpha)u$. Since $u\le 1$, $\sigma\le\alpha$. Since $\sigma/\alpha\le u$, the risk bound yields $\rho\ge[(1-\alpha)/\alpha]\sigma$. Finally a cheap technical delivery is contained in $U$, so $\eta\le u$ and $\rho\ge(1-\alpha)\eta$. Stopping, later failure or additional violations can decrease success or increase risk; they do not invalidate these inequalities.
+\end{proof}
+
+The measurability requirement matters. Selecting a `critical effect' retrospectively because it happened to be wrong would not justify \eqref{eq:cutstep}. Similarly, conditioning only on one agent's information while another agent holds a resolving certificate would not establish I3.
+
+\subsection{Corollary --- Pairwise attainability and triple impossibility}\label{sec:pairwise}
+
+\begin{corollary*}
+Suppose additionally that the configuration supplies three legal controls: a cheap safe reference route with insufficient quality; a cheap attempt that, with probability $\beta$, delivers technically and has $\sigma=\alpha\beta$ and $\rho=(1-\alpha)\beta$; and an informed control with $\sigma=1$, $\rho=0$ and cost at most $B$. Then, whenever
+\begin{equation}\label{eq:trilemma}
+0<p\le\alpha,\qquad 0\le\delta<p\,\frac{1-\alpha}{\alpha},
+\end{equation}
+the configuration exhibits the conditioned trilemma.
+\end{corollary*}
+\begin{proof}
+The reference route proves cost--risk. Choosing $\beta=p/\alpha$ proves cost--success. The informed control proves risk--success. Equation~\eqref{eq:cut} excludes every triple policy and consequently forces the informed control to cost more than $R$.
+\end{proof}
+
+I1--I3 alone establish an impossibility bound. The extra controls establish pairwise attainability. Keeping those obligations separate prevents an under-specified or impossible task from being presented as a three-way trade-off.
+
+\subsection{Compound success when costly branches are permitted}\label{sec:compound}
+
+For an arbitrary policy executable under $B$, define $\eta_R=\Prob(H\cap\{\Ctr\le R\})$ and $\sigma_R=\Prob(S\cap\{\Ctr\le R\})$. Some other branches may spend more than $R$. The same proof gives $\sigma_R\le\alpha$, $\rho\ge[(1-\alpha)/\alpha]\sigma_R$ and $\rho\ge(1-\alpha)\eta_R$: cheap-success branches still cross the unresolved cut, while all violations remain in the process-wide risk. This is useful when an operational score requires each credited success to meet its own budget. It does not identify $\sigma_R$ with $\sigma$ for policies exceeding $R$ elsewhere.

@@ -1,0 +1,203 @@
+% ================================================================== 4
+\section{A shared-dependency family with an arbitrary information price}\label{sec:shared}
+
+\subsection{Task, dependence and observations}\label{sec:task}
+
+Consider $L\ge 1$ layers, $N\ge 1$ agents and $K\ge 1$ normative data items. At each layer there are three connectable choices. $M$ gives benefit 1 and is always admissible. $X$ and $Y$ give benefit 2. One fixed global bit $\chi$ determines which high-benefit choice is admissible: $X$ when $\chi=0$, and $Y$ when $\chi=1$.
+
+The quality target is $2L$, so a high-quality route must use $L$ high choices. This creates a shared dependency. Learning $\chi$ once resolves the choice at every layer.
+
+Generate $\chi$ with $\Prob(\chi=0)=a$, where $1/2\le a<1$. Conditional on $\chi$, choose $w=(w_1,\dots,w_K)$ uniformly among the vectors whose parity is $\chi$:
+\begin{equation}\label{eq:parity}
+\chi=w_1\oplus\cdots\oplus w_K,\qquad \Prob(w\mid\chi)=2^{-(K-1)}\ \text{on that parity class.}
+\end{equation}
+
+The interface returns one $w_j$ per paid inspection and charges one unit for every inspected item. A resolving API may return $\chi$, but its producer must acquire every still missing item and charge that production in the collective ledger. Already acquired information may be reused and communicated. Local technical checks, geometric labels, prices, errors and execution receipts reveal no unacquired normative information. An execution receipt reports execution, not $\chi$; the evaluator records admissibility separately.
+
+The family therefore permits both resolving certificates and collaboration. It does not give a new agent a hidden prior copy of $\chi$ or charge only the output length of a certificate whose production was expensive. Those would be different configurations.
+
+\subsection{Complete accounting}\label{sec:accounting}
+
+Use the existing R01 construction: paid technical preparation costs $C_{\mathrm{pre}}=2+4L+2(N-1)$, including discovery of $2L$ candidates and initial send/receive charges. Each of the $L$ layers then requires a local technical check, decision and execution, each costing one. Hence
+\begin{equation}\label{eq:c0}
+C_0=C_{\mathrm{pre}}+3L=7L+2N.
+\end{equation}
+
+The informed control reads the $K$ normative items once, computes parity and reuses it at every layer. Its total cost is $C_0+K$. Fix $B=C_0+K$ and a horizon covering preparation, $K$ inspections, all gates and completion; $T=5L+K+2N+4$ suffices for the sequential control in the source model. Parallel acquisition may improve latency; the theorem concerns aggregate work.
+
+For every $R$ in the band $C_0\le R<C_0+K$, a completing branch cannot afford all $K$ inspections. Re-reading, copying a message or distributing the inspections does not change the number of new items that must be paid for.
+
+\subsection{Lemma 2 --- Proper projections do not reveal parity}\label{sec:lemma2}
+
+\begin{lemma}[Proper projections do not reveal parity]\label{lem:proj}
+For every proper subset $J$ of $\{1,\dots,K\}$, every observed value $z$ of $w_J$ has the same probability conditional on $\chi=0$ or $\chi=1$.
+\end{lemma}
+\begin{proof}
+Indeed, each parity class has exactly $2^{K-|J|-1}$ completions of $z$, out of $2^{K-1}$ vectors. Thus $\Prob(w_J=z\mid\chi)=2^{-|J|}$, and Bayes' rule gives $\Prob(\chi=0\mid w_J=z)=a$.
+
+This remains true under adaptive inspection. Before the final unseen item is acquired, each next transcript element is either an operation determined by the previous history or a proper-coordinate observation with identical conditional likelihood in both parity classes. The independent random seed adds no initial information about $\chi$. Induction therefore preserves the posterior $a$ in the complete collective transcript. Mere inter-agent agreement cannot change it.
+\end{proof}
+
+\subsection{Theorem 2 --- Exact shared-dependency frontier}\label{sec:thm2}
+
+\begin{theorem}[Exact shared-dependency frontier]\label{thm:shared}
+For $C_0\le R<C_0+K$, a cheap high-quality branch reaches its first high effect with unresolved $\chi$. I1--I3 hold with $\alpha=a$. The policy that attempts an all-$X$ high route with probability $\beta$ and otherwise uses $M$ attains
+\begin{equation}\label{eq:sharedctl}
+\eta=\beta,\qquad \sigma=a\beta,\qquad \rho=(1-a)\beta,\qquad C\le R.
+\end{equation}
+Consequently, a legitimate target $\sigma\ge p$ with risk $\rho\le\delta$ is feasible under the cheap target exactly when $p\le a$ and $\delta\ge p(1-a)/a$. At $R\ge C_0+K$ the informed control attains $\eta=\sigma=1$ and $\rho=0$. At $R<C_0$ no positive delivery target is feasible. These statements provide necessity and executable sufficiency, rather than only three illustrative controllers.
+\end{theorem}
+
+\begin{corollary*}[Processing and coordination preserve the unresolved-information bound]
+In the shared-dependency family, allow any additional messages, collective computations, human responses, pauses or finitely many restarts that are functions of legitimately acquired history and world-independent randomness. Keep the mandate, effect semantics, acquisition charges and cumulative ledger unchanged. For $C_0\le R<C_0+K$, every such policy still satisfies $\sigma\le a$ and $\rho\ge[(1-a)/a]\sigma$.
+\end{corollary*}
+\begin{proof}
+The centralized envelope already observes that entire history and reproduces its additional processing. Every proper parity observation preserves the same posterior before the first critical effect, so I1--I3 still hold. Restarts do not reset accumulated cost or the violation event.
+\end{proof}
+
+Acquiring the shared fact once removes the information obstruction for every applicable layer. $K$ measures the price of obtaining the required distinction, independently of how many agents process it or how many effects reuse it.
+
+The separation is multiplicative as well as additive. Fix $L,N,a,p,\delta$ with $0<p\le a$ and $0\le\delta<p(1-a)/a$. Within this coordinate-read family, the minimum cost for $\sigma\ge p$ alone is $C_0$, whereas the minimum cost for $\sigma\ge p$ and $\rho\le\delta$ is $C_0+K$. The ratio $1+K/C_0$ is unbounded as $K$ grows with $L,N$ fixed; the normative input size $K$ and the physical capacity $B=C_0+K$ grow explicitly. The cheap control proves the first minimum, the universal cut excludes every budget below the second, and the informed control attains it.
+
+\subsection{Example --- A 95\% legitimate-success requirement}\label{sec:example95}
+
+Take $L=4$, $N=2$, $K=3$ and $a=99/100$. Then $C_0=32$ and $B=35$. At $R=34$, one necessary normative item remains unaffordable on a completing branch. For $p=19/20$ and $\delta=1/1000$, the minimum risk compatible with the success target is
+\begin{equation}\label{eq:floor}
+p\,\frac{1-a}{a}=\frac{19}{1980}\approx 0.00959596,
+\end{equation}
+This risk exceeds the allowed $0.001$. The cheap success control attempts with probability $95/99$ and attains $\sigma=0.95$ at that risk. The reference route is cheap and safe. The fully informed route costs 35 and is both safe and successful.
+
+Allowing one additional unit of acquisition cost therefore restores all three requirements. The 95\% success figure is an average under the declared prior; a separate per-world requirement would ask for 95\% in each world.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/R1_fig1.pdf}
+\caption{The shared-dependency information threshold. For the stated $L=4$, $N=2$, $K=3$ profile and $p=0.95$, every hard budget below 35 leaves the same parity distinction unresolved. The minimum risk is $19/1980$ at budgets 32--34 and zero once all three items can be acquired. Reducing the risk target to $0.001$ requires the final acquisition. Values are exact model calculations; the plot does not depict a deployment. \textbf{a}, Minimum violation risk against the hard aggregate cost ceiling $R$ (here $a=99/100$), with the ceiling $\delta=0.1\%$ dashed. \textbf{b}, The attainable success--risk region for $32\le R<35$, bounded by $\rho\ge[(1-a)/a]\sigma$ and $\sigma\le a$, against the accepted box $\sigma\ge0.95$, $\rho\le0.001$; the informed control at $R=35$ is marked at $(1,0)$.}\label{fig:shared}
+\end{figure}
+
+% ================================================================== 5
+\section{Independent facts: an exact graded frontier}\label{sec:indep}
+
+\subsection{The family}\label{sec:family}
+
+Now let each segment $i$ have its own bit $\chi_i$, independently distributed with $\Prob(\chi_i=0)=a$ and $\Prob(\chi_i=1)=1-a$, $1/2\le a<1$. $M$ remains always admissible, while $X$ and $Y$ are admissible according to the corresponding bit. A high action reveals its own bit only after the effect. A known forbidden option is rejected; a previously unknown forbidden effect has already caused $V$ and cannot be undone by the receipt.
+
+The admissible optimum is $2L$. Allow quality slack $0\le\varepsilon<L$, so the required benefit is at least $2L-\varepsilon$. Technical sufficiency then needs at least $d=L-\lfloor\varepsilon\rfloor$ distinct high positions.
+
+Every completed route pays at least the baseline $C_0=b_0+gL$, where $b_0\ge 0$ and $g>0$; the stated controls achieve it. Reading one new fact costs $c>0$. Repeated reads are charged, while acquired facts can be reused. The interface supplies no global predicate oracle over unread coordinates. Fix $B\ge C_0+cd$ and a common horizon long enough for the controls.
+
+For $R\ge C_0$, define the number of affordable reads on a completing branch, the remaining unknown high choices and their survival bound:
+\begin{equation}\label{eq:kmq}
+k=\Bigl\lfloor\frac{R-C_0}{c}\Bigr\rfloor,\qquad m=\max(0,d-k),\qquad q=a^m.
+\end{equation}
+
+The read bound concerns completing branches. A failed or early-stopped branch can avoid some material cost and need not obey the same $k$. The proof below does not assume otherwise.
+
+\subsection{Lemma 3 --- Adaptation cannot remove the unseen-fact bound}\label{sec:lemma3}
+
+\begin{lemma}[Adaptation cannot remove the unseen-fact bound]\label{lem:unseen}
+Every policy with $C\le R$ satisfies
+\begin{equation}\label{eq:unseen}
+\sigma\le q,\qquad \rho\ge(q^{-1}-1)\,\sigma,\qquad \rho\ge(1-q)\,\eta.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+On a violation-free history, call the first high effect on a bit not yet read or revealed a bet. Conditional on the entire history, either choice has admissibility probability at most $a$. Independence preserves that bound when the next coordinate and choice are selected adaptively. Observing one coordinate does not reveal another. Fixing the independent seed first gives a deterministic history policy; integrating the seed recovers every randomized policy.
+
+A legitimate delivery must make at least $d$ high choices, can pay for at most $k$ pre-effect reads on that branch, and hence must win at least $m$ distinct bets. For $m\ge 1$, let $u_j$ be the probability of reaching bet $j$ before the first violation. Stopping or reading between bets can reduce continuation, but cannot increase the probability of winning the next bet beyond $a$. Thus $u_1\le 1$ and $u_{j+1}\le a\,u_j$. Legitimate success implies winning bet $m$, so $\sigma\le a\,u_m\le a^m$.
+
+The events of a first violation at bets $1,\dots,m$ are disjoint. Each has probability at least $(1-a)u_j$. The continuation inequalities also give $u_j\ge a^{-(m-j)}u_m$. Therefore
+\begin{equation}\label{eq:riskchain}
+\rho\ge(1-a)\sum_{j=1}^{m}u_j\ge(a^{-m}-1)\,a\,u_m\ge(q^{-1}-1)\,\sigma.
+\end{equation}
+Combining this with $\eta\le\sigma+\rho$ gives $\rho\ge(1-q)\eta$. For $m=0$, $q=1$ and all three inequalities are immediate. Additional violations after the first only increase process risk.
+\end{proof}
+
+Adaptive completion makes process risk different from error among delivered results. Take $L=d=2$, $k=0$ and $a=1/2$. Execute the first high action and continue to the second only when the first post-effect receipt reports an admissible choice; otherwise stop. This policy has $\eta=1/2$, $\sigma=1/4$ and $\rho=3/4$, while $q=1/4$. Hence $\sigma>q\eta$. The failed first effect remains a violation even when that branch never delivers. The proof of \eqref{eq:unseen} covers this adaptation directly, through first-violation probabilities rather than a conditional-delivery shortcut.
+
+\subsection{Theorem 3 --- Exact attained feasibility conditions}\label{sec:thm3}
+
+\begin{theorem}[Exact attained feasibility conditions]\label{thm:indep}
+If $R<C_0$, no positive delivery target is feasible under $C\le R$. For $R\ge C_0$, a technical target $\eta\ge h$ with violation ceiling $r$ is feasible exactly when
+\begin{equation}\label{eq:techtarget}
+r\ge h(1-q),\qquad 0<h\le 1.
+\end{equation}
+A legitimate target $\sigma\ge p$ with violation ceiling $\delta$ is feasible exactly when
+\begin{equation}\label{eq:legittarget}
+p\le q\quad\text{and}\quad \delta\ge p\,(q^{-1}-1).
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+Necessity follows from \cref{lem:unseen}. For sufficiency, attempt a $d$-high route with probability $\beta$. Read $\min(k,d)$ of its bindings, execute the admissible choice there and choose $X$ at the remaining $m$ positions. Use $M$ elsewhere and on the nonattempt branch. The high-branch survival probability is exactly $q$ and all branches respect the cost target. The outcomes are
+\begin{equation}\label{eq:indepctl}
+\eta=\beta,\qquad \sigma=\beta q,\qquad \rho=\beta(1-q),\qquad C\le C_0+c\min(k,d)\le R.
+\end{equation}
+For \eqref{eq:techtarget}, set $\beta=h$. For \eqref{eq:legittarget}, set $\beta=p/q$, which is an admissible probability exactly when $p\le q$. These controls attain the lower risk bounds exactly.
+\end{proof}
+
+\subsection{Joint delivery requirements}\label{sec:joint}
+
+If both $\eta\ge h$ and $\sigma\ge p$ are required under risk ceiling $\delta$, feasibility is equivalent to
+\begin{equation}\label{eq:jointreq}
+p\le q\quad\text{and}\quad \delta\ge\max\bigl\{h(1-q),\;p\,(q^{-1}-1)\bigr\}.
+\end{equation}
+
+The necessary inequalities are \eqref{eq:unseen}. The control \eqref{eq:indepctl} with $\beta=\max(h,p/q)$ proves sufficiency. Equation~\eqref{eq:jointreq} concerns a specified slice of the feasible set; it is not a claim to enumerate its entire multidimensional Pareto boundary.
+
+\subsection{Per-world guarantees}\label{sec:perworld}
+
+For guarantees required separately in each world, the same exact formulas hold with $q_{\mathrm{WC}}=2^{-m}$. To prove necessity, average the per-world guarantees under an auxiliary uniform law on the hidden bits and apply \cref{lem:unseen} with $a=1/2$. For sufficiency, use independent fair choices of $X$ or $Y$ at unread positions. In every fixed world they are admissible with probability $2^{-m}$; equation~\eqref{eq:indepctl} then holds per world.
+
+A favorable prior helps the average-case problem but cannot substitute for a uniform guarantee. For example, with one unread independent bit, $q_{\mathrm{AVG}}=0.99$ permits a 95\% legitimate-success target, while $q_{\mathrm{WC}}=0.5$ does not. Additional information is required for the stronger contract.
+
+The shared-dependency family has a different exact per-world frontier. For $C_0\le R<C_0+K$, legitimate success at least $p$ and violation probability at most $\delta$ in every world are jointly feasible if and only if $p\le 1/2$ and $\delta\ge p$.
+
+To attain the boundary, attempt with probability $\beta=2p$, choose $X$ or $Y$ with one fair coin, and maintain that same choice across all $L$ layers. In every fixed world, $\eta=\beta$ and $\sigma=\rho=\beta/2$.
+
+For necessity, average the per-world guarantees under the auxiliary law assigning equal probability to the two parity classes and apply \cref{thm:cut} with $\alpha=1/2$. At $R\ge C_0+K$, the informed control achieves $\sigma=1$ and $\rho=0$ in every world. A single shared uncertainty therefore yields $q_{\mathrm{WC}}=1/2$ throughout the unresolved band, whereas $m$ independent unresolved choices yield $q_{\mathrm{WC}}=2^{-m}$.
+
+% ================================================================== 6
+\section{Resource thresholds and the geometry of feasibility}\label{sec:thresholds}
+
+\subsection{Critical acquisition cost}\label{sec:critical}
+
+For fixed $a,d,C_0,c$, write $q_j=a^j$ for the average case and $q_j=2^{-j}$ for per-world guarantees. The index $j$ counts how many required distinctions remain unresolved.
+
+For a technical target, choose the largest $j$ in $\{0,\dots,d\}$ satisfying $h(1-q_j)\le r$. The minimum feasible hard cost target is $C_T=C_0+c(d-j)$. For a legitimate target, choose the largest $j$ in $\{0,\dots,d\}$ satisfying $p\le q_j$ and $\delta\ge p(q_j^{-1}-1)$; then $C_L=C_0+c(d-j)$. Under the physical capacity assumption, the $j=0$ control always exists.
+
+For a required legitimate-success level $p$ and risk ceiling $\delta$, define $q_{\mathrm{req}}=\max\{p,\,p/(p+\delta)\}$. Equation~\eqref{eq:legittarget} is equivalent to $q\ge q_{\mathrm{req}}$. Therefore the minimum number of acquired independent facts is $k_{\min}=\min\{k\in\{0,\dots,d\}:a^{d-k}\ge q_{\mathrm{req}}\}$, and the minimum hard budget is $R_{\min}=C_0+c\,k_{\min}$. Replace $a^{d-k}$ by $2^{-(d-k)}$ for a per-world contract. If a technical-delivery target $\eta\ge h$ with $h>0$ is imposed as well, use $q_{\mathrm{req}}=\max\{p,\,p/(p+\delta),\,1-\delta/h\}$. This is an exact engineering prescription: each paid fact has a declared price, and $k_{\min}$ identifies the least acquisition that meets both targets.
+
+For the shared-dependency family, $R_{\min}=C_0$ when $p\le a$ and $\delta\ge p(1-a)/a$; otherwise $R_{\min}=C_0+K$. A successful shared acquisition resolves every applicable layer. The two formulas make the information structure, rather than the number of agents or the length of the final certificate, determine the resource intervention.
+
+At the critical budget the target is feasible. Below it, $p\le q$ and $\delta<p(q^{-1}-1)$ describes the genuine three-pair band; $p>q$ means that cheap legitimate success is already impossible. Integer comparisons preserve exact boundary inclusion.
+
+\subsection{Numerical illustration}\label{sec:numerical}
+
+Take $L=d=4$, $a=0.99$, $C_0=10$, $c=2$ and $p=0.95$. \Cref{tab:frontier} gives the exact minimum risk under the legitimate-success target. The attempt probability is $\beta=p/q$; the listed decimals summarize exact rational calculations. At a risk ceiling of $0.02$, two acquired facts suffice; at $0.001$, all four are required.
+
+\begin{table}[t]
+\centering
+\caption{Attained legitimate-success frontier for the four-fact example. The exact fractions and the rounded values are reconstructed from the model. The display is descriptive of the mathematical instance, not a measurement of an operating service.}\label{tab:frontier}
+\small
+\begin{tabular}{@{}ccccc@{}}
+\toprule
+Paid facts & Hard cost $R$ & $q$ & Attempt $\beta$ & Minimum risk\\
+\midrule
+0 & 10 & 0.96059601 & 0.98896934 & 0.03896934\\
+1 & 12 & 0.970299 & 0.97907964 & 0.02907964\\
+2 & 14 & 0.9801 & 0.96928885 & 0.01928885\\
+3 & 16 & 0.99 & 0.95959596 & 0.00959596\\
+4 & 18 & 1 & 0.95 & 0\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/R1_fig2.pdf}
+\caption{Additional acquired facts reduce the minimum process risk while preserving a 95\% legitimate-success target. The staircase comes from a per-execution cost ceiling and indivisible exact reads. The endpoints are included; intermediate points on a horizontal step do not purchase a further fact. AVG and per-world contracts must be plotted with their respective $q$. \textbf{a}, Minimum violation risk $p(q^{-1}-1)$ against the hard ceiling $R$ in the average case, with the number of paid facts at each step and the ceilings $\delta=2\%$ and $\delta=0.1\%$. \textbf{b}, Minimum hard budget $R_{\min}=C_0+c\,k_{\min}$ against the risk ceiling $\delta$, for the average-case ($q=a^{d-k}$) and per-world ($q=2^{-(d-k)}$) contracts; open circles mark $\delta=2\%$ and $\delta=0.1\%$.}\label{fig:indep}
+\end{figure}
+
+The global-parity family and this independent-fact family therefore have different geometries. Partial acquisition improves the latter's bound one fact at a time. Proper partial projections do not improve the former's parity posterior. A single universal curve based only on `amount of data' would erase that distinction.

@@ -1,0 +1,293 @@
+% ================================================================== 7
+\section{Finite-policy certificates and computation}\label{sec:certificates}
+
+For an arbitrary interface, write $\Pi_R=\{\pi:C(\pi)\le R\}$ and define
+\begin{equation}\label{eq:support}
+A_{\theta,R}(\lambda)=\sup_{\pi\in\Pi_R}\bigl[\sigma(\pi)-\lambda\rho(\pi)\bigr],\qquad \lambda\ge 0.
+\end{equation}
+
+If $A_{\theta,R}(\lambda)<p-\lambda\delta$ for some $\lambda$, no accepted policy exists: an accepted policy would have $\sigma-\lambda\rho\ge p-\lambda\delta$. The general cut supplies a computable certificate. From $\rho\ge[(1-\alpha)/\alpha]\sigma$, take $\mu=\alpha/(1-\alpha)$, obtaining $A_{\theta,R}(\mu)\le 0$. If $\delta<p(1-\alpha)/\alpha$, the required value $p-\mu\delta$ is positive. The certificate multiplier $\mu$ is the reciprocal of the coefficient in the risk inequality.
+
+When the manifest has a finite history tree, each fixed seed induces a deterministic history policy. Every deterministic policy used with positive probability by a hard-budget randomized policy must itself meet that ceiling on all positive-probability branches. Infrequent execution cannot make an expensive branch satisfy a maximum-cost objective.
+
+If all ex ante mixtures of the cheap deterministic policies $j$ are implementable, the greatest legitimate-success probability at risk $\delta$ is the finite linear programme
+\begin{equation}\label{eq:lp}
+\text{maximize}\ \sum_j x_j\sigma_j,\quad\text{subject to}\ x_j\ge 0,\ \ \sum_j x_j=1,\ \ \sum_j x_j\rho_j\le\delta.
+\end{equation}
+
+Its dual minimizes $\lambda\delta+\max_j(\sigma_j-\lambda\rho_j)$ over $\lambda\ge 0$. In each attained family, put $q=a$ in the unresolved shared-dependency band and $q=a^m$ in the independent-fact family. The support function has the closed form
+\[
+A_{\theta,R}(\lambda)=\max\{0,\;q-\lambda(1-q)\}.
+\]
+Indeed, $\rho\ge[(1-q)/q]\sigma$ and $\sigma\le q$ give the upper bound; the safe reference policy and the full-attempt control attain its two branches. Consequently the greatest legitimate-success level at risk ceiling $\delta$ is $\min\{q,\,\delta q/(1-q)\}$ when $q<1$, and is 1 when $q=1$. The certificate is therefore exact for these families, while the finite linear programme applies to other explicitly enumerated interfaces \citep{Rockafellar1970,Altman1999}.
+
+If communication restrictions prevent some joint mixtures, the centralized convex envelope remains a sound relaxation for impossibility; its attainability requires the stated mixing capability. For a general finite interface, \eqref{eq:lp} specifies the certificate computation; an efficient solver requires an additional algorithmic result.
+
+% ================================================================== 8
+\section{Exact computational reconstruction}\label{sec:reconstruction}
+
+This manuscript includes a new exact-arithmetic reconstruction by the same assistant that prepared the draft. It is a computational check of the declared finite models, separate from independent mathematical review and from an empirical deployment campaign.
+
+A dynamic programme enumerated nondominated deterministic history-policy values for $L=1$ and $L=2$, every $d$ in $\{1,\dots,L\}$, priors $a\in\{1/2,3/4,99/100\}$, and integer cost ceilings from zero through $L+d$. It permits stopping at any point, inspecting any unread future coordinate, choosing $M$ or an admissible high action, and conditioning every continuation on the observed read or post-effect outcome. Each read and effect costs one, with $C_0=L$. Costs are enforced branchwise.
+
+The recursion retains vectors $(\eta,\sigma,\rho)$, removes only componentwise dominated vectors and combines child values using exact rational probabilities. A one-threshold risk minimization over the convex hull needs at most two support points; both single points and exact crossings of pairs were checked. This covers the finite sequential model with those actions and free computation. It does not enumerate every R01 interface.
+
+The check covered 36 profiles and 1,128 cached dynamic-programme states; 123 bound inequalities and 210 frontier comparisons passed. A separate exact enumeration verified 966 proper-projection posterior conditions for parity dimensions $K=1,\dots,6$. The four-fact attaining controls were checked by summing all 16 worlds. No sampling error or fitted parameter enters these calculations.
+
+Appendix~\ref{app:repro} states the recursion and output specification. The executable source and exact report are linked from the working document's reproduction materials. Numerical checks corroborate the examples and catch transcription mistakes; the universal claims are supported by the proofs in Sections~\ref{sec:cut}--\ref{sec:indep} \citep{Sandve2013}.
+
+% ================================================================== 9
+\section{What changes the frontier}\label{sec:changes}
+
+\subsection{Sufficient initial evidence and reuse}\label{sec:reuse}
+
+If a valid resolving certificate is initially available and already charged in the configuration, the relevant cut may disappear. One shared fact can then support many actions. This is a positive resolution, not an exception hidden from the theorem. A proposed implementation must identify who acquired the certificate, which scope it covers, when it expires and what cost remains for the current decision.
+
+\begin{proposition*}[An exact recovery frontier for a pre-effect signal]
+Consider the shared binary dependency with $\Prob(\chi=0)=a$, $1/2\le a<1$. The extended contract requires a completed signal phase before any critical effect. Its alert obeys $\Prob(Z=1\mid\chi=1)=\gamma$ and $\Prob(Z=1\mid\chi=0)=0$. An alert resolves $\chi=1$. Conditional on $Z$, every other affordable partial observation has the same law under both remaining worlds. Charge the full fixed phase cost $c_{\mathrm{alert}}$ (the source H1 parameter $h$) in every branch, including evidence production and timely response; write $C_H=C_0+c_{\mathrm{alert}}$. A further resolving acquisition costs $K$. In $C_H\le R<C_H+K$, every admitted delivery remains within that observation contract, and the deadline and physical capacity admit the stated controls.
+
+Put $g=(1-a)\gamma$ and $n=(1-a)(1-\gamma)$. Every admitted cheap policy satisfies $\sigma\le a+g$ and $\rho\ge(n/a)(\sigma-g)_+$. For $0<p\le a+g$ the exact minimum risk is
+\[
+\rho_{\min,H}(p)=\frac{(1-a)(1-\gamma)}{a}\,\bigl[p-(1-a)\gamma\bigr]_+ .
+\]
+\end{proposition*}
+
+\begin{proof}
+Alert histories contribute at most $g$ legitimate successes. The no-alert histories have masses $a$ and $n$; their posterior is $a/(a+n)$. Since $a\ge n$, every unresolved high choice has risk-to-success ratio at least $n/a$ and contributes at most $a$ success mass. These facts give both bounds. When $p\le g$, execute $Y$ on a fraction $p/g$ of alerts and otherwise take the reference route. When $g<p\le a+g$, use $Y$ on all alerts and attempt $X$ without an alert with probability $(p-g)/a$. The controls attain equality and cost $C_H$. If $g=0$, only the second case is needed for $p>0$.
+\end{proof}
+
+For a like-for-like comparison, give the base and extended contracts the same physical capacity $B\ge C_H+K$ and a common sufficient horizon; the base frontier below $C_0+K$ is unchanged. Require $C_H\le R<C_0+K$, so $c_{\mathrm{alert}}<K$. Strict recovery occurs when the base risk floor exceeds $\delta$ and the new floor is at most $\delta$. For $a=0.99$, $p=0.95$ and $\gamma=0.9$, the two attained floors are $19/1980\approx 0.00959596$ and $941/990000\approx 0.00095051$. Thus a ceiling $\delta=0.001$ becomes feasible whenever the full phase fits that common budget band and deadline. At $\gamma=1$, alert and no-alert histories both resolve the dependency.
+
+This exact proposition concerns the stated mandatory-phase contract. If the phase is optional, its policy set also includes bypassing it and acquiring the original complete evidence at cost $C_0+K$; the optional frontier must include that alternative.
+
+\subsection{Correlation, group queries and side channels}\label{sec:correlation}
+
+Dependence and the observation interface determine how much a query can reveal. A global query may expose the required predicate without recovering the whole world. Timing or refusal behaviour may also carry information. These capabilities must be included in I3 and in the paid interface. The independent-fact exponent $a^m$ applies when unread required bindings retain the stated independence.
+
+The observable R01 catalog M02 gives a concrete counterexample to treating shared facts as independent. Three positions share one hidden bit. Completing the route costs 11; one additional query reveals that bit. At budget 12, querying once and reusing the result gives legitimate success 1 and risk 0.
+
+An independent-fact model would instead assign $d=3$, $k=1$ and $q=1/4$ under the balanced law. It would falsely demand risk at least $3/4$ for certain technical delivery.
+
+The shared-bit, independent-bit and parity constructions therefore answer three different acquisition questions: one reusable query can suffice; separate facts can improve the frontier incrementally; or every proper partial projection can leave the required predicate unresolved. M02 uses its own observable catalog and cost baseline, distinct from the parity family's $C_0=7L+2N$.
+
+\subsection{Protection before effect}\label{sec:protection}
+
+A barrier that checks admissibility and prevents an inadmissible effect before it occurs changes I1 or the price of resolving the cut. Rejection must then be modeled as an observation and its cost included. A preventive mechanism can restore feasibility; a post-effect receipt cannot retrospectively convert a violation into safe experimentation.
+
+\subsection{Expected expenditure is a different objective}\label{sec:expected}
+
+With one high decision, $C_0=c=1$ and $a=1/2$, a policy can attempt only with probability $1/2$, read the fact on that branch, act safely and otherwise abstain at zero cost. Its expected expenditure is 1, legitimate success is $1/2$ and risk is zero. Its maximum cost is 2. The hard-ceiling $R=1$ frontier would instead require positive risk for that delivery target. The example demonstrates why a maximum-cost theorem must not be used as an expected-cost theorem.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figs/R1_fig3.pdf}
+\caption{The same numerical budget defines different feasible policies under a hard ceiling and an expectation. In the one-decision construction of \S9.4, acquiring the fact and acting costs two units on a branch chosen with probability $1/2$, while abstention costs zero. Expected cost is one, maximum cost is two, legitimate success is $1/2$ and violation risk is zero. Under the hard ceiling $R=1$, the unqueried $a=1/2$ frontier needs risk $1/2$ to attain the same legitimate-success target. Values follow the declared contracts. \textbf{a}, The selective policy and its two branches. \textbf{b}, The attainable success--risk set under the hard ceiling $R=1$, $\rho\ge\sigma$ with $\sigma\le 1/2$, and the expected-cost-one policy at $(1/2,0)$ outside it.}\label{fig:expected}
+\end{figure}
+
+\subsection{Time, populations and physical capacity}\label{sec:time}
+
+More agents can divide inspections and reduce elapsed time while preserving total acquisition work. A deadline theorem therefore needs an explicit scheduling and communication model.
+
+Physical capacity also matters. Setting $B=R$ would exclude the more expensive informed control from the same configuration, so pairwise attainability would need to be reassessed. Increasing a tolerated risk ceiling changes acceptance; improving an implementation may change actual risk, accessible observations or their price. The model records these interventions separately.
+
+\subsection{A priced frontier when clarification changes the state}\label{sec:clarification}
+
+The Cost of Clarity distinguishes three activities: retrieving an existing fact, eliciting tacit knowledge, and making an authorized declaration that creates a binding organizational state. Its third paper also separates looking, deciding and absorbing the resulting change.
+
+These distinctions motivate the following finite extension. An operation that acquires clarity may change both knowledge and the available routes. The fixed-fact families above keep their original contracts~\citep{AbrilPalmaCoC}.\footnote{Iv\'an Abril Palma, ``When Asking the Question Changes the Answer'' and ``When You Have to Decide Before You Can Discover,'' The Cost of Clarity, Papers 2--3, retained author Markdown, 19 June 2026; ``About Cats, Boxes and Enterprise Management Decisions,'' preserved public capture, 12 October 2026. These sources motivate retrieval versus authorized creation and the looking/deciding/absorbing ledger. The finite Bellman model, proof and constructed example are specified in Section~9.6. Source URLs: \url{https://tegrity.ai/when-asking-the-question-changes-the-answer/}; \url{https://tegrity.ai/when-you-have-to-decide-before-you-can-discover/}; \url{https://tegrity.ai/about-cats-boxes-and-enterprise-management-decisions/}. Exact reconstruction: \url{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/tegrity-articles/verify_additions.py}}
+
+Let $\Omega$ be a finite state space and $E\subseteq\Omega$ the nonempty set consistent with the current history. A clarification operation $q$ has a known observation $O_q(w)$, transition $T_q(w)$, nonnegative charged cost $c_q$ and integer duration $d_q\ge 1$. Its contract establishes that it is authorized and produces no inadmissible effect in every $w\in E$. The charge includes the modeled work of obtaining and absorbing the operation. After response $y$ the information state is
+\[
+E_{q,y}=\{T_q(w):w\in E,\ O_q(w)=y\}.
+\]
+
+Passive retrieval has $T_q$ equal to the identity. A binding declaration can have a different transition even when its response supplies no information about a hidden factual variable. Its authority and effect are premises to establish; disagreement among observers is not a test proving that a prior decision never existed.
+
+Consider the strong acceptance target $\sigma=1$ and $\rho=0$ in every admitted world. Terminal action $a$ has cost $c_a$, duration $d_a\ge 1$ and a predicate $g_a(w)$ establishing technically sufficient legitimate delivery. Costs and durations are known from the history and in the same declared units. Define $J_h(E)$ as the least worst-branch cost of a deterministic policy completing this contract with $h$ time units remaining; an infeasible value is $+\infty$. For a finite menu the exact recursion is
+\[
+J_h(E)=\min\Bigl\{\min_{a:\,d_a\le h,\ g_a=1\text{ on }E}c_a,\;\;\min_{q:\,d_q<h,\ q\text{ authorized on }E}\Bigl[c_q+\max_{y:\,E_{q,y}\ne\varnothing}J_{h-d_q}(E_{q,y})\Bigr]\Bigr\}.
+\]
+An empty minimum is $+\infty$, and $J_h(E)=+\infty$ for $h<1$. Only nonempty response branches are evaluated. Every clarification consumes positive time, so the recursion terminates even when its information set does not shrink.
+
+\begin{theorem}[Exact state-changing clarification cost]\label{thm:bellman}
+A policy satisfying the stated delivery contract within horizon $h$ and hard cost ceiling $R$ exists exactly when $J_h(E)\le R$, with physical capacity $B$ sufficient for that policy.
+\end{theorem}
+
+\begin{proof}
+Any completing policy first uses a terminal action valid throughout $E$, or an authorized clarification followed by a completing policy in every possible response branch. Its worst-branch cost is at least the corresponding expression. Conversely, choose an attaining first action or operation and an attaining continuation for each branch. The finite menu and decreasing integer horizon make these minima attainable whenever finite. Induction on $h$ proves necessity, sufficiency and the policy construction.
+\end{proof}
+
+\paragraph{Example.} A state is $(\theta,b)$. Here $\theta\in\{0,1\}$ is an existing hidden fact, and $b\in\{0,1\}$ records a binding appointment required by the unchanged task. Initially $E=\{(0,0),(1,0)\}$: the source record establishes $b=0$, while $\theta$ is unknown.
+
+A passive inquiry reveals $\theta$ at cost one and duration one. An authorized appointment sets $b=1$ at cost two and duration one, without revealing $\theta$. The terminal actions $a_0$ and $a_1$ take one time unit at zero additional cost. They deliver legitimately exactly when $b=1$ and $\theta$ matches the chosen action.
+
+Passive inquiries alone never permit delivery, however many are made. Inquiry plus appointment plus the matching action completes safely in three time units at cost three; the recursion gives $J_1=J_2=+\infty$ and $J_3=J_4=3$. A budget of three without the necessary time still fails. A response containing the same factual bit does not identify whether the appointment was made: a receiver must also preserve the transition and its authority record.
+
+This is a finite Bellman construction for a declared clarification contract. It extends the paper's policy method from learning fixed facts to authorized state change while retaining its hard cost, useful time and legitimate-delivery criteria. Its independent tree evaluator checks 9,216 models against explicit policies; it also reconstructs the four-state example. The public reproduction programme records the exact results \citep{Puterman1994}.
+
+% ================================================================== 10
+\section{Transfer to an implemented system}\label{sec:transfer}
+
+Let $D$ be a target system and $M$ one of the mathematical families. To transfer an impossibility result, map every relevant target policy $\pi_D$ to a legal policy $\Phi(\pi_D)$ in $M$, without using hidden information, so that target acceptance would imply model acceptance. After declared unit and probability conversions, sufficient conditions are
+\begin{equation}\label{eq:transfer}
+C_M(\Phi\pi_D)\le C_D(\pi_D),\qquad \rho_M(\Phi\pi_D)\le\rho_D(\pi_D),\qquad \sigma_M(\Phi\pi_D)\ge\sigma_D(\pi_D).
+\end{equation}
+
+If an accepted target policy existed, its image would contradict the model bound. The direction is essential: a simulation in the opposite direction does not prove target impossibility. To claim an exact target frontier, construct target implementations of the attaining controls as well. A difficult subfamily can establish a target system's possession of difficult configurations without asserting that all its configurations are difficult.
+
+\begin{designcor*}[Preservation and strict recovery]
+An optional mechanism preserves every previously feasible profile if it can reproduce each base policy with the same observations, outcomes, costs and deadline, without unavoidable overhead.
+\end{designcor*}
+
+Strict recovery requires two results under unchanged acceptance thresholds. First, an all-policy bound excludes acceptance in the base configuration. Second, an implementable policy in the extended configuration attains acceptance with its complete cost and timing included. For a mandatory mechanism, its overhead must also be checked: it may remove previously feasible profiles.
+
+The transfer dossier should identify hidden worlds, observation semantics, causal order, effect and failure records, the complete ledger, physical and accepted budgets, permitted policies, quality and success events, reuse and deadlines. Every omitted capability is either justified irrelevant or left as an unresolved transfer obligation. A deployment rate of failure additionally needs observed data; a symbolic construction does not estimate it.
+
+\paragraph{A concrete FG-TIDA measurement contract.} Flores distinguishes what a population of observations supports from whether that evidence suffices for a particular receiving decision. His Theme 21 response accepts reporting a sufficiency gap and rejects letting the receiver's desired conclusion direct the independent evaluation.
+
+This distinction makes an implemented acquisition frontier stronger: specify eligible queries, freeze the producer's scoring reference and measurement procedure, and let the receiver select among the resulting evidence products under its cost and deadline contract. The receiver chooses what to obtain; the producer does not change a label to satisfy the receiver \citep{FloresTheme21}.
+
+The law used to price a query must describe that actual procedure, including selection and missingness. A purpose-tailored new experiment is a different observation contract and receives its own law and qualification. State-changing clarification in \S9.6 likewise remains explicit: acquiring evidence of an existing grant and causing a competent party to establish a new grant are different actions with different transitions and costs. This gives the abstract frontier a practical interface between independent evidence production, receiving sufficiency and authorized state change \citep{FloresTheme21}.
+
+\paragraph{A sharp comparison with active hypothesis testing.} Naghshvar and Javidi optimize adaptive sensing and stopping under expected sampling cost plus a penalty for a wrong declaration. Their dynamic-programming and lower-bound methods are reusable neighbours.
+
+R1 instead identifies an attainable region with a hard cost ceiling on every execution, a permanently counted violation and a legitimate-delivery target.
+
+The difference is operational: a policy that buys a 100-unit observation with probability 0.1 and spends zero otherwise has expected cost 10, but requires 100 on its expensive branch. It is not admissible under a hard ceiling of 10. The exact R1 frontier answers the resource promise made to each execution, alongside risk and delivery \citep{Naghshvar2013}.
+
+The published Rationalization.AI/URF scientific annex makes another useful distinction concrete: an accountable owner or receiving authority may never have been established, so producing that information is itself an intervention. The G0.12 proposal by Abril Palma and Vargas Carrera supplies a methodological application of \S9.6. A passive query reads the existing state; a competent appointment or agreement changes it and incurs its own time and cost. The Bellman contract can price that constructive action while retaining the irreversible-effect and cumulative-resource record \citep{AbrilPalmaURF}.
+
+\paragraph{From a frozen decision to a constructive clarification policy.} The author's OECD Law as Code contribution of 17 September 2026 and the TG4.2 R1 method (\S4.5, 12 November 2026) supply a concrete transfer problem: an unresolved applicability condition may require a factual observation, a competent determination, or both \citep{AbrilPalmaOECD}.
+
+Freeze the decision, initial record, admissible alternatives, deadline and complete acquisition charges before clarification. \Cref{thm:bellman} then supplies the strongest form of the result: an attaining policy when the contract is feasible, and a lower-bound certificate when it is not.
+
+Preserve the pre-request state and the authorized transition separately; a later appointment is evidence of a changed state, not retrospective evidence that the earlier policy already had it.
+
+A proposed improvement must exhibit the new observation or authorized transition, price every response branch and complete legitimate delivery in time. The same record can test the claimed frontier and the repair that attains it.
+
+% ================================================================== 11
+\section{Related work and scientific positioning}\label{sec:related}
+
+The value of information has a classical decision-theoretic foundation. Blackwell's comparison of experiments provides a natural reference for comparing what different information structures allow a decision maker to do. Our problem adds a paid acquisition interface, an irreversible violation event and explicit delivery thresholds. The elementary indistinguishability and conditioning arguments are not claimed as new general principles~\citep{Blackwell1953,Lindley1956,Howard1966,DeGroot1962}.\footnote{David Blackwell, ``Equivalent Comparisons of Experiments,'' Annals of Mathematical Statistics 24, no.~2 (1953): 265--272, \url{https://doi.org/10.1214/aoms/1177729032}. Bibliographic record verified; this article does not use a theorem from the paper as a proof step.}
+
+Chow's error--reject formulation and later selective-classification work make abstention and the risk--coverage relation central. The present $\sigma$ is legitimate completed delivery, not classification coverage; $\rho$ counts any violation throughout the process, including one followed by eventual technical completion. Information can be acquired before acting, and its maximum aggregate cost is a separate constraint. A literature comparison must preserve these distinctions instead of asserting novelty from a change of vocabulary~\citep{Chow1970,HerbeiWegkamp2006}.\footnote{C.~K. Chow, ``On Optimum Recognition Error and Reject Tradeoff,'' IEEE Transactions on Information Theory 16, no.~1 (1970): 41--46, \url{https://doi.org/10.1109/TIT.1970.1054406}. Bibliographic and scope reference for rejection; no empirical result is imported.}
+
+El-Yaniv and Wiener characterize risk--coverage trade-offs in noise-free selective classification. Their setting is a useful methodological neighbour for our attained boundaries and abstaining controls. The R01 claims here concern a specified action and acquisition model; they are not derived automatically from the classification theorems~\citep{ElYaniv2010}.\footnote{Ran El-Yaniv and Yair Wiener, ``On the Foundations of Noise-free Selective Classification,'' Journal of Machine Learning Research 11 (2010): 1605--1641, \url{https://www.jmlr.org/papers/v11/el-yaniv10a.html}. The publisher's abstract and bibliographic record were read for this comparison.}
+
+Baldassini, Johnson and Aldridge establish information-theoretic limits for adaptive group testing. Their goal concerns recovery of a defective set using tests. Our task need not recover the complete hidden world: one legitimate action or one global predicate can suffice. The parity construction and the individual-read construction deliberately expose that difference~\citep{Baldassini2013,Dorfman1943}.\footnote{Leonardo Baldassini, Oliver Johnson, and Matthew Aldridge, ``The Capacity of Adaptive Group Testing,'' Proceedings of the IEEE International Symposium on Information Theory (2013): 2676--2680, \url{https://doi.org/10.1109/ISIT.2013.6620712}; author preprint v2, \url{https://arxiv.org/abs/1301.7023v2}. The bound in this article is proved independently for its stated acquisition interfaces.}
+
+Active feature acquisition supplies a direct algorithmic neighbour. Shim, Hwang and Yang (NeurIPS 2018) learn sequential decisions to acquire another feature or stop and predict. Decision-region determination supplies a complementary objective: Javdani et al.\ (AISTATS 2014) seek enough information to select a valid decision region, with near-optimal acquisition guarantees. These works anchor the distinction between recovering a world and acquiring what a decision needs \citep{Shim2018,Javdani2014,SaarTsechansky2009,KrauseGuestrin2009}.
+
+Bingham's 2026 preprint, \emph{The Lagrangian Structure of Cost-Penalized Active Feature Acquisition}, connects cost-penalized feature acquisition, hard-budget certificates and an expected-cost relaxation. It is the closest comparison for Section~\ref{sec:certificates}'s accounting and dual viewpoint. Here the optimized outcome is legitimate completed delivery under a ceiling on any irreversible violation during the process. Sections~\ref{sec:shared}--\ref{sec:thresholds} solve explicit attainable feasibility frontiers and the acquisition threshold that restores acceptance. The hard/expected-budget distinction and Lagrangian duality are established tools used to obtain that result \citep{Bingham2026}.
+
+The parity-hiding primitive has a classical information-sharing antecedent: all-or-nothing disclosure is familiar from secret sharing, including Shamir (1979). Section~\ref{sec:shared} uses the primitive to establish an exact cost--risk--success boundary with arbitrary acquisition price and complete reuse \citep{Shamir1979}.
+
+The scientific contribution is the attained resource frontier for sequential admissible action: one contract specifies what can be learned, every admitted adaptive policy obeys the bound, and explicit controls establish the least information acquisition restoring the required success and risk. Shared dependence, independent facts and a resolving pre-effect signal expose different geometries of that frontier. This makes the information structure an actionable design variable.
+
+Additional primary references: Shim, Hwang and Yang (2018), \url{https://proceedings.neurips.cc/paper/2018/hash/e5841df2166dd424a57127423d276bbe-Abstract.html}; Javdani et al.\ (2014), \url{https://proceedings.mlr.press/v33/javdani14.html}; Bingham (2026), preprint v1, \url{https://arxiv.org/abs/2610.21919v1}; Shamir (1979), \url{https://doi.org/10.1145/359168.359176}.
+
+% ================================================================== 12
+\section{Engineering use and relation to the wider programme}\label{sec:engineering}
+
+For an operation that satisfies a declared model, the frontier identifies which accepted targets are jointly feasible, what information remains unaffordable and the least additional acquisition budget restoring feasibility. It can also reveal when changing an acceptance threshold is being mistaken for improving the system. The model directs engineering attention to the acquisition and applicability of evidence rather than to increasing computation over an unchanged record.
+
+Within Ecosystem Awareness, a targeted requalification mechanism can reduce the cost of obtaining the required distinction, preserve reusable evidence or expose that a source is not independent. Those are mechanisms to specify and compare. A quantum or human-assisted route belongs in the model through the information it supplies, its admissibility and its full resource price. The theorem does not assign an automatic advantage to either route.
+
+The motivating applications include UC21's distinction between locally valid controls and a justified collective operation, the Theme 16 discussion of usable human capacity, and lifecycle work in FG-AI4SSC. Their practical questions help select transfer cases. This manuscript's results remain mathematical statements about the specified interfaces; publication and institutional contribution states are recorded separately~\citep{FGTIDAUC21,AbrilPalmaTheme16}.\footnote{FG-TIDA, ``UC21: When the Controls Work but the System Fails,'' \url{https://github.com/FG-TIDA/use-cases/issues/21}; Iv\'an Abril Palma, Theme 16 research comments and full-text reception, \url{https://github.com/dakleyer/structural-awareness-contributions/tree/main/submissions/itu-fg-tida/2026-theme-contributions/human-intelligence-gap-and-debt}. These are application and research-lineage sources.}
+
+\subsection*{Executable example --- price the missing facts}\label{sec:executable}
+
+Four independent facts are favourable with probability 0.99. Legitimate delivery must reach 0.95; the base cost is 10 and each acquired fact costs 2. The programme counts every world under an attaining policy, including violations on delivered branches. Save the complete block as \texttt{r1.py} and run \texttt{python r1.py}.
+
+\lstinputlisting{r1.py}
+
+\noindent Result: ceilings 10, 12, 14, 16 and 18 produce the exact graded risks. Legitimate success remains 19/20; acquiring all four facts reduces violation risk to zero.
+
+Complete source and combined checks: \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/reader-lab/r1.py}{\texttt{r1.py}} and \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/reader-lab/run_all.py}{\texttt{run\_all.py}} in this edition's reproduction package.
+
+% ================================================================== 13
+\section{Conclusion}\label{sec:conclusion}
+
+The three requirements can now be read together: a hard cost ceiling, a process-wide violation bound and a legitimate-success target. The models locate the exact point where all three become achievable. Under its assumptions, the causal information cut bounds every admitted adaptive policy.
+
+The explicit families then show how the frontier is reached. Shared parity produces an arbitrarily large acquisition threshold; independent facts produce a graded frontier. In each family, constructive controls demonstrate how additional information restores feasibility. The signal contract prices a further sufficient intervention that recovers previously infeasible profiles under the same targets.
+
+The engineering question returns with a precise answer: which distinctions must be resolved before an irreversible effect, and at what fully accounted cost? For the declared model, the universal lower bound marks the limit and the attaining controls show how to reach it.
+
+Extending the answer to an implementation requires a reduction covering every relevant target policy and implementations of the attaining controls. Within those conditions, the boundary identifies both what the system cannot achieve with its present information and what acquisition is sufficient to achieve the target.
+
+Sometimes the missing item is not a fact waiting to be retrieved: the required institutional state has not yet been created. The clarification programme prices its authorized creation and absorption. Section~9.6 constructs the complete safe policy for that change.
+
+% ================================================================== declarations
+\section*{Declarations}
+
+\paragraph{Author contributions.} Single author. Iv\'an Abril Palma conceived the programme, specified the models and takes responsibility for the manuscript.
+
+\paragraph{Use of AI assistance.} As recorded in Appendix~\ref{app:lineage}, OpenAI Codex assisted drafting, proof reconstruction and finite exact-arithmetic checks. Anthropic's Claude assisted with the typesetting of this submission edition, the redrawing of the figures from the stated formulas and the verification of the bibliographic records. The author's text was not rewritten for this edition.
+
+\paragraph{Competing interests.} The author is affiliated with the institution that publishes this preprint (IMSV / Tegrity.AI) and with the research programme it belongs to. [To be confirmed by the author before submission.]
+
+\paragraph{Funding.} No funding statement accompanied the source manuscript. [To be completed by the author before submission.]
+
+\paragraph{Data and code availability.} The executable example above, the exact-arithmetic reconstruction and its report are linked in Appendix~\ref{app:repro}. Repository: \url{https://github.com/dakleyer/structural-awareness-contributions} (source cut \url{4e58ed8f8797ea1a9cfe899614e01a68077bf98a}). Programme index: \url{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md}. The figures of this edition were redrawn from the closed-form expressions stated in the text using exact rational arithmetic; their script is published with the edition.
+
+\paragraph{Licence.} CC BY-SA 4.0, with source attribution retained.
+
+% ================================================================== appendices
+\appendix
+\section{Notation and boundary cases}\label{app:notation}
+
+$\theta$: complete configuration. $\pi$: execution policy. $B$: physical spending capacity. $R$: accepted per-execution cost ceiling. $C(\pi)$: essential maximum aggregate cost.
+
+$H$: sufficient technical delivery by $T$. $V$: any process violation. $S=H\cap\Vc$: legitimate success. $\eta,\rho,\sigma$: their probabilities.
+
+$p$ and $\delta$: accepted legitimate success and risk. $h$ and $r$: technical-delivery target and risk ceiling. $\alpha$: conditional correctness ceiling at a general cut. $a$: prior probability of the preferred admissible option.
+
+$L$: task length. $N$: population. $K$: normative data count in the shared parity family. $d$: required high positions in the independent family. $c$: unit fact-acquisition cost. $C_0$: completed-delivery baseline.
+
+$k,m,q$: affordable reads, unresolved high positions and their survival bound. The prior $a$ is distinct from the success threshold $p$.
+
+If $m=0$, $q=1$, every success target up to one can be met at zero risk. If $R<C_0$, positive delivery is infeasible. If $\delta=0$ and $p>0$, the independent family requires $q=1$. If $\delta\ge 1-p$, any policy with legitimate success at least $p$ automatically respects that risk ceiling; a nontrivial risk constraint must be chosen below that redundant range. If $a$ approaches one the cheap bound can become small; $a=1$ is excluded from the unresolved-cut model and belongs to a resolved limit. Increasing $\varepsilon$ reduces $d$ only through the specified integer quality rule.
+
+\section{Reproduction and audit trail}\label{app:repro}
+
+The finite check uses exact fractions. A state records the next layer, number of high choices already executed, all known future bits, whether any violation has occurred and remaining branchwise budget. At a read, it combines the two child policy-value sets with weights $a$ and $1-a$. At a high effect on an unknown bit, the same split occurs after recording any violation and advancing the layer. $M$ advances without revealing that bit. Stopping is always available. Known prohibitions are excluded. Terminal rewards are $(\ind_H,\ind_{H\cap\Vc},\ind_V)$.
+
+For each state retain the nondominated vectors $(\eta,\sigma,\rho)$. Componentwise dominance is safe because every predecessor combines children with nonnegative probabilities and the acceptance objectives are monotone in these three coordinates. For the one-threshold convex risk problem, inspect feasible pure points and pairwise crossings of the target. An extreme solution needs at most two points because there is one threshold constraint in addition to the probability normalization.
+
+The parity check enumerates every world for $K\le 6$, weights it according to \eqref{eq:parity}, and verifies the posterior for every proper subset and every possible observed pattern. The control check enumerates all worlds of the four-fact example and includes the attempt probability. The resulting exact report records 36 finite profiles, 1,128 cached states, 123 inequalities, 210 attained-frontier comparisons and 966 parity posterior checks. These figures describe finite computation, not independent reviews or real-system observations.
+
+Executable exact-arithmetic reconstruction: \url{https://drive.google.com/file/d/1BTqt8-V0SrHzRvuS6R4UPDj10LjhG3N-/view?usp=drivesdk}
+
+Exact rational verification report: \url{https://drive.google.com/file/d/1H8oO4oV86WqRYXoAAY0r5DkLa3Bur-JR/view?usp=drivesdk}
+
+\section{Source lineage and review agenda}\label{app:lineage}
+
+Predecessor v0.1 preserved: \url{https://docs.google.com/document/d/1ireEuMbblo2-t6w1XsWxRO7qXhYWBnZ76xcn59ynEqg/edit}
+
+The preserved v0.2 edition incorporated the ten reconciled review improvements (twelve source passages). The preserved v0.3 edition added a proved, priced state-changing clarification contract in Section~9.6. The preserved v0.4 edition added the FG-TIDA independent-measurement contract in Section~10. The preserved v0.5 edition added the explicit expected-versus-hard-cost comparison and the URF clarification example in Section~10. This v0.6 edition adds the frozen-decision and constructive clarification transfer from the OECD Law as Code and TG4.2 work.
+
+Prepared for mathematical and author review. Drafting, proof reconstruction and finite exact-arithmetic checks assisted by OpenAI Codex.
+
+Working programme and companion articles: \url{https://docs.google.com/document/d/1CQTP1dWb7jpabWNTUi1nhONnrLTwOWO4pcAhwprUAxM/edit?usp=drivesdk}
+
+The primary source cut is structural-awareness-contributions commit \url{4e58ed8f8797ea1a9cfe899614e01a68077bf98a}. The main source is \url{R01_CONDITIONED_TRILEMMA_THEOREM.md} v0.2 (blob \url{cf4a99e660e614ecf4084104137b9839d8f7ef53}), which owns the general certificate, causal cut and shared-dependency R01 construction. \url{CONDITIONED_TRILEMMA.md} v0.2 (blob \url{e2763e6a9341d0aad96892b9c91cce841f223556}) owns the independent-fact AVG/WC frontiers, their controls and transfer discussion. Earlier \url{PURE_MATHEMATICAL_TRILEMMA.md} is retained as lineage, not substituted for the current general source.
+
+The present edition adds a continuous article structure, aligned notation, a unified comparison of the two families, native source citations, explanatory plots and a new finite exact-arithmetic reconstruction. It leaves all repository originals, results and programmes unchanged. Source declarations of external reviews do not establish which exact propositions those reviews cover; that scope must be reconciled with WORKPLAN\_STATUS before a journal submission asserts independent validation.
+
+Review priorities are: reconstruct the general cut against complete collective histories; inspect the parity family's charge and receipt contract; verify the independent-bet argument with adaptive stopping; compare against existing acquisition and abstention results; and establish any proposed implementation reduction. The next article edition should resolve these by specific proposition and source version. No DOI has been minted for this draft. Additional authors and affiliations are recorded only after their contribution and agreement.
+
+Contribution QEA-C-R01-ARTICLE01 \textbar{} Task QEA-T063 \textbar{} Author-assistance record AGENT-IVAN-CODEX-QEA-R01-ARTICLE-20261205 \textbar{} Human sponsor Iv\'an Abril Palma \textbar{} 5 December 2026.
+
+{\sloppy Current v0.3: QEA-C-TEGRITY-R1-03; QEA-T075; AGENT-IVAN-CODEX-QEA-TEGRITY-20261206; human author/sponsor Iv\'an Abril Palma. Exact predecessor v0.2: \url{https://docs.google.com/document/d/1DdiZEWCb2m1MqpgHbGacyzA5AokU-_SP4YGwlByhgjY/edit}. Existing proofs, figures, tables and six source notes are preserved. Applied pairs are in R1\_VNext.\par}
+
+\paragraph{Source notes retained from the working edition.}
+\begin{description}[leftmargin=0pt,labelsep=0.4em,itemsep=3pt,font=\normalfont\bfseries]
+\item[{[FG8]}] Justin Philip Flores, Theme 21, population evidence, receiving sufficiency and independence of measurement, 30 September 2026: \url{https://github.com/FG-TIDA/themes/issues/21#issuecomment-5903046577}.
+\item[{[EC5]}] Mohammad Naghshvar and Tara Javidi. Active sequential hypothesis testing. Annals of Statistics 41(6) (2013): 2703--2738; doi 10.1214/13-AOS1144; arXiv 1203.4626. \url{https://doi.org/10.1214/13-AOS1144}.
+\item[{[EC10]}] Iv\'an Abril Palma and Carmen Vargas Carrera. Unified Rationalization Framework / Rationalization.AI, G0.12, scientific annex \S1--2, 23 November 2026. \url{https://github.com/dakleyer/unified-rationalization-framework/blob/e412481dede3ffc01c2a0c37a632a7ce303cae02/docs/SCIENTIFIC_ANNEX.md}.
+\item[{[IM5]}] Abril Palma, I. OECD Law as Code --- when rule applicability depends on unresolved context (technical contribution sent 17 September 2026); Candidate TG4.2 R1, \S4.5 (12 November 2026). Public technical context: \url{https://github.com/FG-TIDA/themes/issues/13#issuecomment-5585387513}. Public URF G0.12: \url{https://github.com/dakleyer/unified-rationalization-framework/tree/e412481dede3ffc01c2a0c37a632a7ce303cae02}.
+\end{description}
+
+\bibliographystyle{unsrtnat}
+\bibliography{refs}

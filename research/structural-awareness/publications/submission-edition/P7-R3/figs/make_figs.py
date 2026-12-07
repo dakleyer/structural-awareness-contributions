@@ -159,7 +159,7 @@ fig.savefig(OUT + 'R3_fig2.pdf'); fig.savefig(OUT + 'R3_fig2.png', dpi=200); plt
 
 # ---------------------------------------------------------------- Figure 3
 def Rq(B, g, e): return 0.5 + g * (0.5 - e) * min(1.0, B / (2 * 0.01 * 1))
-profiles = [(1.0, 0.0, 'ideal', BLUE, '-'), (0.9, 0.05, None, GREEN, (0, (5, 1.5))), (0.9, 0.1, None, VERM, (0, (3, 1.5))), (0.6, 0.2, None, GREY, (0, (1.5, 1.5)))]
+profiles = [(1.0, 0.0, 'ideal', BLUE, '-'), (0.9, 0.1, None, VERM, (0, (3, 1.5))), (0.6, 0.2, None, GREY, (0, (1.5, 1.5)))]
 fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(6.4, 2.85), gridspec_kw={'width_ratios': [1.25, 1], 'wspace': 0.32})
 Bs = np.linspace(0, 0.025, 251)
 for g, e, _, col, ls in profiles:
@@ -168,17 +168,17 @@ for g, e, _, col, ls in profiles:
 ax1.axhline(90, color=DARK, lw=0.6, ls=(0, (1, 2)))
 Bmin = Fr(8, 405)
 assert abs(Rq(float(Bmin), 0.9, 0.05) - 0.9) < 1e-12
-for bx, col, dxl, ha_, txt in [(0.016, BLUE, -0.0003, 'right', '0.016'), (float(Bmin), GREEN, 0.0003, 'left', '8/405')]:
+for bx, col, dxl, ha_, txt in [(0.016, BLUE, -0.0003, 'right', '0.016')]:
     ax1.plot([bx, bx], [46, 90], color=col, lw=0.6, ls=(0, (2, 2)), zorder=1)
     ax1.plot(bx, 90, 'o', ms=3.4, color=col, zorder=5)
     ax1.text(bx + dxl, 48, txt, fontsize=7, color=col, ha=ha_, va='bottom')
 ax1.text(0.0001, 91.2, '90% target', fontsize=7, color=DARK, ha='left', va='bottom')
 handles = []
 from matplotlib.lines import Line2D
-labs = [r'$\gamma=1,\ e=0$ (plateau 100)', r'$\gamma=0.9,\ e=0.05$ (90.5)', r'$\gamma=0.9,\ e=0.1$ (86)', r'$\gamma=0.6,\ e=0.2$ (68)']
+labs = [r'$(1,\ 0)$: 100', r'$(0.9,\ 0.1)$: 86', r'$(0.6,\ 0.2)$: 68']
 for (g, e, _, col, ls), lb in zip(profiles, labs):
     handles.append(Line2D([0], [0], color=col, ls=ls, lw=1.4, label=lb))
-ax1.legend(handles=handles, loc='lower right', bbox_to_anchor=(1.0, 0.07), fontsize=7, frameon=False, handlelength=2.4, labelspacing=0.35)
+ax1.legend(handles=handles, loc='lower right', bbox_to_anchor=(1.02, 0.0), fontsize=7, frameon=False, handlelength=2.0, labelspacing=0.3, title=r'$(\gamma,e)$: plateau %', title_fontsize=7)
 ax1.set_xlim(0, 0.0255); ax1.set_ylim(46, 106)
 ax1.set_xlabel(r'Expected query-cost allowance $B_{\mathrm{obs}}$ per episode'); ax1.set_ylabel(r'Guaranteed sensitivity (%)')
 ax1.set_xticks([0, 0.005, 0.01, 0.015, 0.02, 0.025]); ax1.set_xticklabels(['0', '.005', '.010', '.015', '.020', '.025'])
@@ -265,7 +265,7 @@ ax1.set_yticks([10, 100, 1000, 10000]); ax1.set_yticklabels(['10', '100', '1k', 
 ax1.minorticks_off()
 ax1.set_xlabel(r'Absolute sensitivity error $\varepsilon$'); ax1.set_ylabel(r'Failure episodes required, $n_F$')
 ax1.legend([Line2D([0],[0],color=VERM,ls=(0,(4,2)),lw=1.2),Line2D([0],[0],color=BLUE,lw=1.5),Line2D([0],[0],color=GREY,ls=(0,(1.5,1.5)),lw=1.2)],[r'$\eta=0.01$',r'$\eta=0.05$',r'$\eta=0.1$'],loc='upper right',bbox_to_anchor=(0.98,0.98),fontsize=7,frameon=False,handlelength=2.2,labelspacing=0.3)
-ptitle(ax1, r'Failures required, $n_F\geq\ln(2/\eta)/2\varepsilon^2$'); pl(ax1, 'a', dx=-0.2)
+ptitle(ax1, r'Failures required, $n_F\geq\log(2/\eta)/2\varepsilon^2$'); pl(ax1, 'a', dx=-0.2)
 pr = np.logspace(-3.3, -0.7, 100)
 ax2.plot(pr, 738 / pr, color=BLUE, lw=1.5)
 for pv in (0.1, 0.01, 0.001):

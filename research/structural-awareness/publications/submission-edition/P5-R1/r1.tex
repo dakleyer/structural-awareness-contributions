@@ -1,0 +1,136 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------- packages
+\PassOptionsToPackage{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black}{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[final,protrusion=true,expansion=true]{microtype}
+\usepackage[a4paper,left=25mm,right=25mm,top=28mm,bottom=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{listings}
+\usepackage{tcolorbox}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{xurl}
+\usepackage{doi}
+\usepackage[numbers,sort&compress]{natbib}
+\usepackage{hyperref}
+\hypersetup{pdfauthor={Iván Abril Palma},
+  pdftitle={Information Acquisition Frontiers for Safe and Effective Agentic Decisions},
+  pdfsubject={Exact cost-risk-efficacy bounds under adaptive information acquisition and irreversible effects},
+  pdfkeywords={information acquisition; decision sufficiency; admissibility; irreversible effects; risk-coverage; adaptive policies; agentic systems; conditioned trilemma}}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\setstretch{1.07}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\setlist{itemsep=2pt,topsep=4pt}
+
+% ---------------------------------------------------------------- headings
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus .6ex minus .2ex}{1.1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .5ex minus .2ex}{0.8ex plus .2ex}
+
+% ---------------------------------------------------------------- theorem environments
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}{Lemma}
+\setcounter{lemma}{1}% the source numbers its lemmas 2 and 3
+\newtheorem*{corollary*}{Corollary}
+\newtheorem*{proposition*}{Proposition}
+\newtheorem*{designcor*}{Design corollary}
+\crefname{theorem}{Theorem}{Theorems}
+\crefname{lemma}{Lemma}{Lemmas}
+\crefname{equation}{Eq.}{Eqs.}
+\crefname{figure}{Figure}{Figures}
+\crefname{table}{Table}{Tables}
+\renewcommand{\qedsymbol}{$\blacksquare$}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Expect}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\Ctr}{C_{\mathrm{trace}}}
+\newcommand{\Vc}{V^{\mathsf{c}}}
+\DeclareMathOperator*{\esssup}{ess\,sup}
+
+% ---------------------------------------------------------------- code listing
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,
+  frame=single,rulecolor=\color{black!35},backgroundcolor=\color{black!3},
+  xleftmargin=0.5em,xrightmargin=0.5em,showstringspaces=false,aboveskip=6pt,belowskip=6pt,
+  commentstyle=\itshape\color{black!60},keywordstyle=\bfseries,language=Python}
+
+% ---------------------------------------------------------------- captions and boxes
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=6pt}
+\tcbuselibrary{skins,breakable}
+\newtcolorbox{keybox}[1][]{enhanced,breakable,colback=black!3,colframe=black!55,boxrule=0.4pt,
+  arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt,fonttitle=\bfseries\small,#1}
+
+% ---------------------------------------------------------------- running heads
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Information acquisition frontiers for safe and effective agentic decisions}
+\fancyhead[R]{\small Abril Palma}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% =================================================================== document
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Information Acquisition Frontiers for Safe\\[2pt] and Effective Agentic Decisions\par}
+\vspace{6pt}
+{\large Exact cost--risk--efficacy bounds under adaptive information acquisition\\ and irreversible effects\par}
+\vspace{14pt}
+{\large Iv\'an Abril Palma\par}
+\vspace{2pt}
+{\small IMSV / Tegrity.AI\par}
+\vspace{4pt}
+{\small Public preprint v0.13 (submission edition) \;\textperiodcentered\; 5 December 2026 \;\textperiodcentered\; R01\,/\,P5 of the Structural Awareness programme\par}
+\end{center}
+\vspace{6pt}
+
+\begin{abstract}
+\noindent
+We study decisions that must acquire information before producing effects that cannot be undone. Each decision faces three requirements: stay within a hard total-cost ceiling, keep the probability of any process violation below a limit, and complete legitimate delivery often enough. We derive the exact resource frontiers: the combinations of targets that a policy can achieve.
+
+A causal information-cut theorem bounds every admitted adaptive policy under explicit conditions. The bound includes randomized acquisition, stopping, memory, coordination and evidence reuse. Two constructions establish both necessity and executable sufficiency. With a shared parity dependency, learning one distinction serves every layer, yet the relative acquisition cost needed to meet success and risk targets can grow without bound within the coordinate-read family. With independent admissibility facts, the frontier improves in exact steps; average-case and per-world guarantees have different thresholds.
+
+Policies that attain the bounds determine the minimum budget restoring feasibility. For both families, a closed support-function formula gives the optimum of the declared weighted risk--success objectives, certifying the frontier. A third contract prices a sufficient pre-effect signal that recovers previously infeasible profiles without changing the acceptance targets. Exact finite-model computations corroborate these constructions.
+
+Together, the results identify what additional processing cannot overcome when the information stays unchanged, and what a priced information intervention can restore. A further finite Bellman theorem covers clarification that includes authorized state change, with a matching policy and an obstruction for passive retrieval alone.
+\end{abstract}
+
+\noindent\textbf{Keywords:} information acquisition; decision sufficiency; admissibility; irreversible effects; risk--coverage; adaptive policies; agentic systems; conditioned trilemma.
+
+\medskip
+\noindent\textbf{2020 Mathematics Subject Classification:} 62C05, 62L05, 90C40, 91B06, 68T42.
+
+\bigskip
+\begin{keybox}[title={Central contribution and reading guide}]
+\small
+\textbf{Core claim.} Before an irreversible effect, the available information sets a calculable frontier: how much the process can cost, how much process-wide violation risk it can carry and how much legitimate delivery it can complete.
+
+\smallskip
+\textbf{Distinct contribution.} For explicit information contracts, the paper combines bounds covering every admitted adaptive policy with attaining policies that locate exact feasibility boundaries. It prices both the acquisition of missing facts and authorized clarification that creates a required institutional state.
+
+\smallskip
+\textbf{Reader takeaway.} A useful frontier does more than locate the obstruction. It identifies the information or authorized operation that restores feasibility, at a certified cost. Impossibility becomes a concrete resource decision.
+\end{keybox}
+
+\input{part1}
+\input{part2}
+\input{part3}
+
+\end{document}

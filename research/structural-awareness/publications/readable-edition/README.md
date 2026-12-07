@@ -19,11 +19,11 @@ The authoritative wording for citation purposes remains the versioned `.docx`/`.
 
 **[`EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf`](EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf)** records every edit made by Claude (Anthropic) to these papers: for each edited paragraph, the original next to the edited text, with its status (KEPT or RESTORED) and the reason for each restoration. The `.csv` with the same name lists every row (paper, paragraph number, section, status, reason, original, edited, current text) for scripted review or restoration. It also lists the edits made in the R3 submission edition.
 
-After a full re-reading against the originals, **95 of the 752 edited paragraphs were restored** to the author's wording:
+After a full re-reading against the originals, **100 of the 752 edited paragraphs were restored** (95 on the first pass, 5 more in P5/R1 on a second pass) to the author's wording:
 - every edit in the **reading guide, abstract and conclusion** of each paper (the hook) was reverted as a rule;
 - in the body, any edit that changed modality, strength of a claim, a defined term, or imposed an interpretation on an ambiguous sentence was reverted (29 paragraphs).
 
-657 edits remain (rhythm and function words only). The readable DOCX/PDF files above contain the restored text.
+652 edits remain (rhythm and function words only). The readable DOCX/PDF files above contain the restored text.
 
 ## Before / after, paragraph by paragraph
 
@@ -36,10 +36,10 @@ After a full re-reading against the originals, **95 of the 752 edited paragraphs
 | P3 | 211 | 85 | 13 | 72 |
 | P4 | 178 | 79 | 14 | 65 |
 | A4-S1 | 186 | 63 | 16 | 47 |
-| P5 / R1 | 293 | 92 | 10 | 82 |
+| P5 / R1 | 293 | 92 | 15 | 77 |
 | P6 / R2 | 298 | 112 | 10 | 102 |
 | P7 / R3 | 407 | 106 | 5 | 101 |
-| **Total** | **2,080** | **752** | **95** | **657** |
+| **Total** | **2,080** | **752** | **100** | **652** |
 
 The versioned files in the parent folder were never modified and remain the authoritative text.
 
