@@ -1,0 +1,259 @@
+% Sections 1-7 (author text, v0.19)
+\section{The question that opens the article}
+\label{sec:question}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.72\textwidth]{P3_fig1.pdf}
+\caption{Exact coverage matrix of the \S\S{}4--5 instance: three pairs, three queries and costs 3, 3 and 5. Each mark indicates that the query separates that pair. \emph{Key:} pairs and marks computed from the instance's definition of $W$, $o$, $r$ and $Q_a$, $Q_b$, $Q_c$.}
+\label{fig:coverage}
+\end{figure}
+
+A decision can get bogged down by a very specific difference: two pieces of evidence share a common origin, the scope has changed, a department has a different version, or the response is no longer available in time. Article 1 defines when the material premise is no longer preserved and when the information provided allows this to be recognized.
+
+Here we take the next step: finding the combination of sources that resolves that difference at the lowest legitimate cost.
+
+The question guiding the search is specific: ``What set of queries or tests is sufficient to recover the sufficiency of this decision, and what part of the previous basis remains reusable?''
+
+Having sources is not enough; you have to choose which ones to consult. All of a state's conditions can be assessed, and yet different sources cover different obligations and share costs. The best selection can only be found after exploring combinations.
+
+The formulation states exactly which combinations are studied. The difficulty arises from the selection problem defined by the premises and the sources; simply accumulating more premises does not solve it.
+
+The connection with QAVA is proposed through work in variational formulation, optimization, resource analysis, and decision-making. Alignment with a public research line allows for the development of a work program; assignment or co-authorship requires acceptance. The technical model of this article is independent of that collaboration decision.
+
+\section{Formal basis: the missing distinctions}
+
+The profile meets the conditions of the question and its evaluation: $\kappa=(q,c,p,h,W,o,r,\mathcal{Q},\mathrm{cost})$. It declares the operation and the context, the receiver and the horizon, the finite domain $W$ and the effective observation $o$.
+
+The receiving response $r$ is defined independently of the summary. The menu $\mathcal{Q}=\{Q_1,\dots,Q_m\}$ lists the queries, and cost accounts for their acquisition and qualification. Every query must be available, authorized, and interpretable within the profile.
+
+Define $U(r\mid o)=\{\{w,w'\}:w,w'\in W,\ o(w)=o(w'),\ r(w)\neq r(w')\}$. This is the set of pairs that an exact response must separate. A query $Q_i$ covers $D_i=\{u=\{w,w'\}\in U:Q_i(w)\neq Q_i(w')\}$. A query that distinguishes none of these pairs has an empty $D_i$ for this task.
+
+\begin{stmt}{Theorem}{V1}{equivalence of sufficiency and coverage}\label{thm:V1}
+The enriched summary $(o,(Q_i)_{i\in J})$ determines $r$ exactly if and only if $\bigcup_{i\in J}D_i=U$.
+\end{stmt}
+\begin{proof}
+An uncovered conflicting pair preserves every observation while requiring different responses; if all pairs are covered, every fiber of the enriched summary has a unique response. This is the SA-V6 construction applied to an explicit finite menu. [\citenum{r1}, \S{}6; \citenum{r2}, \S{}4]
+\end{proof}
+
+This equivalence defines the semantics before choosing an algorithm. It is what the conversion to QUBO and then to the Hamiltonian must preserve. The optimizer bits will indicate chosen queries; they will not be facts of the world or P1–P6 values stored as if they were already proven.
+
+The queries in this coverage read or test the baseline state without altering it when obtaining the result. If an operation changes that state—for example, a statement that creates authority—it is represented as a transition, and the profile is re-established. SA-U6 specifically distinguishes between these operations. [4, \S{}9]
+
+\section{Optimization of the requalification}
+
+Let $z_i\in\{0,1\}$ indicate the decision to obtain $Q_i$, and let $c_i\ge 0$ be its full cost in a common unit. The problem is to minimize $C(z)=\sum_i c_i z_i$, subject to $\sum_{i:u\in D_i}z_i\ge 1$ for every $u\in U$. This is the minimum-cost menu preserving the task's exact response on $W$.
+
+Each cost includes access, acquisition, qualification, interpretation, and verification. The additive model assumes that the reported costs can be added together.
+
+If two queries share preparation, their execution has dependencies, or their cost changes with the response, these relationships must be included in an expanded formulation. To use a coefficient as exact, the method of its calculation must be declared; an informal effort estimate retains this characteristic.
+
+If U is empty, the summary is already sufficient for the question, and the empty solution costs zero. If any pair is not covered by any eligible query, the exact problem is infeasible: the current menu is insufficient. This output preserves an important distinction between ``not searched well'' and ``the supported sources cannot separate this case.''
+
+W may only be accessible through a conservative abstraction. In that case, a set of pairs that includes all real slopes can be covered. The proven cover of the larger set also covers the real pairs contained within it.
+
+That precaution may cost more than the actual minimum selection. That's why the abstraction used is identified and the result is interpreted in relation to it.
+
+\section{Complete QUBO coding}
+
+For each $u$, let $k_u=|\{i:u\in D_i\}|$. If $k_u\ge 1$, introduce an integer slack $s_u$ between zero and $k_u-1$. The coverage constraint is equivalent to $\sum_{i:u\in D_i}z_i-1-s_u=0$. If $k_u=1$, no slack is needed. If $k_u\ge 2$, encode $s_u$ using $b_u=\lceil\log_2 k_u\rceil$ bits: $s_u=\sum_{\ell=0}^{b_u-1}2^{\ell} y_{u\ell}$.
+
+The slack bits can encode values greater than $k_u-1$. Those values add no feasible solutions: the sum includes at most $k_u$ queries, so no assignment can satisfy the equality with a larger slack. Every required value, from zero to $k_u-1$, is represented.
+
+The energy is
+\begin{equation}\label{eq:qubo}
+E(z,y)=\sum_i c_i z_i + \lambda \sum_{u\in U}\Bigl(\sum_{i:u\in D_i}z_i-1-\sum_{\ell}2^{\ell} y_{u\ell}\Bigr)^2.
+\end{equation}
+Expanding the squares and using $b^2=b$ for bits leaves every term with degree at most two. This expression is an explicit QUBO. [\citenum{lucas2014}]
+
+\begin{stmt}{Theorem}{V2}{preservation of the optimum}\label{thm:V2}
+If every pair is covered by some query and $\lambda>\sum_i c_i$, every global minimum of $E$ represents a minimum-cost cover, and every minimum-cost cover admits slack values whose energy equals that cost.
+\end{stmt}
+
+\begin{proof}
+Selecting all queries covers $U$ and permits zero-penalty slacks, so a feasible energy no greater than $\sum_i c_i$ exists. In every infeasible assignment, at least one integer equality differs from zero by a magnitude of at least one: its energy is $\ge\lambda$ because all costs are nonnegative. That energy exceeds the energy of a feasible assignment. For feasible assignments, $E=C$, so minimizing $E$ and minimizing the cover cost yield the same optimum. The proof is relative to the declared menu and domain.
+\end{proof}
+
+Number of bits: $n_Q=m+\sum_{u:k_u\ge 2}\lceil\log_2 k_u\rceil$. The size of $U$ and construction of the matrix $D$ may dominate the cost. Formulating a QUBO does not remove the work of obtaining the model or make it a free input.
+
+\section{Complete instance and verifiable result}
+
+Synthetic domain $W=\{(g,t):g\in\{1,2,3\},\ t\in\{0,1\}\}$. The receiver observes $o(g,t)=g$, and the fixed question is $r(g,t)=t$. There are exactly three conflicting pairs: $u_g=\{(g,0),(g,1)\}$. Source $Q_a$ returns $t$ in groups 1 and 2, and zero in group 3; $Q_b$ returns $t$ in groups 2 and 3, and zero in group 1; $Q_c$ returns $t$ in all three groups. These functions and costs are stipulated for a mathematical instance; the availability of operational sources has not been measured.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Queries of the instance, the pairs each one separates, and their costs.}
+\label{tab:menu}
+\begin{tabular}{@{}p{0.3\textwidth}p{0.3\textwidth}p{0.3\textwidth}@{}}
+\toprule
+Consultation & Pairs that separate & Cost\\
+\midrule
+$Q_a$ & $u_1$, $u_2$ & 3\\[2pt]
+$Q_b$ & $u_2$, $u_3$ & 3\\[2pt]
+$Q_c$ & $u_1$, $u_2$, $u_3$ & 5\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The task is to obtain a sufficient representation for the six admitted states. $Q_a$ and $Q_b$ together cost six; $Q_c$ alone costs five. Either partial source, costing three, leaves one pair unseparated.
+
+With binary decisions $a$, $b$, $c$ and slacks $s_1$, $s_2$, $s_3$, $s_4$, $\lambda=12>3+3+5$ is used. The complete QUBO, written as a sum of squares, is:
+
+\begin{equation}\label{eq:instance}
+E=3a+3b+5c+12\bigl[(a+c-1-s_1)^2+(a+b+c-1-s_2-2s_3)^2+(b+c-1-s_4)^2\bigr].
+\end{equation}
+
+There are seven bits and 128 assignments. Exhaustive enumeration for this version finds five assignments with zero penalty; the global minimum is unique: $(a,b,c,s_1,s_2,s_3,s_4)=(0,0,1,0,0,0,0)$, $E=5$. The entire previous base $o=g$ is preserved; the selected query adds the missing distinction $t$.
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Feasible query selections of the instance and their cost/energy.}
+\label{tab:feasible}
+\begin{tabular}{@{}p{0.3\textwidth}p{0.3\textwidth}p{0.3\textwidth}@{}}
+\toprule
+Selected queries & Cost/energy feasibility & Result\\
+\midrule
+$Q_c$ & 5 & Unique optimum of query selection and slack variables\\[2pt]
+$Q_a$ + $Q_b$ & 6 & Full coverage\\[2pt]
+$Q_a$ + $Q_c$ & 8 & Full coverage with redundancy\\[2pt]
+$Q_b$ + $Q_c$ & 8 & Full coverage with redundancy\\[2pt]
+$Q_a$ + $Q_b$ + $Q_c$ & 11 & Full coverage; higher cost\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The result does not depend on a search algorithm correctly finding the minimum: in this instance, it is known through testing and enumeration. This optimum then serves as a reference for checking candidates of a variational solver. The article thus provides a verifiable correspondence between question, selected query, and energy.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.72\textwidth]{P3_fig2.pdf}
+\caption{Costs of the instance's five feasible query menus. $Q_c$ is the unique optimum of cost five; the 128 assignments include the encoding's slack bits. \S{}5 and Appendix A. \emph{Key:} bars are the energies of the five zero-penalty assignments found by enumerating all 128 assignments of Eq.~\eqref{eq:instance}.}
+\label{fig:costs}
+\end{figure}
+\section{From QUBO to the Hamiltonian and the variational circuit}
+
+For every bit $b$, substitute $b=(I-Z_b)/2$. $E$ becomes a diagonal Hamiltonian $H_E$ containing constant, $Z$, and $ZZ$ terms. Each basis state $|z,y\rangle$ has energy $E(z,y)$; by Theorem V2, its ground states correspond to optimal covers. The objective's sign is retained: this problem minimizes energy.
+
+QAOA, the quantum approximate optimization algorithm, organizes the search through parameters: it alternates $\exp(-i\gamma_\ell H_E)$ and $\exp(-i\beta_\ell H_M)$. $H_M$ is the mixer; on the unrestricted space, it may be chosen as, for example, $\sum_b X_b$. A classical optimizer adjusts the parameters using energy estimates. Bit strings are then measured and decoded.
+
+The algorithmic framework is derived from the original QAOA article. The contribution of this work is to define what an instance means, to convert it while preserving the problem, and to establish how to verify the result. [\citenum{r5}]
+
+Slack variables and penalties in this formulation allow a standard mixer as a starting point. A constraint-preserving mixer requires a specific construction that connects the relevant feasible states. [\citenum{hadfield2019}] Warm starts and parameter transfer are options to test under recorded validity and cost conditions; they do not follow automatically from a diagnostic signature. [\citenum{egger2021}]
+
+VQE or another variational family can study the same Hamiltonian with an appropriate ansatz. The choice is justified by structure, resources, and results; the manuscript does not need to accumulate algorithm names to establish the QUBO/Ising correspondence.
+
+The classical verifier performs four checks. The candidate must cover every pair in the profile; its slack and energy must be computed correctly; the chosen queries must remain eligible; and their actual results must support the receiver's required answer.
+
+The selection of the optimizer only suggests what to query; the execution and use of its answers are checked afterwards.
+
+A feasible solution can be useful before its optimality is known: coverage certifies sufficiency for the model's requirements. Certifying minimum cost additionally requires a matching lower bound, an exact solution, or another valid certificate.
+
+A search that yields no results is also distinct from proof of absence. The fact that a heuristic fails to find a conflicting pair does not prove that the pair does not exist. This distinction allows us to accept useful solutions with a precise statement about what has been demonstrated.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P3_fig3.pdf}
+\caption{Relationship between formulation, variational search, and classical verification. The execution of queries and the authority to intervene are checked separately. \S{}6.}
+\label{fig:verify}
+\end{figure}
+\subsection{Selection by witnesses: solve without materializing all pairs}
+
+Constructing all $U$ pairs and all $D$ covers can consume most of the work prior to QUBO. An alternative maintains the exact same problem and adds only the constraints that the candidate solution still violates.
+
+To do this, a complete separator on $W$ is needed. Given $J$, it returns a pair $w, w'$ with $o(w)=o(w')$, $r(w)\neq r(w')$ and $Q_i(w)=Q_i(w')$ for all $i\in J$, or certifies that no such pair exists. In an explicit domain, it can traverse state groups with the same enriched summary: its fibers.
+
+\emph{Procedure V3.} Initialize a list $H\subseteq U$, possibly empty. Solve exactly the minimum-cost problem subject to covering only $H$. Submit the resulting menu to the separator. If a conflicting pair appears, add it to $H$ and repeat. If the separator certifies its absence, return the menu and its cost. If the master problem turns out to be infeasible, the source menu also cannot solve the entire problem. The queries are the same selectable functions from \S{}2; the separator works on the model, it does not receive a new observation of the world for free.
+
+\begin{stmt}{Theorem}{V3}{Termination and Verifiable Optimum}\label{thm:V3}
+With a finite menu, non-negative costs, an exact master, and a complete separator, the procedure terminates after at most $|U|+1$ master resolutions. If it returns a menu, it is globally sufficient and of minimum cost.
+\end{stmt}
+\begin{proof}
+The candidate covers $H$, so each new witness belongs to $U\setminus H$ and cannot be repeated. Every solution to the complete problem satisfies the master; its optimum is therefore a lower bound on the complete cost. Terminating without a witness confirms V1, which certifies the global sufficiency of the candidate, and its cost reaches that lower bound. The infeasibility of the master excludes any coverage of $U$.
+\end{proof}
+
+Each round's record contains the active constraints, the candidate, the cost, and the separator or certificate of separation. A variational candidate can take the place of the proposer, and the separator can certify its sufficiency. To assert optimality, an independent lower bound that reaches its cost is maintained; variational sampling alone does not provide that bound.
+
+In the six-state instance of \S{}5, the empty master proposes $\varnothing$ with cost 0 and receives the pair from group 1. Its next optimum is $Q_a$ with cost 3; the separator returns the pair from group 3. With these two constraints, the master chooses $Q_c$, cost 5, and the separator confirms full coverage. Three resolutions and two witnesses retrieve the already proven optimum without storing the complete array of three pairs.
+
+This integration uses the SA-V6/PR60 conditional receiver problem and the counterexample-guided refinement methodological pattern. Its previous proof specifically establishes the query selection for this article. The cost of the separator, the master, and constructing their certificates is recorded in addition to the query price. Avoiding materializing U can reduce memory; the time savings depend on the separator and are measured against the full master. [\citenum{r14}--\citenum{r15}]
+
+The reconstruction program contrasts the procedure with an independent global decoder and full enumeration on 43,008 profiles of four states, three queries, two initial observations, and three cost structures. It includes insufficient menus, zero-cost queries, ties, and questions already resolved by o. In that set, the maximum observed was five resolutions; the overall guarantee remains $|U|+1$. [\citenum{r16}]
+
+\subsection{Sufficient queries that survive the loss of a common root}
+
+Multiple queries can be copies of a single source and fail together. The provenance contract distinguishes between direct, inherited, and shared dependency evidence. In networking, risk-sharing groups address an analogous problem: RFC 4202 \S{}2.3 allows a link to belong to multiple groups and leaves an undisclosed grouping unknown.
+
+First, the case of one group $g(i)$ per query and the complete loss of up to $k$ known groups is studied. It is assumed that the surviving responses retain their truthfulness and eligibility. [\citenum{r17},\citenum{r19}]
+
+\begin{stmt}{Proposition}{V4}{Robust group coverage}\label{prop:V4}
+A menu $J$ remains sufficient for $r$ after the loss of any set of at most $k$ groups if and only if, for every pair $p\in U$,
+
+\begin{equation}\label{eq:V4}
+|\{g(i):i\in J \text{ and } p\in D_i\}|\ge k+1.
+\end{equation}
+\end{stmt}
+
+\begin{proof}
+If the selected separators of a pair belong to $k$ groups or fewer, losing those groups leaves the pair indistinguishable. If they belong to $k+1$ groups or more, no loss of up to $k$ groups eliminates all of its separators. Every conflicting pair remains covered, and V1 establishes sufficiency.
+\end{proof}
+
+The minimum-cost selection remains exact. For each pair $p$ and group $g$, add binary $y_{pg}$ with
+
+\begin{equation}\label{eq:V4lin}
+y_{pg}\le\sum_{i:g(i)=g,\ p\in D_i}x_i,\qquad \sum_g y_{pg}\ge k+1,
+\end{equation}
+
+and the objective $\sum_i c_i x_i$ and the other menu constraints remain. There is an assignment of $y$ if and only if the selected groups satisfy V4. The inequalities can be converted with the slack and penalties of \S{}4; the penalty bound is reset for the new full objective. The price is that of the pre-committed menu, without assuming a refund for a missed query.
+
+\emph{Example.} Two worlds require answers of 0 and 1. Three eligible queries reveal the correct bit; they cost 1, 1, and 4. The two cheapest depend on the same root A; the third on B. Requiring two queries chooses the cheapest ones, costing 2, but losing A eliminates both. Resisting the loss of a group requires one query of A and one of B: minimum cost 5. The certificate explains why source diversity is needed instead of counting copies.
+
+When a query depends on multiple groups $\Gamma_i$, the $k+1$ label shortcut is not used. The exact condition is
+
+\begin{equation}\label{eq:V4multi}
+\sum_{i:p\in D_i,\ \Gamma_i\cap F=\varnothing}x_i\ge 1 \quad\text{for all } p\in U \text{ and all } F\subseteq G \text{ with } |F|\le k.
+\end{equation}
+
+It is derived by applying V1 to the queries that survive $F$. The separator can return the pair and set of groups whose loss leaves it unresolved; the procedure in \S{}6.1 preserves its lower bound argument over this finite family of constraints.
+
+The architectural product is a menu with verifiable information reserves. A dependency of unknown origin remains a qualification requirement; it does not become statistically independent. The costs of discovering groups, verifying eligibility, and separating failures are accounted for alongside the calculation. Reconstruction contrasts both formulations with direct decoding after each loss, including overlapping dependencies. [\citenum{r18}]
+
+\subsection{Minimum historical window with certificate}
+
+The paper Minimalistic Regime-Aware Early Warning Systems raises in \S\S{}8.2–8.4 how much historical context is sufficient to preserve a regime distinction. The formulation in this article resolves a finite and verifiable version of that question. Author's source: \href{https://www.researchgate.net/publication/407042902_Minimalistic_Regime-Aware_Early_Warning_Systems_Existence_Impossibility_and_Constructive_Bounds}{Minimalistic Regime-Aware Early Warning Systems --- author's manuscript} The following V5 result is a derivation of this revision, not a theorem retrospectively attributed to that source.
+
+\begin{stmt}{Proposition}{V5}{finite context frontier}\label{prop:V5}
+Fix a finite $W$, initial observation $o$, and required response $r$. Let $y_1,\dots,y_M$ be available passive historical observations, ordered from most recent. Window $k$ retains the initial record and the first $k$ observations: $o_k(w)=(o(w),y_1(w),\dots,y_k(w))$, with $0\le k\le M$. Let $U_k$ contain the pairs $\{w,w'\}$ satisfying $o_k(w)=o_k(w')$ and $r(w)\neq r(w')$. Then $U_{k+1}\subseteq U_k$. If $U_M$ is nonempty, any pair it contains certifies that no admitted window answers the question. If $U_M$ is empty, the smallest sufficient window exists: $k^*=\min\{k:U_k=\varnothing\}$.
+\end{stmt}
+
+\begin{proof}[Certificate]
+A complete separator that returns a pair of $U_k$ or certifies $U_k=\varnothing$ allows finding $k^*$ with at most $1+\lceil\log_2(M+1)\rceil$ calls. First, $M$ is tested. If it proves sufficient, a binary search maintains an insufficient lower bound---or the sentinel $-1$---and a sufficient upper bound. Each answer reduces the interval until both bounds are consecutive. Answers and found pairs are preserved. The final certification consists of the sufficiency of $k^*$ and, when $k^*>0$, a pair of $U_{k^*-1}$. Inclusion of the sets $U_k$ proves both validity and minimality. If the cost $C(k)$ is non-decreasing, $k^*$ also achieves the minimum cost among sufficient windows, even if other windows might tie.
+\end{proof}
+
+\emph{Example.} Three states $a,b,c$ share the initial observation. Their histories, ordered from most recent, are $a=(0,0,0)$, $b=(0,1,0)$ and $c=(0,0,1)$; the response values are $0,0,1$. The pair $a,c$ remains indistinguishable after two observations and separates after three: $k^*=3$. With $C(k)=k$, the smallest window costs three. An unrestricted query to the third observation alone costs one and also determines $r$. Selecting a contiguous window and selecting individual queries are different contracts; their optima reflect those constraints.
+
+The quota counts calls to the separator. The total cost includes the cost of running it, acquiring the data, obtaining permissions, validating responses, and meeting the deadline.
+
+Monotonicity requires preserving previous observations. A new mean replacing them can erase distinctions. A finite profile also fails to provide a uniform horizon for all real-world systems. Independent reproduction compares exhaustive clustering and witness search on 187,240 profiles and preserves the counterexample that distinguishes between window and query. Program and results: \texttt{reproduction/researchgate/verify\_context\_and\_maintenance.py} and \texttt{researchgate\_reuse\_report.json}.
+
+\section{Change of context: conservation and selective reconstruction}
+
+The Hamiltonian belongs to a versioned profile. Its identity includes question, domain, observation, answers, sources and coverage, costs, authority, horizon, precision, and compilation. If a material element changes, it is checked which guarantees survive before reusing the calculation.
+
+\emph{Positive preservation case.} If $U'\subseteq U$, the covers $D_i$ of the selected queries retain their interpretation on $U'$, and the sources remain eligible, then every previous cover of $U$ still covers $U'$. Proof: every remaining pair already had a separating query. Sufficiency is preserved; cost optimality can change and must be checked separately.
+
+\emph{Extension case.} When a new pair is encountered, it is checked whether the selected queries already separate it. If they do, the selection can be retained. If not, queries are added or replaced to cover what is missing.
+
+A revoked source loses its legitimate coverage. A question change can change the entire $U$. These rules allow for reviewing the affected portion and verifying the new selection, without requiring a complete reconstruction in any event.
+
+The previous quantum state or parameters may still provide a useful initialization, but their energy is evaluated against the current Hamiltonian. A good solution for the previous profile may be insufficient for the new one; a previously sufficient coverage may also remain sufficient without remaining optimal.
+
+The EAQ01/QAVA route maintains the same discipline over another object: operation, risk model, state set, channels, horizon, and certificate. The correspondence contract is common; a query coverage of this article is not identified with a robust QAVA risk certificate. [\citenum{r6}--\citenum{r7}]
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{P3_fig4.pdf}
+\caption{Exact counterexample: changing only the coefficient of $x$ from $-3$ to $-1$ moves the minimum from $(1,0)$ to $(0,1)$. Local updating of terms and local change of optimum are different properties. [10, \S{}5]. \emph{Key:} all four assignments of each energy evaluated; the green cell is the unique minimum.}
+\label{fig:local}
+\end{figure}

@@ -243,6 +243,7 @@ The five new editions account for 1,567 native paragraphs and 32 figures. Their 
 - P6 / R2 — journal-style typeset edition, author's text unchanged, redrawn figures, verified references: [`submission-edition/P6-R2/`](submission-edition/P6-R2/README.md) · [PDF](submission-edition/P6-R2/P6-R2_Effective_Human_Contribution_Submission_Edition_v0.14.pdf)
 - P1 — journal-style typeset edition, author's text unchanged, redrawn figures, verified references: [`submission-edition/P1/`](submission-edition/P1/README.md) · [PDF](submission-edition/P1/P1_Obstruction_and_Interface_Sufficiency_Submission_Edition_v1.14.pdf)
 - P2 — journal-style typeset edition, author's text unchanged, redrawn figures, verified references: [`submission-edition/P2/`](submission-edition/P2/README.md) · [PDF](submission-edition/P2/P2_From_Component_Validity_to_Decision_Validity_Submission_Edition_v0.17.pdf)
+- P3 — journal-style typeset edition, author's text unchanged, redrawn figures (three computed from the article's instances), verified references: [`submission-edition/P3/`](submission-edition/P3/README.md) · [PDF](submission-edition/P3/P3_Minimal_Requalification_QUBO_Ising_Submission_Edition_v0.19.pdf)
 - Edit log of every change made by Claude (readable and submission editions): [`readable-edition/EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf`](readable-edition/EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf)
 
 </details>

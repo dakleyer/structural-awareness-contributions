@@ -1,0 +1,119 @@
+% Sections 8-12 and Annex A (author text, v0.19)
+\section{Evaluation program that can differentiate contributions}
+
+\emph{Phase 1 --- semantic fidelity and domain instance.} States, observations, and questions are generated; $U$ and $D$ are derived from these functions and sufficiency is tested against V1. The six abstract states of \S{}5 retain exact algebraic control.
+
+The route pilot proposed by Iván and developed in Ximo's contribution adds a domain instance. It has three agents—assignment, timing, and verification—two vehicles, four indivisible groups, six candidate plans, two availability states, and two tie-breaking rules. Capacity and service are checked first; then punctuality or occupancy is prioritized. The six plans are not identified with the six abstract states. [\citenum{r11}--\citenum{r12}]
+
+Question Q1 checks whether the plan conforms to the constraints and the stated rule; Q2 asks which rule was actually applied. Two rules can select the same plan: Q1 can be resolved while Q2 remains open. $W$, $o$, $r$, and $D$ are constructed from the actually admitted state/rule pairs; the reference truth is reserved for scoring and is not given to the evaluator. Insufficient menu, redundant sources, irrelevant change, and Xinghua control are included: an evaluator who receives the decisive data but deliberately withholds their answer should be detected as a requalification failure. [\citenum{r11}--\citenum{r12}]
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P3_fig5.pdf}
+\caption{The pilot distinguishes between plan conformity and rule identification. The reference truth remains in the score record; the evaluator receives only the authorized observations. Proposed domain instance, not pilot execution. [\citenum{r11}--\citenum{r12}].}
+\label{fig:pilot}
+\end{figure}
+\emph{Phase 2 --- Coding fidelity.} Enumerate small instances; verify that each global minimum of the QUBO corresponds to the minimum coverage and that slacks do not allow for false coverages. Enumerating 128 assignments of \S{}5 covers a complete instance; it is not a performance comparison.
+
+\emph{Phase 3 --- scaled algorithmic evaluation.} Construct reproducible families by varying states, conflicting pairs, sources, redundancy, and cost structure. Compare a competent integer solver or MaxSAT, exhaustive search in small cases, and classical heuristics with QAOA and warm-start QAOA; VQE is included when its ansatz is justified for the same energy. Ximo's hybrid profile separates classical U/D construction, search, and verification. Sizes are motivated by this structure and by query bits, slack, and auxiliaries, not by an arbitrary number of qubits. [\citenum{r5},\citenum{r12}]
+
+The comparisons maintain comparable data, access, tolerances, objectives, and budgets. They record feasible cost, time to first sufficient candidate, gap to an independent bound, and infeasible fraction. They also account for U/D construction, compilation, optimization, shots, and two-qubit gate depth.
+
+Ideal simulation, noisy simulation, and physical hardware are reported separately. Certified sufficiency and optimality remain distinct outcomes; sampling candidates does not guarantee that all options have been explored. [\citenum{r5},\citenum{r7},\citenum{r12}]
+
+\emph{Phase 4 --- prospective adaptation.} First, demonstrate a competent R2; freeze both general mechanisms; then introduce an accepted R3 that changes the question, source, material cost, or capacity within the protocol. Account for discovery and requalification, in addition to the solver. Maintain controls where the change allows the solution to be retained and where it requires a new consultation. [\citenum{r8}]
+
+The comparison separates two axes: conventional/EA qualification architecture and classical/quantum calculation. This allows for an improvement to be attributed to achieving a sufficient base earlier, retaining more valid work, or exploring better combinations, without conflating these mechanisms into a single figure.
+
+A22 retains its role as a P1--P6 diagnostic control, and A16 as a counter-model pattern; their six coordinates are neither the ternary signature $(\alpha,\beta,\gamma)$, nor the decisions $z_i$, nor the instance's seven bits. The selector benchmark must be constructed from its states and queries, with an explicit bridge if cube scenarios are included. A23 provides the discipline for checking that semantic fidelity. [\citenum{r9}]
+
+\section{Full cost and impact criteria}
+
+For the architecture, trace capture and preservation, source acquisition, authorization, modeling, construction of U/D, human review and response, query execution, maintenance, and upgrades are recorded. For the quantum resource, coding, compilation, preparation, queuing, shots, parameter optimization, mitigation, and verification are added. Shared costs are counted once, and their amortization is declared.
+
+Proof reuse can produce a solver-independent saving of $\sum_{i\in S}(c_i-v_i)-h$, following SA-U5. A certificate that is inexpensive to apply may avoid many reconstructions and make a response feasible within the horizon. A qualified property of a frontier can direct a query without reconstructing all object-level data, as SA-V3 shows. These mechanisms already have foundations in the corpus. [\citenum{r1},\citenum{r4}]
+
+The impact is expressed in concrete results: obtaining a sufficiently well-founded decision within the timeframe; reducing consultations or revalidations; preserving unaffected operations; and maintaining verifiability among recipients. An improved search is another possible outcome and requires its own evidence. The protocol preserves both types of contribution.
+
+\section{Adversarial witness search and controlled repair}
+
+Parallel branch v0.2 adds a useful separation: maximizing damage for fault finding and minimizing cost for repair. This edition integrates it as two distinct problems in the query selection of \S\S{}2–6. A damaged state, a pair demonstrating failure, and an executable repair have different certificates.
+
+\emph{PC --- interface insufficiency search.} The exact certificate is a feasible pair $w,w'$ with $o(w)=o(w')$ and $r(w)\neq r(w')$. An optimizer can search for it by requiring that both states be feasible and have the same observation, while favoring different responses.
+
+Finding a single state with $\nu>0$ proves that a blocked state exists. To demonstrate insufficiency, one must also show confusion between states: a complete interface could correctly recognize that this first state is inadmissible. The difference follows from D3-S1.
+
+\emph{Adversarial extension.} The same test pair allows for a security test: comparing classical structured search and quantum or variational search with equal domain, observation, and access to the verifier. Finding the pair and verifying it are measured separately. A gain for the searcher does not automatically imply an asymmetry against the defender: the latter has a different task and a different assumption. Inducing a failure also requires actions, authority, and feasible transitions, and therefore corresponds to the intervention model and is not derived from locating two states. This preserves the verifiable object of PC and its usefulness for threat assessment. [\citenum{r13}]
+
+\emph{Quadratic damage control.} Let $p_j,r_j\in\{0,1\}$, $j=1,2,3$, be premise and requalification literals, and let $\nu=\sum_j(1-p_j)(1-r_j)$. Minimizing $-\nu$ over feasible states seeks maximum damage. These six literals are distinct from the corpus's six principles P1--P6. A synthetic matching is an encoding control; representing an actual instance of those principles requires an additional bridge.
+
+With the explicit convention $b=(I-Z_b)/2$, the negative-damage Hamiltonian is $H_{PC}=-\tfrac14\sum_j\bigl[I+Z_{p_j}+Z_{r_j}+Z_{p_j}Z_{r_j}\bigr]$. Its energy equals $-\nu$ on all 64 assignments of the six bits. This edition's enumeration verifies that equality in every assignment: all literals zero give $-3$; all literals one give zero. An alternative spin convention must transform both the objective and penalty terms consistently.
+
+\emph{PR --- controlled repair.} It starts from an observed state $x_0$. The variables choose eligible interventions; they do not allow free rewriting of physical facts.
+
+The constraints define which observations are immutable, which actions can modify other fields, and what authority, sequence, and resources are required. The cost of intervention is minimized, along with penalties for residual damage and feasibility violations. The result proposes a plan; its implementation and the resulting new foundation still need to be verified.
+
+To preserve restrictions with general penalties, a positive separation $\delta$ between zero and any nonzero violation and a bound $\Delta$ on the variation of the relevant objective must be known. A sufficient condition is $\lambda\delta>\Delta$, with a feasible reference point. The integer square penalties in \S\S{}4--5 have $\delta=1$ and the bound proven there. An arbitrary nonnegative polynomial does not inherit that bound without checking $\delta$.
+
+If higher-order terms require quadratization, the auxiliary relation $w=xy$ can be enforced by $M(xy-2xw-2yw+3w)$, which is zero exactly when $w=xy$. $M$ must dominate the variation in the objective that this substitution can affect; record the auxiliaries and the bound. Introducing an auxiliary variable does not establish that the rest of the model has preserved its meaning.
+
+The three families complement each other. PC identifies a missing distinction or condition; the selection of consultations provides a sufficient basis for response; PR chooses interventions to change the status or recover a procedure. Each evaluation maintains its objective, authority, and certification.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P3_fig6.pdf}
+\caption{The three families maintain different objectives and certifications: witness pair, sufficient coverage, or feasible and authorized intervention plan. \S{}10.}
+\label{fig:families}
+\end{figure}
+\paragraph{From FG-TIDA objects to a verifiable query instance.} The Theme 60 discussion distinguishes references with established independence, references with a known shared root, and references whose material relationship cannot be established. The first formulation was a comparison proposed by this article's author, not an already implemented interoperability result.
+
+The contrast provides a concrete entry for \S{}6.2: each query must be linked to the evidence it provides and to the effectively established source dependencies; counting suppliers or replicas does not replace that map. An unknown relationship remains unknown and does not create two separate fault groups. [\citenum{fg7}]
+
+Banga adds a useful distinction for the verifier: available evidence, evidence actually presented, measured/asserted/unevaluated status, and a decision on the exact action. Applied here, a query selected by the optimizer covers a pair only when its authorized result, available within the window, actually separates that pair. The profile can record the query–result–distinction–root chain; the verifier checks coverage and reserves against those objects, without requiring a new universal format. This makes the QUBO reduction implementable and allows solvers to be compared on the same qualified instance. [\citenum{fg11}]
+
+The selection of sensors offers a directly reusable neighbor. Sela Perelman and colleagues formulate the identification of faults in water networks as minimum test cover and relate it to set cover. This result supports the translation of distinctions to coverage and provides classic comparators for selection. The receiving objective of this article uses the pairs U(r|o): it separates what changes the response, preserving the rest of the available information. [\citenum{ec3}]
+
+The savings can be strict. Take three states $a$, $b$, $c$ with the same summary, answer $r(a) = r(b) = 0$ and $r(c) = 1$, and two queries costing one: $Q_1 = (0, 0, 1)$, $Q_2 = (0, 1, 0)$, in that order of states. $Q_1$ alone allows answering and costs one; identifying the three states requires both queries and costs two.
+
+The coverage for the question is a subset of the coverage for full identification, so its optimum cannot cost more, and this instance proves the strict inequality.
+
+That objective is accompanied by source eligibility, a reserve against common-root losses, and the sufficiency verifier: the solver optimizes a material need of the decision and supplies a certificate of what it has recovered.
+
+\paragraph{From optimal menu to executable acquisition}
+
+The candidate method TG4.2 R1 (\S{}4.5) starts with a decision, its admissible routes, the last useful time, and the work required to establish each premise. V1 and V3 specify the product that this acquisition must deliver: an admissible menu, its cost, the coverage of each relevant pair, and a witness when a distinction is missing.
+
+The optimized price corresponds to the declared query contract; the execution log adds access, verification, master, and separator, and checks the useful return. If a query creates an authorization or other institutional condition, it is represented as a state transition and evaluated against the R1 contract, rather than being treated as a read from the previous world.
+
+This separation allows the search to be entrusted to different solvers and their output to be accepted using the same certificate: coverage for sufficiency and a matching lower bound for optimality. The specific decision guides both the information savings and the evidence that must accompany them.
+
+\section{Joint work and standardizable products}
+
+The collaborative work has identifiable scientific objectives. The EA line contributes receiver semantics, contexts, sources, sufficiency, QUBO/Ising reduction, verifier, and prospective comparison. Ximo's proposal contributes the route pilot, Q1/Q2 questions, controls, and hybrid profile; the work with QAVA specialists can develop instance building, ansatz, mixers, parameters, and resource analysis. The proposed transfer via TUNIRE contributes operator requirements and adoption costs. Each result is attributed to its source; the distribution of execution and final authorship are agreed upon when reviewing the joint manuscript. [\citenum{r11}--\citenum{r12}]
+
+The products that D4 can examine for standardization are the versioned problem profile, the candidate-verifier contract, the conservation conditions under change, the separation between sufficiency and optimality, and the prospective cost record. Standardization can accommodate this contract without choosing a universal solver.
+
+\subsection*{Runnable demo --- the optimal version and its full certificate}\label{sec:demo}
+
+The three binary variables a, b, and c select queries; the other four bits encode coverage slack. The program enumerates all 128 assignments, computes the exact energy from \S{}5, and checks the five feasible menus. Copy the entire block into \texttt{p3.py} and run \texttt{python p3.py}.
+
+\lstinputlisting{p3.py}
+
+Result: the global minimum is unique, selects $Q_c$ and is worth 5. $Q_a$ and $Q_b$ together cost 6; the solver is compared with a known optimum.
+
+Full source and joint verification: \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/reader-lab/p3.py}{\texttt{p3.py}} and \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/reader-lab/run_all.py}{\texttt{run\_all.py}} in the reproducible package of this edition.
+
+\section{Conclusion}
+
+Choosing the missing requalification for a decision gives concrete technical form to the encounter between EA and quantum mechanics. The corpus already contained the sufficiency criterion, conflicting pairs, and query selection. The explicit QUBO/Ising reduction, the optimum conservation test, and the fully enumerated instance now connect these pieces.
+
+The architectural outcome is to regain a sufficient foundation and maintain it through directed work and verifiable reuse. The variational approach allows for the study of candidate searches within larger families. Question, evidence, calculation, and decision are bound by a contract that, under change, remains applicable only as long as its conditions are maintained.
+
+The witness selector maintains the optimum with an increasing list of obligations and explicitly states the threshold and verification that certify it. Loss-resistant coverage has a necessary and sufficient condition; the example shows why two cheap copies do not replace two distinct roots.
+
+The finite context boundary adds an operational decision: what history length preserves the response and what pair demonstrates that a shorter window is not enough.
+
+\section*{Annex A. Reproducible enumeration of the instance}\label{app:annexA}
+\phantomsection\addcontentsline{toc}{section}{Annex A}
+
+Bit order: \texttt{[a,b,c,s1,s2,s3,s4]}. For \texttt{mask}$=0,\dots,127$, set $b_i=(\texttt{mask}\gg i)\mathbin{\&}1$. Compute $p_1=a+c-1-s_1$, $p_2=a+b+c-1-s_2-2s_3$ and $p_3=b+c-1-s_4$; $E=3a+3b+5c+12(p_1^2+p_2^2+p_3^2)$. An assignment is feasible if $p_1=p_2=p_3=0$. Find the minimum $E$ over all 128 assignments. This edition's result: five feasible assignments; a unique global minimum $E=5$ at \texttt{[0,0,1,0,0,0,0]}. This is a finite exhaustive calculation performed during preparation and reproducible with this procedure.
