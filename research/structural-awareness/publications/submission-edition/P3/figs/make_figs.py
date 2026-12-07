@@ -12,7 +12,7 @@ _HERE = os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() el
 if 'apply_figure_style' not in globals():          # stand-ins when the Claude figure helpers are absent
     apply_figure_style = lambda **k: None
     render_check = lambda *a, **k: {}
-OUT = '/home/claude/work/sub5/figs/' if os.path.isdir('/home/claude/work/sub5/figs') else _HERE + '/'
+OUT = _HERE + '/'
 apply_figure_style(frame='open', sizes=(9, 8, 7))
 BOLD = ['cmb10', 'DejaVu Serif']
 mpl.rcParams.update({'font.family': ['cmr10', 'DejaVu Serif'], 'mathtext.fontset': 'cm',
