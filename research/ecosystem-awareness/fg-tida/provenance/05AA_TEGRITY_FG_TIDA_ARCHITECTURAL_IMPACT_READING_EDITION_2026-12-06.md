@@ -1,9 +1,9 @@
 # Making trust results work together
 
-**Tegrity.AI's architectural contributions to FG-TIDA, from the first public comment to the QEA–QAVA Working Group proposal**
-Iván Abril Palma · Reading edition · 6 December 2026
+**Ecosystem Awareness & Qualified Reliance in ITU-T FG-TIDA — from open community technical exchanges to the proposed Working Group charter (D1 v2.4)**
+Iván Abril Palma (The Integral Management Society — IMSV / Tegrity.AI) · Reading edition · 7 December 2026
 
-[Open the designed PDF](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.pdf) · [Browse all 149 dated Tegrity.AI entries](./FG_TIDA_TEGRITY_PUBLIC_SEQUENCE_2026-08-29_TO_2026-12-05.md) · [Consult the detailed 05AA evidence record](./05AA_FG_TIDA_PUBLIC_HISTORY_AND_INTERFACE_EVIDENCE_v0.1_DRAFT.md)
+[Open the designed PDF (JubAp Executive Edition)](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.pdf) · [Consult the detailed 05AA evidence & reconciliation record](./05AA_FG_TIDA_PUBLIC_HISTORY_AND_INTERFACE_EVIDENCE_v0.1_DRAFT.md) · [Browse all 149 dated proposer entries](./FG_TIDA_TEGRITY_PUBLIC_SEQUENCE_2026-08-29_TO_2026-12-05.md)
 
 ## The architectural question
 
@@ -15,9 +15,9 @@ For example, two apparently independent assessments may turn out to rely on the 
 
 **Remote and dynamic attestation belong to WG1's source work.** Tegrity.AI's documented WG1 contribution concerns the handoff from an attestation result to its later use: unchanged subject, policy-relevant change, irrelevant change and insufficient change evidence. That handoff is one part of the wider architecture, alongside authority, discovery, signals, measurement, human capacity, composition, action and requalification. [WG1 four-case input](https://github.com/fg-tida-wg1/wg1-cdra-ra-aai/pull/2#issuecomment-6748238096) · [Xinghua's paragraph in PR #2](https://github.com/fg-tida-wg1/wg1-cdra-ra-aai/pull/2#issuecomment-6970268782).
 
-## From QEA–QAVA research to a proposed Working Group
+## From open FG-TIDA work and research to a proposed Working Group
 
-The Working Group request grows out of the **Quantum Ecosystem Awareness (QEA)–QAVA** programme and Tegrity.AI's public FG-TIDA exchange. The working dossier sits in the programme's *Justificación working group* area. Its D1 v2.4 charter request names a **cross-axis receiving qualification architecture**: technical functions, the lifecycle of a use, and the obligations that give each result meaning. The QAVA/Universitat de València collaboration contributes a separate mathematical and test-design strand. The programme's public [research collection](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) supplies seven main papers and the UC21 supplement; the FG-TIDA route supplies the dated conversations, five filed inputs and shared cases.
+The proposed **ITU-T FG-TIDA Working Group on Ecosystem Awareness and Qualified Reliance (`D1 v2.4`)** grows out of four months of public FG-TIDA technical exchange alongside the Structural Awareness research programme (`IMSV / Tegrity.AI`) and a separate mathematical and quantum-resilience review collaboration with **GIUV QAVA — Universitat de València (`GIUV2026-019`: Víctor Fernández Pallarés, Juan Emilio & Joaquín Vila Antúnez / TUNIRE, S.L.)**. The charter proposal names a **cross-axis receiving qualification architecture**: technical functions, the lifecycle of a use, and the obligations that give each result meaning — with proposed open FG-TIDA leadership (Ward Duchamps / Thales invited as Chair and Universitat de València / QAVA — Víctor Fernández Pallarés in principle — invited as Co-Chair, subject to explicit acceptance and FG-TIDA process). The permanent [GitHub publications hub (`PUBLICATIONS.md`)](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) indexes seven main papers (`P1–P7`) and the UC21 supplement (`A4-S1`); the public FG-TIDA record supplies **372 EA-related community technical contributions** (within the 29 November 501-object census: `73` in Theme #13, **`49` of 178** in Theme #16 excluding 129 unrelated posts, `27` in UC20, `72` in UC21, and `151` across 30 additional threads/records; `119` proposer objects inside that 29 Nov census and `149` across the extended 29 Aug–5 Dec proposer sequence), five filed inputs (`Filing P1`–`P5`), and shared cases.
 
 The proposed group's centre is **Theme #13's F2 interpretation function as a receiving-side, independently testable responsibility**. Theme #13 F1 distributes signals and F3 coordinates response. F2 asks what the signals and other qualified results jointly mean for a participant's operation. The function also serves operations beyond an ecosystem-defence incident. The [first #13 intervention](https://github.com/FG-TIDA/themes/issues/13#issuecomment-5462867033), [Ward's placement of F2](https://github.com/FG-TIDA/themes/issues/13#issuecomment-5571476256) and [Nelson's boundary clarification](https://github.com/FG-TIDA/themes/issues/13#issuecomment-5560490031) show how that placement developed.
 
@@ -34,7 +34,7 @@ The request follows five filed Tegrity.AI contributions: the cross-cutting archi
 
 ## How the contribution developed
 
-| Period | Tegrity.AI's move | What followed in FG-TIDA |
+| Period | Proposer input (IMSV / Tegrity.AI) | Community & WG technical response |
 | --- | --- | --- |
 | **29 August** | The [first comment, in #16 at 12:46 UTC](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5462496736), asked whether human oversight had the capacity and useful time to intervene. The [#13 comment at 14:08 UTC](https://github.com/FG-TIDA/themes/issues/13#issuecomment-5462867033) separated detection from intervention; [#9](https://github.com/FG-TIDA/themes/issues/9#issuecomment-5462981430) raised unresolved authority. | Three connected interfaces became visible: human capacity, collective interpretation of signals and the treatment of an authority question that cannot yet be settled. |
 | **1–7 September** | Tegrity.AI specified the gap between a valid source result and a usable collective position. | [Nelson built on the detection/intervention distinction](https://github.com/FG-TIDA/themes/issues/13#issuecomment-5497153159); [Cyril added a scoped `indeterminate` state to #6](https://github.com/FG-TIDA/themes/issues/6#issuecomment-5504068551); [Lei set the #16 boundary](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5549970992); [Ward located EA in #13](https://github.com/FG-TIDA/themes/issues/13#issuecomment-5571476256). |
@@ -83,7 +83,7 @@ Tegrity.AI carried the same receiving question into eight additional conversatio
 | [#70 · multi-level delegation](https://github.com/FG-TIDA/themes/issues/70#issuecomment-7196306818) | Does chain validity settle the current task? | [Kang Chu welcomed the distinction for group refinement](https://github.com/FG-TIDA/themes/issues/70#issuecomment-7213878904). |
 | [#69 · registries and conventions](https://github.com/FG-TIDA/themes/issues/69#issuecomment-7196346124) | Which assurance still serves this transaction after an amendment? | [Xinghua separated endorsement from present authorization](https://github.com/FG-TIDA/themes/issues/69#issuecomment-7221573225). |
 
-The broader [05A interface map](https://github.com/dakleyer/structural-awareness-contributions/blob/ed0683dd61c4bea49a1a89fb5129a207349da59e/research/ecosystem-awareness/fg-tida/interfaces/05A_FG_TIDA_CURRENT_STATE_CONFORMANCE_BRIDGE_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md) also traces privileges, action evidence, delegated protection, verification, rights, physical interaction, model trust, supply chains and telecommunications identity. The [detailed 05AA record](./05AA_FG_TIDA_PUBLIC_HISTORY_AND_INTERFACE_EVIDENCE_v0.1_DRAFT.md) preserves named technical actions and the six sourced input → response → artefact chains.
+The broader [05A interface map](../interfaces/05A_FG_TIDA_CURRENT_STATE_CONFORMANCE_BRIDGE_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md) also traces privileges, action evidence, delegated protection, verification, rights, physical interaction, model trust, supply chains and telecommunications identity. The [detailed 05AA record](./05AA_FG_TIDA_PUBLIC_HISTORY_AND_INTERFACE_EVIDENCE_v0.1_DRAFT.md) preserves named technical actions, the master count reconciliation (`501 / 372 / 49-of-178 / 119 vs 149 / 595`), and the six sourced input → response → artefact chains.
 
 ## What entered the work, and where the proposal goes next
 
@@ -97,29 +97,29 @@ The next architectural step is to specify **who maintains the qualified receivin
 
 ## Publications and filed inputs
 
-The research labels P1–P7 below are **Tegrity.AI's seven main papers**; the P1–P5 in the second table are **five FG-TIDA DataTracker inputs**. They serve different roles. Current canonical English editions are listed in the [publications index](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md).
+The research articles **Article 1 / P1** through **Article 7 / P7** and supplement **A4-S1** below are authored by **Iván Abril Palma (`IMSV / Tegrity.AI`)** (with mathematical & quantum-resilience review collaboration from **GIUV QAVA — Universitat de València, `GIUV2026-019`**); every entry links to the permanent GitHub landing page ([`PUBLICATIONS.md`](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md)) so readers always access the latest final English PDF and readable edition. The second table lists the five distinct **FG-TIDA DataTracker filings (`Filing P1–P5`)**.
 
-| Research line | What it contributes |
+| Research article (Author: Iván Abril Palma · permanent GitHub hub) | What it contributes |
 | --- | --- |
-| [P1 v1.14 · interface sufficiency](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.pdf) | The distinctions that a handoff must preserve for a receiving operation. |
-| [P2 v0.17 · decision validity](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.pdf) | How valid component results become a positioned decision product. |
-| [P3 v0.19 · minimal requalification](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.pdf) | A finite selection of questions that cover missing distinctions. |
-| [P4 v0.18 · certificates under change](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.pdf) | Conditions for preserving or rebuilding assessment evidence. |
-| [A4-S1 v0.12 · UC21 supplement](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.pdf) | A worked case where local compatibility does not warrant joint use. |
-| [P5/R1 v0.13 · information acquisition](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.pdf) | Information, cost, risk and delivery frontiers. |
-| [P6/R2 v0.14 · human contribution](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.pdf) | Effective capacity, evidence of contribution and architectural recovery. |
-| [P7/R3 v0.16 · prospective warning](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.pdf) | Partial evidence, early warning and a qualified opportunity to respond. |
+| [Article 1 / P1 (v1.14) — The Obstruction Theorem and Interface Sufficiency under Context Change](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) | The distinctions that a handoff must preserve for a receiving operation. |
+| [Article 2 / P2 (v0.17) — From Component Validity to Decision Validity](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) | How valid component results become a positioned decision product & 16-standard gap map. |
+| [Article 3 / P3 (v0.19) — From Obstruction to Minimum Requalification — QUBO/Ising](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) | A finite selection of questions that cover missing distinctions. |
+| [Article 4 / P4 (v0.18) — Adaptive Requalification of Quantum Assessment under Context Change](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) | Conditions for preserving or rebuilding assessment evidence. |
+| [Supplement A4-S1 (v0.12) — Local Compatibility, Global Admissibility and Requalification (UC21)](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) | A worked UC21 case where local compatibility does not warrant joint use. |
+| [Article 5 / P5-R1 (v0.13) — Information Acquisition Frontiers for Safe and Effective Agentic Decisions](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) | Information, cost, risk and delivery frontiers. |
+| [Article 6 / P6-R2 (v0.14) — Effective Human Contribution in Agentic Systems](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) | Effective capacity, evidence of contribution and architectural recovery. |
+| [Article 7 / P7-R3 (v0.16) — Prospective Warning of Systemic Failures from Partial Evidence](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md) | Partial evidence, early warning and a qualified opportunity to respond. |
 
-| FG-TIDA input filed by Tegrity.AI | Architectural role and Paris route |
+| FG-TIDA DataTracker filing | Architectural role and Paris route |
 | --- | --- |
-| [P1 · INCUBATION-020 v0.5](https://tida-datatracker.org/doc/fg-tida-contribution-98/revision/0.5/) | Cross-cutting receiving qualification; incubation. |
-| [P2 · WG2-010 v0.8](https://tida-datatracker.org/doc/fg-tida-contribution-99/revision/0.8/) | Action-decision interface; WG2. |
-| [P3 · INCUBATION-021 v0.6](https://tida-datatracker.org/doc/fg-tida-contribution-100/revision/0.6/) | Control-plane and directed-review interface; incubation. |
-| [P4 · WG1-008 v0.5](https://tida-datatracker.org/doc/fg-tida-contribution-101/revision/0.5/) | Attestation at receiving use; WG1. |
-| [P5 · WG0-058 v0.7](https://tida-datatracker.org/doc/fg-tida-contribution-102/revision/0.7/) | Shared vocabulary; WG0. |
+| [Filing P1 · INCUBATION-020 v0.5](https://tida-datatracker.org/doc/fg-tida-contribution-98/revision/0.5/) | Cross-cutting receiving qualification; incubation. |
+| [Filing P2 · WG2-010 v0.8](https://tida-datatracker.org/doc/fg-tida-contribution-99/revision/0.8/) | Action-decision interface; WG2. |
+| [Filing P3 · INCUBATION-021 v0.6](https://tida-datatracker.org/doc/fg-tida-contribution-100/revision/0.6/) | Control-plane and directed-review interface; incubation. |
+| [Filing P4 · WG1-008 v0.5](https://tida-datatracker.org/doc/fg-tida-contribution-101/revision/0.5/) | Attestation at receiving use; WG1. |
+| [Filing P5 · WG0-058 v0.7](https://tida-datatracker.org/doc/fg-tida-contribution-102/revision/0.7/) | Shared vocabulary; WG0. |
 
 ## Reading the architecture in one sentence
 
-**Tegrity.AI's proposal gives FG-TIDA a way to say what independently produced trust results jointly warrant for one operation, while preserving their sources, limits, human and institutional capacity, and a targeted path for change.**
+**Ecosystem Awareness gives FG-TIDA a clean, receiving-side way to establish what independently produced trust results jointly warrant for one operation, while preserving their native sources, limits, human and institutional capacity, and a targeted path for change.**
 
 Detailed evidence: [05AA technical history](./05AA_FG_TIDA_PUBLIC_HISTORY_AND_INTERFACE_EVIDENCE_v0.1_DRAFT.md) · [149-entry chronological index](./FG_TIDA_TEGRITY_PUBLIC_SEQUENCE_2026-08-29_TO_2026-12-05.md) · [Paris Working Group dispatch](https://github.com/FG-TIDA/meetings/blob/main/dispatch/2026-11-30-paris-dispatch-report-2-working-groups-v0.7.md).

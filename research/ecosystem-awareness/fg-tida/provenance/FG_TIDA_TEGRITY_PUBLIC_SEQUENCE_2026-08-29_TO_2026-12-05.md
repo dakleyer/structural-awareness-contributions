@@ -2,7 +2,7 @@
 
 **Iván Abril Palma for Tegrity.AI · 29 August–5 December 2026 · UTC**
 
-This index links 143 public comments by Iván Abril Palma and six openings of use cases, pull requests or requests across FG-TIDA themes and WG0/WG1/WG2. It preserves the first-to-last public sequence; the [reading edition](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.md) explains what was proposed, how others responded, and what entered a working artefact.
+This index links **149 dated proposer entries** by Iván Abril Palma (`dakleyer`, IMSV / Tegrity.AI): 143 public comments and 6 openings of use cases, pull requests or repository requests across FG-TIDA themes and WG0/WG1/WG2. **Reconciliation with the 501-object census:** all **119** `dakleyer` entries in the 29 November 501-object ledger appear here (including two moved `FG-TIDA/use-cases` URLs redirected to `fg-tida-wg0/use-cases`), plus **24** additional pre-29 November entries across WG0/WG1/WG2/spec-template outside the 501 selection, plus **6** comments posted 30 November–5 December (`1` in Theme #13 on 30 Nov and `5` HID comments in Theme #16 on 5 Dec). See [05AA](./05AA_FG_TIDA_PUBLIC_HISTORY_AND_INTERFACE_EVIDENCE_v0.1_DRAFT.md) for the full master count reconciliation and [reading edition](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.md) for the narrative synthesis.
 
 ## 2026-08
 
