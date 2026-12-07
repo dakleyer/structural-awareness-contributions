@@ -2,6 +2,8 @@
 
 **Editorial reading path:** [English source: the architectural impact from first comment to proposed Working Group](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.md) · [designed PDF, readable in GitHub](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.pdf) · [149 dated Tegrity.AI entries](./FG_TIDA_TEGRITY_PUBLIC_SEQUENCE_2026-08-29_TO_2026-12-05.md).
 
+**Research papers:** [Seven current English articles and the P4 supplement](https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/PUBLICATIONS.md#current-english-editions).
+
 **Ecosystem Awareness / Structural Awareness · Public technical record · 6 December 2026**
 
 FG-TIDA has received a developed architectural question: when several trust results are individually valid, what justifies relying on them **together** for a particular operation, with residual indeterminacy and changing context? This work has produced five filed inputs, cross-group interface proposals, case material and testable comparisons. The public discussion produced responses in working text, vocabulary and case design. This page puts those effects first and links each one to its source.
