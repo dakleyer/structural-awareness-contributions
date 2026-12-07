@@ -1,0 +1,232 @@
+% Sections 6-10 and Annex A (author text, v0.17)
+\section{Distinctive contribution to quantum work}
+
+\subsection{Three lines with different objects and a common interface}
+
+The quantum orientation brings together three lines of research with distinct objectives: quantum-like mathematical foundations, quantum computing, and the post-quantum cryptographic transition. All of them can inform trust profiles; it's important to understand what each one guarantees.
+
+D3 studies a candidate compositional representation with contextuality tools. QAVA formulates epistemic states, evolutions, and a model-conditioned risk certificate. QAE and the variational extension offer possible computational resources. The post-quantum transition protects cryptographic guarantees that may enter as evidence in these decisions. [\citenum{r4}--\citenum{r7},\citenum{r27}--\citenum{r36}]
+
+D4 proposes standardizing how these objects are linked to the receiving decision. The calculation service receives a version of the problem. The participant needs to verify that this version still represents the operation, dependency, and consequence they want to evaluate.
+
+The question also arises in classical computation. Quantum computation additionally requires attention to state preparation, the coherent simulator, the observable, the Hamiltonian, the circuit, precision, and execution conditions.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P2_fig4.pdf}
+\caption{Formal foundations, quantum computation, and quantum-safe guarantees have different objects. Their common interface asks which guarantee supports the current decision. \S\S{}6.1–6.2.}
+\label{fig:strands}
+\end{figure}
+\subsection{Related quantum work and the contribution's position}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Related quantum work at the cut-off and the additional purpose of this article.}
+\label{tab:quantum}
+\begin{tabular}{@{}p{0.24\textwidth}p{0.34\textwidth}p{0.36\textwidth}@{}}
+\toprule
+Work and status at the cut-off & Reusable coverage & Additional purpose of this article\\
+\midrule
+IEC/ISO JTC3/JSC3A; WG2 benchmarking & Quantum and hybrid computing, software/hardware and benchmarking & Problem validity profile and outcome for a receiving decision under change.\\[2pt]
+IEC/ISO AWI63712; project under development & Quantum hardware benchmarking & Link measured capacity with question, context, and time frame of use.\\[2pt]
+ITU-T X.506; approved 14-07-2026 & Migration of certificates and cryptographic protocols & Which composite conclusions retain their validity after that migration?\\[2pt]
+XSTR.qrbp / XSTR.ig-pqca; under study & Readiness, transition, and cryptographic agility & Operational contract for impact, review and continuity of receiver use.\\[2pt]
+ETSI CYBER WG-QSC; TR104239-1 & Risk, comparison, and quantum-safe implementation & Sufficiency of the body of evidence that supports a decision.\\[2pt]
+ETSI GS QKD016 V2.1.1 & Protection Profile for prepare-and-measure QKD pairs & Applicability of the key guarantee to the operation and its external dependencies.\\[2pt]
+NIST FIPS203/204/205; CSWP39-upd1 & PQC primitives and agility, with risk and operational continuity & Semantic and operational requalification of the composite basis.\\[2pt]
+QAE/IQAE and warm-start QAOA; research & Estimation and optimization under specified problem/access & Justified update and reuse of the problem, certificate and calculation.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+JSC3A includes quantum benchmarking and is not limited to measuring hardware. AWI63712 is a hardware benchmarking project, not a published standard. The proposed difference is an application profile with identical questions, rationale, and reuse conditions, compatible with the evaluation of hardware, algorithms, and applications. A forthcoming project on the classification of algorithmic and application benchmarking techniques is identified in the appendix as a work in progress whose text should be compared before a formal contribution. [\citenum{r25},\citenum{r26}]
+
+X.506 provides migration principles and tools; ETSI QSC addresses risks, practical properties, agility, and cryptographic application architectures; NIST CSWP39-upd1 deals with agility and preservation of security and operation. D4 does not call for transition or adaptation in general. It calls for a distinct responsibility: to identify what receiving conclusion depends on the changing assurance, to what extent it retains its basis, and what evidence it needs to proceed. That responsibility can be used by a proper cryptographic migration but is not resolved by it. [\citenum{r27}--\citenum{r32}]
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P2_fig5.pdf}
+\caption{Integrity, validity of use, and historical authenticity are checked separately. Ximo's profile provides cryptographic protection; EA qualifies which conclusion remains justified. \S{}6.2 and [\citenum{r43}].}
+\label{fig:tests}
+\end{figure}
+Ximo's proposed post-quantum evidence profile makes this interface concrete. ML-KEM (FIPS 203) establishes keys for authenticated symmetric encryption; ML-DSA (FIPS 204) signs a record that must define origin, version, fingerprint, and dates. The timestamp and archived validation material allow for the review of historical authenticity during key or algorithm migration. Data confidentiality and the validity of its use by the recipient are recorded as separate obligations. The signed format, renewal policies, and verification requirements are part of the profile, along with a review of the applicable specifications and errata. [\citenum{r29}--\citenum{r32},\citenum{r43}]
+
+The tests separate three cases: an altered message that must be rejected; an authentic update whose window of use has expired; and an authentic historical decision verifiable after migrating the keys. A valid signature does not renew the semantic foundation of the conclusion. The receiver identifies which decision depends on the changed guarantee and retains the branches whose foundation remains valid. The migration program referred to in UC54 is taken from Ximo's proposal as a work path, with its own state. [\citenum{r43}]
+
+The work on algorithms also has recent antecedents. Montanaro and QAE/IQAE study query improvements for defined quantities and specified coherent access; warm-start QAOA leverages classical solutions to initiate quantum optimization. Quantum change-point detection studies changes in quantum flows, states, or channels. The contribution here is to maintain or reconstruct the relationship between the computed problem and the basis of an interorganizational decision, with selective review and full cost. The comparison must be made against those real capabilities and not against a deliberately immobile estimator. [\citenum{r33}--\citenum{r36}]
+
+\subsection{Problem contract, certificate and calculation}
+
+Let $M_v=(G_v,C_v,\Phi_v,F_v,T_v)$ be a qualified version of the problem: dependency graph, set of states compatible with the evidence, family of admissible evolutions, failure predicate, and horizon. The contract adds the receiving operation and question, provenance, access, authority of use, requested precision, and useful window. A certificate $W_v$ and a computational artifact $U_v$ or $H_v$ must reference that version. The state-set notation $C_v$ is distinct from component C of A/B/C/D. [\citenum{r4},\citenum{r6}]
+
+The QAVA draft states that local failure probabilities of 0.1 and 0.1 allow for joint probabilities between 0 and 0.1; independence yields 0.01. A new dependency that invalidates a previously justified independence requires revising the set of states or the admissible evolution. A highly accurate estimate of the former 0.01 remains an answer to the previous model. The required technical outcome is to identify the affected relationship, update the basis when sufficient evidence exists, and link the new calculation to the new question.
+
+The intervention can be constructive: preserving a certificate that already covered the new situation, reusing a subcircuit, maintaining an unaffected branch, or incorporating evidence from another participant that resolves a dependency. The outcome is not necessarily a stop. It can be supported continuity, continuity with reduced scope, targeted evidence acquisition, recalculation, or a declaration that insufficient basis was obtained within the window.
+
+\subsection{A demonstrable condition of certificate preservation}
+
+\begin{stmt}{Proposition}{}{preservation by restriction}\label{prop:restriction}
+Retain the state space, failure predicate $F$, and horizon $T$. If $C_{\mathrm{nuevo}} \subseteq C_{\mathrm{anterior}}$ and every new admissible evolution belongs to the family already covered, a super-solution certificate $W$ satisfying the inequalities of the QAVA theorem remains valid for the new problem. The bound obtained by taking the supremum over $C_{\mathrm{nuevo}}$ does not exceed the bound over $C_{\mathrm{anterior}}$. [\citenum{r6}]
+\end{stmt}
+
+\begin{proof}[Demonstration]
+The inequalities in the certificate held for all evolutions of the previous family; by inclusion, they remain so for the new family. The evaluation of the initial state is restricted to a subset, so its supremum does not increase. The guarantee conditional on the same $F$ and $T$ is thus preserved. This consequence is derived here from the QAVA certificate and is not presented as a new universal theorem.
+\end{proof}
+
+If the family is expanded, $F$ or $T$ is modified, or the variables and their representation change, inclusion no longer automatically justifies reuse. The profile must indicate what new obligation is being verified and what correspondence between representations allows for the transfer of a guarantee. This is a standardizable object: conditions and evidence of preservation, invalidation, and transfer, instead of an indiscriminate rule to recalculate everything.
+
+\subsection{Variational extension and reduction of computational work}
+
+Article 3 v0.5 formulates the sufficient selection of queries as weighted QUBO/Ising coverage and distinguishes two additional families: search for insufficiency witnesses and controlled repair. D4 identifies its normative interface: version of variables, constraints and objective; correspondence with the original problem; conditions of reuse and verification of the candidate on the current problem. [\citenum{r7},\citenum{r35}]
+
+The basic problem of D3 retains its classical procedure. Quantum orientation is studied in extended families whose search is combinatorial. Article 3 exhibits variables, slack, penalties, and a bound that preserves the optimum coverage, with an exactly enumerated seven-bit instance. The six coordinates P1–P6, the damage predicates, and the selector decisions are separated; each bridge retains its meaning and is checked by its certificate. [\citenum{r5},\citenum{r7}]
+
+There is also a way to gain an advantage before running the algorithm: avoiding states, tests, or reconstructions that a certified criterion proves irrelevant to the current question. SA-O4 provides a cost-saving condition that includes discovering and updating that criterion. Applied to the quantum service, the engineering hypothesis is to reduce unnecessary preparation, compilation, or queries while preserving the decision. Thus, the combination of better job selection and better execution of the remaining job is studied. [\citenum{r3}]
+
+\section{Ten proposed interoperability requirements}
+
+The following requirements propose a recipient qualification profile. Each application must declare which relationships its operation requires and which are optional.
+
+Three levels are kept separate: the profile requirement, the mechanism that implements it, and the format that exchanges it. The verbs of obligation in this section describe the article's proposal; they do not make that proposal an adopted standard.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P2_fig6.pdf}
+\caption{Guide to the ten requirements: define the basis, maintain its validity, and demonstrate interoperability and forward-looking behavior. The text of RQ1–RQ10 retains the full obligations.}
+\label{fig:requirements}
+\end{figure}
+\subsection*{RQ1. Identity of the conclusion and its basis}
+
+The recipient must link the qualification to an identifiable operation, question, objective, scope, and useful window. They must retain what each source result establishes and the relevant versions. A result transferred between layers does not acquire greater scope simply by being received. Evidence: traceability between question, sources, conclusion, and use.
+
+\subsection*{RQ2. Material relationships and non-substitutable composition}
+
+When the operation requires independence, compatibility, or an authority relationship between inputs, the receiver must record whether it is established, contradicted, or not established, and the basis for that assessment. The absence of a declared dependency does not demonstrate independence. A strong result in one area does not automatically compensate for a missing basis in another. Evidence: pairs that retain the same local signals but differ in their material relationship.
+
+\subsection*{RQ3. Preservation of boundaries and pending information}
+
+The profile must preserve the material boundaries of the outcome and distinguish between lack of evaluation, contradiction, and unfavorable result. A required but unassessed element does not automatically become a PASS upon its addition. A received but uninterpretable piece of evidence must be retained as evidence when a legitimate and proportionate review process exists. Recording all external factors or converting residual information into a risk distribution is not required.
+
+\subsection*{RQ4. Life of the justification and triggers for review}
+
+The receiver must maintain the links between premises and conclusions that allow them to identify which use depends on a material condition. Triggers should include relevant changes in evidence, relationships between sources, the question, representation, objective, and effective capacity. The event, its reception, the completed review, and its effect should be recorded as distinct facts.
+
+\subsection*{RQ5. Selective review and supported continuity}
+
+The requalification process must identify the affected parties and those that remain viable. The exit strategy must allow for justified continuity, a reduction in scope, or a targeted review in accordance with policy and authority. An implementation that simply halts everything does not meet the profile required to preserve legitimate, unaffected operations.
+
+\subsection*{RQ6. Capacity and cost within the useful window}
+
+If the answer depends on verification, calculation, or human intervention, its availability for operation and timeframe must be established. The profile must record the cost of obtaining and maintaining that answer, with defined limits and fallback periods. A general measure of human intelligence is not being standardized here; a specific operational capability is being assessed.
+
+\subsection*{RQ7. Correspondence of the quantum problem}
+
+A quantum-assisted result or certificate must identify the qualified problem, its representation, failure condition, time horizon, algorithm, and access to the computation, as well as its accuracy and confidence. The profile must prevent a figure from a previous version from being used as a current assessment without verifying the material conditions for reuse.
+
+\subsection*{RQ8. Verifiable conservation, transport and reconstruction}
+
+The implementation must state and verify what evidence justifies retaining a certificate, result, preparation, subcircuit, or initialization; what change breaks that justification; and what component must be rebuilt. When the representation changes, a verifiable correspondence with the receiving problem must be maintained. The proposition in \S{}6.4 is a sufficient first rule, not a complete catalog.
+
+\subsection*{RQ9. Interface, property, and supported semantics}
+
+The profile must assign a producer, evaluator, reviewer, decision-maker, and executor, preserving their boundaries. It can use EAT, VC, PROV, SSF/CAEP events, or existing FG-TIDA objects. It must be verified what semantics the receiver understands: transporting an ignored field does not implement the obligation. Qualification informs the decision-maker and does not grant permission.
+
+\subsection*{RQ10. Prospective evidence and complete accounting}
+
+The assessment must distinguish between repairing a known issue, responding to the next change, and the cumulative outcome over time. It must establish capabilities and rules before the scheduled change, record the opportunity for observation, and account for preparation and adaptation. A subsequent patch is identified as new preparation. Continuity controls, non-injurious changes, cost, latency, and human burden must be included, in addition to the technical outcome.
+
+\section{Tests that differentiate abilities and preserve the positive value}
+
+Before testing the system, the following are established: the question, the materiality of the change, the accessible evidence, the authority, the resources, the deadline, the oracle, and the outcome criterion.
+
+A stress context, deliberately chosen outside of known coverage, can be introduced, or a holdout from a declared family can be reserved. Each design allows for different inferences and should be identified as such. Both participants retain their legitimate adjustment. First, it is verified that the baseline repair resolves the known case; then, their response to the change is scored. [\citenum{r2}]
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Test families and the result that discriminates.}
+\label{tab:tests}
+\begin{tabular}{@{}p{0.24\textwidth}p{0.34\textwidth}p{0.36\textwidth}@{}}
+\toprule
+Family & Material change & Result that discriminates\\
+\midrule
+V1. Corroboration & New shared root between valid sources & Review only independence and dependent conclusions; retain unaffected uses.\\[2pt]
+V2. Question or regime & Valid local results are transferred to another use or framework & It acknowledges inadequacy for the new question and directs relevant evidence.\\[2pt]
+V3. Responsiveness & Human/technical review will no longer be available within the deadline & Re-evaluate the effective response; retain branches with sufficient capacity.\\[2pt]
+V4. Quantum model and certificate & Dependencies, family, horizon, or failure change & Check preservation or rebuild affected model/certificate/algorithm.\\[2pt]
+V5. Positive conservation & Irrelevant change or within proven coverage & It maintains certification and continuity; it avoids unnecessary reconstruction and review.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+V1 must include established independence, known dependency, and unestablished relationship. It must also distinguish between a common material root and a relationship irrelevant to the question. V2 separates data change from applicability change. V3 prevents counting an escalation as if capacity had already existed to address it. V4 distinguishes numerical accuracy from problem validity. V5 allows measuring the benefit of maintaining safeguards instead of turning every signal into an alarm.
+
+To separate the architectural contribution from the computational resources, a comparison of two axes is proposed: competent conventional adaptation and EA adaptation; classical computation and realizable quantum computation. This structure allows observation of the effect of each axis and their interaction. If a quantum arm is only simulated, it is recorded as such and its cost is measured without attributing it to physical hardware performance.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P2_fig7.pdf}
+\caption{Four-arm design to separate architectural qualification and calculation. All retain the same question, quality, and decision condition, with full cost. \S{}8.}
+\label{fig:arms}
+\end{figure}
+Each context version records discovery, legitimate evidence acquisition, qualification, modeling, engineering and integration, preparation/loading/compilation, calculation, verification, intervention, and maintenance. Amortization, reused work, and exclusions are declared. No previously paid costs are charged twice, nor is zero assigned to unmeasured items.
+
+The combination can save on repetitive preparation, allow for selective updates, avoid unnecessary work, expedite responses, or maintain greater legitimate continuity. The algorithm, for its part, may require fewer queries or perform a more effective search within a qualified version.
+
+To add up these contributions, the comparison must demonstrate that it maintains the same question, quality, and decision condition.
+
+The final result reports a trajectory: initial baseline, observable change, recognition, review, conclusion, authorized action, and observed effect. Detection is not counted as action, nor is action counted as effect. This separation makes the difference a verifiable obligation and prevents identical retrospective outputs from masking differences in prior preparedness and capacity.
+
+\section{Standardization program and editorial position}
+
+An editorial responsibility is proposed to qualify the intended use and maintain its justification. Its first product is an architecture that identifies inputs, relationships, outputs, and owners. This is followed by composition and review requirements, application profiles, and finally, prospective fixtures with an evidence report.
+
+Quantum orientation is a substantive profile of that program and is developed with specialists in the model and the algorithm.
+
+FG-TIDA serves as an anchor point due to its objectives regarding architecture, metadata, lifecycle, and evaluation. WG1 preserves attestation; WG2, decision-making by action; the control plane, its states and consistency; Theme \#13, its signaling/interpretation/response functions according to scope; and Theme \#16, human oversight decisions. The receiving assignment must be sufficiently explicit so that an interface is not mistaken for the absorption of the entire program.
+
+The dedicated group requested in D1 provides a cross-cutting owner of the receiving contract. A workstream within another group is a valid organizational alternative if it explicitly accepts the entire function, its deliverables, editors, and interfaces. The organizational question is decided by scope, editorial capacity, and coordination, rather than the abstract possibility of adding a field to an existing object.
+
+The external route should follow the purpose of each organization. IETF/OpenID/W3C provide profiles and platforms for representation and exchange; NIST and ISO/IEC SC42 provide context for management, assessment, and implementation; IEC/ISO JSC3A is the partner for quantum and hybrid benchmarking; SG17, ETSI, NIST, and IETF PQUIP are references for assurances and the quantum-safe transition. Comparisons and future contributions are proposed, not previously issued liaisons or third-party commitments.
+
+The collaboration has a verifiable technical division of work: QAVA supplies a robust model and certificate; EA defines the applicability contract under change; and Ximo's proposal contributes a protocol, evidence profiles, and operator criteria. The resulting profile is presented to the competent body in terms of object, requirement, evidence, and expected result. Consortium and funding-call analysis remains in the initiative's strategy, keeping the standards comparison focused. [\citenum{r6},\citenum{r43}]
+
+Milestone A: Agree on a glossary, recipient product, ownership matrix, and a composition fixture, with clause coverage. Milestone B: Produce the RQ1–RQ10 profile and the V1–V5 tests, including positives and full cost. Milestone C: Develop the quantum profile with problem identity, certificate preservation, and selective reconstruction. Milestone D: Conduct comparisons with agreed-upon stakeholders and resources and submit results to the appropriate editorial channel. Each milestone leaves revisable artifacts even though an organizational decision remains open.
+
+Technical traction must be expressed through verifiable acts: incorporation of the composite reference case in \#60; inclusion of the F2 interface in PR61; available observation accuracy, scope, and version by the interlocutors; and formal contributions P1–P5 in their routes. This is evidence of concrete work and reception. All five inputs come from the same proponent, and the history links are not counted as independent supports. D2 retains the attributable detail. [\citenum{r12},\citenum{r13},\citenum{r38}]
+
+\subsection*{Executable demonstration --- compatible controls two at a time, without joint witness}\label{sec:demo}
+
+Each set contains the paths accepted by one control. Every pair of controls shares a path, but all three controls together share none. The program extracts an inclusion-minimal conflicting core and checks a repair that preserves path b. Copy the entire block into \texttt{p2.py} and run \texttt{python p2.py}.
+
+\lstinputlisting{p2.py}
+
+Result: the core of conflict contains the three controls; after repair there is joint witness $b$.
+
+Full source and joint verification: \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/reader-lab/p2.py}{\texttt{p2.py}} and \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/reader-lab/run_all.py}{\texttt{run\_all.py}} in the reproducible package of this edition.
+
+\section{Conclusion}
+
+The decisive step occurs when the results of independent contracts become the basis for a decision. This is where Ecosystem Awareness focuses its work: qualifying joint use and establishing how to review it when dependencies, the question, representation, or capacity change.
+
+Many of the components and interfaces already exist in upcoming projects. The proposal is to make them interoperable, complete for a given profile, and verifiable. The shared witness makes the verification concrete. When it doesn't exist, the receiver provides a core conflict with evidence: a point from which to coordinate the repair.
+
+Quantum orientation makes the program tangible: linking an operation to its model, certificate, and computational artifact; identifying material changes that alter its meaning; preserving demonstrably reusable guarantees; and reconstructing what is necessary within a measured window and cost. This function allows for the joint study of problem preparation and the efficiency of solving it.
+
+The decisive test encompasses the path after the repaired case. A solution prepared after the change is known does not replace demonstrating a capability available before it occurred. The forward-looking contract and full accounting preserve precisely that difference. Thus, D4 delivers a positive international position: an architectural responsibility, ten requirements, and a testing program that connects existing standards with decisions made under change.
+
+\section*{Annex A. Evidence, traceability and review issues}\label{app:annexA}
+\phantomsection\addcontentsline{toc}{section}{Annex A}
+
+E1 — Research and Institutional Status. The author's corpus is separate from official repositories and submitted contributions. D3, EAQ01, the QAVA draft, and the variational article are research sources with their own versions. This edition does not convert a discussion or deposit into the adoption of a standard.
+
+E2 — Mathematical Scope. D3 v1.0 establishes the domain, the receiving question, and the exact sufficiency condition; it distinguishes material admissibility, qualified response, and pair separation. UC21-R and UC21-D retain their explicit states and predicates. Independent scientific review and transfer to each profile remain in the formulation task.
+
+E3 — Executed evidence and transfer. The 379 00K tests, A14 corrections, A16 counter-models, A22 signatures, and A23 revision retain their results and scope. The 00L replay leaves reproducible traces; the shared logic remains an instrumentation control. A23 retains finite projection implications and counter-models with open canonical text fidelity. The P1–P6 cube does not identify with the D3 signature or the selector bits. The scaled benchmark and new prospective contrasts retain their pending execution. [\citenum{r37},\citenum{r39}--\citenum{r40}]
+
+E4 — International Coverage. Comparative conclusions refer to the cited documents and locators, not to the entire output of each organization. In ISO/IEC and ITU work with unavailable text, public scope is used. Final comparison of restricted content remains mandatory before classifying clauses as covered or absent.
+
+E5 — FG-TIDA Status. PR61 remained open to cutoff, with the head fixed in the references. The November 30 dispatch report and the organizational index offer different cutoffs on WG3–WG8. Final registration is required to resolve the December 1 disposition; neither the group's non-existence nor the charter's approval is asserted from the repository.
+
+E6 — Joint contribution and review. The model and certificate are attributed to the QAVA draft provided by Juan Emilio; the protocol of routes, controls, evidence protection, and transfer with TUNIRE is attributed to the proposal by Joaquín Vila Antúnez; and the recipient qualification and its prospective comparison are attributed to EA. The sources remain identifiable and are integrated into concrete objects and evidence. Future implementation, final authorship, and institutional representation are agreed upon with those responsible for each contribution. [\citenum{r6},\citenum{r43}]

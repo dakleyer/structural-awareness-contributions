@@ -1,0 +1,135 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------- packages
+\PassOptionsToPackage{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black}{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[final,protrusion=true,expansion=true]{microtype}
+\usepackage[a4paper,left=25mm,right=25mm,top=28mm,bottom=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{listings}
+\usepackage{tcolorbox}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{xurl}
+\usepackage{doi}
+\usepackage[numbers,sort&compress,square]{natbib}
+\usepackage{hyperref}
+\hypersetup{pdfauthor={Iván Abril Palma},
+  pdftitle={From Component Validity to Decision Validity},
+  pdfsubject={Ecosystem Awareness's distinctive contribution to international standardization and quantum-assisted assessment},
+  pdfkeywords={decision validity; receiving qualification; interoperability requirements; trust and identity; standardization; quantum-assisted assessment; post-quantum transition}}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\setstretch{1.07}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\setlist{itemsep=2pt,topsep=4pt}
+
+% ---------------------------------------------------------------- headings
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus .6ex minus .2ex}{1.1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .5ex minus .2ex}{0.8ex plus .2ex}
+
+% ---------------------------------------------------------------- theorem environments
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem*{corollary*}{Corollary}
+\newtheorem*{prop*}{Proposition}
+\newcommand{\Rthmname}{}
+\newtheorem*{named}{\Rthmname}
+\newenvironment{stmt}[3]{\renewcommand{\Rthmname}{#1\ifx&#2&\else\ #2\fi}\begin{named}[#3]}{\end{named}}
+\crefname{theorem}{Theorem}{Theorems}
+\crefname{equation}{Eq.}{Eqs.}
+\crefname{figure}{Figure}{Figures}
+\crefname{table}{Table}{Tables}
+\renewcommand{\qedsymbol}{$\blacksquare$}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Expect}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\ka}{\kappa}
+\graphicspath{{figs/}}
+\usepackage{newunicodechar}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{→}{\ensuremath{\to}}
+
+% ---------------------------------------------------------------- code listing
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,
+  frame=single,rulecolor=\color{black!35},backgroundcolor=\color{black!3},
+  xleftmargin=0.5em,xrightmargin=0.5em,showstringspaces=false,aboveskip=6pt,belowskip=6pt,
+  commentstyle=\itshape\color{black!60},keywordstyle=\bfseries,language=Python}
+
+% ---------------------------------------------------------------- captions and boxes
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=6pt}
+\tcbuselibrary{skins,breakable}
+\newtcolorbox{keybox}[1][]{enhanced,breakable,colback=black!3,colframe=black!55,boxrule=0.4pt,
+  arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt,fonttitle=\bfseries\small,#1}
+
+% ---------------------------------------------------------------- running heads
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape From component validity to decision validity}
+\fancyhead[R]{\small Abril Palma}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% =================================================================== document
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries From Component Validity to Decision Validity\par}
+\vspace{6pt}
+{\large Ecosystem Awareness's distinctive contribution to international\\ standardization and quantum-assisted assessment\par}
+\vspace{14pt}
+{\large Iv\'an Abril Palma\par}
+\vspace{2pt}
+{\small IMSV / Tegrity.AI\par}
+\vspace{4pt}
+{\small Research article and standardization proposal. Version 0.17 (submission edition).\\ English edition, 6 December 2026; original manuscript, 5 December 2026.\\ Paper 2 (Dossier-D4) of the Structural Awareness programme\par}
+\end{center}
+\vspace{6pt}
+
+\begin{abstract}
+\noindent
+Results that are valid individually may fail to justify a decision that uses them together. Ecosystem Awareness qualifies the basis available to the receiver, its material relationships, and its continuity under context change. This paper identifies that responsibility and compares it with specific work from FG-TIDA (trust and identity of humans and artificial intelligence agents at the International Telecommunication Union), IETF (Internet protocols), OpenID (digital identity), W3C (Web standards), NIST (risk and assessment), ISO/IEC (international standardization), and ETSI (telecommunications).
+
+Quantum-assisted assessment requires maintaining correspondence between the actual decision and the model, certificate, and computational artifact used to evaluate it. The paper develops eight cumulative contributions, ten interoperability requirements, and five test families, recording prospective preparation, full cost, and the conditions for preserving guarantees. [\citenum{r1}--\citenum{r8}] A joint witness and an inclusion-minimal conflict certificate turn control compatibility into a reproducible diagnostic.
+\end{abstract}
+
+\noindent\textbf{Keywords:} decision validity; receiving qualification; interoperability requirements; trust and identity of AI agents; standardization; quantum-assisted assessment; post-quantum transition.
+
+\medskip
+\noindent\textbf{2020 Mathematics Subject Classification:} 68T37, 68N30, 68M14, 81P68, 94A60.
+
+\bigskip
+\begin{keybox}[title={Central contribution and reading guide}]
+\small
+\textbf{Core claim.} The components can be correct while the decision remains unjustified. Justifying it requires checking what they support jointly, which material relations connect them, and under what conditions the operation may proceed.
+
+\smallskip
+\textbf{Distinct contribution.} The paper turns this receiving responsibility into a verifiable product: a witness jointly satisfying the obligations, or an inclusion-minimal conflict that directs repair. It develops interoperability requirements, assessment contracts, and prospective tests linked to specific international work.
+
+\smallskip
+\textbf{Reader takeaway.} Evidence becomes meaningful when it supports a specific decision. Ecosystem Awareness qualifies that use and how its justification can be maintained when dependencies change.
+\end{keybox}
+
+\input{part1}
+\input{part2}
+\input{part3}
+
+\end{document}

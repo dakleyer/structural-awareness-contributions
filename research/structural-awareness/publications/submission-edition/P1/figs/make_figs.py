@@ -3,11 +3,16 @@
 # and the worked numbers quoted in Sections 3.1, 3.2 and 4 of the text.
 from itertools import product, combinations
 import numpy as np
+import os
+_HERE = os.path.dirname(os.path.abspath(__file__)) if '__file__' in globals() else os.getcwd()
+if 'apply_figure_style' not in globals():          # stand-ins when the Claude figure helpers are absent
+    apply_figure_style = lambda **k: None
+    render_check = lambda *a, **k: {}
 import matplotlib as mpl
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch, Circle
 
-OUT = '/home/claude/work/sub3/figs/'
+OUT = _HERE + '/'
 apply_figure_style(frame='open', sizes=(9, 8, 7))
 mpl.rcParams.update({
     'font.family': 'serif', 'font.serif': ['cmr10', 'DejaVu Serif'],
