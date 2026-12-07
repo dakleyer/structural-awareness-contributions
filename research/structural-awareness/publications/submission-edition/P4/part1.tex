@@ -1,0 +1,193 @@
+% Sections 1-4 (author text, v0.18)
+\section{The receiving question and the outcome that matters}
+\label{sec:question}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.85\textwidth]{P4_fig1.pdf}
+\caption{Example of \S{}1: with marginals 0.1 and 0.1 the joint risk admits $[0, 0.1]$; independence gives 0.01. A new qualified bound 0.03 can sustain the threshold 0.05. [\citenum{r5}, proposition 1]. \emph{Key:} range and values computed with exact fractions.}
+\label{fig:joint}
+\end{figure}
+
+Each of two agents has a 0.1 probability of failure. The figure seems simple; the joint question is another: what is the probability that both will fail? With these two values, it can be between zero and 0.1. If independence is justified, it is 0.01.
+
+The decision now requires a robust joint risk at or below 0.05. The individual probabilities do not resolve that question. Computing the independent case with extreme precision does not resolve it either when independence is unestablished. QAVA's example uses classical diagonal distributions to expose the distinction the model must preserve, without attributing physical coherence to the agents. [5, proposition 1]
+
+Requalification can restore a sufficient decision basis. If a qualified source establishes a joint bound of 0.03 for the new operation, the 0.05 policy threshold is met, provided the other conditions still hold.
+
+This is how continuity is restored without rebuilding the entire ecosystem. Identifying that source is part of the requalification; the subsequent calculation uses the already updated model.
+
+This relationship defines the differential: preserving the link between the actual decision and the problem being solved. An identity, an algorithm, or a source can retain local validity while changing what the receiver is authorized to conclude from them.
+
+\section{A common vocabulary with D4 and QAVA}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Objects and their obligations.}
+\label{tab:objects}
+\begin{tabular}{@{}p{0.16\textwidth}p{0.78\textwidth}@{}}
+\toprule
+Object & Meaning and obligation\\
+\midrule
+$G_v$ & Model dependency graph, with version and origin.\\[2pt]
+$C_v$ & A non-empty set of states compatible with profile evidence; it is not a collection of certificates.\\[2pt]
+$\Phi_v$ & Family of acceptable evolutions or channels, with their conditions and access.\\[2pt]
+$F_v$ & Failure effect or predicate whose risk the assessment aims to bound.\\[2pt]
+$T_v$ & Modeled risk horizon. The useful response window is declared separately.\\[2pt]
+$K_v$ & Receiving contract: operation, question, context, authority, precision $\varepsilon$, coverage error $\alpha$, policy tolerance $\tau$ and useful time $h$.\\[2pt]
+$W_v$ / $A_v$ & Certificate or certificate family / computational artifact referencing $M_v$ and $K_v$.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The symbols retain their meaning from D4 \S{}6.3. A query-selection QUBO is a different problem type, identified by states, unresolved pairs, sources, costs, constraints, and objective. Its Hamiltonian $H_E$ is distinct from the risk model $M_v$ and the robust certificate $W_v$. The same receiving contract can connect both when a query changes the evidence defining $C_v$. [\citenum{r1},\citenum{r3}]
+
+A QAE (quantum amplitude estimation) estimate concerns a probability under a fixed model and initialization, with the specified coherent access. The robust supremum over all admitted states and evolutions is a separate question. QAVA's draft uses a super-solution certificate as its guarantee mechanism and explicitly distinguishes that certificate from a point estimate. [5, \S\S{}3–4]
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P4_fig2.pdf}
+\caption{Contract, model, certificate, and artifact must reference the same problem and its current conditions. The arrows show correspondence, not a causal sequence of execution. \S{}2.}
+\label{fig:objects}
+\end{figure}
+\section{Validity of use and requalification cycle}
+
+To determine whether an assessment can be used in a transaction, five criteria are checked. The question must be the required one; the model must cover the accepted basis; the sources and access must remain eligible; the mathematical or statistical guarantee must apply to that version; and the response must achieve the stated accuracy and timeframe.
+
+The authority to act is verified through its own process. Low risk does not constitute permission.
+
+The process allows four responses to change: preserve, by providing proof of applicability; revalidate identified obligations; reconstruct the part that lost correspondence; or declare that the basis is not established under current conditions.
+
+Branches whose underlying principles remain valid may continue. The decision rule must indicate what observable change has occurred and what relationship or conclusion depends on it.
+
+SA-O2 allows for the preservation of a received trace that has not yet been interpreted; SA-V1 characterizes the loss of sufficiency when the question changes; SA-V6 directs the acquisition of the missing distinction; SA-O5 allows for the review of a rule state during execution when authoritative evidence and an effective interpreter exist. These pieces of the corpus support a capability available before the specific change. [\citenum{r6}--\citenum{r7}]
+
+\section{Certificate preservation and transport}
+
+The QAVA certificate consists of Hermitian effects $W_0,\dots,W_T$ such that $W_T=F$, $0\preceq W_t\preceq I$ and $W_t\succeq \Phi^{*}_{t,u}(W_{t+1})$ for each admitted evolution. Then $R_T\le\sup_{\rho\in C}\operatorname{Tr}(W_0\rho)$. This bound is checked against the policy tolerance $\tau$. The version of the inequalities, the horizon, and the numerical tolerances are part of the contract. [\citenum{r5}, Theorem 1]
+
+QAVA's computable content remains explicit: for finite channels, the constraints are linear matrix inequalities; with a fixed initial state, a semidefinite program (SDP) can minimize the bound. For fixed $W_0$, the supremum is also an SDP when $C$ retains the form of equation (2): $\rho\succeq 0$, $\operatorname{Tr}\rho=1$ and linear evidence intervals. Optimizing $W$ and evaluating the bound of a fixed $W$ are distinct problems. The SDP can run classically and provides a certification reference; QAE addresses a separate computational subproblem. [\citenum{r5}, equations 2 and 5]
+
+\emph{QAVA analytical reference.} If $\Phi^{*}_{t,u}(F)\preceq F+q(I-F)$, $0\le q\le 1$, and $\operatorname{Tr}(F\rho_0)\le p_0$, taking $W_t=F+[1-(1-q)^{T-t}](I-F)$ satisfies the inequalities and gives $R_T\le 1-(1-p_0)(1-q)^T$. The substitution is checked using the fact that $\Phi^*$ is unital and order-preserving. For $p_0=0$, $q=0.005$, and $T=10$, the bound is $0.0488898695\ldots\le 0.04889$. It is exact for the stated constant-rate, two-state absorbing chain and serves to verify the solver and conservation; it does not represent a measurement of an actual operation. [\citenum{r5}, equation 6]
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.8\textwidth]{P4_fig3.pdf}
+\caption{QAVA analytical reference for $p_0=0$ and $q=0.005$: $1-0.995^T$. The points represent exact values of the synthetic model; at ten steps the bound rounded up is 0.04889. \S{}4 and [5, equation 6]. \emph{Key:} values computed with exact fractions for $T=0,\dots,10$.}
+\label{fig:reference}
+\end{figure}
+\begin{stmt}{Proposition}{A4-R1}{preservation by restriction}\label{prop:R1}
+Retain the state space, $F$, and $T$. If $C_{\mathrm{nuevo}}\subseteq C_{\mathrm{anterior}}$ and every new evolution belongs to the covered family, the same sequence $W$ continues to certify the new problem, and the bound computed using the new supremum does not increase.
+\end{stmt}
+
+\begin{proof}
+Each previous inequality remains valid when evolutions are restricted to a subset. The supremum of $\operatorname{Tr}(W_0\rho)$ over a subset $C_{\mathrm{nuevo}}$ does not exceed that over the previous set. This is the preservation consequence stated in D4 \S{}6.4, derived from the QAVA certificate.
+\end{proof}
+
+The fact that this inclusion has not been demonstrated means that this conservation route is insufficient. The certificate may remain valid if the new inequalities are directly verified. Nor does an expansion of the model in itself imply an automatic B→C transition: A/B/C/D depends on the process and its effective basis of evaluation, according to 00M. [\citenum{r8}]
+
+\begin{stmt}{Proposition}{A4-R2}{transport by unitary re-expression}\label{prop:R2}
+Let $V$ be a known unitary transformation between representations of the same problem. Define $C'=\{V\rho V^\dagger:\rho\in C\}$, $F'=VFV^\dagger$, $\Phi'(\sigma)=V\Phi(V^\dagger\sigma V)V^\dagger$ and $W'_t=VW_tV^\dagger$, with the same horizon. Then $W'$ satisfies the transformed certificate inequalities and preserves the same bound.
+\end{stmt}
+
+\begin{proof}
+Unitary conjugation preserves positivity, identity, and operator order. The adjoint satisfies $\Phi'^*(X)=V\Phi^*(V^\dagger XV)V^\dagger$; hence $W'_t\succeq\Phi'^*(W'_{t+1})$ and $W'_T=F'$. Moreover, $\operatorname{Tr}(W'_0V\rho V^\dagger)=\operatorname{Tr}(W_0\rho)$, so both suprema are equal. This edition derives the result algebraically from the QAVA model for that faithful correspondence. Arbitrary compression or a new purpose requires a separate transport argument.
+\end{proof}
+
+These two rules yield distinct positive outcomes: preserving a proof over a more restricted domain and carrying it over when its representation changes without altering the problem. They do not require re-proving everything from scratch. The impact matrix identifies which hypothesis should be tested on each path.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{P4_fig4.pdf}
+\caption{Two positive results: restricting states and evolutions already covered preserves the certificate without increasing the bound; a faithful unitary restatement carries over the same bound. The assumptions of A4-R1/R2, \S{}4 are maintained.}
+\label{fig:routes}
+\end{figure}
+\subsection{Reuse with a verified defect: a bound for changes outside prior coverage}
+
+Inclusion and unitary transport are exact conservation routes. The $W$ sequence can also be reused when the change produces a small, verifiable defect in its inequalities. This route quantifies how much guarantee margin the upgrade consumes, instead of requiring another full certification simply for departing from the previous family.
+
+\begin{stmt}{Proposition}{A4-R3}{certificate with verified slacks}\label{prop:R3}
+Let $W_0,\dots,W_T$ be Hermitian effects already available on the state space shared by both profiles. For the new profile, establish numbers $\varepsilon_t\ge 0$ and $\varepsilon_F\ge 0$ such that
+
+\begin{gather}
+\Phi'^{*}_{t,u}(W_{t+1}) \preceq W_t+\varepsilon_t I \quad\text{for every admitted } u \text{ and } t<T, \label{eq:R3step}\\
+F' \preceq W_T+\varepsilon_F I. \label{eq:R3term}
+\end{gather}
+Therefore, for a non-empty initial set $C'$,
+
+\begin{equation}\label{eq:R3bound}
+R'_T \le \min\Bigl\{1,\ \sup_{\rho\in C'}\operatorname{Tr}(W_0\rho)+\sum_{t=0}^{T-1}\varepsilon_t+\varepsilon_F\Bigr\}.
+\end{equation}
+\end{stmt}
+
+The bounded probability is that of the declared terminal effect. When interpreted as a failure occurring during the horizon, the log retains the absorption record and its correspondence with the failure, as in QAVA. [\citenum{r5}]
+
+\begin{proof}
+For every normalized state $\rho_t$ and admitted new channel,
+
+\[
+\operatorname{Tr}(W_{t+1}\rho_{t+1}) \le \operatorname{Tr}(W_t\rho_t)+\varepsilon_t.
+\]
+
+The telescoping sum gives $\operatorname{Tr}(W_T\rho_T)\le\operatorname{Tr}(W_0\rho_0)+\sum\varepsilon_t$. The terminal inequality adds $\varepsilon_F$, and taking the supremum over the initial states and allowed evolutions proves the bound. The limit 1 is the proper bound of an effect. The same inequality covers a history-dependent channel choice when the declared family includes it.
+\end{proof}
+
+{\sloppy For a finite channel family, the smallest scalar defect at one step is $\max\{0,\allowbreak{\max_u\lambda_{\max}[\Phi'^{*}_{t,u}(W_{t+1})-W_t]}\}$; the terminal defect is obtained from $F'-W_T$. A certified upper bound on those eigenvalues also suffices. Reusing $W$ avoids solving again for its variables, but requires verifying the defects and re-evaluating its initial bound on $C'$. Zero defects recover an exact certificate; if the corrected bound exceeds $\tau$, this sequence does not establish the threshold.\par}
+
+\emph{Absorbing example.} With $p_0=0$, $q_0=0.005$, and $T=10$, the previous QAVA certificate uses $W_t=F+[1-(1-q_0)^{T-t}](I-F)$. Change the rate to $q_1=0.006$, maintaining the same status and failure record. The previous family no longer covers that rate. The defects are $\varepsilon_t=(q_1-q_0)(1-q_0)^{T-t-1}$ and $\varepsilon_F=0$. Their sum is $0.00977797390684562\ldots$; the previous bound $0.0488898695342281\ldots$ becomes $0.0586678434410738$ rounded up. The exact new risk is $1-0.994^{10}\approx 0.0584056497897878$. The reused sequence still establishes $\tau=0.06$.
+
+This third approach preserves the test object, checks which inequalities change, and accounts for the margin consumed. Work savings are evaluated using SA-U5 reuse accounting; this is distinct from solver savings and quantum advantage. [\citenum{r12}]
+
+Exact reconstruction verifies the absorbing example and 11,664 terminal-effect trajectories on real two-dimensional matrices. It includes noncommuting operations, their mixtures, and positive-slack verification. These are algebraic checks of the terminal bound, separate from the example's absorbing interpretation. [\citenum{r15}]
+
+\subsection{Certificate validity period and time to start its renewal}
+
+The guarantee in \S{}4.1 allows for calculating when a new qualification must be completed. Distinguish between the $T$-horizon of the assessed risk and the age $u$ of the certificate in operational time. For each use at age $u$, the profile must cover the initial set and all channels of the entire $T$-horizon. Assume qualified levels.
+
+\begin{equation}\label{eq:affine}
+b(u)\le b_0+L_0u,\qquad \varepsilon_t(u)\le\varepsilon_{t,0}+L_tu,\qquad \varepsilon_F(u)\le\varepsilon_{F,0}+L_Fu,
+\end{equation}
+with non-negative coefficients. $b$ bounds the initial term of A4-R3; the other quantities bound its step and terminal defects. These are data that the qualification must establish, not constants inferred from the clock having advanced.
+
+\begin{stmt}{Proposition}{A4-R4}{continuity window with latency}\label{prop:R4}
+Define $\beta_0=b_0+\sum\varepsilon_{t,0}+\varepsilon_{F,0}$ and $L=L_0+\sum L_t+L_F$. The same sequence $W$ certifies
+
+\begin{equation}\label{eq:R4}
+R_T(u)\le\min\{1,\beta_0+Lu\}.
+\end{equation}
+
+If $\beta_0\le\tau<1$ and $L>0$, the envelope maintains the threshold up to and including $H=(\tau-\beta_0)/L$. If a new qualification takes at most $\ell$, it must start no later than $H-\ell$. To begin renewing $\Delta$ units after the current qualification, the sufficient condition is $\Delta+\ell\le H$.
+\end{stmt}
+
+\begin{proof}
+Substituting the affine bounds in A4-R3 gives $\beta_0+Lu$. This envelope is non-decreasing. Its last certified age is obtained by solving $\beta_0+Lu\le\tau$, and the successor qualification must end before that limit. The time condition continues by adding start and maximum latency.
+\end{proof}
+
+If $L=0$, this envelope does not consume margin with age; the other conditions and revocations of the profile remain in effect. If $\beta_0>\tau$, the certificate no longer establishes the threshold. If $\ell>H$, the proposed renewal path does not guarantee continuity from that point. The new qualification must produce a certificate that again supports use; renewal alone does not reduce the physical risk.
+
+\emph{Absorbing example.} Keep $T=10$ steps, $q_0=0.005$, and $\tau=0.06$. For this example, a source states that the entire usage horizon at age $u$ minutes has a rate at most $q_0+0.0001u$; that envelope already includes any evolution during runtime. With the $W$ of \S{}4.1,
+
+\[
+\beta_0=1-0.995^{10}\approx 0.04888987,
+\qquad L=0.0001\sum_{j=0}^{9}0.995^j\approx 0.0009777974 \text{ per minute.}
+\]
+
+The window is $H \approx 11.36241$ minutes. With a maximum latency $\ell = 2$, the last certified start is approximately 9.36241 minutes. Starting at minute 9 completes on time; starting at minute 10 completes at minute 12 and no longer retains this guarantee. $H$ is the expiration of this envelope, not a prediction of failure at that instant.
+
+The renewal date connects to two previous jobs. DG2 calculates an observation lifetime from a dynamic and its error. Tabuada's event-driven control schedules work according to the state and its margin, including execution time. A4-R4 applies this idea to the explicit defects of the recipient certificate. [\citenum{r16}--\citenum{r17}]
+
+The practical result is a start time: in addition to knowing that an update is needed, it is known when the renewal must begin. Its cost, capacity, and outcome are recorded; a queue that fails to meet $\ell$ does not satisfy the contract. The reconstruction uses exact fractions for deadlines, inequalities, and the absorbing example. [\citenum{r18}]
+
+\subsection{Simultaneous renewals and qualified capacity}
+
+The $H-\ell$ bound in \S{}4.2 has a planning consequence: $\ell$ must cover the actual time to complete the renewal, including waiting for shared resources. Two individually executable renewals may compete for the same person, instrument, or permit and lack a shared schedule. Time qualification is checked against that schedule.
+
+\emph{Example.} Two certificates expire at time 10. Each renewal requires two consecutive minutes from the same qualified person. If this person is only available at $[8,10)$, each separate renewal can start at 8; the two renewals cannot finish simultaneously. If the availability is $[6,10)$, starting at 6 and 8 allows both renewals to be completed. The allowance of two minutes per certificate does not equate to a combined delivery time limit of two minutes.
+
+To check if multiple renewals can be completed together, the resource model from R2, \S{}3.3, is reused. Each renewal is an obligation with a deadline $H_i$, qualification, and consumption per interval. The plan reserves all resources for each task without overlapping incompatible uses.
+
+In the finite model, the joint renewal token is a full allocation that respects these consumption levels and ends no later than each $H_i$. R4 still requires starting the successor on time and completing it before exhausting the certified margin. The new token establishes when the available capacity allows this condition to be met.
+
+Structural Conservation of Computational Exergy in Open Systems motivates us to account for the work of maintaining the boundary; here, this is quantified in observable time and resources, without equating bits with minutes or physical energy. Author's source: \href{https://www.researchgate.net/publication/393842538_Structural_Conservation_of_Computational_Exergy_in_Open_Systems_An_Information-Theroretic_Extension_of_Thermodynamics}{Structural Conservation of Computational Exergy in Open Systems --- author's manuscript} The operational bridge is a derivative of this review and the R2 contract. The schedule for two renewals is reconstructed in \texttt{reproduction/researchgate/verify\_context\_and\_maintenance.py}.
+

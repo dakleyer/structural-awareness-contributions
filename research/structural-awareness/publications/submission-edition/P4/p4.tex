@@ -1,0 +1,140 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------- packages
+\PassOptionsToPackage{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black}{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage{textcomp}
+\usepackage[final,protrusion=true,expansion=true]{microtype}
+\usepackage[a4paper,left=25mm,right=25mm,top=28mm,bottom=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{listings}
+\usepackage{tcolorbox}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{xurl}
+\usepackage{doi}
+\usepackage[numbers,sort&compress,square]{natbib}
+\usepackage{hyperref}
+\hypersetup{pdfauthor={Iván Abril Palma},
+  pdftitle={Adaptive Requalification of Quantum Assessment under Context Change},
+  pdfsubject={Operating contract, certificate retention and prospective protocol},
+  pdfkeywords={requalification; quantum assessment; certificate transport; verified slacks; renewal deadline; amplitude estimation; runtime assurance}}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\setstretch{1.07}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\setlength{\emergencystretch}{2em}
+\setlist{itemsep=2pt,topsep=4pt}
+
+% ---------------------------------------------------------------- headings
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus .6ex minus .2ex}{1.1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .5ex minus .2ex}{0.8ex plus .2ex}
+
+% ---------------------------------------------------------------- theorem environments
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem*{corollary*}{Corollary}
+\newtheorem*{prop*}{Proposition}
+\newcommand{\Rthmname}{}
+\newtheorem*{named}{\Rthmname}
+\newenvironment{stmt}[3]{\renewcommand{\Rthmname}{#1\ifx&#2&\else\ #2\fi}\begin{named}[#3]}{\end{named}}
+\crefname{theorem}{Theorem}{Theorems}
+\crefname{equation}{Eq.}{Eqs.}
+\crefname{figure}{Figure}{Figures}
+\crefname{table}{Table}{Tables}
+\renewcommand{\qedsymbol}{$\blacksquare$}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Expect}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\ka}{\kappa}
+\graphicspath{{figs/}}
+\usepackage{newunicodechar}
+\newunicodechar{×}{\ensuremath{\times}}
+\newunicodechar{→}{\ensuremath{\to}}
+
+% ---------------------------------------------------------------- code listing
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,
+  frame=single,rulecolor=\color{black!35},backgroundcolor=\color{black!3},
+  xleftmargin=0.5em,xrightmargin=0.5em,showstringspaces=false,aboveskip=6pt,belowskip=6pt,
+  commentstyle=\itshape\color{black!60},keywordstyle=\bfseries,language=Python}
+
+% ---------------------------------------------------------------- captions and boxes
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=6pt}
+\tcbuselibrary{skins,breakable}
+\newtcolorbox{keybox}[1][]{enhanced,breakable,colback=black!3,colframe=black!55,boxrule=0.4pt,
+  arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt,fonttitle=\bfseries\small,#1}
+
+% ---------------------------------------------------------------- running heads
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Adaptive requalification of quantum assessment}
+\fancyhead[R]{\small Abril Palma}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% =================================================================== document
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries Adaptive Requalification of Quantum Assessment\\ under Context Change\par}
+\vspace{6pt}
+{\large Operating contract, certificate retention and prospective protocol\par}
+\vspace{14pt}
+{\large Iv\'an Abril Palma\par}
+\vspace{2pt}
+{\small IMSV / Tegrity.AI\par}
+\vspace{4pt}
+{\small Public preprint v0.18 (submission edition) \;\textperiodcentered\; 5 December 2026; English edition, 6 December 2026\\ Paper 4 of the Structural Awareness programme\par}
+\end{center}
+\vspace{6pt}
+
+\begin{abstract}
+\noindent
+A computation can remain accurate while no longer answering the relevant question. This can occur in quantum assessment when the context changes. The correspondence between operation, question, evidence, model, certificate, and computation must therefore be re-examined.
+
+This paper's protocol locates the material change, preserves the guarantees that still apply, and rebuilds the affected part before the useful window expires.
+
+The paper develops two positive routes for preserving guarantees: restricting the problem and transporting the guarantee through a faithful unitary re-expression that preserves states, evolution, and question together. The R2 $\to$ freeze $\to$ R3 comparison establishes the general mechanism before the specific change and admits legitimate evidence during operation. Three change tests and two positive controls record preparation, adaptation, accuracy, and continuity. [\citenum{r1}--\citenum{r5}]
+
+A third route reuses a certificate outside its previous coverage by verifying the operational defect and computing a corrected bound that still meets the threshold. A continuity window then converts the certified margin and its drift into a renewal deadline, including the latency required to complete the work.
+\end{abstract}
+
+\noindent\textbf{Keywords:} requalification; quantum assessment; certificate preservation; unitary transport; verified slacks; renewal deadline; quantum amplitude estimation; runtime assurance.
+
+\medskip
+\noindent\textbf{2020 Mathematics Subject Classification:} 81P68, 90C22, 60J20, 68M15, 68T20 (to be confirmed by the author).
+
+\bigskip
+\begin{keybox}[title={Central contribution and reading guide}]
+\small
+\textbf{Core claim.} Change does not by itself require starting again. A guarantee can be retained by proving which part of its basis remains applicable and requalifying what the new use requires.
+
+\smallskip
+\textbf{Distinct contribution.} The paper provides certificate restriction and transport rules, corrected bounds for verified defects, and a renewal deadline that includes the time and resources required to finish. Its prospective protocol tests the ability to respond to later changes with preparation and cost recorded.
+
+\smallskip
+\textbf{Reader takeaway.} Continuity requires preserving valid proofs, recognizing material change, and completing the guarantee needed for the current decision before its deadline.
+\end{keybox}
+
+\input{part1}
+\input{part2}
+\input{part3}
+
+\end{document}
