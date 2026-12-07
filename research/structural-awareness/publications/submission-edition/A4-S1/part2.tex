@@ -1,0 +1,141 @@
+% Sections 6-9, executable demonstration and Appendix A (author text, v0.12)
+\section{Direct certification and cohomological development}\label{sec:certification}
+
+The executable certificate of this instance is straightforward: the equalities of the overlaps, the gluing $g$, and the unfulfilled material clause are preserved. The obstruction is demonstrated by this finite object. The cohomological line is maintained as a mathematical development with an explicit correspondence pending; a cycle of overlaps alone does not add proof.
+
+\begin{dstmt}{Definition}{6.1}{Receiver Certificate}\label{def:certificate}
+For premises $j$, let $b_j(g)=\neg P_j(g)\wedge\neg R_j(g)$. The obstruction certificate contains $g$, the sections it restricts, the index $j$, and the values that satisfy $b_j=1$. In UC21-R, $P=[s_1=s_0]$ and $R=[n=1\wedge r_q=1]$; the verification checks restrictions and that clause. A positive certificate records $P=1$ or $R=1$ with the applicability evidence. This construction coincides with D3-O1.
+\end{dstmt}
+
+\begin{dstmt}{Definition}{6.2}{Objects of the cohomological extension}\label{def:cohomology}
+The nerve records non-empty overlaps. Applying \v{C}ech cohomology additionally requires a presheaf of abelian groups or modules, the restriction maps, and the appropriate relative complex. The set of admissible assignments alone does not constitute such a group.
+\end{dstmt}
+
+The literature starts from the abelian extension of the support of an empirical model and studies the relative obstruction of a local section. Transferring that result requires fixing the same objects and proving how their obstruction reflects this supplement's receiving admissibility. [Abramsky et al., 2015, \S\S{}5--6]
+
+\emph{Result of the literature and obligation of transfer.} In the empirical model and the Abelian extension constructed by Abramsky et al., a non-null obstruction of a section certifies logical contextuality; the assertion for all sections corresponds to the strong variant. Nullification does not generally guarantee a genuine section of the support. This does not automatically assign a $\gamma$ value to UC21-R. The event gluing of \S{}3 exists and violates $A$: to obtain another detector, the correspondence must be specified and verified, not substituted with the name of the invariant.
+
+\emph{Current application to UC21-R.} Appendix A.2 verifies the Boolean certificate by exact enumeration of the declared configurations. The earlier attribution $\gamma\neq0$ to this instance did not supply a sufficient group, restriction matrices, or relative computation; it remains a historical record in v0.2. The cohomological development must provide those artifacts and positive controls before it can be incorporated as a result. The obstruction proof and restoration in \S\S{}3--4 remain established by their direct argument.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{A4S1_fig5.pdf}
+\caption{The direct certificate verifies compatibility and the material clause. The cohomological construction maintains its own path: support, module, restrictions, relative complex, and proof of correspondence. \S{}6.}
+\label{fig:certificate}
+\end{figure}
+
+\section{Correction of the A/B/C/D semantics and Proposition L (bounded)}\label{sec:abcd}
+
+\subsection{Semantics fixed according to 00M v0.8}\label{sec:semantics}
+
+Following document 00M v0.8 (commit 3dca288, semantic source fixed by cross-review), for a participant $p$, a process $P$, a question $q$, and a decision window $w$:
+\begin{itemize}
+\item A: result delivered for $q$ within the window.
+\item B: foundations, limits and characterized reserve: what $q$ has that is evaluable with the available capacity (including actual human availability) within $w$.
+\item C: a grounded frontier without a characterized evaluation basis: the question is known to matter and a direction for exploration is identified, but there is no characterized basis on which to evaluate it.
+\item D: residual related to process, time and access: what is left out by an effective evaluation barrier (observability, sovereignty, privacy, unmodeled structural change).
+\end{itemize}
+
+A/B/C/D are relations of the same question $q$ to the same $(P, w)$, not a static partition of a ``knowledge space'': new evidence, new access, or a different window can requalify $q$. The earlier version of this article treated them as disjoint and fixed regions; this is corrected here.
+
+\subsection{Proposition L --- fixed-input information limit}\label{sec:propL}
+
+\begin{stmt}{Statement}{}{}\label{prop:L}
+Let $w$ and $w'$ be two admitted states that require different receiving responses, $r(w)\neq r(w')$, but deliver exactly the same input $o(w)=o(w')$. A procedure whose output depends only on this input and on internal resources independent of the hidden state cannot respond correctly with certainty in both states. Increasing its speed or computational budget, while maintaining this same input, does not eliminate this obstruction.
+\end{stmt}
+
+\begin{proof}
+For each input $s$, the procedure induces a distribution of outputs $K(\cdot\,|\,s)$. Since $o(w)=o(w')=s$, this distribution is the same in both states. Certainty correctness at $w$ would require concentrating it at $r(w)$, and certainty correctness at $w'$ at $r(w')$; these two requirements are incompatible when the outputs differ. The argument includes randomized classical computation and quantum computation that receives the same input state and does not access a new source that distinguishes $w$ from $w'$. It is an instance of the sufficiency condition D3-S1 of Article 1, not an additional independent result.
+\end{proof}
+
+\begin{dstmt}{Clarification}{7.3}{information, capacity, and requalification}\label{clar:L}
+Proposition L identifies what computation contributes: it can make an assessment whose information is already sufficient executable within the timeframe; it does not create a distinction absent from the input.
+\end{dstmt}
+
+Under 00M v0.8, D also depends on method, capacity and time; it is not defined solely by non-computational barriers. A change in capacity or an effective evaluation route requires requalifying the specific aspect against its new basis. Neither $\Delta_{\mathrm{computation}}\subseteq B$ nor the immobility of C or D follows from their earlier labels.
+
+An access agreement, a measurement, or an act of authority retains its own function; obtaining it is not replaced by processing the same data faster.
+
+\subsection{Examples}\label{sec:examples}
+
+\begin{itemize}
+\item $q_1$ = ``what material dependencies of my decision have changed in $(t_0, t_1)$?'' with own telemetry and characterized basis: B; acceleration can make it evaluable within $w$ ($\Delta_{\mathrm{computation}}$).
+\item $q_2$ = ``what changed in the domain of a sovereign participant without a sharing agreement?'': D; no computation moves it; only an access agreement (change in $\kappa$) or a shared signal (change in available evidence) could requalify it.
+\item $q_3$ = ``what unmodeled structural change regimes affect my premise?'': C; exiting C requires new characterization (measurement, modeling), not speed.
+\end{itemize}
+
+\section{Relationship with other programs and falsification protocol}\label{sec:programs}
+
+\subsection{Separation of programs (response to Finding 4)}\label{sec:separation}
+
+This supplement's compatibility line: event gluing, receiving admissibility, and sufficient information. Results: Propositions 1, 2, and L, direct certification, and positive controls. The cohomological construction in \S{}6 is an extension with its own transfer and verification requirement.
+
+\emph{QAVA certification program.} The draft provided by Juan Emilio includes epistemic density operators, evidence intervals, channels, and a robust bound through a supersolution. Paper 4 v0.4 develops preservation under restriction and unitary transport, using the QAVA analytical reference as an exact control.
+
+The bridge with this annex is a contract: identify which applicability premise changed, verify which certificate still covers the problem, and reconstruct what was affected. An obstruction alone does not equate to expanding C; the change may also affect the channels, the failure predicate, or the purpose.
+
+\emph{PQC.} The profile proposed by Ximo protects the origin, integrity, and continuity of the evidence. The recipient also verifies whether authentic evidence remains relevant and valid for the transaction. D4 v0.4 organizes these responsibilities and the tests for alteration, semantic obsolescence, and historical verification; a cryptographic guarantee is linked to the contract without replacing requalification.
+
+\emph{Quantum computing.} Article 3 v0.5 formulates query selection and witness search using verifiable problems; Article 4 v0.4 separates QAE precision, robust bound, and forward-looking alerting. Proposition L maintains the distinction between accelerating an already characterized assessment and obtaining new evidence or access. Each candidate's performance is compared to its classical comparator at full cost.
+
+\subsection{Falsification Protocol}\label{sec:falsification}
+
+Following the UC21 discipline (selecting existing controls, a tie or insufficient evidence are valid results), the model is tested against these criteria:
+\begin{itemize}
+\item Instantiation: encode UC21 scenarios (and UC21-R$'$ type variants) as models $(E, \{\mathrm{supp}_i\}, A)$ with support and admissibility declared in advance and registered.
+\item Classical baseline: the revalidation contract for versioned dependencies in Section 4.2, implemented on the same instrumentation.
+\item Experimental line: direct certification and, when there is a correspondence and a verifiable implementation, cohomological detector; same instances and observation contract.
+\item Metrics: detection rate of compositional faults before execution, traceability of UNKNOWN, added latency, human review burden (Annex 7 criterion Q4), and false positives (obstructions declared where ordinary requalification would have sufficed).
+\item Contrast criteria: (i) a pair that refutes the test under the same assumptions would require correcting it; (ii) a summary that retains the relevant distinction is credited as sufficient, whatever its technology; (iii) a classic solution prepared for the case is the positive of R2, and its response to the new R3 is evaluated without free retrospective repair; (iv) additional detectors must show what work, time or capacity they save compared to the direct verifier.
+\end{itemize}
+
+Implementation improvement and the truth of the formal characterization are scored as separate questions.
+
+Regime Awareness/EWS State: conditional theory and past-only testing program; not used in the tests in this article and any performance must be empirically proven before claiming operational maturity.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{A4S1_fig6.pdf}
+\caption{R2 calibrates the known case; then mechanisms and resources are established. R3 tests prior capability, admits legitimate new evidence, and accounts for adaptation and any new preparation. Protocol of \S{}8.}
+\label{fig:protocol}
+\end{figure}
+
+\subsection*{Executable demonstration --- the remedy preserves the facts and changes admissibility}\label{sec:demo}
+
+The seven bits represent attestation, mandate, original version, change, current version, signal, and completed review. The actual change and authorization results are preserved. What changes is that the signal arrives and requalification is completed. Copy the entire block into \texttt{a4\_s1.py} and run \texttt{python a4\_s1.py}.
+
+\lstinputlisting{a4_s1.py}
+
+Result: There are 48 consistent states and 8 admissible ones. The original case is not admissible; the repaired one is, with the same authorization and the same new version.
+
+Full source and joint verification: \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/reader-lab/a4_s1.py}{\texttt{a4\_s1.py}} and \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/reader-lab/run_all.py}{\texttt{run\_all.py}} in the reproducible package of this edition.
+
+\section{Conclusions (limited)}\label{sec:conclusions}
+
+Within the model, the answer to (P) is affirmative. The UC21-R sections are compatible: they agree on overlaps, and their unique gluing violates $A$. Completing requalification restores admissibility; receiving the signal without completing review leaves the failure in place.
+
+This is how the material obligation, the knowledge delivered, and the process that has actually been completed are distinguished.
+
+Verdict summaries and their aggregates that eliminate that difference do not determine $A$. The sufficient interface must preserve or achieve the distinctions required by the question. Integration with D3 provides the factoring criterion; Article 3 directs the supplementary consultation, and Article 4 keeps the contract and its guarantees under change.
+
+The A/B/C/D semantics are maintained according to 00M v0.8. Proposition L proves that speeding up the processing of an input that identifies states with distinct responses does not restore the sufficiency of that input. A new capability may make an evaluation viable and justify requalifying the corresponding aspect; new evidence or access may provide the missing distinction.
+
+The positive result is a verifiable receiving contract. It preserves the premises already established, identifies the obligation affected by change, obtains the relevant distinction, and completes requalification within the useful window.
+
+Prospective testing distinguishes between having a general capacity before the change and preparing a solution after knowing about the event. The formal approach, the calculation, and the protection of evidence are integrated through their own objects and verifiers.
+
+\section*{Appendix A.1. Complete UC21-R Fact Sheet}\label{app:a1}
+\phantomsection\addcontentsline{toc}{section}{Appendix A.1}
+
+Variables: $(a,m,s_0,c,s_1,n,r_q)$, with the domains of \S{}3.1. Coherence: $c$ is equivalent to $s_1\neq s_0$ and $r_q\Rightarrow n$. The state fields are not confused with what is observed by each participant.
+
+Contexts: $C_1=\{a,m,s_0\}$, $C_2=\{c,s_0,s_1\}$, $C_3=\{n,r_q,s_1,m\}$. Overlaps: $\{s_0\}$, $\{s_1\}$, $\{m\}$; empty triple intersection.
+
+Obstructed case: $\sigma_1=(\vld,\inforce,v_0)$, $\sigma_2=(1,v_0,v_1)$, $\sigma_3=(0,0,v_1,\inforce)$; unique gluing $(\vld,\inforce,v_0,1,v_1,0,0)$, $A=\mathrm{false}$. Intermediate case: $n=1,r_q=0$ keeps $A=\mathrm{false}$. These are distinct controls.
+
+Restored variant: $\sigma'_3=(1,1,v_1,\inforce)$; gluing $(\vld,\inforce,v_0,1,v_1,1,1)$, $A=\mathrm{true}$. No-change control: $s_1=s_0$ and $c=0$ permit continuity through the first branch of the disjunction, with valid $a$ and $m$.
+
+\section*{Appendix A.2. Exact verification of the direct certificate}\label{app:a2}
+\phantomsection\addcontentsline{toc}{section}{Appendix A.2}
+
+Represent $\vld$/$\inforce$/$v_1$ by 1 and the alternative values by 0. Enumerate all 128 assignments of the seven bits $(a,m,s_0,c,s_1,n,r_q)$. Retain $c=(s_0\neq s_1)$ and $(r_q\le n)$; check $A=a\wedge m\wedge\bigl((s_0=s_1)\vee(n\wedge r_q)\bigr)$. This edition's enumeration yields 48 coherent configurations and 8 admissible ones. Of the 12 with valid attestation and mandate, 8 are admissible and 4 are obstructed. The four have $s_0\neq s_1$ with $(n,r_q)=(0,0)$ or $(1,0)$. This is a finite mathematical control of the declared predicate, rather than an empirical failure rate. In every case, restricting $g$ to $C_1/C_2/C_3$ recovers compatible sections by construction; the certificate identifies the false material clause.

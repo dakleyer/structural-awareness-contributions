@@ -1,0 +1,211 @@
+% Sections 1-5 (author text, v0.12)
+\section{Formal, delimited question}\label{sec:question}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{A4S1_fig1.pdf}
+\caption{An authorization may retain its identity and mandate while its material dependency changes. The additional responsibility is to carry that change to the receiving entity's conclusion and complete its requalification. UC21-R Outline.}
+\label{fig:outline}
+\end{figure}
+
+The receiver gathers results from various sources to decide on a transaction: identity, attestation, mandate, control plane status, and operational observations. Each source can deliver a valid result within its contract. The formal question begins precisely where these pieces meet:
+
+\begin{quote}
+(Q) Is there a finite mathematical model, with variables, evaluation contexts, support, and explicit constraints, in which (i) all local evaluations are valid and pairwise compatible, (ii) there is no admissible global assignment that reproduces those evaluations, and (iii) the obstruction disappears when a single scenario condition is changed?
+\end{quote}
+
+The construction and the complete test allow us to separate two questions that the case makes visible: Do the local data coincide? And does the resulting operation meet its material condition? The answer is established with these.
+
+This demonstrates an admissibility obstacle for the enriched model. To relate it to the context of empirical support, the additional objects of \S{}6 are needed. The direct test already establishes the receiving result.
+
+Outside the scope of (P): the physical nature of the problem (no quantum phenomenon at play), post-quantum cryptography (PQC), any quantum computational advantage, and the coverage or non-coverage of this obligation by current or proposed FG-TIDA charters (that is a coverage HYPOTHESIS that is examined in Dossier-D4, clause by clause).
+
+\section{Formal framework: assessment scenario, event sheaf, support and admissibility}\label{sec:framework}
+
+\begin{dstmt}{Definition}{2.1}{Evaluation Scenario}\label{def:scenario}
+An evaluation scenario is a triple $E = (X, \mathcal{M}, O)$ where $X$ is a finite set of variables relevant to the decision; $\mathcal{M} = \{C_1, \dots, C_k\}$ is a family of subsets $C_i \subseteq X$, called evaluation contexts, that covers $X$ ($\bigcup_i C_i = X$); and $O = \prod_{x\in X} O_x$ is the product of the sets of possible outcomes per variable. In our case, $O_x$ includes, in addition to verdict values, the marker UNKNOWN, which represents the absence of effective evaluation and not an additional verdict value.
+\end{dstmt}
+
+\begin{dstmt}{Definition}{2.2}{Event sheaf}\label{def:sheaf}
+For $U\subseteq X$, let $\mathcal{E}(U)=\prod_{x\in U}O_x$ be the set of local assignments. For $V\subseteq U$, the restriction $\mathrm{res}^U_V$ maps $s$ to $s|_V$. If a family of assignments $\sigma_i\in\mathcal{E}(C_i)$ agrees on every overlap, a unique $g\in\mathcal{E}(X)$ reproduces its values: for each variable, take the value from any context containing it; compatibility ensures that the choice does not change the value.
+\end{dstmt}
+
+\begin{dstmt}{Warning}{2.3}{lesson from Finding 2 of the cross-review}\label{warn:glue}
+Definition 2.2 guarantees that pairwise compatible sections can always be glued. Therefore, its local validity does not demonstrate a gluing impediment.
+\end{dstmt}
+
+The question is whether the resulting allocation is admissible. The entire burden of proof lies in the support and material constraints that determine that admissibility. The following two definitions clarify this content, which the previous version had not defined.
+
+\begin{dstmt}{Definition}{2.4}{Local configuration and observation}\label{def:local}
+For each $C_i$, $\mathrm{supp}_i\subseteq\mathcal{E}(C_i)$ is declared, the set of allowed local configurations. The $\sigma_i$ section represents a scenario configuration.
+\end{dstmt}
+
+Representing a field in the model does not mean that the participant can observe it. The map $o_i:\mathrm{supp}_i\to S_i$ specifies what information is actually received via an authorized route. This allows the actual state $s_1$ to be included without attributing to the receiver an observation they do not have.
+
+\begin{dstmt}{Definition}{2.5}{Global admissibility}\label{def:admissibility}
+Declare an admissibility predicate $A : \mathcal{E}(X) \to \{\mathrm{true}, \mathrm{false}\}$ encoding the receiving decision's material validity conditions: compatible scopes, dependencies, time windows, and authority. The compatibility model is $M = (E, \{\mathrm{supp}_i\}, A)$.
+\end{dstmt}
+
+\begin{dstmt}{Definition}{2.6}{Admissible extension and obstruction}\label{def:obstruction}
+The family $\{\sigma_i\}$ admits admissible extension if there exists $g\in\mathcal{E}(X)$ with $g|_{C_i}=\sigma_i$ for all $i$ and $A(g)=\mathrm{true}$. It is materially obstructed when its sections coincide pairwise, but the gluing does not satisfy $A$.
+\end{dstmt}
+
+In this case, the gluing exists; what fails is its admissibility for the operation. To establish an equivalence with Abramsky-Brandenburger contextuality, one must examine an empirical model and its support. Adding the predicate $A$ does not, by itself, establish that equivalence.
+
+\begin{dstmt}{Definition}{2.7}{Boolean collapse}\label{def:collapse}
+A Boolean collapse in the context $C_i$ is a mapping $\pi_i : \mathcal{E}(C_i) \to \{\mathrm{PASS}, \mathrm{FAIL}\}$ with $|\mathrm{im}\,\pi_i| = 2$. A collapse vector is $\pi = (\pi_1, \dots, \pi_k)$. We say that $\pi$ destroys an obstruction witness if there exist two families of local sections $\{\sigma_i\}$ and $\{\sigma'_i\}$ with $\pi_i(\sigma_i) = \pi_i(\sigma'_i)$ for all $i$, such that $\{\sigma_i\}$ is obstructed and $\{\sigma'_i\}$ admits admissible extension.
+\end{dstmt}
+
+\section{The UC21-R instance: complete finite construction}\label{sec:instance}
+
+\emph{Constructed scenario (CONSTRUCTED): Deferred repair of UC21.} At $t_0$, an authorizer approves the repair $r$ against the observed state of the shared dependency $\delta$. The decisive change comes before execution: at $t_1$, another participant modifies $\delta$.
+
+Local verifiers continue to produce valid results: the executor's attestation remains valid, the mandate remains in force, and the local policy returns PERMIT. The case asks what happens to the material basis of the operation after this change.
+
+\subsection{Variables, results and contexts}\label{sec:variables}
+
+$X=\{a,m,s_0,c,s_1,n,r_q\}$. Each variable has the two values declared in the table. It is useful to distinguish two records: $n$ indicates that the signal arrived on time; $r_q$ indicates that the requalification was completed and produced a result that covers the operation within the deadline.
+
+Coherence requires $r_q=1\Rightarrow n=1$. For versions, $c=1\Leftrightarrow s_1\neq s_0$ is required. With these relations, the admissibility predicate is evaluated on data of the state itself, without depending on an unrepresented external premise.
+
+\begin{table}[htbp]
+\centering
+\caption{Variables of UC21-R: state content, observation and function.}
+\label{tab:variables}
+\small
+\begin{tabular}{@{}p{0.08\textwidth}p{0.42\textwidth}p{0.44\textwidth}@{}}
+\toprule
+Variable & State content & Observation and function\\
+\midrule
+$a$ & $\{\vld, \mathrm{invalid}\}$: attestation of the executor in $t_1$. & Local result delivered; its validity does not prove the premise of repair.\\[2pt]
+$m$ & $\{\inforce, \mathrm{revoked}\}$: mandate for the operation at $t_1$. & Local result of authority; it must retain scope and validity.\\[2pt]
+$s_0$ & $\{v_0, v_1\}$: version referenced when authorizing. & The main case sets $s_0=v_0$; it identifies the basis of the authorization.\\[2pt]
+$c$ & $\{0,1\}$: effective change of dependency. & $c=1$ if and only if $s_1$ differs from $s_0$.\\[2pt]
+$s_1$ & $\{v_0, v_1\}$: actual version in execution. & Model field; the receiver only knows it if an eligible source delivers it.\\[2pt]
+$n$ & $\{0,1\}$: signal received before the limit. & Receiving it creates an obligation to review it; it does not prove that it has been completed.\\[2pt]
+$r_q$ & $\{0,1\}$: requalification completed and applicable within the deadline. & Record result, scope and evidence of compliance; $r_q=1$ requires $n=1$ in this scenario.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Contexts (who evaluates what, with what authority and observability):
+\begin{itemize}
+\item $C_1=\{a,m,s_0\}$: authorization contract and accompanying current local results.
+\item $C_2 = \{c, s_0, s_1\}$: evolution of the dependence (visible for the participant changing $\delta$).
+\item $C_3=\{n,r_q,s_1,m\}$: execution configuration. The receiver has $n$, $r_q$ and $m$; $s_1$ retains its character as the real state until a qualified observation is obtained.
+\end{itemize}
+
+Overlaps: $C_1\cap C_2=\{s_0\}$, $C_2\cap C_3=\{s_1\}$, $C_1\cap C_3=\{m\}$; the triple intersection is empty and $\bigcup C_i=X$. The figure represents shared coordinates of the model, not a central view available to all participants.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{A4S1_fig2.pdf}
+\caption{Contexts share $s_0$, $s_1$, and $m$. The actual state $s_1$ appears in the mathematical construction; its presence in a context does not imply that the receiver has already observed it. \S{}3.1.}
+\label{fig:contexts}
+\end{figure}
+
+\subsection{Local supports and sections}\label{sec:sections}
+
+The supports are projections of configurations consistent with $c=1\Leftrightarrow s_1\neq s_0$ and $r_q\Rightarrow n$, together with the declared local contracts. The originating authority in the principal case supplies $a=\vld$, $m=\inforce$ and $s_0=v_0$. Each participant retains its own observation map; the following sections describe the complete scenario for the proof.
+
+$\mathrm{supp}_1$ contains the local authorization and results configurations for the profile. In the case produced, $\sigma_1=(a=\vld,\,m=\inforce,\,s_0=v_0)$: the local attestation and mandate controls are green.
+
+$\mathrm{supp}_2$ maintains the version and change record: $c=1\Leftrightarrow s_1\neq s_0$. The produced section is $\sigma_2=(c=1,\,s_0=v_0,\,s_1=v_1)$. The participant who modifies the dependency has evidence of the change.
+
+$\mathrm{supp}_3$ retains execution and review: $r_q=1\Rightarrow n=1$. The section of the non-requalified case is $\sigma_3=(n=0,\,r_q=0,\,s_1=v_1,\,m=\inforce)$. The receiver receives $o_3(\sigma_3)=(n,r_q,m)$; $s_1$ is not delivered to him simply because it is included in the mathematical section.
+
+Pairwise compatibility: $\sigma_1|_{\{s_0\}} = v_0 = \sigma_2|_{\{s_0\}}$; $\sigma_2|_{\{s_1\}} = v_1 = \sigma_3|_{\{s_1\}}$; $\sigma_1|_m = \inforce = \sigma_3|_m$. The gluing property of the event sheaf (Definition 2.2) gives a unique global assignment $g \in \mathcal{E}(X)$ reproducing the three sections:
+\begin{equation}\label{eq:g}
+g=(a=\vld,\ m=\inforce,\ s_0=v_0,\ c=1,\ s_1=v_1,\ n=0,\ r_q=0).
+\end{equation}
+
+\subsection{Global Admissibility}\label{sec:admissibility}
+
+The material condition of the receiving decision is explicitly stated:
+\begin{equation}\label{eq:A}
+A(g)=[a=\vld]\wedge[m=\inforce]\wedge\bigl([s_1=s_0]\vee[n=1\wedge r_q=1]\bigr).
+\end{equation}
+
+The transaction was authorized against $s_0$. If $s_1$ differs, continuing requires a completed requalification applicable to the new basis within the useful window. Receiving a pending signal does not fulfill that condition.
+
+$A$ expresses this material obligation along with the necessary local outcomes. Evaluating $A$ with knowledge of the state is different from establishing its value with the information a participant receives. When crucial data is missing, the receiving output remains non-evaluable.
+
+\subsection{Proposition 1 (obstruction in UC21-R). PROVEN within the declared model.}\label{sec:prop1}
+
+\begin{stmt}{Statement}{}{}\label{prop:1}
+The family $\{\sigma_1, \sigma_2, \sigma_3\}$ of Section 3.2 is obstructed: it coincides at all overlaps and there is no admissible global assignment that reproduces it.
+\end{stmt}
+
+\begin{proof}
+The verified compatibility and the gluing determine a unique $g=(\vld,\allowbreak\inforce,\allowbreak v_0,\allowbreak 1,\allowbreak v_1,\allowbreak 0,\allowbreak 0)$, in the order $(a,m,s_0,c,s_1,n,r_q)$. Both local controls are valid, but $s_1\neq s_0$ and $n=r_q=0$. Both branches of the material disjunction fail, so $A(g)=\mathrm{false}$. Every extension reproducing the sections would have to be that same $g$; hence no admissible extension exists.
+\end{proof}
+
+\begin{dstmt}{Observation}{3.5}{cross-cutting responsibility}\label{obs:responsibility}
+The change exists and is recorded in $\sigma_2$. What is lacking in the receiver is to complete the review of the conclusion that depended on $s_0$.
+\end{dstmt}
+
+A more complete review can resolve the information gap, provided it reaches the responsible participant and produces an applicable requalification. The figure and certificate identify this additional obligation while preserving the local results that remain correct.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.92\textwidth]{A4S1_fig3.pdf}
+\caption{Four positive and negative controls distinguish preserved status, change without signal, signal received without review, and completed requalification. Attestation and mandate remain valid in all four columns. \S\S{}3--4. \emph{Key:} the admissibility row is computed from the predicate $A$ of \cref{eq:A} for each column.}
+\label{fig:controls}
+\end{figure}
+
+\section{Controlled counterexample and sufficient classical formalization}\label{sec:counterexample}
+
+\subsection{UC21-R$'$ variant: the obstruction disappears}\label{sec:variant}
+
+The variant completes the signal and requalification route before execution. Its new section is $\sigma'_3=(n=1,\,r_q=1,\,s_1=v_1,\,m=\inforce)$, and its gluing is $g'=(\vld,\inforce,v_0,1,v_1,1,1)$. Then $A(g')=\mathrm{true}$ through the second branch of the disjunction.
+
+The two changed record fields represent a fulfilled operational condition: timely requalification. The intermediate control $n=1,r_q=0$ keeps $A=\mathrm{false}$. This comparison distinguishes receiving the signal from restoring admissibility.
+
+\subsection{Sufficient classical comparator}\label{sec:comparator}
+
+A classical requalification contract for versioned dependencies eliminates this particular obstruction when implemented for the case. Authorization references a version; the current dependency is checked before execution. A material change triggers directed review, and the affected execution waits for an applicable requalification or adopts an authorized response from the profile.
+
+Fulfilling this function transforms UC21-R into UC21-R$'$. This pathway is the positive control against which the general EA mechanism is tested.
+
+\emph{Consequence for the dossier (coverage hypothesis, not assertion):} the open question is whether the current charters and drafts (WG2, WG8 in PR61 c672fd9, topics \#13/\#16, interface \#60) already impose this end-to-end, clause-by-clause composition and requalification rule. This question is examined in Dossier-D4 with a coverage matrix by version and clause; this article does not prejudge it.
+
+Prospective comparison preserves the R2 $\to$ freeze $\to$ R3 sequence. First, resolve the known dependency by calibrating R2. Then, establish the mechanism, sources, permissions, resources, and general rules.
+
+The new change permitted in R3 requires recognizing which relationship has lost its foundation and directing its requalification. A repair implemented after learning of R3 requires new preparation and its cost is accounted for. A conventional implementation that already has that general function receives credit for it. The difference is observed in the previous capacity and in the complete trajectory, also when the repaired case ends in a tie.
+
+\subsection{Status of the sheaf formalism after Sections 3 and 4}\label{sec:status}
+
+The model provides a finite instance, its direct proof, an admissible variant, and a classical comparator sufficient for the case. The compatibility formalism allows us to distinguish between data matching, operation admissibility, and the sufficiency of the receiving interface.
+
+This separation is also demonstrated if a Boolean or constraint checker is used. Furthermore, transferring to a cohomological detector requires its own correspondence obligations.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{A4S1_fig4.pdf}
+\caption{Two local registers in green may conceal different receiving arrangements. Retaining signal, version, and requalification status allows separating the obstructed case from the restored case. \S{}5 and D3-S1.}
+\label{fig:summary}
+\end{figure}
+
+\section{Two propositions about interfaces: Boolean collapse and scalar aggregation}\label{sec:interfaces}
+
+\subsection{Proposition 2 (Boolean collapse destroys obstruction witnesses). PROVEN.}\label{sec:prop2}
+
+\begin{stmt}{Statement}{}{}\label{prop:2}
+Let $\pi_3:\mathcal{E}(C_3)\to\{\mathrm{PASS},\mathrm{FAIL}\}$, with $\pi_3(n,r_q,s_1,m)=\mathrm{PASS}$ if and only if $m=\inforce$. Let $\pi_1$ and $\pi_2$ be the verdicts of its local controls, equal in the two constructed scenarios. The vector $\pi=(\pi_1,\pi_2,\pi_3)$ does not determine admissibility $A$.
+\end{stmt}
+
+\begin{proof}
+Consider the two families of sections from Sections 3 and 4: $\{\sigma_1, \sigma_2, \sigma_3\}$ (obstructed, Prop.~1) and $\{\sigma_1, \sigma_2, \sigma'_3\}$ (extensible, Sec.~4.1). In $C_3$, $\pi_3(\sigma_3) = \mathrm{PASS}$ because $m = \inforce$; and $\pi_3(\sigma'_3) = \mathrm{PASS}$ for the same reason. In $C_1$ and $C_2$, the local verdicts are identical in both families (valid/in-force; effective change recorded). Therefore, the collapse vector is $(\mathrm{PASS}, \mathrm{PASS}, \mathrm{PASS})$ in both cases, while one family is obstructed and the other admits admissible extension. Consequently, no function of the collapse vector can separate the two cases: $\pi$ destroys the obstruction witness.
+\end{proof}
+
+\begin{stmt}{Corollary}{5.2}{aggregating the lossy summary is also insufficient}\label{cor:aggregate}
+If local scores $t_i$ depend only on the verdicts shared by UC21-R and UC21-R$'$, every scalar function $T=F(t_1,\dots,t_k)$, monotone or otherwise, takes the same value in both while $A$ differs. No rule based solely on that $T$ answers correctly in both cases.
+\end{stmt}
+
+The limit is the information removed by the input. A scalar calculated from qualified information that retains the distinction is not affected by this result. Scope, version, dependencies, window, and requalification are a realization of the EHD contract that retains those distinctions.
+
+\begin{dstmt}{Observation}{5.3}{scope of Prop. 2}\label{obs:scope}
+The proposition demonstrates the inadequacy of collapse with loss. The classical comparator of Sec.~4.2 carries the necessary qualifiers for this case.
+\end{dstmt}
+
+The compatibility model provides a verifiable completeness criterion: an interface is sufficient for composition if it retains the data necessary to decide $A$ on the sections it comprises. This is the link to deliverable W2 proposed in Dossier-D1.
