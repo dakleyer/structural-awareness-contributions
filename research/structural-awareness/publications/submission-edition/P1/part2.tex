@@ -1,0 +1,110 @@
+% ================================================================== 4
+\section{The obstruction theorem, with two instances}\label{sec:obstruction}
+
+The local/global structure is represented by variables $X$, observation contexts $C_i$ covering $X$, and local sections $\sigma_i$. The event sheaf allows each section to be restricted to its overlaps. When all the specified sections are compatible, a gluing $g$ reproduces their values. The operation's admissibility is then evaluated at that state. [\citenum{r8}]
+
+\begin{stmt}{Theorem}{D3-O1}{obstruction for premises with an escape route}
+Let $a_\ka(g)=\bigwedge_{j\in J}\bigl(P_j(g)\vee R_j(g)\bigr)$. A compatible family is materially obstructed for that operation if and only if there is a $j$ with $\neg P_j(g)\wedge\neg R_j(g)$. It preserves admissibility if and only if every premise $j$ is preserved or its completed requalification is recorded.
+\end{stmt}
+
+\begin{proof}
+The gluing fixes the family's state $g$. Its admissibility is false precisely when the conjunction contains at least one false clause; $P_j\vee R_j$ is false exactly when both predicates are false. This characterization identifies the affected obligation and its positive restoration route. It is an equivalence within the declared premise model, rather than a causal inference from a status indicator.
+\end{proof}
+
+UC21-R uses $a$ (attestation), $m$ (mandate), $s_0$ (referenced state), $c$ (change), $s_1$ (actual state), $n$ (signal received in time), and $r_q$ (completed, applicable requalification). The contexts are $C_1=\{a,m,s_0\}$, $C_2=\{c,s_0,s_1\}$, $C_3=\{n,r_q,s_1,m\}$. The sections $(\text{valid},\text{in-force},v_0)$, $(1,v_0,v_1)$, $(0,0,v_1,\text{in-force})$ are compatible. For $P\equiv[s_1=s_0]$ and $R\equiv[n=1\wedge r_q=1]$, their gluing has $\neg P$ and $\neg R$: the operation is obstructed. The intermediate control $n=1,r_q=0$ preserves that obstruction. The \href{https://docs.google.com/document/d/1oaK-rZvEINe4Z8Bo9sm_EK6d95amWes96HHxLg45NOo/edit?usp=drivesdk}{UC21 supplement v0.3} develops the same record and its exact verification.
+
+$C_2$ contains both versions and allows it to be established that a change occurred. For this to be helpful to the recipient, the change must be linked to the authorization used and reach the process responsible for requalifying it.
+
+The cross-checking process therefore follows the information and responsibility that actually reach the recipient, applying D3-S1. Counting how many sets the variables appear in does not check that route.
+
+UC21-R$'$ retains the same modified dependency and completes the requalification: $R=1$. The operation is again justified if the new result effectively covers the action. The authorization is retained after this review, while the unaffected results maintain their status.
+
+UC21-D repeats the structure with a delegation: $h_0$ is the referenced scope of authority; $h_1$, the effective scope after a restriction; $R$ records the redelegation or completed valid qualification. Identity and intermediary can remain correct, and the transaction can lose its authority base. The same theorem identifies the committed obligation. These are scenarios constructed from two distinct semantics; the generality lies in the premise contract and escape.
+
+\paragraph{Signature and diagnosis.} For each $j$, record the affected premise, its materiality to the operation, and the availability of an escape route. The structural signature $(\alpha,\beta,\gamma)$ from earlier versions is retained as a record of cross-cutting scope, violation, and absence of escape; $\gamma$ is not also used to denote a parity. The measure $\nu(g)=\sum_j \ind[\neg P_j\wedge\neg R_j]$ counts violated obligations. The full vector identifies which obligations are violated; the count $\nu$ does not preserve their identity.
+
+% ================================================================== 5
+\section{Why the change of question produces an additional difference}\label{sec:question}
+
+\begin{stmt}{Proposition}{D3-C1}{loss of sufficiency due to change of context}
+Suppose $o_0$ is sufficient for $r_0$. If a new context $c_1$ introduces a question $r_1$ and two allowed states share $o_0$ but differ in $r_1$, the above summary is insufficient for the new question even though it remains a correct record of the previous one. The test consists of applying D3-S1 to the witness pair. This is SA-V1, contextualized in the agentic decision. [\citenum{r2}]
+\end{stmt}
+
+\emph{Minimal example.} In the initial context, the question is whether a mandate is in force; the summary can answer this correctly. After a material change, the question is whether that mandate now justifies an operation whose basis or dependency has changed. The old answer can remain identical in two states: one that preserves the basis and one that does not. The new question demands a distinction that the previous result did not necessarily convey.
+
+Architecture must recognize when a conclusion has shifted its focus or lost its foundation. From there, it can retain what is still relevant and direct the search for evidence toward the missing material difference. This is a broader capability than simply correcting a specific integration issue. Repeatedly consulting the same local outcome may leave precisely that difference unresolved.
+
+\begin{stmt}{Proposition}{D3-C2}{strict opportunity from a preserved distinction}
+Let $Z_C=g\circ Z_M$ be two representations, where $Z_M$ preserves the final results and a received, as yet uninterpreted trace that $Z_C$ discards without replay. If two states identified by $Z_C$ require different answers to $r_1$, $Z_C$ is insufficient. If $r_1$ effectively factors through $Z_M$, the preserved representation does allow an answer.
+\end{stmt}
+
+\begin{proof}
+Indistinguishability in the first case and function composition in the second. This applies SA-O2 to a new receiving question. [\citenum{r3}]
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{P1_fig3.pdf}
+\caption{The summary and the preserved support can tie for $r_0$; for $r_1$, preserving the distinction enables a capability the reduced summary lost. The conditions are those of D3-C2, \S\ref{sec:question}.}
+\label{fig:preserve}
+\end{figure}
+
+The capability is installed before the event is known: capturing an authorized trace, preserving its origin and unresolved status, and reviewing its relevance when the question changes. The positive result is having a useful distinction that an irreversible formalization eliminated. It does not require knowing in advance what future event will occur, nor closing the entire residual.
+
+% ================================================================== 6
+\section{From detecting insufficiency to rebuilding a sufficient base}\label{sec:requalify}
+
+Detecting an insufficient summary creates a concrete obligation: separate the pairs for which the decision remains open. Define $U(r_1\mid o)=\{\{w,w'\}:o(w)=o(w'),\ r_1(w)\neq r_1(w')\}$ on a declared finite domain. Each eligible source $Q_i$ separates $D_i\subseteq U$ when $Q_i(w)\neq Q_i(w')$. The question, domain and sources are fixed independently of the algorithm that will select queries.
+
+\begin{stmt}{Theorem}{D3-R1}{requalification by pair separation}
+For a menu of effective, authorized queries, the enriched summary $o_J=\bigl(o,(Q_i)_{i\in J}\bigr)$ is sufficient for $r_1$ if and only if $\bigcup_{i\in J}D_i=U$.
+\end{stmt}
+
+\begin{proof}
+An uncovered conflicting pair retains the same $o$ and the same values of every selected $Q_i$, but requires different answers: D3-S1 fails. If every pair is covered, no pair with different $r_1$ can share the enriched summary; D3-S1 therefore gives a decoder. In the explicit finite model, it can be constructed by traversing the fibers. This is the SA-V6 route and its conflicting-pair formulation, now exhibited as an interface problem. [\citenum{r2}, \S6]
+\end{proof}
+
+The result also indicates how to address the deficiency: what additional evidence is sufficient to provide an answer without reconstructing all the data in the ecosystem. One query can resolve many pairs; several queries may share a common source, requiring verification of their dependencies.
+
+The cost includes discovering the source, accessing it, qualifying it, running the query, interpreting the response, and maintaining it. With a fixed menu and additive costs, Article~3 provides a precise coding system for selecting queries.
+
+It's important to distinguish between obtaining information and performing an act that creates authority. If the institutional act doesn't yet exist, the task is to carry out the authorized act and define the resulting state. A reading consultation does not perform that act.
+
+SA-U6 and the Three Boxes Field Note distinguish between retrieving, eliciting, and constituting. Each task requires its own operation; this separation prevents asking an estimator to fabricate a permit. [\citenum{r4}, \S9; \citenum{r9}]
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{P1_fig4.pdf}
+\caption{Requalification enriches the summary through eligible queries that separate all conflicting pairs. The drawing illustrates the D3-R1 coverage condition, \S\ref{sec:requalify}. \emph{Key:} an illustrative instance with three conflicting pairs and two eligible queries, $D_1=\{1,2\}$ and $D_2=\{2,3\}$. (b)~Pairs left uncovered by each subset $J$; only $J=\{Q_1,Q_2\}$ covers $U$, and the direct D3-S1 check agrees.}
+\label{fig:coverage}
+\end{figure}
+
+% ================================================================== 7
+\section{Positive value: information, proof and continuity}\label{sec:positive}
+
+\begin{table}[h]
+\centering
+\small
+\caption{Capabilities and the results they support.}
+\label{tab:capabilities}
+\begin{tabular}{@{}p{0.25\textwidth}p{0.5\textwidth}p{0.17\textwidth}@{}}
+\toprule
+Capability & Result it supports & Existing basis\\
+\midrule
+Preserve a received distinction & Answer a new question that the reduced record cannot distinguish, when effective decoding exists & SA-O2; D3-C2\\[2pt]
+Direct the relevant inquiry & Restore sufficiency by covering conflicting pairs & SA-V6; D3-R1\\[2pt]
+Reuse a qualified proof & Reduce overall workload and, within certain budgets, make the response viable & SA-U5; SA-V5\\[2pt]
+Apply a proven exclusion & Avoid redundant checks by keeping the decision within the profile & SA-E3; SA-O4\\[2pt]
+Review rules in execution & Change interpretation or search with authoritative evidence without always requiring another binary. & SA-O5\\[2pt]
+Preserve legitimate continuity & Maintain the branches whose justification remains valid and review the affected ones & 00M \S6; EAQ01\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For obligations $I$, let $S\subseteq I$ be the set of legitimately reusable proofs; $c_i$ is their reconstruction cost, $v_i$ their revalidation cost, and $h$ the shared integration cost, all measured in the same unit. The exact saving against rebuilding them all is $\sum_{i\in S}(c_i-v_i)-h$. There is a work advantage when this quantity is positive. If $C_{\mathrm{reuse}}\le B<C_{\mathrm{fresh}}$ under the same execution model, reuse fits the budget while the specified reconstruction does not. This positive class is already present in SA-U5: the article integrates it as a continuity mechanism. [\citenum{r4}, \S8]
+
+Work can be saved without adding Shannon information. Publicly available data may already imply a conclusion, yet proving it again may be expensive while verifying an existing proof is inexpensive. [\citenum{shannon1948}]
+
+The opposite can also occur: accumulating highly precise results on irrelevant variables does not provide the distinction required by the new question. SA-V3 constructs a family where a qualified property does provide that difference. The labor savings and the gain of relevant information have different causes and are measured separately. [\citenum{r2}, \S\S4--5]
+
+The availability of human response is a material premise: capacity, authority, and timeframe. The cost of clarity and Human Intelligence Debt explain why reconciliation and compensatory burden can consume the contextual capacity needed to respond. 01K-A03 further distinguishes between discovering a distinction and evaluating one already provided: its cost law $(c_s+c_v)/q$ presupposes the stated independent sampling model. Effective human contribution is incorporated into the profile by its relevance, availability, and outcome, along with alternative routes and a defined fallback. [\citenum{r10},\citenum{r15}]

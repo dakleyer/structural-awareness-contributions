@@ -1,0 +1,149 @@
+% ================================================================== 1
+\section{The problem in an operation}\label{sec:problem}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{P1_fig1.pdf}
+\caption{An authorized repair on $v_0$ must be requalified if the dependency moves to $v_1$ before execution. Attestation, mandate, and change log can remain valid. Scheme of \S\ref{sec:problem}.}
+\label{fig:repair}
+\end{figure}
+
+At ten o'clock, the repair is authorized: the dependency is in $v_0$. Before executing it, another participant changes it to $v_1$. The executor's identity remains valid. The mandate remains in effect. Local control successfully records the change.
+
+All of that may still be true and leave the recipient with a new question: ``Does the previous authorization still justify this repair on the current state?''
+
+The change doesn't erase the correct data; it changes the relationship the operation requires between them. The authorization was based on a premise; that premise has changed, and the execution is still pending. The person who produced the data can be aware of the change and respond appropriately to their own task. To justify the operation, this knowledge must reach the person reviewing the affected conclusion.
+
+There are three conditions between knowing and being able to decide that should be considered separately: that someone has the information, that they share it, and that what they share is sufficient. The first does not guarantee the second; the second does not guarantee the third.
+
+That's the separation the article examines. It retains what remains valid and directs the work toward the conclusion that lost its foundation: what information is needed and what part remains justified. Revising that justification for current use is requalifying. A set of traffic lights, by itself, doesn't account for the relationship between the pieces.
+
+% ================================================================== 2
+\section{Definitions and purpose of the qualification}\label{sec:definitions}
+
+Each statement is interpreted for an operation $q$, a receiver $p$, a context $c$, a horizon $h$, and a profile $\ka$. The profile makes explicit the conditions of the evaluation: admitted evidence, versions, authority, method, and responsiveness.
+
+The context encompasses the conditions that give meaning to the operation and its premises. A change can alter the question, the validity of a source, or the relationship between results, even if the values of those results remain the same.
+
+\begin{table}[h]
+\centering
+\small
+\caption{Objects used in the article.}
+\label{tab:objects}
+\begin{tabular}{@{}p{0.2\textwidth}p{0.74\textwidth}@{}}
+\toprule
+Object & Definition in this article\\
+\midrule
+$W_\ka$ & Declared class of admissible states of the model, with interpretation conditions set before verifying sufficiency.\\[2pt]
+$o_\ka : W_\ka \to S$ & Information actually available to the recipient: results and qualifiers delivered via an authorized route.\\[2pt]
+$r_\ka : W_\ka \to V$ & Independent receiving question of the summary. $V$ distinguishes justified, not-justified and not-evaluable when the profile needs that third answer.\\[2pt]
+$P_j$ / $R_j$ & Material premise $j$ preserved / requalification of that premise effectively completed within the deadline.\\[2pt]
+$U(r_\ka \mid o_\ka)$ & Pairs of states that the summary identifies and for which the question requires distinct answers.\\[2pt]
+$Q_i$ / $J$ & Eligible supplemental query or test / selected subset of sources to separate those pairs.\\[2pt]
+UNKNOWN & Lack of effective evaluation that the profile must retain. It does not grant permission nor constitute a fifth region A/B/C/D.\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Boolean material admissibility is denoted $a_\ka$: it expresses whether the material condition is met. The qualified response, $r_\ka$, expresses what can be established with the available basis. Distinguishing between them avoids treating a lack of knowledge as if it were the value of the condition.
+
+With a fully evaluated profile, $r_\ka$ may reduce to $a_\ka$. If a material determination is missing, the response remains not-evaluable. Permission and a risk prediction remain distinct objects.
+
+A/B/C/D retains the canonical 00M semantics: A is the result delivered by a process; B, its characterized basis and reserve; C, a well-founded exploration still without a characterized evaluation basis; D, an effective barrier to evaluating the relevant effect. These are roles related to process, question, capacity, and time. None represents a closed fraction of the ecosystem. [\citenum{r1}]
+
+% ================================================================== 3
+\section{Exact interface sufficiency condition}\label{sec:sufficiency}
+
+\begin{stmt}{Proposition}{D3-S1}{question-relative factorization}
+The summary $o_\ka$ is sufficient for $r_\ka$ in $W_\ka$ if and only if, for all $w,w' \in W_\ka$, $o_\ka(w)=o_\ka(w')$ implies $r_\ka(w)=r_\ka(w')$. Equivalently, there exists a response decoder $d_\ka$ over the summary image with $r_\ka=d_\ka\circ o_\ka$.
+\end{stmt}
+
+\begin{proof}
+If $d_\ka$ exists, equal inputs produce equal responses. Conversely, if each fiber of $o_\ka$ has a unique response, then $d_\ka(s)$ is defined as that response for any state that produces $s$; the definition is consistent by hypothesis. This is the condition of 00M \S4.1 applied to the receiving operation. In a finite explicit domain with computable functions, it can be constructed from a table; over a general domain, mathematical factorization alone does not provide an effective algorithm. [\citenum{r1}]
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{P1_fig2.pdf}
+\caption{Exact witness of insufficiency: two states with the same information provided require different responses. The summary must retain the distinctions relevant to the question. D3-S1, \S\ref{sec:sufficiency}. \emph{Key:} the four states $(x,z)$ of the executable demonstration in \S\ref{sec:evidence}, with required response $z$. (a)~The summary $x$ sends $(0,0)$ and $(0,1)$ to the same value with different responses. (b)~The summary $(x,z)$ admits a decoder.}
+\label{fig:witness}
+\end{figure}
+
+\begin{stmt}{Corollary}{}{boundary of indistinguishability}
+If there exists a pair $w, w'$ with the same summary and different responses, no function of that summary responds correctly in both. Further transformation, aggregation of scores, or randomization with the same input law does not create the lost distinction. The requirement is semantic: the implementation must preserve or acquire information that separates that pair. [\citenum{r1}, \S6.3]
+\end{stmt}
+
+The exact condition allows for different ways of representing the information. The qualifiers for premise, dependency, validity, requalification, conflict, and UNKNOWN operationalize the contract. They can also serve as a hash, a test, or a pre-qualified recipient result, if they determine the same response under the profile and allow verification of the required obligations.
+
+Therefore, both the field being transported and the function being executed with it are checked. Simply submitting the field does not guarantee that the necessary check has been performed.
+
+The minimum summary is task-relative. For a family of questions $\cR$, define $w\approx_\cR w'$ when every $r\in\cR$ gives the same answer in both states. Every sufficient summary must distinguish states belonging to different $\approx_\cR$ classes.
+
+The quotient $W_\ka/{\approx_\cR}$ groups together exactly the states that these questions do not need to distinguish. It is the coarsest informational representation that retains all its answers and allows for many encodings. What is necessary are these distinctions; a specific list of field names is only one way to represent them.
+
+\subsection{Dynamic sufficiency: what the interface must retain for the next use}\label{sec:dynamic}
+
+Condition D3-S1 answers the current question. To reuse an interface during a sequence of operations, its distinctions must also survive profile transitions. Let's fix a finite $W$, an observation $o$, and a response $r=d\circ o$, along with a finite set $\Sigma$ of total deterministic operations $F_u:W\to W$. The operations and their eligibility belong to the declared model; a difference in allowed actions must also be preserved in the profile output.
+
+\begin{stmt}{Proposition}{D3-D1}{exact operating quotient}
+There exist transitions on the summary image, $\bar F_u$, such that $o\circ F_u=\bar F_u\circ o$ for all $u$, if and only if $o(w)=o(w')$ implies $o(F_u(w))=o(F_u(w'))$ for all states and operations.
+\end{stmt}
+
+\begin{proof}
+The equality makes the definition $\bar F_u(o(w))=o(F_u(w))$ representative-independent. The existence of $\bar F_u$ forces this same equality. By induction, any finite word of operations can be performed on the quotient and preserves the answer $r$ at each step. This is the deterministic specialization of dynamic sufficiency reconstructed in PR60; model refinement has its classical antecedent in Dean and Givan. [\citenum{r18}--\citenum{r19}, \citenum{givan2003}]
+\end{proof}
+
+The result is constructive. Let $R_0$ be the observation equivalence $o(w)=o(w')$. We iterate
+\begin{equation}\label{eq:refine}
+R_{k+1} = R_k \cap \bigcap_{u\in\Sigma}\{(w,w'):(F_u(w),F_u(w'))\in R_k\}.
+\end{equation}
+
+Each iteration only splits classes. A stable equivalence $R_\infty$ is reached after, at most, $|W|-|W/R_0|$ strict refinements. [\citenum{paige1987}]
+
+\begin{stmt}{Proposition}{D3-D2}{coarsest stable memory preserving the interface}
+$R_\infty$ is the largest stable equivalence contained in $R_0$.
+\end{stmt}
+
+\begin{proof}
+Intersections and inverse images preserve equivalence relations. A strict step increases the number of classes, which cannot exceed $|W|$. At the fixed point, every operation maps one class to another in a well-defined way. If $S\subseteq R_0$ is already stable, induction gives $S\subseteq R_k$ for every $k$, and hence $S\subseteq R_\infty$. Minimality concerns refinements of the current interface under those operations.
+\end{proof}
+
+Each separation is explained by a usage sequence. If the outputs already differ, the empty word is sufficient: no operation needs to be executed. If successor states are distinguished by a word $v$, previous states are distinguished by executing $u$ first and then $v$.
+
+A traversal of the pairwise graph yields that witness word. The result indicates which future usage requires the additional distinction and allows us to request the context that fulfills that function.
+
+\emph{Example.} For states $(x,z)\in\{0,1\}^2$, the current output $o=x$ and the operation $u\in\{0,1\}$ defined by $x^+=x\oplus uz$, $z^+=z$, two classes are sufficient to report the present. States $00$ and $01$ have the same output, but $u=1$ produces outputs $0$ and $1$. Refinement yields four classes in one step; the witness word is $(1)$. An eligible query on $z$ can perform this enriched memory.
+
+The product for architecture is a concrete obligation of observation, with a sequence that justifies it. The synthesis of the model identifies the necessary distinction; the selection of sources from D3-R1 and Article~3 verifies how to acquire it. A conservative response may still be adequate for another contract; here, an exact response to the declared traces is certified. The exhaustive reconstruction contrasts refinement and independent word search in 5,832 three-state, two-operation models, with 17,496 pairwise comparisons. [\citenum{r20}]
+
+\subsection{Accuracy of a numerical response: exactly how much does the summary lose?}\label{sec:numeric}
+
+Up to this point, D3-S1 requires an exact answer. For a numerical quantity $q:W\to\mathbb{R}$, an absolute error $\eta$ may be admitted, always with values and units defined on a finite, non-empty $W$. The tolerance refers to this quantity; justified, not-justified, and not-evaluable retain their original meanings.
+
+A single output $s$ can correspond to several states. Its extreme values are $m_s=\min\{q(w):o(w)=s\}$ and $M_s=\max\{q(w):o(w)=s\}$. This interval shows how much the summary leaves open. [\citenum{r4}, \S\S5--6]
+
+\begin{stmt}{Proposition}{D3-N1}{exact radius of a numeric interface}
+The smallest absolute error guaranteeable by a numeric decoder of $o$ is
+\begin{equation}\label{eq:radius}
+E^*(o)=\min_d \max_w |d(o(w))-q(w)|=\tfrac{1}{2}\max_s(M_s-m_s).
+\end{equation}
+The bound is attained by $d^*(s)=(m_s+M_s)/2$. A response with maximum error $\eta$ therefore exists if and only if every fiber has diameter at most $2\eta$.
+\end{stmt}
+
+\begin{proof}
+Within a fiber, for any given value of $z$, $|M_s-m_s|\le|M_s-z|+|z-m_s|$. Either of the two errors is at least half the diameter. The midpoint reaches exactly that half for all values of the fiber. Taking the maximum over fibers proves the equality and tolerance criterion. If $o'$ refines $o$, each new fiber is a subset of an old one and $E^*(o')\le E^*(o)$.
+\end{proof}
+
+\emph{Example with the same amount of data.} Four admitted states have risks 0.01, 0.03, 0.07, and 0.09. A two-class summary grouping $\{0.01, 0.03\}$ and $\{0.07, 0.09\}$ has $E^* = 0.01$. Another two-class summary grouping $\{0.01, 0.09\}$ and $\{0.03, 0.07\}$ has $E^* = 0.04$. Both return one of two labels; only the first satisfies $\eta = 0.015$. Message size does not determine sufficiency.
+
+For the question ``is $q \le 0.05$?'', the first grouping allows for resolving both classes. In the second, each class allows for opposing answers. The receiver can communicate the interval $[m_s, M_s]$, affirm the threshold if $M_s \le \tau$, reject it if $m_s > \tau$, and retain ``not evaluable'' for that question when the interval crosses $\tau$. A central tendency estimate alone does not certify the threshold. Nor does the conclusion regarding risk constitute authorization for the operation.
+
+The result offers two products: a quantitative bound of the preserved error and an extreme witness that directs the next query toward the fiber that prevents tolerance. Article~3 decides how to acquire that distinction; Article~4 maintains the bound that uses it. These are operational versions of the question-relevance principle, not a new global measure of the residual. The reconstruction enumerates decoders on a grid that contains all the midpoints of their instances and further contrasts each refinement. [\citenum{r21}]
+
+\subsection{Input Formation: Why an Empty Record Does Not Resolve the Decision}\label{sec:input}
+
+Sufficiency is verified based on the observation actually received by the decision-maker. Consider two states: in $w_0$ the material event does not occur and the capture works; in $w_1$ the event occurs, but the capture misses it. Both produce the same empty record, $o(w_0)=o(w_1)=\varnothing$, while the required response differs. D3-S1 provides an immediate indicator of insufficiency. Repeating validators on that record does not separate the pair.
+
+The repair may be small: an independent observation establishing capture coverage, or a second channel separating the states. A failure signal helps only if it actually reaches the receiver and separates the relevant pair; writing it into the model does not make it available. An absent record, a verified negative, and unqualified capture therefore remain distinct.
+
+This is the operational translation of the formalization event in The Given Universe, \S4, and its Field Notes, A4: to locate what distinction was missing upon entering and what evidence allows it to be recovered. Author's source: \href{https://www.researchgate.net/publication/407045450_Every_formal_system_begins_after_an_event_it_cannot_perform_on_itself_the_world_becoming_its_own_elements_This_paper_isolates_that_formalization_event_and_defines_the_given_universe_as_forgetting_it_A}{The Given Universe --- author's text} The two-state construction is the explanatory instance developed here.

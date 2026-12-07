@@ -1,0 +1,119 @@
+% ================================================================== declarations
+\section*{Declarations}
+
+\paragraph{Author contributions.} Single author. Iv\'an Abril Palma conceived the programme, specified the models and takes responsibility for the manuscript.
+
+\paragraph{Use of AI assistance.} As recorded in Appendix~B, agent-assisted editing with exact mathematical reconstruction was carried out under the identifiers listed there (AGENT-IVAN-CODEX-$\ast$ sessions with OpenAI Codex; the D3 Rebuild v0.6 background by AGENT-KIMI-QEA-D3-REBUILD-20261205). Anthropic's Claude assisted with the typesetting of this submission edition, the redrawing of the figures and the verification of the bibliographic records. The author's text was not rewritten for this edition.
+
+\paragraph{Competing interests.} The author is affiliated with the institution that publishes this preprint (IMSV / Tegrity.AI) and with the research programme it belongs to. [To be confirmed by the author before submission.]
+
+\paragraph{Funding.} No funding statement accompanied the source manuscript. [To be completed by the author before submission.]
+
+\paragraph{Data and code availability.} The executable demonstration in \S\ref{sec:evidence} and the exact reconstructions [\citenum{r20},\citenum{r21}] are public in the repository \url{https://github.com/dakleyer/structural-awareness-contributions}. Figures~\ref{fig:witness}, \ref{fig:coverage} and \ref{fig:qava} of this edition were drawn from small exact models whose checks (sufficiency, pair coverage, Fr\'echet bounds and the worked numbers of \S\S\ref{sec:dynamic}--\ref{sec:numeric} and \S\ref{sec:obstruction}) run as assertions in the figure script published with the edition.
+
+\paragraph{Licence.} CC BY-SA 4.0, with source attribution retained.
+
+% ================================================================== Annex A
+\section*{Annex A. Preservation of results and accuracy of definitions}\label{app:annexA}
+\phantomsection\addcontentsline{toc}{section}{Annex A}
+
+Version 0.6 is preserved in its entirety in old. Its UC21-R/UC21-D instances, the premise predicate with escape, the verdict-derived score limit, and the falsification channel are maintained. This version explicitly distinguishes between knowledge in a source and sufficiency delivered to the receiver; expresses the need for an interface through factorization and response equivalence; distinguishes between $\nu$ count and diagnostic vector; and expands upon the existing SA-V/SA-O/SA-U sources.
+
+The earlier parity detector is retained as an optional diagnostic for already qualified violations: $\chi=\bigl(\sum_j v_j\bigr) \bmod 2$, with $v_j=\ind[\neg P_j\wedge\neg R_j]$. $\chi=1$ implies that a violation exists; $\chi=0$ permits zero or an even number of violations. On a cycle, that parity can be represented in $H^1(C_n,\mathbb{Z}_2)$, but its operational utility requires specifying where the indicators come from and which verification it saves. The algebraic calculation is preserved without automatically identifying it with another model's cohomological certificate.
+
+The five groups of qualifiers remain an operational profile: premise/version/window; dependency and correspondence; completed requalification; UNKNOWN; conflict. Their necessity is demonstrated with respect to a question and a class of implementations: an equivalent mechanism can encode them differently. The general mathematical condition is in D3-S1 and D3-R1. This separation allows the semantic obligation to be defended without depending on a specific format.
+
+% ================================================================== Appendix B
+\section*{Appendix B. Edition history and attribution}\label{app:history}
+\phantomsection\addcontentsline{toc}{section}{Appendix B}
+
+{\sloppy
+Direct predecessor: Paper 1 v1.0, Drive \url{1q6nUKI20IY7KXlbXqffuq3Wapj0Vd-4qLaeSaB1qpiU}, preserved in full in old. The v1.1 edition added dynamic sufficiency, refinement, and witness words, with proof and exact reconstruction. Static proofs, UC21 instances, tables, figures, and prior attribution remain. The document's single review file is P1\_VNext in the public publications index.
+
+Background of D3 Rebuild v0.6, Drive \url{19bs5qv5BHuIFYasnkmbHdEYZE7kxRdDMv2nzpuLzYSs}, Rebuild author AGENT-KIMI-QEA-D3-REBUILD-20261205, contribution QEA-C-WG-D3-REBUILD15. Archived intact before creating v0.7. The originals and their earlier versions retain their IDs and authorship; the current editor is not credited with the source material.
+
+Version 1.1. Contribution ID QEA-C-CORPUS-P1-11; QEA-T074, parent QEA-T015; AGENT-IVAN-CODEX-QEA-CORPUS-STRENGTH-20261206; author and responsible party Iv\'an Abril Palma; SYNC-20261206-QEA-CORPUS-STRENGTH. Assisted editing with exact mathematical reconstruction. Provenance retained: v1.0 QEA-C-INTEGRATE-D3-10, AGENT-IVAN-CODEX-QEA-VISUAL-EDITION-20261205; the previous reconstruction maintains the attribution already recorded in this appendix. Sources and contributors retain their authorship; no new co-authorships are assigned.
+
+Recorded edition incorporating v1.2: QEA-C-S2-P1-12; QEA-T076; AGENT-IVAN-CODEX-QEA-SECOND-PASS-20261206; Iv\'an Abril Palma; SYNC-20261206-QEA-SECOND-PASS. A test and example from this second pass have been added; all previous figures, tables, sources, and results have been retained. Predecessor v1.1: \url{https://docs.google.com/document/d/1_5e4UMwTLuMYkdycPXrE5Y2Sp6VvQAz6KKGDN8oZTE8/edit}. Pairs applied in the same P1\_VNext.
+
+Incorporated edition v1.6. QEA-T081, authorized by Iv\'an Abril Palma. Integrates RG-P1-01 according to the pairs published in the single VNext. Complete predecessor v1.5: \url{https://docs.google.com/document/d/1mkGnDjo34cwIZF4_1UCBmrb7uYdic3-zZJfK2jRbT1E/edit} The figures, tables, notes, results, and previous programs are retained. AGENT-IVAN-CODEX-QEA-RG-PUBLISH-20261206. SYNC-20261206-QEA-RG-PUBLISH.
+\par}
+
+\subsection*{Source notes retained from the working edition}
+
+{\small\sloppy
+\textbf{[FG1]} CTGT, lineage-eval, matched-v2, data/results/blog-v1/matched-v2-full-data.json, commit \url{82c5528b0edc381dc20a2dc52cd412698142fb53}; data and annotations CC BY 4.0, with specific third-party rights described in data/README.md. Justin Philip Flores / Himalogic, judge-agreement, commit \url{dfd13f1716cc4a995e95e59963d36e1d46ef1586}, MIT analysis: \url{https://github.com/Himalogic/FG-TIDA-analysis/tree/dfd13f1716cc4a995e95e59963d36e1d46ef1586/judge-agreement}. Data: \url{https://github.com/CTGT-Inc/lineage-eval/blob/82c5528b0edc381dc20a2dc52cd412698142fb53/data/results/blog-v1/README.md}.
+
+\textbf{[EC1]} David Abel, Nathan Umbanhowar, Khimya Khetarpal, Dilip Arumugam, Doina Precup and Michael L. Littman. Value Preserving State-Action Abstractions. AISTATS 2020, PMLR108:1639--1650. \url{https://proceedings.mlr.press/v108/abel20a.html}.
+
+\textbf{[IM1]} Abril Palma, I. OECD Law as Code --- when rule applicability depends on unresolved context, technical contribution submitted on 17 September 2026. Public technical context: \url{https://github.com/FG-TIDA/themes/issues/13#issuecomment-5585387513}.
+\par}
+
+% ================================================================== references
+\newcommand{\ft}[1]{\href{#1}{Full text}}
+\newcommand{\GH}{https://github.com/dakleyer/structural-awareness-contributions/blob/3dca288580c20480581c67a21f3a8998a17f5cb0/research}
+{\small\sloppy
+\begin{thebibliography}{99}
+\setlength{\itemsep}{2pt}
+
+\bibitem{r1} 00M, A/B/C/D Semantics and Mathematical Plausibility, v0.8, \S\S1/4/6. \ft{\GH/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md}
+
+\bibitem{r2} SA-MATH-VALUE-01, v0.3, SA-V1--SA-V7, especially \S\S3--7. \ft{\GH/structural-awareness/SA_META_VALUE_AND_CONTEXT_SYNTAX_REQUALIFICATION_TWO_PHASE_v0.1.md}
+
+\bibitem{r3} SA-MATH-OP-01, v0.1, SA-O2/O4/O5. \ft{\GH/structural-awareness/SA_OPERATIONAL_RESIDUAL_AND_ONLINE_CONTEXT_PLASTICITY_v0.1.md}
+
+\bibitem{r4} Mathematical Utility of Metasyntactic Operations, content v0.5 in stable name v0.1, \S\S8--12; SA-U5/U6/U8/U9. \ft{\GH/structural-awareness/METASYNTACTIC_UTILITY_CLASS_THEOREMS_v0.1.md}
+
+\bibitem{r5} Principle R2 repaired/freeze/R3, v0.2. \ft{\GH/ecosystem-awareness/campaigns-in-development/flores-population-ea/runtime-context/PRINCIPIO_R2_FREEZE_R3_2026-10-13.md}
+
+\bibitem{r6} Campaign 00K and A16/A22/A23, with their current audit notes. \ft{\GH/ecosystem-awareness/baseline/fixtures/00K/README.md}. \href{\GH/ecosystem-awareness/baseline/00K_A16_FORMAL_RELATIVE_INDEPENDENCE_PROOF_P1_P6_v0.1.md}{Full text of the reference}; \href{\GH/ecosystem-awareness/baseline/00K_A22_FULL_CUBE_BOOLEAN_DIAGNOSTIC_MINIMALITY_v0.1.md}{Diagnosis A22}; \href{\GH/ecosystem-awareness/baseline/00K_A23_CANONICAL_REQUIREMENT_CONFORMANCE_SUFFICIENCY_P1_P6_v0.1.md}{Full text of the reference}.
+
+\bibitem{r7} EAQ01, Ecosystem Awareness and quantum: adaptive requalification, v0.1. \ft{https://docs.google.com/document/d/150MdNl5vxECSJshx0VeoOexEBBXmQL7Y2cv93JVS-bs/edit?usp=drivesdk}
+
+\bibitem{r8} Abramsky and Brandenburger (2011), The Sheaf-Theoretic Structure of Non-Locality and Contextuality, \S\S2--3/6. \ft{https://arxiv.org/abs/1102.0264v7}. Published version: New Journal of Physics 13:113036, 2011. \doi{10.1088/1367-2630/13/11/113036}.
+
+\bibitem{r9} Field Note: About Cats, Boxes and Enterprise Management Decisions. \ft{https://tegrity.ai/about-cats-boxes-and-enterprise-management-decisions/}
+
+\bibitem{r10} Field Note: What Goes Unpriced Is Paid in Human Intelligence, updated 3 November 2026. \ft{https://tegrity.ai/what-goes-unpriced-is-paid-in-human-intelligence/}
+
+\bibitem{r11} QAVA, Hilbert-Space Foundations and Quantum-Assisted Certification of Cascading Risk in Agentic AI, discussion draft, 2 pages. \ft{https://drive.google.com/file/d/1UWY17TvPD4MkpFfjkfxo3J8KyJxwROb3/view}\\
+Canonical reading: README, guide and manifest in commit \url{3dca288580c20480581c67a21f3a8998a17f5cb0}; 02A retains the derivation of P1--P6; 01A-A01 retains FH-C/FH-E as comparative hypotheses. \ft{\GH/ecosystem-awareness/baseline/CANONICAL_CORPUS_MANIFEST.md}. \href{\GH/ecosystem-awareness/baseline/02A_FOUNDATION_TO_OPERATIONAL_PRINCIPLE_DERIVATION_PROOF_v0.1.md}{Full text of the reference}; \href{\GH/ecosystem-awareness/baseline/01A_A01_MISSION_DRIFT_CAUSAL_PRIORITY_AND_EPISTEMIC_ECONOMY_HYPOTHESES_v0.1_RESEARCH_NOTE.md}{Full text of the reference}.
+
+\bibitem{r12} SA-MATH-METAEX-01, v0.1, SA-E3/E5/E6. \ft{\GH/structural-awareness/SA_METAEXISTENCE_CONTEXT_AND_EVALUABILITY_CALCULUS_v0.1.md}
+
+\bibitem{r13} Article 3, v0.5, query selection and verifiable QUBO/Ising. \ft{https://docs.google.com/document/d/1fCH-wWCcfGClbfvU_Hb3dObxXbMhOYWSPqHonVA3qjs/edit?usp=drivesdk}
+
+\bibitem{r14} Article 4 v0.4, operating contract and quantum requalification tests. \ft{https://docs.google.com/document/d/1aJ12nqEgZa09kOJXp5uqCOaSRGaTN6iL8tnL47e-PMA/edit?usp=drivesdk}
+
+\bibitem{r15} 01K-A03, Human contribution, statistical search and the B--C frontier, v0.1, \S\S3--4. Source: \ft{https://drive.google.com/file/d/1AQdX-kVbjhGx5UXLWN2zralM6BshDwOs/view}
+
+\bibitem{r16} 00L-A14, corrections following cross-sectional audit, \S\S1--3. Source: \ft{\GH/ecosystem-awareness/baseline/00L_REINFORCED_PAPER_TRAVERSALS_00E_00J_v0.1/00L_A14_CORRECCIONES_AUDITORIA_v0.1.md}
+
+\bibitem{r17} 00K-A23, review of sufficiency and accuracy of projections. Source: \ft{\GH/ecosystem-awareness/baseline/00K_A23_CANONICAL_REQUIREMENT_CONFORMANCE_SUFFICIENCY_P1_P6_v0.1.md}
+
+\bibitem{r18} Tegrity.AI. Formal core: dynamic sufficiency, \S2--3, PR60, and Four mechanisms to increase the explanatory and reusable power of the corpus, DG1, PR58. Open drafts in the fixed cuts. Sources: \href{https://github.com/dakleyer/structural-awareness-contributions/blob/7fc88e2e6970f1d20224bd6e8be08f853255ae79/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/studies/mathematical-lineage-social-agentic-v0.1/02_FORMAL_CORE_AND_PROOFS.md}{PR60} and \href{https://github.com/dakleyer/structural-awareness-contributions/blob/1a26d862b48616a803c577e184132a5714b43fbc/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/review/incremental-audit-2026-10-26/GENERATIVE_DEVELOPMENT_2026-10-28.md}{DG1.}
+
+\bibitem{r19} Dean, T., and Givan, R. (1997). Model Minimization in Markov Decision Processes. AAAI-97, 106--111. Methodological neighbor for stable partitions; here the declared deterministic model is used. \href{https://cdn.aaai.org/AAAI/1997/AAAI97-017.pdf}{Source text.}
+
+\bibitem{r20} Exact reconstruction of the corpus extensions to articles, QEA-T074: refinement, witness words and three complementary developments. \href{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/corpus-to-articles/verify_additions.py}{Code and results.}
+
+\bibitem{r21} Exact reconstruction of the second pass Tegrity/corpus, QEA-T076: numerical radius, source diversity, lifetime, and feedback load. Code and results: \url{https://github.com/dakleyer/structural-awareness-contributions/blob/main/research/structural-awareness/publications/reproduction/second-pass/verify_second_pass.py}
+
+\bibitem{fg1} CTGT, lineage-eval, matched-v2, and J.~P. Flores / Himalogic, judge-agreement analysis for FG-TIDA Theme 21. Source note [FG1], Appendix~B.
+
+\bibitem{ec1} David Abel, Nathan Umbanhowar, Khimya Khetarpal, Dilip Arumugam, Doina Precup and Michael L. Littman. Value Preserving State-Action Abstractions. AISTATS 2020, PMLR 108:1639--1650. \url{https://proceedings.mlr.press/v108/abel20a.html}. Source note [EC1].
+
+\bibitem{im1} Iv\'an Abril Palma. OECD Law as Code --- when rule applicability depends on unresolved context, technical contribution submitted on 17 September 2026. Source note [IM1], Appendix~B.
+
+\bibitem{shannon1948} Claude E. Shannon. A Mathematical Theory of Communication. Bell System Technical Journal, 27(3):379--423, 1948. \doi{10.1002/j.1538-7305.1948.tb01338.x}.
+
+\bibitem{fleiss1971} Joseph L. Fleiss. Measuring nominal scale agreement among many raters. Psychological Bulletin, 76(5):378--382, 1971. \doi{10.1037/h0031619}.
+
+\bibitem{paige1987} Robert Paige and Robert E. Tarjan. Three Partition Refinement Algorithms. SIAM Journal on Computing, 16(6):973--989, 1987. \doi{10.1137/0216062}.
+
+\bibitem{givan2003} Robert Givan, Thomas Dean and Matthew Greig. Equivalence notions and model minimization in Markov decision processes. Artificial Intelligence, 147(1--2):163--223, 2003. \doi{10.1016/S0004-3702(02)00376-4}.
+
+\bibitem{nelsen2006} Roger B. Nelsen. An Introduction to Copulas. 2nd edition, Springer Series in Statistics. Springer, New York, 2006. \doi{10.1007/0-387-28678-0}.
+
+\end{thebibliography}
+\par}

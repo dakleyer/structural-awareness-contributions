@@ -1,0 +1,134 @@
+\documentclass[11pt,a4paper]{article}
+
+% ---------------------------------------------------------------- packages
+\PassOptionsToPackage{colorlinks=true,linkcolor=blue!45!black,citecolor=blue!45!black,urlcolor=blue!45!black}{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[final,protrusion=true,expansion=true]{microtype}
+\usepackage[a4paper,left=25mm,right=25mm,top=28mm,bottom=30mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{enumitem}
+\usepackage{setspace}
+\usepackage{listings}
+\usepackage{tcolorbox}
+\usepackage{caption}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{xurl}
+\usepackage{doi}
+\usepackage[numbers,sort&compress,square]{natbib}
+\usepackage{hyperref}
+\hypersetup{pdfauthor={Iván Abril Palma},
+  pdftitle={The Obstruction Theorem and Interface Sufficiency under Context Change},
+  pdfsubject={Local consistency, preservation of distinctions, and requalification of the receiving decision},
+  pdfkeywords={interface sufficiency; question-relative factorization; requalification; context change; partition refinement; contextuality; agentic systems}}
+\usepackage[capitalise,noabbrev]{cleveref}
+
+\setstretch{1.07}
+\setlength{\parindent}{1.4em}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\setlist{itemsep=2pt,topsep=4pt}
+
+% ---------------------------------------------------------------- headings
+\titleformat{\section}{\large\bfseries}{\thesection}{0.8em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{0.7em}{}
+\titlespacing*{\section}{0pt}{2.2ex plus .6ex minus .2ex}{1.1ex plus .2ex}
+\titlespacing*{\subsection}{0pt}{1.9ex plus .5ex minus .2ex}{0.8ex plus .2ex}
+
+% ---------------------------------------------------------------- theorem environments
+\theoremstyle{plain}
+\newtheorem{theorem}{Theorem}
+\newtheorem*{corollary*}{Corollary}
+\newtheorem*{prop*}{Proposition}
+\newcommand{\Rthmname}{}
+\newtheorem*{named}{\Rthmname}
+\newenvironment{stmt}[3]{\renewcommand{\Rthmname}{#1\ifx&#2&\else\ #2\fi}\begin{named}[#3]}{\end{named}}
+\crefname{theorem}{Theorem}{Theorems}
+\crefname{equation}{Eq.}{Eqs.}
+\crefname{figure}{Figure}{Figures}
+\crefname{table}{Table}{Tables}
+\renewcommand{\qedsymbol}{$\blacksquare$}
+
+% ---------------------------------------------------------------- notation
+\newcommand{\Prob}{\mathbb{P}}
+\newcommand{\Expect}{\mathbb{E}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\cR}{\mathcal{R}}
+\newcommand{\ka}{\kappa}
+\graphicspath{{figs/}}
+
+% ---------------------------------------------------------------- code listing
+\lstset{basicstyle=\ttfamily\footnotesize,breaklines=true,columns=fullflexible,keepspaces=true,
+  frame=single,rulecolor=\color{black!35},backgroundcolor=\color{black!3},
+  xleftmargin=0.5em,xrightmargin=0.5em,showstringspaces=false,aboveskip=6pt,belowskip=6pt,
+  commentstyle=\itshape\color{black!60},keywordstyle=\bfseries,language=Python}
+
+% ---------------------------------------------------------------- captions and boxes
+\captionsetup{font=small,labelfont=bf,labelsep=period,justification=justified,singlelinecheck=false,skip=6pt}
+\tcbuselibrary{skins,breakable}
+\newtcolorbox{keybox}[1][]{enhanced,breakable,colback=black!3,colframe=black!55,boxrule=0.4pt,
+  arc=0pt,left=8pt,right=8pt,top=5pt,bottom=5pt,fonttitle=\bfseries\small,#1}
+
+% ---------------------------------------------------------------- running heads
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\itshape Interface sufficiency under context change}
+\fancyhead[R]{\small Abril Palma}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0pt}}
+
+% =================================================================== document
+\begin{document}
+
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries The Obstruction Theorem and Interface Sufficiency\\[2pt] under Context Change\par}
+\vspace{6pt}
+{\large Local consistency, preservation of distinctions, and requalification\\ of the receiving decision\par}
+\vspace{14pt}
+{\large Iv\'an Abril Palma\par}
+\vspace{2pt}
+{\small IMSV / Tegrity.AI\par}
+\vspace{4pt}
+{\small Public preprint v1.14 (submission edition) \;\textperiodcentered\; English edition, 6 December 2026 \;\textperiodcentered\; Paper 1 (Dossier-D3) of the Structural Awareness programme\par}
+\end{center}
+\vspace{6pt}
+
+\begin{abstract}
+\noindent
+A system can retain correct local results and lose the justification for the operation those results were meant to support. This article characterizes when a premise is neither preserved nor requalified and when the information provided allows for distinguishing cases that require different responses. Sufficiency is relative to the question, the domain, and the context.
+
+The article applies these results to deferred repair and UC21 delegation. The aim is to achieve the distinction needed for the decision, preserve valid evidence, and avoid unnecessary reconstructions. Article 3 elaborates on the query selection that connects this work to quantum computing. [\citenum{r1}--\citenum{r7},\citenum{r13}]
+
+Dynamic extension determines what information the interface should retain throughout operations. A minimum finite refinement builds this memory, and a witness word---a specific sequence of operations---shows why each distinction is necessary. For numerical responses, the optimal error radius of each fiber is also obtained; that is, of each group of states that produces the same summary. Two summaries of the same size can have different errors: the example shows that only one satisfies the tolerance.
+\end{abstract}
+
+\noindent\textbf{Keywords:} interface sufficiency; question-relative factorization; requalification; context change; partition refinement; sheaf-theoretic contextuality; agentic systems.
+
+\medskip
+\noindent\textbf{2020 Mathematics Subject Classification:} 68T27, 68T37, 94A15, 68Q45, 18F20.
+
+\bigskip
+\begin{keybox}[title={Central contribution and reading guide}]
+\small
+\textbf{Core claim.} Correct data are not automatically sufficient for a decision. An interface determines the answer to a question exactly when it preserves every distinction that answer requires. This is how data correctness acquires its value for the decision.
+
+\smallskip
+\textbf{Distinct contribution.} The paper gives the exact sufficiency criterion, a separating pair of states when it fails, the stable memory needed for declared future uses, and the smallest numerical error attainable from a summary. It connects these results to material premises and requalification of the receiving operation.
+
+\smallskip
+\textbf{Reader takeaway.} The receiver's question determines which distinction must be preserved. Identifying that distinction tells us what information to acquire, which proofs to retain, and which use to justify again.
+\end{keybox}
+
+\input{part1}
+\input{part2}
+\input{part3}
+\input{part4}
+
+\end{document}
