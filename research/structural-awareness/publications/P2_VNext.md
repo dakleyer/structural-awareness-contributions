@@ -538,6 +538,8 @@ The record below preserves the earlier publication stages and their links. Editi
 ````````text
 # Current English editions
 
+<a id="readable-edition-recommended-reading-version"></a>
+
 **Current canonical English editions — adopted 7 December 2026.** Seven main articles and the A4-S1 supplement to P4. These are Claude's reading editions, with the three author-approved precision restorations in P1. Use the PDF for reading and citation, and the DOCX for editable text.
 
 [The single publications index](../PUBLICATIONS.md) introduces the seven articles and P4 supplement.
