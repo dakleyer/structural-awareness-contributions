@@ -1,5 +1,27 @@
 # Research articles
 
+**Current canonical English editions — adopted 7 December 2026.** Seven main articles and the A4-S1 supplement to P4. These are Claude's reading editions, with the three author-approved precision restorations in P1. Use the PDF for reading and citation, and the DOCX for editable text.
+
+## Current English editions
+
+| Article | Complete paper | Editable source | Focus |
+|---|---|---|---|
+| P1: The Obstruction Theorem and Interface Sufficiency under Context Change (v1.14; en) | [PDF](readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.pdf) | [DOCX](readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
+| P2: From Component Validity to Decision Validity (v0.17; en) | [PDF](readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.pdf) | [DOCX](readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.docx) | Positioning: how component evidence supports a concrete decision. |
+| P3: From Obstruction to Minimum Requalification — QUBO/Ising (v0.19; en) | [PDF](readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.pdf) | [DOCX](readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
+| P4: Adaptive Requalification of Quantum Assessment under Context Change (v0.18; en) | [PDF](readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.pdf) | [DOCX](readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
+| A4-S1: Local Compatibility, Global Admissibility and Requalification — UC21 Supplement (v0.12; en) | [PDF](readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.pdf) | [DOCX](readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
+| P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.13; en) | [PDF](readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.pdf) | [DOCX](readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
+| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.14; en) | [PDF](readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.pdf) | [DOCX](readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
+| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.16; en) | [PDF](readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.pdf) | [DOCX](readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
+
+[Citation metadata](articles.bib) · [Reproduction and executable examples](reproduction/REPRODUCTION.md) · [Edition manifest](publication-manifest.json)
+
+<details>
+<summary>Editorial discussion, audits and previous editions</summary>
+
+The record below preserves the earlier publication stages and their links. Edition roles and reading recommendations in that dated record are superseded by the current table above.
+
 > **Language policy.** English is the master version of every paper. The Spanish-language editions are **deprecated (descatalogadas)** and kept only for history — see [SPANISH_DEPRECATED.md](SPANISH_DEPRECATED.md).
 >
 > **Readable edition (recommended for reading).** [`readable-edition/`](readable-edition/) holds a plain-language rewrite of the latest English version of all seven papers and the A4-S1 supplement — same content paragraph by paragraph, same numbers, formal statements and citations, typeset with the magazine-quality figures. The original wording is available in [`editorial-edition/`](editorial-edition/) and in the versioned files below.
@@ -221,3 +243,5 @@ The five new editions account for 1,567 native paragraphs and 32 figures. Their 
 - P6 / R2 — journal-style typeset edition, author's text unchanged, redrawn figures, verified references: [`submission-edition/P6-R2/`](submission-edition/P6-R2/README.md) · [PDF](submission-edition/P6-R2/P6-R2_Effective_Human_Contribution_Submission_Edition_v0.14.pdf)
 - P1 — journal-style typeset edition, author's text unchanged, redrawn figures, verified references: [`submission-edition/P1/`](submission-edition/P1/README.md) · [PDF](submission-edition/P1/P1_Obstruction_and_Interface_Sufficiency_Submission_Edition_v1.14.pdf)
 - Edit log of every change made by Claude (readable and submission editions): [`readable-edition/EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf`](readable-edition/EDIT_LOG_Claude_Readable_and_Submission_Editions.pdf)
+
+</details>

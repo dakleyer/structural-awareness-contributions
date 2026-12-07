@@ -1,3 +1,10 @@
+# Submission preparation — P5-R1
+
+The [current canonical English article](../../readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.pdf) is Claude's reading edition. This folder preserves the separate journal-preparation format and its source/review record.
+
+<details>
+<summary>Submission preparation record</summary>
+
 # P5 / R1 — Submission edition (v0.13, LaTeX)
 
 Journal-style typeset edition of *Information Acquisition Frontiers for Safe and Effective Agentic Decisions*.
@@ -23,3 +30,5 @@ the executable example and the edition record are unchanged.
 - Referee-level limits: results are proved for the stated finite contracts; empirical transfer requires the reduction of Section 10.
 
 Licence: CC BY-SA 4.0, attribution retained.
+
+</details>

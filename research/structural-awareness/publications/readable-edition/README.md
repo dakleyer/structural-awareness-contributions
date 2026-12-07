@@ -1,4 +1,26 @@
-# Readable edition (recommended reading version)
+# Current English editions
+
+<a id="readable-edition-recommended-reading-version"></a>
+
+**Current canonical English editions — adopted 7 December 2026.** Seven main articles and the A4-S1 supplement to P4. These are Claude's reading editions, with the three author-approved precision restorations in P1. Use the PDF for reading and citation, and the DOCX for editable text.
+
+[The single publications index](../PUBLICATIONS.md) introduces the seven articles and P4 supplement.
+
+| Article | Complete paper | Editable source | Focus |
+|---|---|---|---|
+| P1: The Obstruction Theorem and Interface Sufficiency under Context Change (v1.14; en) | [PDF](P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.pdf) | [DOCX](P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.docx) | Foundations: local validity, receiving operation and interface sufficiency. |
+| P2: From Component Validity to Decision Validity (v0.17; en) | [PDF](P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.pdf) | [DOCX](P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.docx) | Positioning: how component evidence supports a concrete decision. |
+| P3: From Obstruction to Minimum Requalification — QUBO/Ising (v0.19; en) | [PDF](P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.pdf) | [DOCX](P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.docx) | Optimization: an exact finite minimum-requalification construction and QUBO/Ising encoding. |
+| P4: Adaptive Requalification of Quantum Assessment under Context Change (v0.18; en) | [PDF](P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.pdf) | [DOCX](P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.docx) | Certification: preserving or reconstructing assessment evidence after context change. |
+| A4-S1: Local Compatibility, Global Admissibility and Requalification — UC21 Supplement (v0.12; en) | [PDF](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.pdf) | [DOCX](A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.docx) | Companion to P4: local/global compatibility and a direct finite UC21 obstruction certificate. |
+| P5-R1: Information Acquisition Frontiers for Safe and Effective Agentic Decisions (v0.13; en) | [PDF](P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.pdf) | [DOCX](P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.docx) | Decision frontiers: information acquisition, cost, risk, delivery and architectural recovery. |
+| P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.14; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.14_Readable.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.14_Readable.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
+| P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.16; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
+
+<details>
+<summary>Editorial discussion, audits and previous editions</summary>
+
+The record below preserves the earlier publication stages and their links. Edition roles and reading recommendations in that dated record are superseded by the current table above.
 
 > **English is the master version.** All Spanish-language editions of these papers are **deprecated (descatalogadas)** — see [`../SPANISH_DEPRECATED.md`](../SPANISH_DEPRECATED.md). Only the English text is maintained and edited.
 
@@ -55,3 +77,5 @@ The versioned files in the parent folder were never modified and remain the auth
 | P7 / R3 | `P7-R3_…_v0.16_Readable.pdf` | `…_Readable.docx` | v0.16 |
 
 The DOCX files are the rewritten text only; the new figures are integrated in the PDFs.
+
+</details>

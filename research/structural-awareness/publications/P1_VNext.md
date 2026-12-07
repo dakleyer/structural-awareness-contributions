@@ -622,48 +622,18 @@ Read the word-level changes, then the surrounding source and revised passages wh
 
 This work remains one of the seven principal articles; A4-S1 is P4's supplement. The versioned source remains unchanged relative to the 6 December English publication. The readable and editorial files are derivatives within the same Contributions repository. Their README distinguishes reading from authoritative source wording. The current native Google manuscript still contains the pre-Claude author text; Git publication has not synchronized the readable rewrite into that manuscript. For the common index, manifest and log-coverage findings, see [the companion audit in P2](P2_VNext.md#claude-edition-audit--7-december-2026). No file move, deletion, article promotion or manuscript edit is performed by this audit.
 
-### Three bounded precision candidates — not applied
+<a id="three-bounded-precision-candidates--not-applied"></a>
 
-Target only the readable edition, not the unchanged versioned source or the original-wording editorial edition. Paragraph numbers below count nonempty DOCX main-body paragraphs, as in Claude's CSV. Each current passage was checked literally at the audited cut; its proposed replacement is the complete author passage. Apply an accepted pair to both readable DOCX and its generated PDF, then verify the isolated text change, pagination and caption linkage. Iván requested the present review; no concrete decision to apply these pairs has been received.
+### Three precision restorations — applied 7 December 2026
 
-#### CL-P1-01 — paragraph 28
+The three complete original/proposed passages remain available in the [immutable pre-application record](https://github.com/dakleyer/structural-awareness-contributions/blob/b022c00ef3a13dd5bab2cccba52c90a443263454/research/structural-awareness/publications/P1_VNext.md#three-bounded-precision-candidates--not-applied). They have left the pending queue. Claude's later commit `441bd83366a4f01ed2730c1f20ecebf3874da0f0` already restored CL-P1-02 (paragraph64) and CL-P1-03 (paragraph75), together with12 other P1 restorations. This wave preserves all14 and applies only CL-P1-01, paragraph28, to the current reader DOCX/PDF.
 
-**Before — current readable wording, complete**
+The DOCX comparison changes exactly paragraph28; all other package parts are identical to the current predecessor. The PDF retains17pages; raster comparison at108dpi gives zero changed pixels outside the Figure2 caption region on page4, across all17pages. External link targets and positions are unchanged. The new caption matches the complete author passage. No theorem, proof, data, figure drawing, program or result is altered. The prepared predecessor-based three-edit files were superseded during reconciliation, not published over Claude's newer work.
 
-> Figure 2. Exact witness of insufficiency: two states that receive the same information require different responses. The summary must keep the distinctions that matter for the question. D3-S1, §3.
+## Current canonical English edition — adopted 7 December 2026
 
-**After — proposed author wording, complete**
+**QEA-T095 — Iván Abril Palma's explicit GO.** The current canonical reader files are Claude's English PDF and DOCX in `readable-edition/`, named in [the single publications entry](PUBLICATIONS.md#current-english-editions). There are seven main papers plus A4-S1 as P4's supplement. Earlier author-wording, Spanish and journal-preparation files remain historical/source or alternative preparation material; they are not competing current reading editions. The common index and README put their records under “Editorial discussion, audits and previous editions”.
 
-> Figure 2. Exact witness of insufficiency: two states with the same information provided require different responses. The summary must retain the distinctions relevant to the question. D3-S1, §3.
+The complete approved navigation/identity units are preserved at [the pre-application plan](https://github.com/dakleyer/structural-awareness-contributions/blob/428a4f01366ad22bf17d32e7dc3d47b6c0131497/research/structural-awareness/publications/P2_VNext.md#qea-t095--authorised-canonical-english-reading-wave--7-december-2026). This adoption changes edition authority and navigation, not this paper's scientific result. Apart from the one remaining P1 caption restoration, the selected paper files are retained byte-for-byte from Claude's latest source cut `441bd83366a4f01ed2730c1f20ecebf3874da0f0`. Current files have SHA256 and Git identities in the manifest; original source records are retained. The authorised adoption is applied and leaves no QEA-T095 promotion candidate pending. Earlier scientific audits and unrelated proposals retain their own states.
 
-**Reason:** The states are the indistinguishable alternatives behind the delivered observation, whereas the receiver gets that observation. “States that receive” blurs these roles in the main insufficiency witness. Restore the author caption without weakening the result.
-
-**Priority:** First, one small editorial wave. **Expected impact:** High. **Risk:** Low; restores the preserved author text and leaves formal results and numerical data unchanged. **Effort:** Low for the wording, plus regeneration/readback of the two readable formats. **Dependencies:** same exact readable version and isolated regeneration; retain other Claude improvements. **State:** proposed, awaiting Iván's decision. No claim of a newly proved result.
-
-#### CL-P1-02 — paragraph 64
-
-**Before — current readable wording, complete**
-
-> C₂ contains both versions, so it can establish that a change occurred. For this to help the recipient, the change must be linked to the authorization that was used and must reach the process responsible for requalifying it.
-
-**After — proposed author wording, complete**
-
-> C₂ contains both versions and allows it to be established that a change occurred. For this to be helpful to the recipient, the change must be linked to the authorization used and reach the process responsible for requalifying it.
-
-**Reason:** “It can establish” gives the context C₂ the role of an epistemic agent. The author wording keeps the distinction between what the context contains and what can be established and delivered to the recipient. This is a local precision repair, not evidence that the underlying result was removed.
-
-**Priority:** First, one small editorial wave. **Expected impact:** Medium. **Risk:** Low; restores the preserved author text and leaves formal results and numerical data unchanged. **Effort:** Low for the wording, plus regeneration/readback of the two readable formats. **Dependencies:** same exact readable version and isolated regeneration; retain other Claude improvements. **State:** proposed, awaiting Iván's decision. No claim of a newly proved result.
-
-#### CL-P1-03 — paragraph 75
-
-**Before — current readable wording, complete**
-
-> The capability is installed before the event is known: capturing an authorized trace, preserving its origin and unresolved status, and reviewing its relevance when the question changes. The positive result is holding a useful distinction that an irreversible formalization would have eliminated. It does not require knowing in advance which future event will occur, nor closing the entire residual.
-
-**After — proposed author wording, complete**
-
-> The capability is installed before the event is known: capturing an authorized trace, preserving its origin and unresolved status, and reviewing its relevance when the question changes. The positive result is having a useful distinction that an irreversible formalization eliminated. It does not require knowing in advance what future event will occur, nor closing the entire residual.
-
-**Reason:** The author's comparison says the irreversible formalization eliminated the useful distinction. “Would have eliminated” recasts that comparison as counterfactual. Preserve the author's original modality and positive result rather than introducing that editorial interpretation.
-
-**Priority:** First, one small editorial wave. **Expected impact:** Medium. **Risk:** Low; restores the preserved author text and leaves formal results and numerical data unchanged. **Effort:** Low for the wording, plus regeneration/readback of the two readable formats. **Dependencies:** same exact readable version and isolated regeneration; retain other Claude improvements. **State:** proposed, awaiting Iván's decision. No claim of a newly proved result.
+Reviewer/publisher: AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; sponsor/decision: Iván Abril Palma; serial same-agent application review. SYNC-20261207-QEA-CLAUDE-CANONICAL.

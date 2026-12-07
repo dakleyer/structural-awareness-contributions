@@ -1,3 +1,10 @@
+# Earlier author-wording layout
+
+The [current canonical English editions](../PUBLICATIONS.md#current-english-editions) are Claude's reading editions. This folder preserves the earlier author-wording layout as editorial history.
+
+<details>
+<summary>Editorial preparation record</summary>
+
 # Editorial edition (typeset PDFs)
 
 Typeset PDFs of the latest versions of the seven articles and the A4-S1 supplement, with the magazine-quality figures integrated.
@@ -16,3 +23,5 @@ Text, equations, tables and numbers are those of the corresponding versioned `.d
 
 Typography: Fraunces (headings), IBM Plex Sans / Mono (body, labels); A4, running header/footer, numbered pages.
 Figures: see `../reproduction/magazine-figures/`.
+
+</details>

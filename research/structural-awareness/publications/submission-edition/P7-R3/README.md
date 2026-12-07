@@ -1,3 +1,10 @@
+# Submission preparation — P7-R3
+
+The [current canonical English article](../../readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.pdf) is Claude's reading edition. This folder preserves the separate journal-preparation format and its source/review record.
+
+<details>
+<summary>Submission preparation record</summary>
+
 # P7 / R3 — Submission edition (v0.16, LaTeX)
 
 Journal-style typeset edition of *Prospective Warning of Systemic Failures from Partial Evidence*.
@@ -34,3 +41,5 @@ English master. Scientific content, theorems, proofs, numbers and constructed ex
   novelty relative to the generalized Neyman–Pearson lemma lies in acquisition, robustness and receiving-capacity certificates.
 
 Licence: CC BY-SA 4.0, attribution retained.
+
+</details>

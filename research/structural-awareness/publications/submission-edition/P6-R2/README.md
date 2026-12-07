@@ -1,3 +1,10 @@
+# Submission preparation — P6-R2
+
+The [current canonical English article](../../readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.pdf) is Claude's reading edition. This folder preserves the separate journal-preparation format and its source/review record.
+
+<details>
+<summary>Submission preparation record</summary>
+
 # P6 / R2 — Submission edition (v0.14, LaTeX)
 
 Journal-style typeset edition of *Effective Human Contribution in Agentic Systems: Capacity, evidence and architectural recovery*.
@@ -23,3 +30,5 @@ numbers, the executable example and the edition record are unchanged.
 - Competing interests and funding (placeholders); MSC codes to confirm; choice of venue and template.
 
 Licence: CC BY-SA 4.0, attribution retained.
+
+</details>

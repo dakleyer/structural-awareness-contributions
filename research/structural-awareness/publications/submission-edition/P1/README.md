@@ -1,3 +1,10 @@
+# Submission preparation — P1
+
+The [current canonical English article](../../readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.pdf) is Claude's reading edition. This folder preserves the separate journal-preparation format and its source/review record.
+
+<details>
+<summary>Submission preparation record</summary>
+
 # P1 — Submission edition (v1.14, LaTeX)
 
 Journal-style typeset edition of *The Obstruction Theorem and Interface Sufficiency under Context Change: Local consistency, preservation of distinctions, and requalification of the receiving decision* (Paper 1, Dossier-D3).
@@ -24,3 +31,5 @@ numbers, the executable demonstration and the edition record are unchanged.
 - Competing interests and funding (placeholders); MSC codes to confirm; choice of venue and template.
 
 Licence: CC BY-SA 4.0, attribution retained.
+
+</details>

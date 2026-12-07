@@ -7561,5 +7561,182 @@
     ],
     "reviewer": "AGENT-IVAN-CODEX-QEA-SCIENTIFIC-VISUALS-20261206; serial same-agent review",
     "permission_scope": "English editions and public GitHub publication, as requested by Ivan; no external institutional submission"
+  },
+  "current_canonical_english_editions": {
+    "adopted": "2026-12-07",
+    "owner": "Iván Abril Palma",
+    "task": "QEA-T095",
+    "language": "en",
+    "edition": "Claude readable editions",
+    "index": "PUBLICATIONS.md#current-english-editions",
+    "main_articles": 7,
+    "supplement": "A4-S1 is the supplement to P4",
+    "source_cut": "441bd83366a4f01ed2730c1f20ecebf3874da0f0",
+    "authority": "This block identifies the current canonical English files. Earlier article, Drive and file records above retain their historical source identities.",
+    "articles": [
+      {
+        "id": "P1",
+        "title": "The Obstruction Theorem and Interface Sufficiency under Context Change",
+        "version": "v1.14",
+        "pdf": "readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.pdf",
+        "docx": "readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.docx"
+      },
+      {
+        "id": "P2",
+        "title": "From Component Validity to Decision Validity",
+        "version": "v0.17",
+        "pdf": "readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.pdf",
+        "docx": "readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.docx"
+      },
+      {
+        "id": "P3",
+        "title": "From Obstruction to Minimum Requalification — QUBO/Ising",
+        "version": "v0.19",
+        "pdf": "readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.pdf",
+        "docx": "readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.docx"
+      },
+      {
+        "id": "P4",
+        "title": "Adaptive Requalification of Quantum Assessment under Context Change",
+        "version": "v0.18",
+        "pdf": "readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.pdf",
+        "docx": "readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.docx"
+      },
+      {
+        "id": "A4-S1",
+        "title": "Local Compatibility, Global Admissibility and Requalification — UC21 Supplement",
+        "version": "v0.12",
+        "pdf": "readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.pdf",
+        "docx": "readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.docx"
+      },
+      {
+        "id": "P5-R1",
+        "title": "Information Acquisition Frontiers for Safe and Effective Agentic Decisions",
+        "version": "v0.13",
+        "pdf": "readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.pdf",
+        "docx": "readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.docx"
+      },
+      {
+        "id": "P6-R2",
+        "title": "Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery",
+        "version": "v0.14",
+        "pdf": "readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.pdf",
+        "docx": "readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.docx"
+      },
+      {
+        "id": "P7-R3",
+        "title": "Prospective Warning of Systemic Failures from Partial Evidence",
+        "version": "v0.16",
+        "pdf": "readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.pdf",
+        "docx": "readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.docx"
+      }
+    ],
+    "files": [
+      {
+        "file": "readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.docx",
+        "bytes": 1696845,
+        "sha256": "439da97e35b31b8f265112f4b613a5ce75a111b8785902622f0e42cfc9a4440a",
+        "git_blob": "02a3e60dddddb57b18ff85406ce0f7e86a61514d"
+      },
+      {
+        "file": "readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.pdf",
+        "bytes": 1232147,
+        "sha256": "6a7b78cf23cd8b61172c8615a9e60b4a7c561798d66cd9e4dfa0ef499b737bbc",
+        "git_blob": "9c9c76a2bc890ae35b392996ddebbd5e0bc52c06"
+      },
+      {
+        "file": "readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.docx",
+        "bytes": 3061391,
+        "sha256": "e1e8d98c4d9aeba58465d26b284594e6ea5909ae8f9b4514b408a3f0acad9d42",
+        "git_blob": "f0caec06860990418491aeecd2d32c5697f18c28"
+      },
+      {
+        "file": "readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.pdf",
+        "bytes": 1478450,
+        "sha256": "e411391bc5cc691dce2002bc61cd3d999f570d94e204690b8e19d0c47cfdcd0a",
+        "git_blob": "d47541826d32794b1cdf396070bafd047490e040"
+      },
+      {
+        "file": "readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.docx",
+        "bytes": 1628842,
+        "sha256": "7dfe14be58e9d61b4ef2a3c79d482a7b308c9652078607afe0bdf207640ee8a1",
+        "git_blob": "2635233074d6e1c27d2cabf7bc95700844f8a576"
+      },
+      {
+        "file": "readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.pdf",
+        "bytes": 1192470,
+        "sha256": "63336b3b3bb85cf90a8709f4aac67db41a6fc110120d66679388e4e057b7d926",
+        "git_blob": "4cc452f612136f39419897547386aa691c40cc28"
+      },
+      {
+        "file": "readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.docx",
+        "bytes": 4034538,
+        "sha256": "6cd3a73e692199ef42c5305ac3ae00e175e094f5d7379672ccb7e2e053a76fc4",
+        "git_blob": "8b65873f53ae76c317e924bb96747e9940483d90"
+      },
+      {
+        "file": "readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.pdf",
+        "bytes": 1355328,
+        "sha256": "29b69c124c6accb0ad35e140af40789e1f62c81c1b0a09c85093b25e7e4bed18",
+        "git_blob": "500e02516555a6e48a8c64e24d92784e756f2360"
+      },
+      {
+        "file": "readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.docx",
+        "bytes": 2318884,
+        "sha256": "57174bb562c57ba531b5baf048d5abf696751d25f32616ae39a77fad8a77fdfa",
+        "git_blob": "ee498ab471ac51cee5124de94b56521adac4faa7"
+      },
+      {
+        "file": "readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.pdf",
+        "bytes": 1135513,
+        "sha256": "3f0ba74753411137c34b5e4284db6274ea077b4d8bd85602a8939a24de595c85",
+        "git_blob": "92444ef59cce82e86f3a6f98abd34ab1e39ff8cd"
+      },
+      {
+        "file": "readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.docx",
+        "bytes": 869058,
+        "sha256": "c66645f032629806e02bd06e7ee30204f4dd4c83b1df242e1067d3e04a2d4b90",
+        "git_blob": "3ced8efa81307b9ee40a5e30e86c1f633fd29c25"
+      },
+      {
+        "file": "readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.pdf",
+        "bytes": 811395,
+        "sha256": "637661ca30fb60594e066d5e529a9f90ff091048b1aec2b5434e2a440b656ef7",
+        "git_blob": "a39352fa4db586ff373453ca6bdf4da0db884716"
+      },
+      {
+        "file": "readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.docx",
+        "bytes": 1775523,
+        "sha256": "5004858e41d17581bd6b80b6a4d4f87b89b3ababbdeccaac32bac8189acd0786",
+        "git_blob": "56ad3cd237b60c192a775c776d55088ae71dbe17"
+      },
+      {
+        "file": "readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.pdf",
+        "bytes": 924678,
+        "sha256": "be7e80acf9c2d317f4084d7014fe1ad18784cba42326899ddf7c1a550037f2ec",
+        "git_blob": "62e95a6e1677b6c669206f57e476496f3089226c"
+      },
+      {
+        "file": "readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.docx",
+        "bytes": 3738142,
+        "sha256": "6eb49d24c0bb02385144df778bb34bdc6ece13c0076c944da3bcbc277c2c4da3",
+        "git_blob": "807a6ad9f960a625b1c936631f4c6c77c919b483"
+      },
+      {
+        "file": "readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.pdf",
+        "bytes": 1391328,
+        "sha256": "df159def8e585a2fa85acf0b0f37b1dc145646c793372104487b5103b9c6853d",
+        "git_blob": "73ab82e915f48f952ae121c70e29bbf98419af51"
+      }
+    ],
+    "precision_restorations": {
+      "P1": {
+        "CL_P1_01": "Applied in this wave to paragraph28; matches author caption.",
+        "CL_P1_02": "Already restored in 441bd83366a4f01ed2730c1f20ecebf3874da0f0; retained.",
+        "CL_P1_03": "Already restored in 441bd83366a4f01ed2730c1f20ecebf3874da0f0; retained.",
+        "other_Claude_restorations": "All 14 later P1 restorations retained.",
+        "verification": "Only paragraph28 changed relative to source_cut; every other DOCX part identical. PDF17 pages: zero pixel difference outside the caption region; link targets unchanged."
+      }
+    }
   }
 }
