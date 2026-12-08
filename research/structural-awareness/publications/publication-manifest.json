@@ -7634,51 +7634,51 @@
     "files": [
       {
         "file": "readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.docx",
-        "bytes": 1696845,
-        "sha256": "439da97e35b31b8f265112f4b613a5ce75a111b8785902622f0e42cfc9a4440a",
-        "git_blob": "02a3e60dddddb57b18ff85406ce0f7e86a61514d"
+        "bytes": 1695807,
+        "sha256": "7e65dbcc280574f8857c14ec965c1c49696c4dfcb097c9585349562c05dd9a3c",
+        "git_blob": "bbf9b3b2f107a58afbc29d68d1f09747902ad9a5"
       },
       {
         "file": "readable-edition/P1_Obstruction_and_Interface_Sufficiency_v1.14_Readable.pdf",
-        "bytes": 1232147,
-        "sha256": "6a7b78cf23cd8b61172c8615a9e60b4a7c561798d66cd9e4dfa0ef499b737bbc",
-        "git_blob": "9c9c76a2bc890ae35b392996ddebbd5e0bc52c06"
+        "bytes": 1227977,
+        "sha256": "11e0a6ac477dd257dbd411af7bd86446f0364827a3eb6022d0b9bc51b4f2539a",
+        "git_blob": "a66015295f8db5b7f910d2c9f557ffeeeb8ecbc0"
       },
       {
         "file": "readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.docx",
-        "bytes": 3061391,
-        "sha256": "e1e8d98c4d9aeba58465d26b284594e6ea5909ae8f9b4514b408a3f0acad9d42",
-        "git_blob": "f0caec06860990418491aeecd2d32c5697f18c28"
+        "bytes": 3060753,
+        "sha256": "6a100e0223d366aa8dbbfab777a40a533ff1500ae6e2858e82e5fe728466f0d5",
+        "git_blob": "adf22af323ea90bb4f44a653931e1f1b1bbb6ed8"
       },
       {
         "file": "readable-edition/P2_From_Component_Validity_to_Decision_Validity_v0.17_Readable.pdf",
-        "bytes": 1478450,
-        "sha256": "e411391bc5cc691dce2002bc61cd3d999f570d94e204690b8e19d0c47cfdcd0a",
-        "git_blob": "d47541826d32794b1cdf396070bafd047490e040"
+        "bytes": 1531135,
+        "sha256": "3413321bbfe71aacc6434f2c67f5de207aecb77103c1179c71805fc910c9e2ba",
+        "git_blob": "4952c0491c690d841c9b02aafabca3422878f16d"
       },
       {
         "file": "readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.docx",
-        "bytes": 1628842,
-        "sha256": "7dfe14be58e9d61b4ef2a3c79d482a7b308c9652078607afe0bdf207640ee8a1",
-        "git_blob": "2635233074d6e1c27d2cabf7bc95700844f8a576"
+        "bytes": 1628028,
+        "sha256": "4cba7400f8072113a84f5052115330a56b6d71fa7eff42af4450c80e7f01e477",
+        "git_blob": "ed50a9712de0689befe1df4b2eadc4175b995bed"
       },
       {
         "file": "readable-edition/P3_Minimal_Requalification_QUBO_Ising_v0.19_Readable.pdf",
-        "bytes": 1192470,
-        "sha256": "63336b3b3bb85cf90a8709f4aac67db41a6fc110120d66679388e4e057b7d926",
-        "git_blob": "4cc452f612136f39419897547386aa691c40cc28"
+        "bytes": 1246749,
+        "sha256": "8eadb5387ca175b0ff42c3678d1999bb302ba7cc85175d47fa62c0821737e334",
+        "git_blob": "fa9c7adbe01e0acc3cb2adb16f0dd8526729a715"
       },
       {
         "file": "readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.docx",
-        "bytes": 4034538,
-        "sha256": "6cd3a73e692199ef42c5305ac3ae00e175e094f5d7379672ccb7e2e053a76fc4",
-        "git_blob": "8b65873f53ae76c317e924bb96747e9940483d90"
+        "bytes": 4033823,
+        "sha256": "dbfacb7e57c4ba4cf0054859c96bf4ee8e9992519fc06f577f673ad6fbc8cdad",
+        "git_blob": "bcaf6fabb8d76805800dc67f078f9d2ef8fc2738"
       },
       {
         "file": "readable-edition/P4_Adaptive_Quantum_Assessment_Requalification_v0.18_Readable.pdf",
-        "bytes": 1355328,
-        "sha256": "29b69c124c6accb0ad35e140af40789e1f62c81c1b0a09c85093b25e7e4bed18",
-        "git_blob": "500e02516555a6e48a8c64e24d92784e756f2360"
+        "bytes": 1362377,
+        "sha256": "345425a8e648a29ea6c11c6247e86e49617d52040bd58471c961b4a4f640e5de",
+        "git_blob": "0299b258bf8b8e521ca28ce1a7d7872e360e8fb2"
       },
       {
         "file": "readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.docx",
@@ -7694,39 +7694,39 @@
       },
       {
         "file": "readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.docx",
-        "bytes": 869058,
-        "sha256": "c66645f032629806e02bd06e7ee30204f4dd4c83b1df242e1067d3e04a2d4b90",
-        "git_blob": "3ced8efa81307b9ee40a5e30e86c1f633fd29c25"
+        "bytes": 868960,
+        "sha256": "76e7b61fa91e9f7129a8d3e692f988c1ec73cd9f9855ed6339c0e88be6e0dd92",
+        "git_blob": "308270b08c672c86311137e399984c2a1c92bbef"
       },
       {
         "file": "readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.pdf",
-        "bytes": 811395,
-        "sha256": "637661ca30fb60594e066d5e529a9f90ff091048b1aec2b5434e2a440b656ef7",
-        "git_blob": "a39352fa4db586ff373453ca6bdf4da0db884716"
+        "bytes": 808272,
+        "sha256": "fd8e27c05d7599ee00bf5e070ddfe8fd1173cc42f55765255c8e6c114a2e3b29",
+        "git_blob": "614408310623e98203af939208fb3ac4fc97c976"
       },
       {
         "file": "readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.docx",
-        "bytes": 1775523,
-        "sha256": "5004858e41d17581bd6b80b6a4d4f87b89b3ababbdeccaac32bac8189acd0786",
-        "git_blob": "56ad3cd237b60c192a775c776d55088ae71dbe17"
+        "bytes": 1775088,
+        "sha256": "7f1f5891f2491ea9616e0dc63cacd2f40b96befe50bb1c9f8d704862c5eb0216",
+        "git_blob": "40bda777920aa8e899929436b5c9e1b9c80b824b"
       },
       {
         "file": "readable-edition/P6-R2_Effective_Human_Contribution_v0.14_Readable.pdf",
-        "bytes": 924678,
-        "sha256": "be7e80acf9c2d317f4084d7014fe1ad18784cba42326899ddf7c1a550037f2ec",
-        "git_blob": "62e95a6e1677b6c669206f57e476496f3089226c"
+        "bytes": 918807,
+        "sha256": "6d4ec3ce1e71983449e61cc2c8e1520c7392d4b2742d3a9424e7d3c747b174c9",
+        "git_blob": "b6d03c180ce90c930ffd24cc5145d8d61b28211d"
       },
       {
         "file": "readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.docx",
-        "bytes": 3738142,
-        "sha256": "6eb49d24c0bb02385144df778bb34bdc6ece13c0076c944da3bcbc277c2c4da3",
-        "git_blob": "807a6ad9f960a625b1c936631f4c6c77c919b483"
+        "bytes": 3737262,
+        "sha256": "9c5cede192b7913e899a1d4e1edc8745b00fd08e9db3cde458def55153ec3152",
+        "git_blob": "75e72c9b7389d87fd449b4580a1f92ee4135dda6"
       },
       {
         "file": "readable-edition/P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.pdf",
-        "bytes": 1391328,
-        "sha256": "df159def8e585a2fa85acf0b0f37b1dc145646c793372104487b5103b9c6853d",
-        "git_blob": "73ab82e915f48f952ae121c70e29bbf98419af51"
+        "bytes": 1395444,
+        "sha256": "1480d78a8233a25dde647018993d07163e32b49cd7e8b4e425be5dedfae4cc9f",
+        "git_blob": "9fd353066647e29f159df52b66d38f5661395bfe"
       }
     ],
     "precision_restorations": {
@@ -7737,6 +7737,299 @@
         "other_Claude_restorations": "All 14 later P1 restorations retained.",
         "verification": "Only paragraph28 changed relative to source_cut; every other DOCX part identical. PDF17 pages: zero pixel difference outside the caption region; link targets unchanged."
       }
+    },
+    "editorial_cleanup": {
+      "date": "2026-12-08",
+      "task": "QEA-T085",
+      "scope": "Seven current main articles, both DOCX and PDF; supplement and historical editions unchanged",
+      "scientific_content": "No changes to scientific paragraphs, tables, equations, numerical results or attribution; all original PDF image bytes retained",
+      "changes": {
+        "selected_paragraphs": 41,
+        "production_history_paragraphs_removed": 25,
+        "editorial_assistance_headings": 4,
+        "human_readable_assistance_notes": 4,
+        "standalone_reference_labels_clarified": 6,
+        "P7_stale_status_and_rights_notes_corrected": 2,
+        "P1_empty_final_pdf_page_removed": true,
+        "trailing_empty_docx_paragraphs_removed": true
+      },
+      "link_review": {
+        "original_unique_urls": 193,
+        "http_reachable": 129,
+        "authorized_drive_sources_readable": 29,
+        "unverified_or_access_limited": 35,
+        "confirmed_404_or_410": 0,
+        "unverified_targets": [
+          {
+            "url": "https://airc.nist.gov/airmf-resources/airmf/5-sec-core/",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/abs/1102.0264v7",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/abs/1301.7023v2",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/abs/1411.4028v1",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/abs/1504.06987",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/abs/1912.05559",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/abs/2009.10095",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/abs/2208.03265",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/abs/2606.08919v1",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/html/1504.06987v3",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://arxiv.org/html/2009.10095v4",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://cdn.aaai.org/AAAI/1997/AAAI97-017.pdf",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://dash.harvard.edu/entities/publication/73120378-82c0-6bd4-e053-0100007fdf3b",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://datatracker.ietf.org/doc/charter-ietf-wimse/01/",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://deltadbu.github.io/UCAS_algorithm_course/Lectures/Hall1935.pdf",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1002/nav.3800020109",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1002/nav.3800040109",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1007/s101070100286",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1016/0031-9201(90)90097-H",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1016/j.automatica.2016.06.005",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1016/j.clsr.2022.105681",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1037/h0037350",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1038/s41562-024-02024-1",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1038/s41597-025-04664-y",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1080/01621459.1952.10483446",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1109/ISIT.2013.6620712",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1109/MCS.2023.3234380",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1109/TAC.2013.2261188",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1109/TIT.1970.1054406",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1109/TSSC.1966.300074",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1112/jlms/s1-10.37.26",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1145/1062455.1062502",
+            "state": "UNAVAILABLE",
+            "http_status": null
+          },
+          {
+            "url": "https://doi.org/10.1145/3411764.3445717",
+            "state": "HTTP_ERROR",
+            "http_status": 403
+          },
+          {
+            "url": "https://doi.org/10.1145/3449287",
+            "state": "HTTP_ERROR",
+            "http_status": 403
+          },
+          {
+            "url": "https://www.cs.yale.edu/homes/lans/readings/routing/ford-max_flow-1956.pdf",
+            "state": "HTTP_ERROR",
+            "http_status": 503
+          }
+        ]
+      },
+      "validation": [
+        {
+          "article": "P1",
+          "changed_zip_parts": [
+            "word/document.xml",
+            "word/_rels/document.xml.rels"
+          ],
+          "pdf_pages_before": 17,
+          "pdf_pages_after": 16,
+          "image_bytes_unchanged": true,
+          "docx_pdf_link_targets_equal": true,
+          "unique_link_targets": 35,
+          "internal_editorial_markers_remaining": 0
+        },
+        {
+          "article": "P2",
+          "changed_zip_parts": [
+            "word/document.xml",
+            "word/_rels/document.xml.rels"
+          ],
+          "pdf_pages_before": 25,
+          "pdf_pages_after": 25,
+          "image_bytes_unchanged": true,
+          "docx_pdf_link_targets_equal": true,
+          "unique_link_targets": 65,
+          "internal_editorial_markers_remaining": 0
+        },
+        {
+          "article": "P3",
+          "changed_zip_parts": [
+            "word/document.xml",
+            "word/_rels/document.xml.rels"
+          ],
+          "pdf_pages_before": 17,
+          "pdf_pages_after": 17,
+          "image_bytes_unchanged": true,
+          "docx_pdf_link_targets_equal": true,
+          "unique_link_targets": 31,
+          "internal_editorial_markers_remaining": 0
+        },
+        {
+          "article": "P4",
+          "changed_zip_parts": [
+            "word/document.xml",
+            "word/_rels/document.xml.rels"
+          ],
+          "pdf_pages_before": 16,
+          "pdf_pages_after": 16,
+          "image_bytes_unchanged": true,
+          "docx_pdf_link_targets_equal": true,
+          "unique_link_targets": 26,
+          "internal_editorial_markers_remaining": 0
+        },
+        {
+          "article": "P5-R1",
+          "changed_zip_parts": [
+            "word/document.xml"
+          ],
+          "pdf_pages_before": 22,
+          "pdf_pages_after": 22,
+          "image_bytes_unchanged": true,
+          "docx_pdf_link_targets_equal": true,
+          "unique_link_targets": 23,
+          "internal_editorial_markers_remaining": 0
+        },
+        {
+          "article": "P6-R2",
+          "changed_zip_parts": [
+            "word/document.xml",
+            "word/_rels/document.xml.rels"
+          ],
+          "pdf_pages_before": 26,
+          "pdf_pages_after": 26,
+          "image_bytes_unchanged": true,
+          "docx_pdf_link_targets_equal": true,
+          "unique_link_targets": 40,
+          "internal_editorial_markers_remaining": 0
+        },
+        {
+          "article": "P7-R3",
+          "changed_zip_parts": [
+            "word/document.xml",
+            "word/_rels/document.xml.rels"
+          ],
+          "pdf_pages_before": 30,
+          "pdf_pages_after": 30,
+          "image_bytes_unchanged": true,
+          "docx_pdf_link_targets_equal": true,
+          "unique_link_targets": 28,
+          "internal_editorial_markers_remaining": 0
+        }
+      ],
+      "history": "REVISION_HISTORY.md#reader-edition-editorial-cleanup--8-december-2026"
     }
   }
 }

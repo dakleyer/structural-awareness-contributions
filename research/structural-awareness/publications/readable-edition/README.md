@@ -17,6 +17,8 @@
 | P6-R2: Effective Human Contribution in Agentic Systems: Capacity, Evidence and Architectural Recovery (v0.14; en) | [PDF](P6-R2_Effective_Human_Contribution_v0.14_Readable.pdf) | [DOCX](P6-R2_Effective_Human_Contribution_v0.14_Readable.docx) | Human contribution: least-cost qualified recovery, slot-loss reserve, sharp evidence bounds and executable contribution design. |
 | P7-R3: Prospective Warning of Systemic Failures from Partial Evidence (v0.16; en) | [PDF](P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.pdf) | [DOCX](P7-R3_Prospective_Warning_Frontiers_v0.16_Readable.docx) | Prospective warning: an exact detector, selective acquisition and complementary signals, with qualified response. |
 
+Internal production history has been removed from the seven main reading editions, with source credits and AI-assistance disclosures retained. Six standalone reference links now identify their source explicitly. The [editorial review record](../REVISION_HISTORY.md#reader-edition-editorial-cleanup--8-december-2026) preserves the scope, predecessor and link-check limits.
+
 <details>
 <summary>Editorial discussion, audits and previous editions</summary>
 

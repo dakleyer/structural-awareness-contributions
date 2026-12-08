@@ -1,5 +1,21 @@
 # Applied article revisions — 5 December 2026
 
+## Reader-edition editorial cleanup — 8 December 2026
+
+Owner request: inspect and correct editing marks, confusing links and production residue in the seven current publications. This is a bounded editorial follow-up under QEA-T085; the Claude reading editions remain canonical, at their existing paths and scientific edition numbers. A4-S1 and earlier editions are unchanged.
+
+- Removed 25 internal production/history paragraphs (agent/task/synchronization codes, applied-pair instructions and obsolete current-version claims). Their exact original text and links remain in the [complete pinned predecessor](https://github.com/dakleyer/structural-awareness-contributions/tree/4e968da74bd9803b3d9839b09f8863d37c6a6463/research/structural-awareness/publications/readable-edition/).
+- Replaced four production-history headings and four long production notes with concise editorial-assistance disclosures. Kimi, Codex and Claude assistance, human responsibility and existing source/contributor attribution remain explicit as applicable. No co-authorship or independent validation is inferred.
+- Named six previously generic standalone reference links in P1/P3 after their actual sources (A16, A23, 02A, 01A-A01 and the context/evaluability calculus). Their pinned targets are retained. Corrected P7's obsolete v0.4/Spanish-edition status and preserved its CC BY-SA 4.0 statement without internal identifiers.
+- Removed the now empty final PDF page of P1 and corrected its running page total (17→16). Removed trailing empty Word paragraphs, including the blank terminal page in P2. All scientific page content, original PDF image bytes, equations, tables, numbers and scientific paragraph XML are retained outside the explicitly selected editorial/reference-label passages.
+
+Validation: seven DOCX files render successfully; all PDFs render; retained scientific paragraph XML and all untouched ZIP parts were checked, including media, tables and equations. PDF text glyphs outside selected regions survive unchanged. All retained DOCX/PDF hyperlink target sets agree. No AGENT, SYNC, VNext or before/after production markers remain in the seven manuscripts. The three author-approved P1 precision restorations are unchanged.
+
+Link coverage: 193 original distinct URLs were inventoried. 129 were HTTP-readable; 29 Google Drive source documents were readable through authorized access; 35 remained unverified because of timeout, access denial or a server error (including HTTP 403/503). No 404/410 was confirmed. Reachability is not a scientific endorsement or a complete content audit of the linked corpus. Versioned historical citations remain pinned; they were not replaced with latest editions. Detailed unresolved link coverage and the fourteen current binary hashes are retained in [the publication manifest](publication-manifest.json).
+
+This completion covers the seven current main reading editions only; it is not a claim that the full repository, historical exports, supplement, DOI deposits or external scientific review have been completed.
+
+
 The author authorized publication of all articles and pending modifications. The ten reconciled R1 improvements below were applied to a new v0.2 edition; v0.1 is preserved intact. These are completed changes, not a pending queue. Twelve literal source passages and one edition line were replaced. Exact native-document readback matched the reconstructed expected text; the two figures, table and source notes remain in the exported reading edition.
 
 ## F01 — Resumen, introducción y conclusión que lideran con el resultado
