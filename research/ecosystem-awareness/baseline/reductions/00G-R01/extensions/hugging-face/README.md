@@ -665,7 +665,7 @@ Before result-producing adjudication, freeze:
 - falsifiers and boundary cases;
 - stopping and amendment rules.
 
-A useful result includes a finding that the strong conventional control is equivalent or better. The campaign is not required to produce an EA advantage.
+A useful result includes a finding that the strong conventional control is equivalent or better under prospectively matched information, preparation, adaptation opportunities and full burden. A tie after repair of a disclosed failure establishes known-case repairability, not equal readiness for an unrevealed future context change. The campaign is not required to produce an EA advantage.
 
 ##### K. Execution order
 

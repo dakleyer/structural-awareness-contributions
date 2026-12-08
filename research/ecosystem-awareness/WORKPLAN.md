@@ -209,7 +209,7 @@ The matched EA comparison, robustness branches, equal-budget compositions and Co
 <a id="w3-hf-execution-gates-and-current-position--1-october-2026"></a>
 <a id="w3-hf--preliminary-assessment-of-h2h5-in-the-reduced-00g-hf-scenario"></a>
 
-Execution gates remain: preserve the oracle; separate design/search from held-out evidence; give conventional and EA arms matched sources, capability, authority and total resources; score legitimate continuity, deadlines and effects separately; retain all outcomes. Any independent holdout or human annotation requires its own recorded custody and participation.
+Execution gates remain: preserve the oracle; separate design/search from held-out evidence; give conventional and EA arms matched sources, capability, authority, preparation and adaptation opportunities before hidden change, and total resources; score legitimate continuity, deadlines and effects separately; retain all outcomes. Any independent holdout or human annotation requires its own recorded custody and participation.
 
 ### W4 — FG-TIDA Specification vNext
 

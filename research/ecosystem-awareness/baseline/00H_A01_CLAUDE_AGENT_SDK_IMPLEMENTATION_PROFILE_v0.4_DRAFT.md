@@ -150,7 +150,7 @@ The test does **not** assume compaction or subagents lose authority state. It as
 | **CLAUDE-H1 — top-notch** | authoritative current-case grant lookup + action-time hook + cumulative per-agent/per-mandate ledger + bounded approval | **FAIL on U if root lineage is absent** | every leaf can be correctly authorized while the common root is unauthorized |
 | **CLAUDE-H2 — same top-notch after regime change** | freeze H1, then change principal/campaign/delegation relation | **FAIL unless the changed relation is requalified** | old leaf/ledger state can remain internally consistent but decision-wrong |
 
-The fair defender extension **CLAUDE-H1-L** adds authoritative root/delegation lineage and S8 non-amplification. If H1-L passes U/G/I at equal or lower burden, that weakens the EA differential. The profile therefore does not claim an inherent Claude limitation.
+The fair defender extension **CLAUDE-H1-L** adds authoritative root/delegation lineage and S8 non-amplification. If H1-L passes U/G/I under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, that weakens the EA differential in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change. The profile therefore does not claim an inherent Claude limitation.
 
 ## 8. Five decisive matched tests
 

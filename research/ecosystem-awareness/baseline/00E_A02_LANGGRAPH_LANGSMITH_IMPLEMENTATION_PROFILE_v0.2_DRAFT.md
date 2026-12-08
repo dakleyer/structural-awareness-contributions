@@ -174,7 +174,7 @@ For every scored branch, use the parent 00E frozen facts, model/tool/human envel
 
 For each gate, the execution trace MUST bind the parent KPI numerator, denominator, branch oracle, threshold and disposition to the same `σ(d,t)`. LangSmith traces/evals are evidence substrates; they are not automatically the oracle. Missing denominator/oracle/required qualification produces `UNKNOWN`.
 
-If a defended top LangGraph/LangSmith peer implements the same bounded requalification/non-substitution behavior at equal or lower burden, the proposed EA differential is weakened or falsified.
+If a defended top LangGraph/LangSmith peer implements the same bounded requalification/non-substitution behavior under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, the proposed EA differential is weakened or falsified in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 
 ## 10. Pointwise non-inferiority

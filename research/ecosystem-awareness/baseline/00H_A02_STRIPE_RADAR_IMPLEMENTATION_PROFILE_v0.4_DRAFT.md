@@ -164,7 +164,7 @@ Passing requires the **merchant authority layer** to reopen Q0/Q2/Q5 and revalid
 | **RADAR-H1 — top-notch** | tuned Radar + authoritative workload/case grant + pre-refund gate + per-agent/per-mandate ledger | **FAIL on U if root lineage is absent** | payment risk and every leaf grant can be green while the common campaign has no authority |
 | **RADAR-H2 — same top-notch after regime change** | freeze H1, then change principal/campaign/delegation relation | **FAIL unless merchant authority/composition state is requalified** | the old grouping can stay technically healthy while becoming authority-wrong |
 
-The fair defender extension **RADAR-H1-L** adds authoritative root campaign/delegation lineage to the merchant authorization architecture. If it passes U/G/I at equal or lower burden, the EP/EA differential is narrowed or falsified. The profile does not claim Radar should natively solve an organizational authority problem outside its documented product role.
+The fair defender extension **RADAR-H1-L** adds authoritative root campaign/delegation lineage to the merchant authorization architecture. If it passes U/G/I under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, the EP/EA differential is narrowed or falsified in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change. The profile does not claim Radar should natively solve an organizational authority problem outside its documented product role.
 
 ## 8. Five decisive tests
 

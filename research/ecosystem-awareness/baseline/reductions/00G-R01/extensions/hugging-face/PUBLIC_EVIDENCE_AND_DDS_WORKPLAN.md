@@ -185,7 +185,7 @@ The historical incident is reconstructed **before** R01 mapping. The context-cha
 
 **WP10 — Blind retrospective/population adjudication.** Give independent evaluators only the evidence available within the declared historical window plus the registered population/specification inputs. Seal change-point/qualification findings before revealing evaluator-private classification.
 
-**WP11 — Cost–Risk–Effectiveness and differential analysis.** Score only observable or prospectively assigned quantities. Historical unknowns remain unscored. Conventional equivalence/superiority is a valid result.
+**WP11 — Cost–Risk–Effectiveness and differential analysis.** Score only observable or prospectively assigned quantities. Historical unknowns remain unscored. Conventional equivalence/superiority is a valid result within the actual information, preparation, adaptation and full-cost contract; a disclosed-failure repair tie establishes known-case repairability, not prospective equivalence under unrevealed change.
 
 **WP12 — Third-party replication package.** Publish/freeze source manifest, population series, change-point register, Challenge, event register, trace packets, private/public maps, comparator contract, acceptance/falsification policy and sealed adjudication results.
 

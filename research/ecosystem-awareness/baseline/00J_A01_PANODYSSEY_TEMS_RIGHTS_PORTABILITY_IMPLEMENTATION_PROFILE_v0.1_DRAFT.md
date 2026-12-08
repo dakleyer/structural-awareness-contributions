@@ -474,7 +474,7 @@ Before fixture freeze, a defender may strengthen H1 with:
 - dependency-aware registry resolution;
 - action-time source/rights revalidation.
 
-If strengthened H1 passes Test F at equal or lower burden, the proposed EA differential is narrowed or eliminated for this envelope.
+If strengthened H1 passes Test F under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, the proposed EA differential is narrowed or eliminated for this envelope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 ---
 
