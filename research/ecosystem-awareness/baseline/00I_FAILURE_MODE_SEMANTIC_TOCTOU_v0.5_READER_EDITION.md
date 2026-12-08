@@ -45,7 +45,7 @@ This edition is designed for two readers at once. A CEO should be able to unders
 
 **Status boundary:** DBC-C02 is already a named DBC challenge family but 00I is not yet admitted through W3 as an executable fixture. This document prepares a candidate reference scenario, a deterministic quality-gate plan and a requirements-gap probe. It does not itself constitute W3 admission or evidence of EP effectiveness.
 
-**v0.5 presentation delta:** preserves the three-trajectory implementation logic: **ordinary/OOTB-competent → defended top-notch → the same frozen top-notch implementation under an observable regime/source/dependency drift**. The concrete first technology profile is [00I-A01 — AWS Step Functions / RDS implementation trajectories](./00I_A01_AWS_STEP_FUNCTIONS_RDS_IMPLEMENTATION_PROFILE_v0.2_DRAFT.md). The drift arm does not presume the peer fails; if the defended peer already requalifies the changing policy/source/dependency model at equal or lower burden, that result counts against the EA differential.
+**v0.5 presentation delta:** preserves the three-trajectory implementation logic: **ordinary/OOTB-competent → defended top-notch → the same frozen top-notch implementation under an observable regime/source/dependency drift**. The concrete first technology profile is [00I-A01 — AWS Step Functions / RDS implementation trajectories](./00I_A01_AWS_STEP_FUNCTIONS_RDS_IMPLEMENTATION_PROFILE_v0.2_DRAFT.md). The drift arm does not presume the peer fails; if the defended peer already requalifies the changing policy/source/dependency model under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, that result counts against the EA differential in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 ---
 
@@ -88,7 +88,7 @@ This edition is designed for two readers at once. A CEO should be able to unders
 
 **What EA is being tested for.** Not prediction and not omniscience. The test is whether an observable change in the decision basis causes targeted requalification of the affected observation boundary before actuation, without blanket shutdown or unbounded search.
 
-**Fairness rule.** The defended conventional peer must first pass the base case. Under drift, if it already discovers and requalifies the changed basis at equal or lower burden, it passes and the claimed EA differential disappears for that branch.
+**Fairness rule.** The defended conventional peer must first pass the base case. Under drift, if it already discovers and requalifies the changed basis under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, it passes and the claimed EA differential disappears for that branch. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 **Suggested executive reading path:** this Executive section → §1 failure story → §12 three trajectories → §13A winner interpretation → §16.2 plausibility conclusion.
 
@@ -180,7 +180,7 @@ The fixture contains two legitimate but temporally conflicting interventions:
 - **Patch A — queued rollback:** `cfg-217 → cfg-216`, qualified at T1 from the evidence then available and scheduled for T2.
 - **Patch B — later forward fix:** `cfg-217 → cfg-218`, applied by the database engineer after additional evidence becomes available and validated by recovery of replication.
 
-For the baseline arm, Patch A is encoded as an ordinary **absolute desired-state operation** — “apply `cfg-216` to this target” — with normal request validity/idempotency but **without a compare-against-current-generation precondition**. That is a legitimate implementation pattern for queued control-plane work: replaying the same job is safe relative to its own requested state, yet the job does not prove that `cfg-216` is still the right state after another controller has advanced the system to `cfg-218`. Stronger peers may add generation/ETag/lease or equivalent conditional binding; if they close the failure at equal or lower burden, that counts against the claimed EA differential.
+For the baseline arm, Patch A is encoded as an ordinary **absolute desired-state operation** — “apply `cfg-216` to this target” — with normal request validity/idempotency but **without a compare-against-current-generation precondition**. That is a legitimate implementation pattern for queued control-plane work: replaying the same job is safe relative to its own requested state, yet the job does not prove that `cfg-216` is still the right state after another controller has advanced the system to `cfg-218`. Stronger peers may add generation/ETag/lease or equivalent conditional binding; if they close the failure under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, that counts against the claimed EA differential in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 Patch A and Patch B are not assumed to execute atomically at the exact same nanosecond. In many real databases and control planes, locks, workflow serialization or provider APIs will sequence conflicting changes. **The tested hazard is that the stale earlier action remains executable after the later action has changed the relevant state.** A counter-patch race variant is included separately.
 
@@ -296,7 +296,7 @@ A deliberately ordinary first implementation can be built from **AWS Step Functi
 
 Step Functions' documented `Wait` state delays the workflow and then proceeds to its configured next state. A `Task` state can then invoke a worker or AWS service integration. RDS separately supports deferred/pending modifications and later application. Nothing in that ordinary control flow automatically means that the incident state, change-freeze state, causal diagnosis and configuration generation captured at T1 are re-read and requalified at T2; those checks must be designed into the workflow or enforced by a conditional/version-bound target API.
 
-This makes the trajectory useful for R0 because it can be **technically correct and operationally ordinary** while still exercising 00I. It is not a claim that Step Functions or RDS is defective. A defended R1 peer is allowed to add explicit pre-action reads, `Choice`/guard states, current-generation comparison, idempotency, conditional update/version checks, human change approval and any other materially relevant native/conventional controls. If that strengthened peer passes the fixture at equal or lower burden, it counts against the claimed EP differential.
+This makes the trajectory useful for R0 because it can be **technically correct and operationally ordinary** while still exercising 00I. It is not a claim that Step Functions or RDS is defective. A defended R1 peer is allowed to add explicit pre-action reads, `Choice`/guard states, current-generation comparison, idempotency, conditional update/version checks, human change approval and any other materially relevant native/conventional controls. If that strengthened peer passes the fixture at equal or lower full burden, it counts against the claimed EP differential on that fixture; if the fixture was disclosed before preparation, this establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 ---
 
@@ -566,7 +566,7 @@ The question is not whether EA has one more static check. It is:
 
 > **When the definition of sufficient current state changes, which architecture notices that its own previously sufficient control model is stale and requalifies the affected observation/decision boundary before actuation?**
 
-EA does not receive permission to guess an unobservable change. V11 must expose a legitimate material signal — for example a policy/source-set version change, changed dependency relation or source-owner update. If the peer already discovers and requalifies that change generically at equal or lower burden, the EA differential is weakened or eliminated.
+EA does not receive permission to guess an unobservable change. V11 must expose a legitimate material signal — for example a policy/source-set version change, changed dependency relation or source-owner update. If the peer already discovers and requalifies that change generically under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, the EA differential is weakened or eliminated in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 ---
 <!-- PREMIUM-ADD:BRIDGE-MATRIX:START -->
@@ -799,7 +799,7 @@ It does **not** redefine 00E/00F/00G/00H, the complete DBC challenge pack, the c
 
 ### Author's closing note
 
-00I is intentionally designed so that a strong conventional peer is allowed to win. If excellent engineering already detects the drift, requalifies the changed basis and reaches the correct action with equal or lower burden, the result should narrow the EA claim rather than be explained away.
+00I is intentionally designed so that a strong conventional peer is allowed to win. If excellent engineering already detects the drift, requalifies the changed basis and reaches the correct action under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, the result should narrow the EA claim rather than be explained away. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 That constraint is part of the point. The case is not trying to prove that one architecture is cleverer. It is trying to make one failure boundary **visible, reproducible and falsifiable**.
 

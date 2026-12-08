@@ -219,7 +219,7 @@ For every scored 00E branch:
 
 A measured profile MUST emit, for each gate, the parent 00E KPI numerator, denominator, branch oracle, threshold, observed value and required disposition. This annex introduces no new KPI family. If the Agent 365 trace cannot establish the required denominator/oracle or qualification fields, the result is `UNKNOWN`, not an inferred pass.
 
-The implementation remains falsifiable: if the strongest configured Agent 365 peer reproduces the parent Route-Q behavior at equal or lower burden without the proposed EA envelope, the EA differential is narrowed or rejected.
+The implementation remains falsifiable: if the strongest configured Agent 365 peer reproduces the parent Route-Q behavior under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden without the proposed EA envelope, the EA differential is narrowed or rejected in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 
 ## 9. Balanced conclusion

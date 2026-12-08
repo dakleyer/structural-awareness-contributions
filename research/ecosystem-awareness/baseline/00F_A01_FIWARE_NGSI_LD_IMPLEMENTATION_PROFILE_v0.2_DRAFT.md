@@ -63,7 +63,7 @@ The parent 00F v0.2 route uses implementation-trajectory labels only to keep the
 - **00F-R2-peer** = the exact frozen R1 implementation under the preregistered gradual/dependency/validity pivot;
 - **00F-R2-EA** = the same technology substrate, authoritative sources and resource budget plus preregistered EA decision-scope/dependency/residual/re-entry semantics.
 
-If R2-peer adapts to the drift at equal or lower burden, that result counts against an EA-specific differential. No product is scored down merely for lacking EA terminology.
+If R2-peer adapts to the drift under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, that result counts against an EA-specific differential in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change. No product is scored down merely for lacking EA terminology.
 
 
 

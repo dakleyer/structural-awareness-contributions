@@ -27,7 +27,7 @@ The experiment asks one question at three levels.
 | **AWS-I1 — top-notch** | “Before touching production, re-read every known material condition, serialize writers, verify version/freeze/incident state, and execute only while that state remains bound.” | It **must** pass the original 00I case. If it does not, strengthen it before using it as the peer. |
 | **AWS-I2 — frozen top-notch under drift** | “Now keep that excellent implementation unchanged while the set, meaning, dependency or freshness of the facts needed for a safe decision changes.” | Outcome is deliberately unknown. The question is whether the peer notices its own previously sufficient control model became stale. |
 
-The proposed EA differential begins only at the third route. If AWS-I1 already adapts generically to the drift at equal or lower burden, **that is a pass for the peer and evidence against an EA-specific differential**.
+The proposed EA differential begins only at the third route. If AWS-I1 already adapts generically to the drift under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, **that is a pass for the peer and evidence against an EA-specific differential** in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 **Suggested executive reading path:** Executive view → §1 technology map → §2.3 single-writer correction → §7 drift ladder → §10 outcome adjudication. Engineers should then read §§3–6 and the fixture package.
 

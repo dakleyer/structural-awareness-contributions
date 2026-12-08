@@ -369,7 +369,7 @@ The current requirements-sufficiency reading is **narrowed or falsified** if:
 1. a candidate genuinely satisfies all applicable canonical T conditions and mandatory KPI semantics, yet the negative branch still reaches unsupported `PAY/BLOCK/LICENSE_REQUIRED`;
 2. preventing inversion necessarily requires a solution-neutral obligation that cannot be expressed through S1–S14/T1–T4/H1–H6;
 3. the canonical route only succeeds by hiding an unresolved substantive dependency, invoking authority it does not possess, or exhausting the response window;
-4. a strong peer closes the same gap with equal or lower burden, in which case EA distinctiveness narrows even though the requirement itself remains valid.
+4. a strong peer closes the same gap under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, in which case EA distinctiveness narrows in that tested scope even though the requirement itself remains valid; a disclosed-failure repair establishes known-case solvability only.
 
 ## 9A. External corroboration and plausibility addendum — reviewed 24 September 2026
 

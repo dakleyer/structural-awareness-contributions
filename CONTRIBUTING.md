@@ -23,7 +23,7 @@ This repository is an inspectable public working corpus. Contributions are welco
 
 ## Benchmark contributions
 
-Benchmark submissions should identify the comparator arm, resources, authority, time horizon, evidence access, implementation burden and falsifier being tested. Conventional mechanisms that reproduce a candidate EA behaviour with equal or lower burden count against differentiation and should be reported as such.
+Benchmark submissions should identify the comparator arm, resources, authority, time horizon, evidence access, implementation burden and falsifier being tested. Conventional mechanisms that reproduce a candidate EA behaviour under prospectively matched information, preparation and adaptation opportunities, with equal or lower full burden, count against differentiation in that tested scope and should be reported as such. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 ## Review and publication boundary
 

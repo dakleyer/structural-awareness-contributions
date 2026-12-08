@@ -133,7 +133,7 @@ No dedicated legal applicability review is commissioned or added to RM3/RM5. Doc
 
 Assignment readiness: documentary conclusion owners T-UC1/T-UC2/T-UC3 = OPEN; candidate/strong reference comparator/evaluator/independent adjudicator = UNSELECTED; source permission, reviewer interests and document release boundaries must be recorded separately. Neither Alexandre's source-owner status nor Olena's methodological contribution assigns them as independent arbiters. Conflicting assessment results must remain visible; a new material RAG/training/indexing/permission dependency triggers a selective successor requalification, not rewriting an old finding.
 
-Controls: test the negative branch (incorrect “Notice equals receipt”), the positive continuity branch (permitted actor may act), the strong conventional comparator branch (tie/no-differential can be valid), and an unrepresented dependency branch (changed RAG consumer). These are proposed tabletop probes, not executed tests.
+Controls: test the negative branch (incorrect “Notice equals receipt”), the positive continuity branch (permitted actor may act), the strong conventional comparator branch (tie/no-differential can be valid under the actual prospective contract; a disclosed-failure repair tie establishes known-case repairability only), and an unrepresented dependency branch (changed RAG consumer). These are proposed tabletop probes, not executed tests.
 
 Source pointers: taxonomy https://docs.google.com/document/d/1lU4zfSA1I5RMPxjoPrRMtp4ZXMIKvebCPko47ZgUMIk/edit ; legal conditional matrix https://docs.google.com/document/d/1mLp2Sb1q2dD67FKBqQMiZ9hR__t2snyitFIwcwpi78Y/edit ; evaluation/ADJ/DEP contracts https://docs.google.com/document/d/1QgCwAZORVivQXyH8kmrudbRVbzldV7qogy9OWvWxRPg/edit
 

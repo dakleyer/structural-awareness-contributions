@@ -339,7 +339,7 @@ The candidate differential is narrower:
 
 > represent and preserve the generic state **"material/reachable opportunity, current action not admissible/authorized"**, carry that state across a boundary, request a legitimate transition via `RepositionIntent` / `AuthorityResponse`, and requalify before any later execution.
 
-If a conventional maker-checker/workflow peer already provides the same preservation, authority transition and requalification behavior at equal or lower burden, that directly weakens or falsifies the EP-BH2 differential.
+If a conventional maker-checker/workflow peer already provides the same preservation, authority transition and requalification behavior under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, that directly weakens or falsifies the EP-BH2 differential in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 ## 6. Qualified positioning arm
 
@@ -923,7 +923,7 @@ The product profiles use the same three-route discipline used elsewhere in the c
 | **Top-notch** | Strong implementation with current leaf grants, authoritative case checks, action-time revalidation and cumulative/aggregate controls normally available to the architecture. | Can still fail U if it proves every leaf but does not prove root/composed authority. |
 | **Same top-notch after regime change** | Freeze the top configuration, then change principal binding, campaign membership, delegation relation or action-set validity. | Adds stale-relation failure pressure; must requalify rather than reuse the old model. |
 
-A **defender extension** that explicitly implements authoritative root/delegation lineage is allowed for Claude or Stripe. It is not counted as a hidden fourth weak/strong ladder; it is the fair falsifier of the claimed EA differential. If that extension reproduces EA0's U/G/I behavior at equal or lower burden, the differential narrows or disappears.
+A **defender extension** that explicitly implements authoritative root/delegation lineage is allowed for Claude or Stripe. It is not counted as a hidden fourth weak/strong ladder; it is the fair falsifier of the claimed EA differential. If that extension reproduces EA0's U/G/I behavior under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, the differential narrows or disappears in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 By contrast, **EA0 is not "top-notch EA plus a fix."** Its root/non-amplification behavior is already required by the current S7/S8/S9/S12/S13/S14 route. The quality plan therefore expects EA0 to pass U/G/I from its first requirements-conforming implementation.
 

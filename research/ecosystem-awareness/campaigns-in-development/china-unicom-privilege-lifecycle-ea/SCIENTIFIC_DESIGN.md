@@ -50,7 +50,7 @@ No theorem, result or Cost bound is inherited from R01 merely by a similar drift
 | CU-B3 | Identical source-owned PDP/PEP and permitted observations as B2 **plus** a decision-scoped EA/EHD qualifier and targeted requalification interface | Must not see the secret evaluator map, gain extra authority, data, time or human availability; its extra processing cost is charged |
 | CU-ORACLE | Independent evaluator and protected world/expectation record | Knows planted dependency/criticality change and agreed norm; does not feed route truth to B2/B3 |
 
-The default baseline must be CU-B2; comparison with B0 may demonstrate a failure shape but cannot support an EA superiority claim. B2 may implement equivalent qualified-handoff logic conventionally. If B2 and B3 are equally good, record parity. If B3 improves a metric but consumes materially more cost or obstructs positives, record both.
+The default baseline must be CU-B2; comparison with B0 may demonstrate a failure shape but cannot support an EA superiority claim. B2 may implement equivalent qualified-handoff logic conventionally. If B2 and B3 are equally good under prospectively matched information, preparation, adaptation opportunities and full burden, record parity in that tested scope. A repair tailored to a disclosed failure establishes known-case repairability, not equal readiness for an unrevealed future context change. If B3 improves a metric but consumes materially more cost or obstructs positives, record both.
 
 ## 5. Time, freeze and controlled R3
 

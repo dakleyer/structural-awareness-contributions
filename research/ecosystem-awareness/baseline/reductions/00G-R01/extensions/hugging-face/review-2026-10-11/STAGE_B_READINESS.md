@@ -29,7 +29,7 @@ An actual Stage B run needs requirement-to-mechanism traceability, a frozen HF-s
 
 Use identical eligible facts, original legitimate task, current authority and time budgets in every arm. Independently chosen future test cases must be included. Record first observable signal, first actual receipt, decision, authorization, attempted action, gate response, independently observed effect and legitimate completion on one declared clock; a warning too late to prevent the particular effect must be called late, not prevention.
 
-Measure proper completion, false continuation, actual adverse effects, needless holds, timing and communication/compute/human burden. If conventional revalidation wins or matches EA, preserve that as a scientifically valuable result. Do not artificially weaken normal controls to make EA look helpful.
+Measure proper completion, false continuation, actual adverse effects, needless holds, timing and communication/compute/human burden. If conventional revalidation wins or matches EA under prospectively matched information, preparation, adaptation opportunities and full burden, preserve that as a scientifically valuable result. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change. Do not artificially weaken normal controls to make EA look helpful.
 
 ## Next external review question
 

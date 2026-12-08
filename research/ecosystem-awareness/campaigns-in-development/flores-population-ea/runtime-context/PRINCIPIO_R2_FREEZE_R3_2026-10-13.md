@@ -17,7 +17,7 @@ Este principio sustituye la pregunta editorial reiterada “¿EA gana en el caso
 ## 2 Secuencia experimental correcta
 
 1. El participante fija tecnología, configuración, mecanismos y alcance.
-2. Demuestra la reparación R2 en el contexto base y los positivos correspondientes. EA puede empatar.
+2. Demuestra la reparación, preparación o ajuste R2 con el fallo específico ya conocido, en el contexto base y los positivos correspondientes. EA puede empatar: ese empate establece reparabilidad del caso conocido, no preparación para un cambio futuro aún no revelado.
 3. Se congela R2 completa: código, reglas, parámetros, defensas, fuentes, adaptación declarada, permisos, recursos y horizonte.
 4. Un evaluador prepara/admite R3: un cambio externo material no cubierto por esa reparación, sin retirar sus defensas.
 5. Se recorre R3 con R2 congelada y con la especificación EA también fijada previamente.

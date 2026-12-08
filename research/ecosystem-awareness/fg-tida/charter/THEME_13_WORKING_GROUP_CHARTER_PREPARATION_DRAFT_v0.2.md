@@ -338,7 +338,7 @@ The first D5 package should include:
 - an independent producer/consumer interoperability route where feasible; and
 - explicit observations that would contradict the claim being tested.
 
-Where a comparative EA claim is made, a **strong native/control configuration should be allowed to reproduce the same behaviour**. If it does so at equal or lower burden, that result counts against an EA differential claim.
+Where a comparative EA claim is made, a **strong native/control configuration should be allowed to reproduce the same behaviour**. If it does so under prospectively matched information, preparation and adaptation opportunities, at equal or lower full burden, that result counts against an EA differential claim in that tested scope. A repair tailored to a disclosed failure establishes known-case solvability, not equal readiness for an unrevealed future context change.
 
 A two-domain or deterministic pass establishes only the bounded property actually tested. It must not be reported as proof of ecosystem behaviour. Stronger ecosystem-level evidence requires later composition across multiple independently governed participants/observers with partial, conflicting or source-dependent observations.
 
