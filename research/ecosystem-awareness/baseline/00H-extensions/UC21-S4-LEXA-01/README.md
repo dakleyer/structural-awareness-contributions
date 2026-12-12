@@ -2,6 +2,8 @@
 
 **Status:** Public research note v0.1, 12 December 2026. Author-proposed comparative framing by Iván Abril Palma (Tegrity.AI / The Integral Management Society). This is an invitation to develop a study, not a jointly reviewed protocol, a report of experimental results, an amendment to the controlled Ecosystem Awareness corpus, or an FG-TIDA adopted output.
 
+**Publication-batch placement:** Supporting public research note for the UC21 publication campaign's B5 (Lexa/S4) workstream, in the designated `baseline/00H-extensions/UC21-S4-LEXA-01/` subfolder. It does not replace P-09 (private email), P-09A (joint review brief), or any of the public B1–B4 outputs. The proposed `JOINT_COMPARATIVE_PROTOCOL_UC21_S4_LEXA_v0.1_DRAFT.md` remains an internal draft and has not been published in this directory.
+
 ## Research question and value
 
 When a context change makes a previously adequate local answer or correction insufficient for a wider decision, how can the responsible institution keep the unresolved question visible, obtain the right evidence, and ensure the next action has the right authority?
