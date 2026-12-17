@@ -13,7 +13,7 @@ If the answer is yes, hold one truck. If the answer is no, let the convoy go. Ei
 
 The result below is exact for the information a check reveals. The proposed link to everyday human judgment is testable on matched cases. The hardest part of monitoring is what happens when nobody raises a flag.
 
-[Field protocol and live observations](PROTOCOL.md) · [Executable checks](check.py) · [Research record and sources](#research-record)
+[The Human Side of AI · three checks and five figures](THE_HUMAN_SIDE_OF_AI.md) · [Field protocol and live observations](PROTOCOL.md) · [Executable checks](check.py) · [Research record and sources](#research-record)
 
 ## 1. What is the human contribution?
 
