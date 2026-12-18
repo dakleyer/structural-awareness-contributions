@@ -975,7 +975,7 @@ F1, F2 where the human channel is an acquisition pathway, F3, F5, F6, F7, F9.
 
 Boundary
 
-Human oversight owns human capacity and intervention. EA consumes human-capacity state as one dependency among many. Human approval does not retroactively validate an upstream world model. Repeated escalation, review and evidence requests also consume finite human attention in the extended human-agent system; EA may therefore identify the human channel itself as capacity-binding or Type-1-amplifying without taking ownership of the human decision.
+Human oversight owns human capacity and intervention. EA consumes human-capacity state as one dependency among many. Human approval does not retroactively validate an upstream world model. Repeated escalation, review and evidence requests also consume finite human attention in the extended human-agent system; EA may therefore identify the human channel itself as capacity-binding or Type-1-amplifying without taking ownership of the human decision. Where a human-review profile uses them, distinguish evidence available, evidence presented, human notice and assessed comprehension; presentation or notice alone does not establish comprehension. Keep the recorded decision, execution acknowledgement, confirmed intervention and independently observed effect separate.
 
 &nbsp;
 
