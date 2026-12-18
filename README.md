@@ -1,5 +1,21 @@
 # Structural Awareness Programme
 
+
+Local checks can pass while a joint decision is still unjustified. Two bookings can each look valid and still commit the same capacity twice. Structural Awareness studies what an agent needs to know before acting when evidence, authority or context changes.
+
+| Start with | What you will find |
+| --- | --- |
+| [Understand the architecture](architectural-contributions/ecosystem-positioning/README.md#one-page-reading-route) | How the programme relates evidence, changing context and control to a particular decision. |
+| [Explore cases and evidence](research/ecosystem-awareness/DDS_CANONICAL_METHOD_INDEX_v0.1.md#cases-method-and-evidence) | UC21, the UC20 Human Intelligence Lab and comparisons with stated conditions and limits. |
+| [Read the papers](research/structural-awareness/publications/PUBLICATIONS.md#current-english-editions) | The seven current English articles and the supplement to P4, with PDFs and editable files. |
+| [Follow the FG-TIDA contributions](research/ecosystem-awareness/fg-tida/provenance/05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.md) | The contributions, where they were filed and the responses recorded in the public discussion. |
+
+[Contribute](CONTRIBUTING.md) · [Current review and incorporation queue](research/ecosystem-awareness/WORKPLAN.md#current-incorporation-queue) · [Licence](LICENSE.md)
+
+<details>
+<summary>Programme background, full navigation and earlier material</summary>
+
+
 ## Mathematical and functional plausibility — current reading route
 
 Read [**00M v0.8 — A/B/C/D semantics and mathematical plausibility**](./research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md) first, then [**00N v0.7 — Can Ecosystem Awareness Work?**](./research/ecosystem-awareness/baseline/00N_FROM_MECHANISM_TO_REQUIREMENTS_SCIENTIFIC_PLAUSIBILITY_v0.7_RESEARCH_NOTE.md). The first note defines the canonical A/B/C/D semantics for this corpus and examines four mathematical tasks; the second connects the mechanism to the existing requirements through conditional scientific plausibility. These are research notes for review, not proofs of engineering feasibility, prevention, compliance or a TRL award. Publication does not silently amend a frozen requirement or replace an older controlled source.
@@ -337,3 +353,5 @@ Research architecture and programme coordination.
 ## Research articles
 
 [Read the publication programme](research/structural-awareness/publications/PUBLICATIONS.md): complete papers on interface sufficiency, decision validity, requalification, information acquisition and human contribution, with their editable sources and revision record.
+
+</details>

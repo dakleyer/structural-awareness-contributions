@@ -6,7 +6,7 @@
       "source": "research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md",
       "raw_target": "./PUBLICATION_MANIFEST.json",
       "expected_occurrences": 2,
-      "source_text_sha256_lf": "470a4ebaea979eb1d5502525c854f348229b49a84b263092deb1e5665c48e6f8",
+      "source_text_sha256_lf": "3ad4742b0f05516706bd7f1004b72617ff6db6547f034043154680d6ec4042fb",
       "source_relative_base": "research/ecosystem-awareness/baseline/04_INPUT_INTERFACE_CONTRACT",
       "receiver_text_sha256_lf": "340264dd70df9ec49a13d45167b80189e6ac5c8ce2eb97d395edc98b4057ed54",
       "qualification": "Preserved 101/102 before/after source-relative citation; upstream added two incorporated-reading paragraphs outside the quoted contexts; owner-authorized wave 1-2 appends a receiving-review receipt outside the preserved contexts, with the same two occurrences and receiver",

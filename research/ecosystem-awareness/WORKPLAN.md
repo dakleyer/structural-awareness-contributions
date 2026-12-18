@@ -1,5 +1,25 @@
 # Ecosystem Awareness / Positioning — Living Workplan
 
+
+## Current incorporation queue
+
+Use this list to locate the next decision. The owning VNext holds the literal proposal. GitHub holds branch dependencies, diffs and verification. The [dated change register](../../governance/review/change-priorities-2026-10-06/priorities.json) preserves the historical decisions.
+
+| Work item | Current disposition | Next decision and source |
+| --- | --- | --- |
+| **TAX26-04 · IF-S6 human review** | Incorporated in the reindexing wave | [Read the application receipt](baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md#tax26-04--make-human-review-evidence-interpretable-at-if-s6). |
+| **Requirements · 43–45** | Prepared as one content and identity packet | Select the maintained Requirements edition and check the receiving interfaces together. [Document control adjudication](../../DOCUMENT_CONTROL.md#1411-completed-review-unit-adjudication--25-october-2026). |
+| **DDS · UC4/CDA follow-up** | Revised internal unit 30 awaiting decision | Recheck the October text against the current UC21 entry and the December S4 notes before selecting the paragraph. [Unit 30 and source reconciliation](../../DOCUMENT_CONTROL.md#1411-completed-review-unit-adjudication--25-october-2026). |
+| **DDS contributions · PR 18** | Twenty matching IDs and titles; six branch-only candidates | Review DDS-PC-021–026 in a separate packet and resolve the branch conflict against the maintained register. [PR 18](https://github.com/dakleyer/structural-awareness-contributions/pull/18) · [Current register](DDS_POTENTIAL_CONTRIBUTIONS_REGISTER_v0.1.md). |
+| **ACC · dependent PRs** | Open review | Review the parent chain before selecting a child change. Start with the [incremental review](https://github.com/dakleyer/structural-awareness-contributions/pull/58) and [the joint and exact evidence change](https://github.com/dakleyer/structural-awareness-contributions/pull/107). |
+| **Human contribution · 01K-A03** | Draft research note | Compare the statistical bridge with the [current UC20 Lab](baseline/01K-extensions/UC20-Human-Intelligence-Lab/README.md) and agree on its measurement scope. [PR 108](https://github.com/dakleyer/structural-awareness-contributions/pull/108). |
+| **Official UC21 entries · E145R and E146R** | Prepared for the external maintainers | Verify the current official index and PR before an external decision. [Official index](https://github.com/fg-tida-wg0/use-cases) · [Official PR 22](https://github.com/fg-tida-wg0/use-cases/pull/22). |
+| **Document control · AP3-09** | Separate workflow decision | Review the prepared change from the presentation writer to a manual candidate generator. [Document control](../../DOCUMENT_CONTROL.md#18-action-plan-30-first-wave-execution--26-october-2026). |
+
+<details>
+<summary>Detailed workplan and earlier status reviews</summary>
+
+
 <!-- DDS terminology revision 1 (2026-10-07): Stage A/B/C only; source scientific version and evidence unchanged. -->
 
 > **A/B/C/D semantic reference.** [00M §1 — canonical A/B/C/D definitions](baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#abcd-canonical) governs these process-relative roles. A known assessable option left unused is B; C requires a grounded but uncharacterized exploration avenue; D requires an effective evaluation barrier. This reference does not rename local test arms, change requirements or revalidate recorded proofs/results.
@@ -462,3 +482,5 @@ Before adding a new canonical document or modifying a current one, answer four q
 4. **What older public text must remain preserved after the change?**
 
 If those four answers are not explicit, the change should remain a draft/change proposal rather than being merged into the canonical route.
+
+</details>

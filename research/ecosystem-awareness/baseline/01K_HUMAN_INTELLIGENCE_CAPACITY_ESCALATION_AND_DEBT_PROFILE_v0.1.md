@@ -1,5 +1,7 @@
 # Annex 01K — Human Capacity / Human Intelligence Debt
 
+**Related research.** The [UC20 Human Intelligence Lab](01K-extensions/UC20-Human-Intelligence-Lab/README.md) follows a human contribution from the distinction it adds to the decision it can change. Its case, field protocol and constructed checks complement the qualified-capacity profile below.
+
 **Status:** additive public working extension, v0.2, 6 October 2026. This is an **Ecosystem Positioning-related Human Capacity / Human Intelligence Debt extension hosted in the EA folder for lineage and routing**. It remains outside the EA core, outside the controlled/frozen EA baseline and outside the semantic ownership of Ecosystem Signalling, Regime Awareness, MSCA or Repositioning. It does not define a universal cognitive metric, a staffing standard, a mandatory human-in-the-loop architecture, an ITU-T deliverable or an adopted FG-TIDA requirement.
 
 **Source-of-truth boundary:** this annex does not invent a second Human Intelligence Debt theory. It imports the Human Intelligence Debt / Human Intelligence Gap research line published by Tegrity.AI and The Integral Management Society, then exposes bounded interfaces by which Ecosystem Positioning, Human Escalation, Signalling/EHD, MSCA Operation/Repositioning and organisational architecture work may consume that research without changing its claim status.

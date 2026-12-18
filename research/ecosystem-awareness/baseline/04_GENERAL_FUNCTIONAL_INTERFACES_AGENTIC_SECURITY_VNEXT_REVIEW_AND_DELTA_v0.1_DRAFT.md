@@ -780,31 +780,7 @@ The two visible ./PUBLICATION_MANIFEST.json strings inside the preserved 101/102
 
 ### TAX26-04 — Make human-review evidence interpretable at IF-S6
 
-**Status:** PROPOSED, NOT APPLIED. **Priority:** First. **Expected positive impact:** High. **Risk:** Low. **Effort:** Low.
-
-**Current source/location:** [research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md](https://github.com/dakleyer/structural-awareness-contributions/blob/1b5a07f916d3f65cf467628e2bec5b13b769a029/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md#L978) · IF-S6, Boundary. Source blob `02f4c9712d1b4be76a7c18a98452ee133a069661`. The complete old passage below matches once in this baseline; no source change is made by this card.
-
-**Finding and benefit:** The current evidence-considered input and outcome/reconciliation input are too compressed to explain what was actually observed. Expand their reading without adding mandatory EHD fields or changing interface payloads.
-
-**Evidence:** https://github.com/FG-TIDA/themes/issues/16#issuecomment-6302053285 ; https://github.com/FG-TIDA/themes/issues/16#issuecomment-5715075656
-
-**Risk and cost:** The receiving reader must retain the source's case/profile/time/authority limits. The edit is prose only; an implementer must not turn its distinctions into a new mandatory schema or silently regrade historical evidence. Effort includes checking current source, related dictionary/interface/reader passages and all incoming links. No repeated campaign or runtime migration is needed for this exact pair.
-
-**Dependencies / order:** No source-schema, oracle or frozen-result change. Apply only after Iván selects this literal pair.
-
-**Texto antes — complete current passage**
-
-````markdown
-Human oversight owns human capacity and intervention. EA consumes human-capacity state as one dependency among many. Human approval does not retroactively validate an upstream world model. Repeated escalation, review and evidence requests also consume finite human attention in the extended human-agent system; EA may therefore identify the human channel itself as capacity-binding or Type-1-amplifying without taking ownership of the human decision.
-````
-
-**Texto después — complete proposed passage**
-
-````markdown
-Human oversight owns human capacity and intervention. EA consumes human-capacity state as one dependency among many. Human approval does not retroactively validate an upstream world model. Repeated escalation, review and evidence requests also consume finite human attention in the extended human-agent system; EA may therefore identify the human channel itself as capacity-binding or Type-1-amplifying without taking ownership of the human decision. Where a human-review profile uses them, distinguish evidence available, evidence presented, human notice and assessed comprehension; presentation or notice alone does not establish comprehension. Keep the recorded decision, execution acknowledgement, confirmed intervention and independently observed effect separate.
-````
-
-**Acceptance and Iván's decision:** Promote only on Iván's GO naming this pair or its explicitly selected wave. Reconfirm literal old-text uniqueness and the owning source version, preserve the exact predecessor, apply this replacement only, and verify the full inverse/diff, related reader/consumer routes and public readback. The original source, frozen cases, all other bytes, enums, schemas, outputs and history remain unchanged. This audit does not supply that incorporation GO.
+**Incorporation receipt — 18 December 2026.** The selected editorial pair distinguishes evidence availability, presentation, notice and comprehension, and separates the recorded decision, execution acknowledgement, confirmed intervention and observed effect. The approved addition is incorporated in [the IF-S6 source](04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md#if-s6--human-oversight--intervention-capacity). The [complete before/after record](https://github.com/dakleyer/structural-awareness-contributions/blob/a6571251e2aa82f4eb00bae36fd4687e80921c9d/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_VNEXT_REVIEW_AND_DELTA_v0.1_DRAFT.md#tax26-04--make-human-review-evidence-interpretable-at-if-s6) remains available at the review cut.
 
 ### TAX26-05 — Scope the meaning of appraisal at IF-S5
 

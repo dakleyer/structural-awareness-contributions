@@ -1,5 +1,22 @@
 # Deployment Differential Study (DDS) — Canonical Method Index v0.1
 
+
+## Cases, method and evidence
+
+A Deployment Differential Study compares how different approaches handle a defined decision. Read the case and the comparison conditions before interpreting an outcome.
+
+| Start with | Evidence you can inspect | What it covers |
+| --- | --- | --- |
+| **UC21 — When the controls work but the system fails** | [Current UC21 reading route](#11-reader-route-from-cases-to-studies-and-results) · [Public case discussion](https://github.com/fg-tida-wg0/use-cases/issues/21) | Objectives, six Challenges, recorded studies and results under their own conditions. |
+| **R01 and S4 — A financial adjustment changes scope** | [Research note and reproducible checks](baseline/00H-extensions/UC21-S4-R01-01/README.md) · [Related 00H extensions](baseline/00H-extensions/README.md) | Constructed Stage A comparisons of what can be carried from one case to another. |
+| **UC20 — A human notices a shared dependency** | [Human Intelligence Lab](baseline/01K-extensions/UC20-Human-Intelligence-Lab/README.md) · [Field protocol](baseline/01K-extensions/UC20-Human-Intelligence-Lab/PROTOCOL.md) | Constructed examples and checks, with a protocol for later evaluation. |
+
+[Read the method and its stages](#1-one-method-three-stages) · [Compare known-case repair and prospective readiness](#ex-ante-comparison-discipline-for-differential-findings-23-october-2026) · [Browse registered studies](campaigns-in-development/INDEX.md)
+
+<details>
+<summary>Full DDS method, evidence routes, source history and review references</summary>
+
+
 > **Research-candidate register — 12 October 2026:** [DDS potential contributions and source register](./DDS_POTENTIAL_CONTRIBUTIONS_REGISTER_v0.1.md) collects proposed additions from the mathematical and other article-review initiatives, with strong comparators, development obligations and source links. It is a supporting research backlog, not a new method authority or an admitted Stage result.
 
 **Status:** canonical working method router for the Ecosystem Awareness research corpus; not an adopted standard, certification scheme, assurance opinion or claim of product superiority.  
@@ -540,3 +557,6 @@ This is only **Stage A candidate research documentation in development**. Source
 The owner-directed 12–13 Oct [Flores research-approach pivot](./campaigns-in-development/flores-population-ea/APPROACH_DRIFT_2026-10-12_13.md) retains **two different prospective Stage A receiving tests within one campaign**: (i) the preferred [one-point UC17-08 native-to-consumer semantic mapping change](./campaigns-in-development/flores-population-ea/PRIMARY_TRIAL_PROTOCOL_DRAFT_v0.1.md) and (ii) the corrected [P0→P3 receiver-proof-sufficiency technical component](./campaigns-in-development/flores-population-ea/technical/TECHNICAL_INDEX.md). The [second audit](./campaigns-in-development/flores-population-ea/TECHNICAL_INTEGRATION_AUDIT_2026-10-13.md) details 13 proposed gates, B2 parity, a tautological mock two-world check and corrected reproduction commands. One experiment's mocks, results, source key or hidden oracles **must not** be inherited by the other; no real R3 or EA superiority is established.
 
 [Six original Library source readable-text extracts](./campaigns-in-development/flores-population-ea/history/recovered-text/RECOVERY_MANIFEST.json) now supplement the unchanged earlier summaries. The separate [technical archival ledger](./campaigns-in-development/flores-population-ea/technical/HISTORY_AND_REPRODUCTION.md) reports SHA-256 verified from private originals in another working runtime, **not rehashed in this audit and not published as public ZIP binaries**. These custody states are preserved without changing the canonical DDS method or granting scientific Stage A acceptance.
+
+
+</details>
