@@ -7682,15 +7682,15 @@
       },
       {
         "file": "readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.docx",
-        "bytes": 2318884,
-        "sha256": "57174bb562c57ba531b5baf048d5abf696751d25f32616ae39a77fad8a77fdfa",
-        "git_blob": "ee498ab471ac51cee5124de94b56521adac4faa7"
+        "bytes": 2318881,
+        "sha256": "a806c2181851a0fe119ea693e8cd48ceb94cbda03726bf626296f9c716d6ff04",
+        "git_blob": "086453e3b72fbc4791054678c7f547eadfafea2b"
       },
       {
         "file": "readable-edition/A4-S1_Local_Compatibility_Global_Admissibility_UC21_v0.12_Readable.pdf",
-        "bytes": 1135513,
-        "sha256": "3f0ba74753411137c34b5e4284db6274ea077b4d8bd85602a8939a24de595c85",
-        "git_blob": "92444ef59cce82e86f3a6f98abd34ab1e39ff8cd"
+        "bytes": 1135662,
+        "sha256": "4a0479466696010fda00b12c1bd30f022f172cca013814083b698ccd61709f22",
+        "git_blob": "d771666a936caa3d02ec195bdb12e8cea3b338bf"
       },
       {
         "file": "readable-edition/P5-R1_Information_Acquisition_Frontiers_v0.13_Readable.docx",
