@@ -13,6 +13,8 @@ import xml.etree.ElementTree as ET
 import zipfile
 from pathlib import Path
 
+from check_corpus_index import main as check_corpus_index
+
 ROOT = Path(__file__).resolve().parents[1]
 MARKDOWN_LINK = re.compile(r"!?\[[^\]]*\]\(([^)]+)\)")
 HTML_LINK = re.compile(r"<(?:a|img)\s+[^>]*(?:href|src)=[\"']([^\"']+)", re.I)
@@ -165,6 +167,9 @@ def check_document_links(root: Path):
 
 
 def main() -> int:
+    if check_corpus_index([]):
+        return 1
+
     errors, checked_links, historical_links = check_document_links(ROOT)
 
     if not ARCHITECTURE.exists():

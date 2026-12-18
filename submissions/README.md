@@ -3,7 +3,7 @@
 > **Navigation:** [Iván Abril Palma](https://github.com/dakleyer/dakleyer) → [Structural Awareness](https://github.com/dakleyer/structural-awareness-contributions) → **Public submissions and contributions**
 
 
-This library contains material already transmitted to, acknowledged by or publicly discussed within United Nations and ITU technical processes. The repository is public for review and traceability; each package retains its own status and attribution limits.
+This library brings together contributions to United Nations and ITU technical processes and the NIST draft open for external review. Each row gives the stage that the public record supports.
 
 | Route | Contribution | Included record | Procedural status |
 |---|---|---|---|
@@ -11,7 +11,6 @@ This library contains material already transmitted to, acknowledged by or public
 | [UN CSTD Data Governance](./un-cstd-data-governance/2026-outside-sampling-frame/) | Information Outside the Readiness Sampling Frame | Editable Word and exact PDF sent | Received after the input period; no acceptance, clearance or participation claim |
 | [ITU-T FG-AI4SSC](./itu-fg-ai4ssc/FGAI4SSC-I-097/) | Minimum Sufficient Control | Word and PDF submitted | Received and posted by the Secretariat as `FGAI4SSC-I-097`; no adoption or endorsement claim |
 | [ITU-T FG-TIDA](./itu-fg-tida/2026-theme-contributions/) | Five Ecosystem Awareness inputs P1–P5, plus Theme #13/#16 discussion | [D2 work and attribution record](./itu-fg-tida/2026-theme-contributions/ECOSYSTEM_AWARENESS_D2_WORK_COMMUNITY_ATTRIBUTION_v0.2.md) and preserved supporting histories | Five DataTracker records marked Submitted on 26 November 2026; separate public comments retain their own status; no adoption claim |
-
 | [NIST AI 200-2](./nist-ai-200-2/2026-public-comment/) | Compositional Evidence Sufficiency and Multi-Scenario TEVV for Composed and Agentic Systems | Public Markdown verification mirror of v0.10 | Public pre-submission draft for external review; not yet a NIST submission or adopted text |
 
 ## Release controls
