@@ -1,3 +1,23 @@
+# Ecosystem Awareness — canonical corpus
+
+
+Ecosystem Awareness asks whether the available evidence supports a particular decision under its current conditions. Start with the question you need to answer.
+
+| Question | Start here |
+| --- | --- |
+| What do A, B, C and D mean for a decision? | [00M — A/B/C/D and mathematical plausibility](00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md) |
+| How does the mechanism connect to requirements? | [00N — From mechanism to requirements](00N_FROM_MECHANISM_TO_REQUIREMENTS_SCIENTIFIC_PLAUSIBILITY_v0.7_RESEARCH_NOTE.md) |
+| How do components exchange usable evidence? | [04 — General functional interfaces](04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md) |
+| What has been exercised in a case? | [DDS cases, method and evidence](../DDS_CANONICAL_METHOD_INDEX_v0.1.md#cases-method-and-evidence) |
+| How do I identify the maintained source and its predecessors? | [Canonical corpus manifest](CANONICAL_CORPUS_MANIFEST.md) |
+
+## Human capacity and contribution
+
+[01K — Human Capacity and Human Intelligence Debt](01K_HUMAN_INTELLIGENCE_CAPACITY_ESCALATION_AND_DEBT_PROFILE_v0.1.md) explains when a qualified human response can affect a decision in time. The [UC20 Human Intelligence Lab](01K-extensions/UC20-Human-Intelligence-Lab/README.md) examines a different question: whether a human contribution adds a distinction the receiving decision needs. The Lab links its constructed examples, field protocol and checks.
+
+<details>
+<summary>Full corpus catalogue, research lineage and review history</summary>
+
 > **Nota de revisión — 6 de octubre de 2026.** Texto existente conservado. [Única VNext de este README](./README_VNext.md); revisión de relaciones y lectura aún parcial. [Procedimiento](../../../governance/CORPUS_REVIEW_PROCEDURE_2026-10-06.md).
 
 # Ecosystem Awareness — canonical corpus
@@ -371,3 +391,5 @@ The [Requirements working successor](./00_REQUIREMENTS_WORKING_SUCCESSOR_2026-10
 
 The [complete earlier 00J edition](https://github.com/dakleyer/structural-awareness-contributions/blob/cb10aca3c9cb2d4281e0ed056c60643f305596ac/research/ecosystem-awareness/baseline/00J_FAILURE_MODE_RIGHTS_PROVENANCE_INVERSION_THE_AUTHOR_PAYS_FOR_THEIR_OWN_WORK_v0.1_DRAFT.md) preserves its original source-policy record, non-curative human approval control, material-handoff metric and reconstructable repair definition. It is an antecedent, including its superseded sufficiency language. The maintained [00J family profile](./00J_CASE_STUDY_EXTENSIBILITY_PROFILE_v0.1.md) identifies any selected successor controls and keeps handoff, branch and final-decision populations distinct. Existing00J, Panodyssey and frozen traversal records retain their own scopes and results.
 
+
+</details>
