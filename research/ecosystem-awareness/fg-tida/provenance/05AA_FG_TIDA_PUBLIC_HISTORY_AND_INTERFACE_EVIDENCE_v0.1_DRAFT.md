@@ -1,6 +1,6 @@
 # 05AA — Ecosystem Awareness & Qualified Reliance: Public FG-TIDA History, Interfaces & Attribution Record
 
-[**Technical contributions by thread · 633 records**](#technical-contributions-by-thread--19-december-2026)
+[**Technical contributions by thread · 449 records in scope**](#technical-contributions-by-thread--19-december-2026)
 
 **Editorial reading path:** [English reading edition (source)](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.md) · [designed PDF (JubAp Executive Edition)](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.pdf) · [149 dated proposer entries (29 Aug–5 Dec)](./FG_TIDA_TEGRITY_PUBLIC_SEQUENCE_2026-08-29_TO_2026-12-05.md) · [501-object public author/date ledger](./FG_TIDA_501_PUBLIC_OBJECTS_AUTHOR_DATE_LEDGER_2026-12-05_DRAFT.md).
 
@@ -20,7 +20,7 @@ Across four months of open technical exchange in ITU-T FG-TIDA, participants acr
 | **Native working-group interfaces** | P2–P5 put scoped questions before WG2, the proposed control plane, WG1 and WG0; the map also reaches discovery and other source-owned themes. | [Xinghua proposed WG1 assessment-to-use wording](https://github.com/fg-tida-wg1/wg1-cdra-ra-aai/pull/2#issuecomment-6970268782); [Mohamed opened WG2 coordination](https://github.com/fg-tida-wg2/wg2-ibea-charter/issues/7); [Laurent recorded a three-case native-object comparison](https://github.com/FG-TIDA/themes/issues/60#issuecomment-6920318845). The specific producer, receiver and decision boundaries appear below. |
 | **Cases, tests and industry input** | UC21 exercises failure after a change of context or unresolved dependency; separate UC72 carries Panodyssey’s rights and identity facts. Technical exchanges also turned qualification into a matrix and a test against existing mechanisms. | [Mark supplied a hypothetical banking extension](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-7243037185); [Alexandre confirmed Panodyssey source facts](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-6192128304); [Oleksii published matrix v0.2](https://github.com/FG-TIDA/themes/issues/13#issuecomment-5783505043); [Henk supplied the RATS/RFC 9334 comparator](https://github.com/FG-TIDA/themes/issues/22#issuecomment-6148093573). |
 
-**The evidence behind this map:** [P1–P5 and their annexes](../../../../submissions/itu-fg-tida/2026-theme-contributions/ECOSYSTEM_AWARENESS_D2_WORK_COMMUNITY_ATTRIBUTION_v0.2.md) document the five filed routes. The [dated 501-object index](./FG_TIDA_DISCUSSION_LINK_INDEX_2026-11-29.md) covers 355 objects exhaustively in Themes #13, #16, #17, UC20 and UC21, plus 146 selected cross-thread objects; its [author/date ledger](./FG_TIDA_501_PUBLIC_OBJECTS_AUTHOR_DATE_LEDGER_2026-12-05_DRAFT.md) leads to each original. These are objects in a selected public conversation, authored by different people. The outcome map above selects traceable changes from that wider record; it does not pretend every object is a separate adopted contribution.
+**The evidence behind this map:** [P1–P5 and their annexes](../../../../submissions/itu-fg-tida/2026-theme-contributions/ECOSYSTEM_AWARENESS_D2_WORK_COMMUNITY_ATTRIBUTION_v0.2.md) document the five filed routes. The [technical count](#technical-contributions-by-thread--19-december-2026) links each thread to its supporting records.
 
 ## Interface map: what each group supplies and receives
 
@@ -89,7 +89,7 @@ Naming contributors below records their evidenced public technical roles without
 
 ## Technical contributions by thread · 19 December 2026
 
-**633 public records** at 10:00 UTC. The [November ledger](./FG_TIDA_501_PUBLIC_OBJECTS_AUTHOR_DATE_LEDGER_2026-12-05_DRAFT.md) supplies 501 records. The additions below include 131 distinct comments and the UC72 opening. Coverage includes replies by all participants. Each linked record carries its own author and date.
+**449 technical records in scope** as of 19 December 2026, 10:00 UTC. The count combines 208 records from four complete threads, 49 selected Theme 16 records and 192 records from other sources. Each linked entry retains its original author and date.
 
 | Scope | Records | Coverage |
 |---|---:|---|
@@ -97,12 +97,13 @@ Naming contributors below records their evidenced public technical roles without
 | [UC20](https://github.com/fg-tida-wg0/use-cases/issues/20) | 40 | Entire thread · review and attribution |
 | [UC21](https://github.com/fg-tida-wg0/use-cases/issues/21) | 86 | Entire thread · systemic risk |
 | [UC72](https://github.com/fg-tida-wg0/use-cases/issues/72) | 3 | Entire thread · rights evidence |
-| Theme 16 | 233 | Classified below |
-| Other threads and records | 192 | 151 historical records, 36 WG2 comments and 5 cross-references |
+| Theme 16 · selected | 49 | 32 EA interfaces + 6 EA × HID + 7 HID + 4 UC20 attribution |
+| Other threads and records | 192 | 151 from the November ledger (5 Theme 17 + 146 selected records), 36 WG2 comments and 5 additional cross-references |
+| **Total in scope** | **449** | **208 + 49 + 192** |
 
 ### Theme 16 · operational human oversight
 
-Each entry has one primary reading route. The joint EA × HID route covers how dependencies, fragmented evidence or changed context affect human capacity and the work of reconstructing information. The escalation route covers intervention triggers, routing, authority and response windows without a separate EA or HID attribution. General oversight remains visible separately. This topical reading replaces the historical 49/129 split for current navigation. It does not infer authorship from subject matter.
+The four technical categories below contribute 49 records. The remaining 184 entries comprise 27 on escalation and routing and 157 on general oversight and coordination. They remain available for context. Each entry appears in one category.
 
 <details>
 <summary>EA × HID · 6</summary>
@@ -126,16 +127,18 @@ Each entry has one primary reading route. The joint EA × HID route covers how d
 </details>
 
 <details>
-<summary>Escalation and intervention routing · 27</summary>
-
-[5461859516](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5461859516) · [5469262172](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5469262172) · [5470868923](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5470868923) · [5474667946](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5474667946) · [5479006191](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5479006191) · [5481260673](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5481260673) · [5658407234](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5658407234) · [5664902992](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5664902992) · [5748998508](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5748998508) · [5874232929](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5874232929) · [5888477279](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5888477279) · [5915659362](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5915659362) · [6191971870](https://github.com/FG-TIDA/themes/issues/16#issuecomment-6191971870) · [6218689009](https://github.com/FG-TIDA/themes/issues/16#issuecomment-6218689009) · [6382730127](https://github.com/FG-TIDA/themes/issues/16#issuecomment-6382730127) · [6614159103](https://github.com/FG-TIDA/themes/issues/16#issuecomment-6614159103) · [7129630034](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7129630034) · [7178315246](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7178315246) · [7179541655](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7179541655) · [7187534013](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7187534013) · [7194234746](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7194234746) · [7379791768](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7379791768) · [7436559837](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7436559837) · [7770879579](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7770879579) · [7770994460](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7770994460) · [7773068867](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7773068867) · [7816955451](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7816955451)
-
-</details>
-
-<details>
 <summary>Review attribution and UC20 · 4</summary>
 
 [5900298927](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5900298927) · [5900410059](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5900410059) · [5900748338](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5900748338) · [5977869055](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5977869055)
+
+</details>
+
+#### Context only · 184 entries outside the technical count
+
+<details>
+<summary>Escalation and intervention routing · 27</summary>
+
+[5461859516](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5461859516) · [5469262172](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5469262172) · [5470868923](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5470868923) · [5474667946](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5474667946) · [5479006191](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5479006191) · [5481260673](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5481260673) · [5658407234](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5658407234) · [5664902992](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5664902992) · [5748998508](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5748998508) · [5874232929](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5874232929) · [5888477279](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5888477279) · [5915659362](https://github.com/FG-TIDA/themes/issues/16#issuecomment-5915659362) · [6191971870](https://github.com/FG-TIDA/themes/issues/16#issuecomment-6191971870) · [6218689009](https://github.com/FG-TIDA/themes/issues/16#issuecomment-6218689009) · [6382730127](https://github.com/FG-TIDA/themes/issues/16#issuecomment-6382730127) · [6614159103](https://github.com/FG-TIDA/themes/issues/16#issuecomment-6614159103) · [7129630034](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7129630034) · [7178315246](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7178315246) · [7179541655](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7179541655) · [7187534013](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7187534013) · [7194234746](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7194234746) · [7379791768](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7379791768) · [7436559837](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7436559837) · [7770879579](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7770879579) · [7770994460](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7770994460) · [7773068867](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7773068867) · [7816955451](https://github.com/FG-TIDA/themes/issues/16#issuecomment-7816955451)
 
 </details>
 
@@ -146,9 +149,9 @@ Each entry has one primary reading route. The joint EA × HID route covers how d
 
 </details>
 
-### Additions to the November inventory
+### Source inventory · 633 records including context
 
-The links below point back to the same records counted above. Comment IDs survive repository transfers. The scope expands to include UC72 and WG2. The increase therefore includes previously uncovered material.
+The [November ledger](./FG_TIDA_501_PUBLIC_OBJECTS_AUTHOR_DATE_LEDGER_2026-12-05_DRAFT.md) contains 501 records. The links below identify 131 additional comments and the UC72 opening. The full inventory reconciles to 449 in scope plus 184 contextual records.
 
 <details>
 <summary>Theme 13 · +6</summary>
@@ -254,3 +257,7 @@ The 05A bridge filters the current architectural state; this 05AA supplies the p
 Preserve every source’s author, date, exact URL, status and commit. If a PR merges, a WG adopts a contribution, or the Paris Tuesday outcome is documented, append a dated status entry with a source instead of silently rewriting historical statements. P1–P5 submitted PDFs, frozen EA baselines and the dated 501 index retain their own controls. D1 cites this record for contribution provenance and interface work.
 
 </details>
+
+## Additional information · Counting method
+
+Earlier public versions cited 501 records from the 29 November inventory. That inventory included the full Theme 16 discussion because of its close integration with Theme 13, where the Ecosystem Awareness work took shape. This edition counts Theme 16 entries by topic and keeps escalation-only and general oversight discussions in the reference inventory.
