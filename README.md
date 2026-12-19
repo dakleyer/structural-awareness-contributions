@@ -10,7 +10,7 @@ Local checks can pass while a joint decision is still unjustified. Two bookings 
 | [Read the papers](research/structural-awareness/publications/PUBLICATIONS.md#current-english-editions) | The seven current English articles and the supplement to P4, with PDFs and editable files. |
 | [Follow the FG-TIDA contributions](research/ecosystem-awareness/fg-tida/provenance/05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.md) | The contributions, where they were filed and the responses recorded in the public discussion. |
 
-[Contribute](CONTRIBUTING.md) · [Current review and incorporation queue](research/ecosystem-awareness/WORKPLAN.md#current-incorporation-queue) · [Licence](LICENSE.md)
+[Browse the whole corpus](governance/CORPUS_INDEX.md) · [Contribute](CONTRIBUTING.md) · [Current review and incorporation queue](research/ecosystem-awareness/WORKPLAN.md#current-incorporation-queue) · [Licence](LICENSE.md)
 
 <details>
 <summary>Programme background, full navigation and earlier material</summary>
