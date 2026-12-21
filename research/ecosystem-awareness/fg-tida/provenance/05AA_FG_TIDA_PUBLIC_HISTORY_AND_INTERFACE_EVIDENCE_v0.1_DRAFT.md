@@ -1,5 +1,7 @@
 # 05AA — Ecosystem Awareness & Qualified Reliance: Public FG-TIDA History, Interfaces & Attribution Record
 
+**Last updated:** 21 December 2026 · **Evidence cut:** public discussions and filings checked through 19 December 2026.
+
 [**Technical impact by axis**](#technical-impact-by-axis) · [**Technical contributions by thread · 449 records in scope**](#technical-contributions-by-thread--19-december-2026)
 
 **Editorial reading path:** [English reading edition (source)](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.md) · [designed PDF (JubAp Executive Edition)](./05AA_TEGRITY_FG_TIDA_ARCHITECTURAL_IMPACT_READING_EDITION_2026-12-06.pdf) · [149 dated proposer entries (29 Aug–5 Dec)](./FG_TIDA_TEGRITY_PUBLIC_SEQUENCE_2026-08-29_TO_2026-12-05.md) · [501-object public author/date ledger](./FG_TIDA_501_PUBLIC_OBJECTS_AUTHOR_DATE_LEDGER_2026-12-05_DRAFT.md).
