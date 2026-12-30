@@ -1,0 +1,16 @@
+G18 dg-production ilumina Del billete que no se llegó a comprar a las cajas que alguien enderezó a mano, el recuento final deja parte de la historia fuera.
+G47 C63 ilustra El seguimiento en la planta permite buscar qué decisión retenía el trabajo de los demás.
+dg-production G47 contextualiza La encajonadora sitúa la intervención en la línea de producción donde debía tener efecto.
+C63 C38 contrasta La segunda entrega permite averiguar si el equipo aprendió a resolver la dificultad.
+C38 dg-transform sostiene El aprendizaje de un turno puede cambiar el modo en que se reparten las decisiones en toda la operación.
+dg-transform C82 origina Las incidencias de GEPLAN muestran dónde buscar dependencias que el diseño inicial no recogía.
+C82 G52 orienta El caso de proveedores muestra cómo relacionar una necesidad de campo con los documentos que la justifican.
+G52 C37 plantea Una corrección que exige decisiones de varias áreas puede requerir un encargo común.
+C37 C85 requiere La responsabilidad extraordinaria necesita una condición de salida tan precisa como la de entrada.
+C85 C70 revela El relevo permite identificar a quienes seguirán haciendo el trabajo cuando se retire el equipo de intervención.
+C70 dg-capability_cycle amplía Reconocer la aportación original deja abierta la cuestión de quién mantiene y adapta el conocimiento.
+dg-capability_cycle dg-federated_custody requiere Cuando la práctica pasa de un taller a otro, también hay que acordar qué puede compartir cada participante.
+dg-federated_custody G04 conecta Una exposición y un servicio de movilidad plantean una pregunta común sobre el alcance de las decisiones de cada participante.
+G04 G40 delimita El puente de Aurora permite observar cómo dos decisiones localmente justificadas llegan a ser incompatibles.
+G40 C80 exige El escenario del puente obliga a comprobar el paso efectivo de los vehículos de rescate.
+C80 G18 orienta Para saber si el servicio llegó a su destino hay que volver a lo que pudo hacer el usuario.
