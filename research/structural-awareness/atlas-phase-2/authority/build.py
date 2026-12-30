@@ -117,7 +117,7 @@ for k,(label,desc,limit,url,ids) in n.items():
     page(k+'.html',title(k),article,metadata={'@context':'https://schema.org','@type':'DefinedTerm','name':label,'termCode':k,'description':description(k),'url':canonical})
 put('atlas.json',js(dict(source_revision=rev,nodes=records,edges=edges,annotations=why,paths=paths,topics=t,sources=s,example=example)))
 sitemap('sitemap.xml',[k+'.html' for k in n]+['index.html','routes.html','az.html']+[d+x+'.html' for d in sites for x in ('','-map','-concepts')])
-md=['# Perspective Beyond · Fichas y fuentes','[Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
+md=['# Perspective Beyond · Fichas y fuentes','[Nueva Perspectiva y oficio · 19 fichas](voces.md) · [Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
 for k in list(cards)+[i for i in n if i not in cards]:
     md+=['## '+k,'### '+title(k),description(k)]
     if k in cards:md+=cards[k]['body']
@@ -141,3 +141,13 @@ for k in new:
     v=cards[k]
     doc.extend(['## '+k,'### '+v['title'],v['definition'],*v['body'],' · '.join(href(refs[z][1],refs[z][0]) for z in v['sources']),'\n'.join('- ['+b+'](#'+b.lower()+') · '+w for a,b,_,w in (l.split(' ',3) for l in read('bridges.txt').splitlines()[-16:]) if a==k) or '[Relaciones en el Atlas](cards.md#'+k.lower()+')'])
 (root/'portfolio.md').write_text('\n\n'.join(doc))
+
+voices=[l.split('|')[0] for l in read('voces.txt').splitlines()[::5]]
+links={a:(b,w) for a,b,_,w in (l.split(' ',3) for l in read('voces-bridges.txt').splitlines())}
+assert len(set(voices))==len(voices)==19 and set(voices)==set(links)
+doc=['# Nueva Perspectiva, oficio y memoria','[Atlas completo](cards.md) · Perspective Beyond · G0.4 · 30 de diciembre de 2026','Lecturas en primera persona a partir de los diálogos de Iván Abril Palma y las notas de campo de JubAp. Los ejercicios de la puerta, el camión, la gargantilla y el cambio de turno ilustran las preguntas que plantea cada texto.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in voices)]
+for k in voices:
+    v=cards[k]; b,w=links[k]
+    assert b in voices and any(x==k and y==b for x,y,*_ in e)
+    doc.extend(['## '+k,'### '+v['title'],v['definition'],*v['body'],'**Fuentes**\n\n'+'\n'.join('- ['+refs[z][0]+']('+refs[z][1]+')' for z in v['sources']),w+' ['+title(b)+'](#'+b.lower()+')'])
+(root/'voces.md').write_text('\n\n'.join(doc))

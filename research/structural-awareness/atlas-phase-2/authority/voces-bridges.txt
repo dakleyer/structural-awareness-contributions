@@ -1,0 +1,19 @@
+dg-field_origin dg-perspective origina El trabajo de campo pone a prueba la perspectiva de quien interviene.
+dg-perspective G41 orienta Cambiar de posición permite observar cómo decide alguien que conoce la operación.
+dg-learning dg-boundaries explora En Las Tunas la escasez convirtió una pregunta de economía en una de diseño.
+dg-boundaries dg-innovation_memory plantea Cuando una limitación obliga a inventar conviene conservar las condiciones de la solución.
+dg-community dg-institutional_custody delimita Las comunidades deciden qué pueden encomendar a una institución común.
+dg-legacy dg-field_revisit orienta El relato familiar da pistas para buscar testimonios y documentos independientes.
+dg-field_revisit dg-community contrasta Reconstruir qué terreno cambió evita atribuir a una comunidad la historia de otra.
+dg-institutional_custody dg-continuity facilita El archivo sirve al oficio cuando permite volver a aprenderlo de quien lo ejerce.
+dg-continuity dg-craft_excellence prueba El cambio de herramienta deja ver si se conserva el criterio de calidad.
+dg-craft_excellence G41 exige Reconocer el defecto y saber corregirlo son dos pasos que el aprendiz puede ensayar.
+dg-innovation_memory dg-building_capacity permite Quien recupera un ensayo anterior puede dedicar su esfuerzo a resolver lo que quedó abierto.
+G41 C65 necesita Quien aprende a juzgar necesita una práctica compartida donde pueda equivocarse y corregir.
+C65 dg-encounters sostiene El encuentro habitual entre turnos permite transmitir un aviso que todavía no figura en el parte.
+dg-culture dg-encounters busca Una idea incipiente permite buscar interlocutores antes de contar con un nombre de disciplina.
+dg-encounters dg-language involucra La elección de lengua puede cambiar quién logra participar en la conversación.
+dg-language dg-concept_translation requiere Un acuerdo entre lenguas exige precisar qué sentido se conservó.
+dg-concept_translation dg-perspective cuestiona Pedir ejemplos a la otra parte puede cambiar lo que creíamos estar traduciendo.
+dg-building_capacity dg-continuity sostiene El relevo comienza al confiar a otro un encargo difícil mientras hay quien pueda ayudarle.
+dg-media_reality dg-perspective interpela El espectador también puede preguntarse qué desenlace está pidiendo al narrador.
