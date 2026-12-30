@@ -81,11 +81,14 @@ def diagram(k,near):
         return f'<a href="{i}.html"><rect x="22" y="{y}" width="326" height="42" rx="7" fill="{("#f4cd91" if active else "#e2efea")}"/><text x="34" y="{y+14}" fill="#42585c" font-size="9">{i}</text><text x="34" y="{y+31}" font-size="{min(13,485/len(label))}" fill="#103138">{label}</text></a>'
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 {H}" width="720" height="{2*H}" style="width:100%;height:auto;max-width:480px" font-family="Arial,sans-serif" aria-label="Entorno de {k}"><rect width="360" height="{H}" rx="9" fill="#122f37"/>'+''.join(f'<path d="M22 30H11V{85+j*52}H22" fill="none" stroke="#90cbbb"/>'+row(i,64+j*52) for j,i in enumerate(order))+row(k,10,True)+'</svg>'
 records={}
+series_ids={line.split('|')[0] for book in ['voces','movilidad'] for line in read(book+'.txt').splitlines()[::5]}
 for k,(label,desc,limit,url,ids) in n.items():
     c=cards.get(k)
     article='<p class="pb-q">'+h(label)+' · '+k+'</p><blockquote>'+h(description(k))+'</blockquote>'
     if c:article+='<div class="essay">'+''.join('<p>'+h(p)+'</p>' for p in c['body'])+'</div>'
     else:article+='<p>'+h(limit)+'</p>'
+    if k in series_ids:
+        article+='<p><b>Fuentes de esta ficha</b></p><ul>'+''.join('<li>'+href(refs[z][1],('Nueva Perspectiva · '+z+' · ' if z.startswith('D-') else refs[z][1].split('/')[2]+' · ')+refs[z][0])+'</li>' for z in c['sources'])+'</ul>'
     if url:article+=href(url,'Abrir registro de origen')+' · '
     article+=href('index.html#node='+k,'Centrar en el grafo')+' · '+href(k+'.json','Ficha JSON')
     if k in ('C120','G17','EA-DET','C86'):
@@ -103,7 +106,8 @@ for k,(label,desc,limit,url,ids) in n.items():
     if ds:article+='<h2>En qué sitios se utiliza</h2>'+domains(ds)
     uses=[d for d in paths if k in paths[d]['prefix']]
     if uses:article+='<h2>Lecturas según la pregunta</h2>'+''.join('<details><summary>'+h(sites[d]['name'])+' · '+h(paths[d]['position']['question'])+'</summary>'+route(d)+'</details>' for d in uses)
-    article+='<section><h2>Fuentes</h2><ul>'+''.join('<li>'+source(z)+'</li>' for z in ids)+'</ul>'+chain(k)+'</section>'
+    more=[z for z in ids if k not in series_ids or z not in c['sources']]
+    if more:article+='<section><h2>'+('Lecturas relacionadas' if k in series_ids else 'Fuentes')+'</h2><ul>'+''.join('<li>'+source(z)+'</li>' for z in more)+'</ul>'+chain(k)+'</section>'
     canonical=base+k+'.html' if base else repo+'cards.md#'+k.lower()
     article+='<section><h2>Citar</h2><p>Perspective Beyond. «'+h(label)+'». Atlas, '+k+', edición experimental 01, 30 diciembre 2026. '+href(canonical,canonical)+'</p></section>'
     record=dict(id=k,record_type='node',label=label,description=description(k),version='0.1.0',dictionary_ref=dictionary,
@@ -117,12 +121,14 @@ for k,(label,desc,limit,url,ids) in n.items():
     page(k+'.html',title(k),article,metadata={'@context':'https://schema.org','@type':'DefinedTerm','name':label,'termCode':k,'description':description(k),'url':canonical})
 put('atlas.json',js(dict(source_revision=rev,nodes=records,edges=edges,annotations=why,paths=paths,topics=t,sources=s,example=example)))
 sitemap('sitemap.xml',[k+'.html' for k in n]+['index.html','routes.html','az.html']+[d+x+'.html' for d in sites for x in ('','-map','-concepts')])
-md=['# Perspective Beyond · Fichas y fuentes','[Nueva Perspectiva y oficio · 19 fichas](voces.md) · [Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
+md=['# Perspective Beyond · Fichas y fuentes','[Movilidad y tiempo · 17 fichas](movilidad.md) · [Nueva Perspectiva y oficio · 19 fichas](voces.md) · [Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
 for k in list(cards)+[i for i in n if i not in cards]:
     md+=['## '+k,'### '+title(k),description(k)]
     if k in cards:md+=cards[k]['body']
     else:md+=[n[k][2]]
-    md+=[' · '.join('['+z+']('+refs.get(z,s[z])[1]+')' for z in n[k][4])]
+    if k in series_ids:
+        md+=['**Fuentes de esta ficha**','\n'.join('- ['+z+' · '+refs[z][0]+']('+refs[z][1]+')' for z in cards[k]['sources'])]
+    else:md+=[' · '.join('['+z+']('+refs.get(z,s[z])[1]+')' for z in n[k][4])]
     md+=[' · '.join('['+i+'](#'+i.lower()+')' for i in dict.fromkeys(b if a==k else a for a,b,p,j in e if k in (a,b)))]
 (root/'cards.md').write_text('\n\n'.join(md))
 print(len(records),'nodes',len(e),'edges',len(t),'entries',len(cards),'essays')
@@ -142,12 +148,15 @@ for k in new:
     doc.extend(['## '+k,'### '+v['title'],v['definition'],*v['body'],' · '.join(href(refs[z][1],refs[z][0]) for z in v['sources']),'\n'.join('- ['+b+'](#'+b.lower()+') · '+w for a,b,_,w in (l.split(' ',3) for l in read('bridges.txt').splitlines()[-16:]) if a==k) or '[Relaciones en el Atlas](cards.md#'+k.lower()+')'])
 (root/'portfolio.md').write_text('\n\n'.join(doc))
 
-voices=[l.split('|')[0] for l in read('voces.txt').splitlines()[::5]]
-links={a:(b,w) for a,b,_,w in (l.split(' ',3) for l in read('voces-bridges.txt').splitlines())}
-assert len(set(voices))==len(voices)==19 and set(voices)==set(links)
-doc=['# Nueva Perspectiva, oficio y memoria','[Atlas completo](cards.md) · Perspective Beyond · G0.4 · 30 de diciembre de 2026','Lecturas en primera persona a partir de los diálogos de Iván Abril Palma y las notas de campo de JubAp. Los ejercicios de la puerta, el camión, la gargantilla y el cambio de turno ilustran las preguntas que plantea cada texto.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in voices)]
-for k in voices:
-    v=cards[k]; b,w=links[k]
-    assert b in voices and any(x==k and y==b for x,y,*_ in e)
-    doc.extend(['## '+k,'### '+v['title'],v['definition'],*v['body'],'**Fuentes**\n\n'+'\n'.join('- ['+refs[z][0]+']('+refs[z][1]+')' for z in v['sources']),w+' ['+title(b)+'](#'+b.lower()+')'])
-(root/'voces.md').write_text('\n\n'.join(doc))
+for book,heading,intro,count in [
+    ('voces','Nueva Perspectiva, oficio y memoria','¿Qué aprende un ingeniero en un almacén? ¿Cómo se conserva un oficio cuando cambia la herramienta? Los diálogos de Nueva Perspectiva reúnen recuerdos, conversaciones y escritos de Iván Abril Palma sobre el aprendizaje y el trabajo en común.',19),
+    ('movilidad','Del billete vendido al viaje realizado','En el Caribe mexicano, xSeil organizaba viajes que ya se habían vendido. Los ejemplos de Car Evolution trasladan el problema a otros entornos. Una tercera lectura, a partir de Phylons, pregunta qué podía saberse en el momento de decidir.',17)]:
+    group=[l.split('|')[0] for l in read(book+'.txt').splitlines()[::5]]
+    links={a:(b,w) for a,b,_,w in (l.split(' ',3) for l in read(book+'-bridges.txt').splitlines())}
+    assert len(set(group))==len(group)==count and set(group)==set(links)
+    doc=['# '+heading,intro,'[Atlas completo](cards.md) · Perspective Beyond · 30 de diciembre de 2026','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in group)]
+    for k in group:
+        v=cards[k]; b,w=links[k]
+        assert b in group and any(x==k and y==b for x,y,*_ in e)
+        doc.extend(['## '+k,'### '+v['title'],v['definition'],*v['body'],'**Fuentes**\n\n'+'\n'.join('- ['+('Nueva Perspectiva · '+z+' · ' if z.startswith('D-') else refs[z][1].split('/')[2]+' · ')+refs[z][0]+']('+refs[z][1]+')' for z in v['sources']),w+' ['+title(b)+'](#'+b.lower()+')'])
+    (root/(book+'.md')).write_text('\n\n'.join(doc))

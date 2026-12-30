@@ -1,8 +1,8 @@
 # Perspective Beyond · Atlas de pensamiento
 
-[Nueva Perspectiva, oficio y memoria · 19 fichas](voces.md) · G0.4 · 102 desarrolladas de 278 · 1.073 relaciones
+[Del billete vendido al viaje realizado · 17 fichas](movilidad.md) · [Nueva Perspectiva, oficio y memoria · 19 fichas](voces.md) · [Cartera, integración y transferencia](portfolio.md)
 
-[18 fichas de cartera, integración y transferencia](portfolio.md) · G0.3 · 83 desarrolladas de 278 · 1.061 relaciones
+G0.5 · 119 fichas desarrolladas de 278 · 1.086 relaciones
 
 [Leer las fichas y abrir fuentes](cards.md) · [Ejemplo de composición](cards.md#ea-nfc) · [Nueve recorridos](positions.txt) · [Procedencia de las contribuciones](site/evidence.json) · [Índice técnico](site/atlas.json)
 

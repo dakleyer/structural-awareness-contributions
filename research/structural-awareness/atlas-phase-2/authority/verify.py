@@ -7,7 +7,7 @@ import jsonschema,sys
 out=root/'site'
 atlas=load('site/atlas.json')
 schema=jsonschema.Draft202012Validator(load('../node_card_v0.2.schema.json'))
-assert len(atlas['nodes'])==278 and len(atlas['edges'])==1073
+assert len(atlas['nodes'])==278 and len(atlas['edges'])==1086
 assert len(paths)==len(sites)==9
 for x in atlas['nodes'].values():
     schema.validate(x)

@@ -1,6 +1,6 @@
 # Perspective Beyond · Fichas y fuentes
 
-[Nueva Perspectiva y oficio · 19 fichas](voces.md) · [Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)
+[Movilidad y tiempo · 17 fichas](movilidad.md) · [Nueva Perspectiva y oficio · 19 fichas](voces.md) · [Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)
 
 Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.
 
@@ -87,25 +87,42 @@ Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para e
 - [La orden que pasa la noche en otra ciudad](#c57)
 - [La plantilla viaja, las consultas vuelven](#c100)
 - [De una buena ocurrencia a una práctica de turno](#c106)
-- [Esto nació en la sierra del Totonacapan](#dg-field_origin)
-- [Date una vuelta por tu empresa antes de entrar](#dg-perspective)
-- [Me saltaba clases para ir a estudiar](#dg-learning)
-- [La frontera atrae a la frontera](#dg-boundaries)
+- [«Esto nació en la sierra del Totonacapan»](#dg-field_origin)
+- [Una vuelta por la empresa antes de entrar](#dg-perspective)
+- [Saltarse clases para ir a estudiar](#dg-learning)
+- [«La frontera atrae a la frontera»](#dg-boundaries)
 - [¿Dónde está el Totonacapan en la historia de la vainilla?](#dg-community)
 - [¿Dónde se encuentran el Maestrazgo y Papantla?](#dg-legacy)
-- [A ver si es verdad lo que te acabo de contar](#dg-field_revisit)
-- [¿Qué recibe el Instituto cuando recibe una fotografía?](#dg-institutional_custody)
-- [Si mañana cambiamos de herramienta](#dg-continuity)
-- [¿Y por qué no vamos a hacer lujo en México?](#dg-craft_excellence)
+- [¿Volvió el bosque a las mismas tierras?](#dg-field_revisit)
+- [¿Qué recibe un instituto cuando recibe una fotografía?](#dg-institutional_custody)
+- [Si mañana cambia la herramienta](#dg-continuity)
+- [¿Y por qué no producir lujo en México?](#dg-craft_excellence)
 - [¿Cuántas veces hay que inventar lo mismo?](#dg-innovation_memory)
-- [¿Cuándo te diste cuenta de que el programa estaba bien y el pedido estaba mal?](#g41)
+- [El pedido estaba bien. ¿Y la puerta del cliente?](#g41)
 - [¿Qué tenía que ver el café con el cambio de turno?](#c65)
-- [¿Dónde pongo una idea que todavía no sé explicar?](#dg-culture)
-- [A lo mejor la mejor respuesta es presentarme a alguien](#dg-encounters)
-- [¿Y para qué estudias esperanto?](#dg-language)
-- [Cuando pregunté si en todas las lenguas había fuego](#dg-concept_translation)
-- [Muy bien, ya repartimos la manzana. ¿Y la siguiente?](#dg-building_capacity)
+- [¿Dónde cabe una idea que todavía cuesta explicar?](#dg-culture)
+- [A lo mejor la mejor respuesta es presentar a dos personas](#dg-encounters)
+- [¿Y para qué estudiar esperanto?](#dg-language)
+- [¿Hay una palabra para el fuego en todas las lenguas?](#dg-concept_translation)
+- [Ya repartimos la manzana. ¿Y la siguiente?](#dg-building_capacity)
 - [¿Quién compra el final feliz?](#dg-media_reality)
+- [El viaje se vendió antes de saber qué autobús iba a hacerlo](#g27)
+- [Lo que se puede calcular antes de vender la última plaza](#c01)
+- [¿Cuándo se puede dejar de buscar por un camino?](#c07)
+- [Quedan seis plazas para un grupo de seis. ¿En cuántos autobuses?](#c05)
+- [Hay sitio para todos. Falta saber si todos pueden viajar](#c06)
+- [El autobús queda libre a las seis. ¿Y el conductor?](#c02)
+- [Nueve pasajeros y cuatro alternativas en Tarongers](#c03)
+- [¿A quién más le cambiaron el viaje?](#c04)
+- [¿Quién responde del viaje cuando participan varios operadores?](#g30)
+- [Los pasajeros que el autobús nunca llegó a contar](#c18)
+- [La reserva sigue siendo la misma aunque cambie el vehículo](#c14)
+- [Dos salidas cuentan con el mismo autobús](#c44)
+- [El autobús pasó por el hotel. ¿Subió el pasajero?](#c10)
+- [El máximo de las diez se conoció más tarde](#g28)
+- [¿Cuánto pasado hace falta para entender el presente?](#c17)
+- [La misma gráfica, vista dos minutos antes](#c42)
+- [Al corregir una lectura, ¿qué más hay que corregir?](#c13)
 
 ## dg-ai_writing_boundary
 
@@ -215,7 +232,7 @@ Le cambiaría la herramienta. Me sentaría a su lado para ver en qué momento se
 
 Luego invertiría la pregunta. ¿Cuánto material puede echar a perder mientras aprende? Si pagamos solamente las piezas que salen bien, ¿quién está pagando las que hacen falta para que dentro de diez años haya otro maestro?
 
-[E1557](https://jubap.eu/1557-2/) · [L010](https://dakleyer.github.io/perspective-beyond/sources/maestria-en-la-tecnica-talleristas-artesanos-mexicanos-en-espana-l010/) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/) · [U1317](https://jubap.us/case-study-texas-to-mexico-oilfield-services-transformation-knowledge-transfer-industrialization-and-compliance/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [E1959](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-03-07-e1959/) · [T1400](https://tegrity.ai/meassuring-human-intelligence-debt/) · [E1535](https://dakleyer.github.io/perspective-beyond/sources/china-tech-visibility-rationalization-e1535/) · [T1396](https://dakleyer.github.io/perspective-beyond/sources/what-cannot-be-recovered-must-be-managed-cross-series-bridge-human-intelligenc-t1396/) · [T1427](https://dakleyer.github.io/perspective-beyond/sources/the-minimal-information-a-transformation-needs-t1427/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/) · [U1498](https://jubap.us/entropy-capability-activation-and-sociotechnical-engineering/) · [L001](https://dakleyer.github.io/perspective-beyond/sources/the-integral-management-society-institucion-de-frontera-desde-1898-l001/) · [L003](https://dakleyer.github.io/perspective-beyond/sources/el-cliclo-de-la-frontera-de-exploradores-a-explotadores-l003/) · [L006](https://dakleyer.github.io/perspective-beyond/sources/instituciones-de-frontera-cuando-emprender-es-construir-un-puente-entre-mundos-l006/) · [GH037](https://dakleyer.github.io/perspective-beyond/sources/annex-01k-human-capacity-human-intelligence-debt-gh037/) · [UC20](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-7855685310)
+[E1557](https://jubap.eu/1557-2/) · [L010](https://dakleyer.github.io/perspective-beyond/sources/maestria-en-la-tecnica-talleristas-artesanos-mexicanos-en-espana-l010/) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/) · [U1317](https://jubap.us/case-study-texas-to-mexico-oilfield-services-transformation-knowledge-transfer-industrialization-and-compliance/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [E1959](https://jubap.eu/mobility/evidence/case-03-07/) · [T1400](https://tegrity.ai/meassuring-human-intelligence-debt/) · [E1535](https://dakleyer.github.io/perspective-beyond/sources/china-tech-visibility-rationalization-e1535/) · [T1396](https://dakleyer.github.io/perspective-beyond/sources/what-cannot-be-recovered-must-be-managed-cross-series-bridge-human-intelligenc-t1396/) · [T1427](https://dakleyer.github.io/perspective-beyond/sources/the-minimal-information-a-transformation-needs-t1427/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/) · [U1498](https://jubap.us/entropy-capability-activation-and-sociotechnical-engineering/) · [L001](https://dakleyer.github.io/perspective-beyond/sources/the-integral-management-society-institucion-de-frontera-desde-1898-l001/) · [L003](https://dakleyer.github.io/perspective-beyond/sources/el-cliclo-de-la-frontera-de-exploradores-a-explotadores-l003/) · [L006](https://dakleyer.github.io/perspective-beyond/sources/instituciones-de-frontera-cuando-emprender-es-construir-un-puente-entre-mundos-l006/) · [GH037](https://dakleyer.github.io/perspective-beyond/sources/annex-01k-human-capacity-human-intelligence-debt-gh037/) · [UC20](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-7855685310)
 
 [C22](#c22) · [C34](#c34) · [C65](#c65) · [C60](#c60) · [C32](#c32) · [C57](#c57) · [C69](#c69) · [C77](#c77) · [C90](#c90) · [C91](#c91) · [C56](#c56) · [C106](#c106) · [C58](#c58) · [C51](#c51) · [C39](#c39) · [G26](#g26) · [G41](#g41) · [dg-tacit](#dg-tacit) · [G21](#g21) · [G23](#g23) · [EA-ABCD](#ea-abcd)
 
@@ -247,7 +264,7 @@ Depende de lo que hayamos acordado con él. Puede que la reserva sea gratuita. P
 
 Para diseñar la integración empezaría por preguntarle al proveedor qué mensaje nuestro le autoriza a empezar y qué nos va a cobrar si rectificamos. Con esa respuesta delante volvería a mirar dónde hemos colocado el botón de aprobar.
 
-[E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH025](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/00_CANONICAL_REQUIREMENTS_CHALLENGES_SUFFICIENCY_HYPOTHESES_KPIS.md) · [N1803](https://dakleyer.github.io/perspective-beyond/sources/xseil-vrp-n1803/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [T1417](https://dakleyer.github.io/perspective-beyond/sources/when-you-have-to-decide-before-you-can-discover-t1417/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [U1325](https://dakleyer.github.io/perspective-beyond/sources/case-study-dmg-mori-multilevel-post-merger-integration-international-supply-ch-u1325/) · [N2082](https://dakleyer.github.io/perspective-beyond/sources/xseil-scenario-based-planning-and-human-governed-computation-n2082/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [E1959](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-03-07-e1959/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [L007](https://dakleyer.github.io/perspective-beyond/sources/la-transformacion-empresarial-a-corto-plazo-es-posible-l007/) · [L009](https://dakleyer.github.io/perspective-beyond/sources/quien-controla-a-quien-cuando-los-agentes-de-inteligencia-artificial-comenzaro-l009/) · [GH033](https://dakleyer.github.io/perspective-beyond/sources/annex-01d-ea-msca-regime-awareness-operation-composition-profile-gh033/)
+[E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH025](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/00_CANONICAL_REQUIREMENTS_CHALLENGES_SUFFICIENCY_HYPOTHESES_KPIS.md) · [N1803](https://jubap.net/xseil-vrp/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [T1417](https://dakleyer.github.io/perspective-beyond/sources/when-you-have-to-decide-before-you-can-discover-t1417/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [U1325](https://dakleyer.github.io/perspective-beyond/sources/case-study-dmg-mori-multilevel-post-merger-integration-international-supply-ch-u1325/) · [N2082](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [E1959](https://jubap.eu/mobility/evidence/case-03-07/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [L007](https://dakleyer.github.io/perspective-beyond/sources/la-transformacion-empresarial-a-corto-plazo-es-posible-l007/) · [L009](https://dakleyer.github.io/perspective-beyond/sources/quien-controla-a-quien-cuando-los-agentes-de-inteligencia-artificial-comenzaro-l009/) · [GH033](https://dakleyer.github.io/perspective-beyond/sources/annex-01d-ea-msca-regime-awareness-operation-composition-profile-gh033/)
 
 [C22](#c22) · [C26](#c26) · [C44](#c44) · [C43](#c43) · [C14](#c14) · [C25](#c25) · [C19](#c19) · [C99](#c99) · [C63](#c63) · [C42](#c42) · [G11](#g11) · [G29](#g29) · [G43](#g43) · [G50](#g50) · [C41](#c41)
 
@@ -263,7 +280,7 @@ En una reunión puedo resolverlo girándome y preguntándole a la persona que te
 
 Probaría el circuito con un expediente que requiera acceso restringido. Seguiría la solicitud hasta que alguien pueda actuar sobre la respuesta. Ahí veré cuál de todas esas facultades delegué de verdad y cuál di por supuesta.
 
-[E1541](https://dakleyer.github.io/perspective-beyond/sources/luxury-operations-integration-in-an-overcompliance-environment-middle-east-cas-e1541/) · [E1554](https://dakleyer.github.io/perspective-beyond/sources/japan-enterprise-architecture-function-e1554/) · [E1563](https://dakleyer.github.io/perspective-beyond/sources/event-intelligence-e1563/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH035](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/01I_AGENTIC_CITIZENSHIP_CONTRACT_HUMAN_GOVERNED_PARTICIPATION_PROFILE_v0.1.md) · [L009](https://dakleyer.github.io/perspective-beyond/sources/quien-controla-a-quien-cuando-los-agentes-de-inteligencia-artificial-comenzaro-l009/) · [N1272](https://dakleyer.github.io/perspective-beyond/sources/the-anthropology-of-tiger-team-activation-n1272/) · [N1279](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-governance-principles-n1279/) · [N1281](https://dakleyer.github.io/perspective-beyond/sources/the-human-side-of-tiger-teams-n1281/) · [N1292](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-compression-model-n1292/) · [N1295](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-tiger-team-model-n1295/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [T1391](https://dakleyer.github.io/perspective-beyond/sources/the-limits-of-ai-oversight-t1391/) · [T2792](https://dakleyer.github.io/perspective-beyond/sources/annex-3-foundations-principles-and-derivation-t2792/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T2807](https://dakleyer.github.io/perspective-beyond/sources/annex-7-reference-architecture-and-implementation-t2807/) · [T3083](https://dakleyer.github.io/perspective-beyond/sources/from-endured-dependence-to-chosen-solidarity-t3083/) · [T886](https://dakleyer.github.io/perspective-beyond/sources/one-function-or-many-the-case-for-and-against-unified-ai-integrity-management-t886/) · [U1681](https://dakleyer.github.io/perspective-beyond/sources/case-study-chicontepec-megaproject-u1681/) · [N864](https://dakleyer.github.io/perspective-beyond/sources/geplan-mission-critical-logistics-intelligence-for-pemex-2006-n864/) · [E1570](https://dakleyer.github.io/perspective-beyond/sources/luxury-recommendation-e1570/) · [N1296](https://dakleyer.github.io/perspective-beyond/sources/distributed-tiger-teams-vs-freelancer-swarms-n1296/) · [N1843](https://dakleyer.github.io/perspective-beyond/sources/tuxpan-urban-service-case-study-n1843/) · [T878](https://tegrity.ai/the-case-for-ai-integrity-management-as-a-formal-enterprise-function/) · [T1472](https://tegrity.ai/the-attribution-gap-and-capability-loss/) · [E1628](https://dakleyer.github.io/perspective-beyond/sources/jubap-org-e1628/) · [U1498](https://jubap.us/entropy-capability-activation-and-sociotechnical-engineering/) · [L006](https://dakleyer.github.io/perspective-beyond/sources/instituciones-de-frontera-cuando-emprender-es-construir-un-puente-entre-mundos-l006/) · [GH022](https://dakleyer.github.io/perspective-beyond/sources/acc-lineage-identity-authority-binding-profile-gh022/) · [GH024](https://dakleyer.github.io/perspective-beyond/sources/canonical-msca-operation-repositioning-gradient-re-contracting-and-metamorphic-gh024/) · [GH025](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/00_CANONICAL_REQUIREMENTS_CHALLENGES_SUFFICIENCY_HYPOTHESES_KPIS.md) · [GH044](https://dakleyer.github.io/perspective-beyond/sources/00h-reference-failure-scenario-and-quality-gate-plan-batch-opportunity-beyond--gh044/) · [GH054](https://dakleyer.github.io/perspective-beyond/sources/uc-ea-03-architecture-validation-profile-human-oversight-under-bounded-effecti-gh054/) · [GH073](https://dakleyer.github.io/perspective-beyond/sources/acc-source-anchored-narrative-acceptance-experiments-v0-1-gh073/) · [GH079](https://dakleyer.github.io/perspective-beyond/sources/acc-architectural-fidelity-review-of-recent-experiments-gh079/) · [UC20](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-7855685310) · [UC21](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-7853406158)
+[E1541](https://dakleyer.github.io/perspective-beyond/sources/luxury-operations-integration-in-an-overcompliance-environment-middle-east-cas-e1541/) · [E1554](https://dakleyer.github.io/perspective-beyond/sources/japan-enterprise-architecture-function-e1554/) · [E1563](https://dakleyer.github.io/perspective-beyond/sources/event-intelligence-e1563/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH035](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/01I_AGENTIC_CITIZENSHIP_CONTRACT_HUMAN_GOVERNED_PARTICIPATION_PROFILE_v0.1.md) · [L009](https://dakleyer.github.io/perspective-beyond/sources/quien-controla-a-quien-cuando-los-agentes-de-inteligencia-artificial-comenzaro-l009/) · [N1272](https://dakleyer.github.io/perspective-beyond/sources/the-anthropology-of-tiger-team-activation-n1272/) · [N1279](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-governance-principles-n1279/) · [N1281](https://dakleyer.github.io/perspective-beyond/sources/the-human-side-of-tiger-teams-n1281/) · [N1292](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-compression-model-n1292/) · [N1295](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-tiger-team-model-n1295/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [T1391](https://dakleyer.github.io/perspective-beyond/sources/the-limits-of-ai-oversight-t1391/) · [T2792](https://dakleyer.github.io/perspective-beyond/sources/annex-3-foundations-principles-and-derivation-t2792/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T2807](https://dakleyer.github.io/perspective-beyond/sources/annex-7-reference-architecture-and-implementation-t2807/) · [T3083](https://dakleyer.github.io/perspective-beyond/sources/from-endured-dependence-to-chosen-solidarity-t3083/) · [T886](https://dakleyer.github.io/perspective-beyond/sources/one-function-or-many-the-case-for-and-against-unified-ai-integrity-management-t886/) · [U1681](https://dakleyer.github.io/perspective-beyond/sources/case-study-chicontepec-megaproject-u1681/) · [N864](https://dakleyer.github.io/perspective-beyond/sources/geplan-mission-critical-logistics-intelligence-for-pemex-2006-n864/) · [E1570](https://dakleyer.github.io/perspective-beyond/sources/luxury-recommendation-e1570/) · [N1296](https://dakleyer.github.io/perspective-beyond/sources/distributed-tiger-teams-vs-freelancer-swarms-n1296/) · [N1843](https://jubap.net/1843-2/) · [T878](https://tegrity.ai/the-case-for-ai-integrity-management-as-a-formal-enterprise-function/) · [T1472](https://tegrity.ai/the-attribution-gap-and-capability-loss/) · [E1628](https://dakleyer.github.io/perspective-beyond/sources/jubap-org-e1628/) · [U1498](https://jubap.us/entropy-capability-activation-and-sociotechnical-engineering/) · [L006](https://dakleyer.github.io/perspective-beyond/sources/instituciones-de-frontera-cuando-emprender-es-construir-un-puente-entre-mundos-l006/) · [GH022](https://dakleyer.github.io/perspective-beyond/sources/acc-lineage-identity-authority-binding-profile-gh022/) · [GH024](https://dakleyer.github.io/perspective-beyond/sources/canonical-msca-operation-repositioning-gradient-re-contracting-and-metamorphic-gh024/) · [GH025](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/00_CANONICAL_REQUIREMENTS_CHALLENGES_SUFFICIENCY_HYPOTHESES_KPIS.md) · [GH044](https://dakleyer.github.io/perspective-beyond/sources/00h-reference-failure-scenario-and-quality-gate-plan-batch-opportunity-beyond--gh044/) · [GH054](https://dakleyer.github.io/perspective-beyond/sources/uc-ea-03-architecture-validation-profile-human-oversight-under-bounded-effecti-gh054/) · [GH073](https://dakleyer.github.io/perspective-beyond/sources/acc-source-anchored-narrative-acceptance-experiments-v0-1-gh073/) · [GH079](https://dakleyer.github.io/perspective-beyond/sources/acc-architectural-fidelity-review-of-recent-experiments-gh079/) · [UC20](https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-7855685310) · [UC21](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-7853406158)
 
 [C14](#c14) · [C27](#c27) · [C28](#c28) · [C29](#c29) · [C59](#c59) · [C16](#c16) · [C10](#c10) · [C37](#c37) · [C88](#c88) · [C69](#c69) · [C81](#c81) · [C63](#c63) · [C92](#c92) · [C105](#c105) · [C110](#c110) · [C54](#c54) · [C39](#c39) · [C113](#c113) · [C123](#c123) · [G08](#g08) · [G10](#g10) · [G11](#g11) · [G25](#g25) · [G43](#g43) · [G07](#g07) · [C72](#c72) · [C19](#c19)
 
@@ -279,7 +296,7 @@ Me quedan veinticinco minutos de autoridad y hace diez que perdí la oportunidad
 
 Ahora supongamos que el resultado llega a las doce y dos. Me interesa muchísimo conservarlo. Para reconstruir la decisión de las once y cincuenta y cinco quiero ver qué sabíamos entonces. Para el siguiente envío tendré que preguntar, entre otras cosas, si estamos hablando del mismo lote.
 
-[N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T1491](https://dakleyer.github.io/perspective-beyond/sources/why-selection-cannot-see-it-t1491/) · [L011](https://dakleyer.github.io/perspective-beyond/sources/petroleo-no-convencional-afectacion-al-paisaje-y-ecosistema-superficial-en-el--l011/) · [GH051](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/ARTICLE_03_SEMANTIC_WINDOW_AND_GOOD_ENOUGH_EARLY_WARNING.md) · [Q62](https://github.com/FG-TIDA/themes/issues/62#issuecomment-7748419706) · [R62](https://github.com/FG-TIDA/themes/issues/62#issuecomment-7773370423) · [A62](https://github.com/FG-TIDA/themes/issues/62#issuecomment-7825392177)
+[N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [N1831](https://jubap.net/phylons-predictive-factors-cascade/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T1491](https://dakleyer.github.io/perspective-beyond/sources/why-selection-cannot-see-it-t1491/) · [L011](https://dakleyer.github.io/perspective-beyond/sources/petroleo-no-convencional-afectacion-al-paisaje-y-ecosistema-superficial-en-el--l011/) · [GH051](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/ARTICLE_03_SEMANTIC_WINDOW_AND_GOOD_ENOUGH_EARLY_WARNING.md) · [Q62](https://github.com/FG-TIDA/themes/issues/62#issuecomment-7748419706) · [R62](https://github.com/FG-TIDA/themes/issues/62#issuecomment-7773370423) · [A62](https://github.com/FG-TIDA/themes/issues/62#issuecomment-7825392177)
 
 [C06](#c06) · [C91](#c91) · [C17](#c17) · [G12](#g12) · [G44](#g44) · [C26](#c26) · [C122](#c122) · [C41](#c41) · [EA-REQ](#ea-req)
 
@@ -407,7 +424,7 @@ Quizá ninguna. Si el permiso cubría un trayecto concreto, el reloj puede segui
 
 En el expediente dejaría juntos el plazo, el trayecto y la condición que obliga a volver a consultar. Probaría el control con un permiso caducado para el trayecto correcto y con otro vigente para el equivocado. Si sólo detecta el primero, ya sé qué está midiendo.
 
-[E1959](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-03-07-e1959/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [N1835](https://jubap.net/phylons-relabeling-cascades/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [U1317](https://jubap.us/case-study-texas-to-mexico-oilfield-services-transformation-knowledge-transfer-industrialization-and-compliance/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH045](https://dakleyer.github.io/perspective-beyond/sources/00i-freeze-edition-gh045/) · [Q26](https://github.com/FG-TIDA/themes/issues/26#issuecomment-6179845664) · [MAT](https://github.com/matiascloudarch/cognitive-decision-architecture/blob/9beefa5eefb908920f7446f33eed139e07c1db83/README.md)
+[E1959](https://jubap.eu/mobility/evidence/case-03-07/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [N1835](https://jubap.net/phylons-relabeling-cascades/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [U1317](https://jubap.us/case-study-texas-to-mexico-oilfield-services-transformation-knowledge-transfer-industrialization-and-compliance/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH045](https://dakleyer.github.io/perspective-beyond/sources/00i-freeze-edition-gh045/) · [Q26](https://github.com/FG-TIDA/themes/issues/26#issuecomment-6179845664) · [MAT](https://github.com/matiascloudarch/cognitive-decision-architecture/blob/9beefa5eefb908920f7446f33eed139e07c1db83/README.md)
 
 [C53](#c53) · [C29](#c29) · [C42](#c42) · [G06](#g06) · [G10](#g10) · [C122](#c122) · [C116](#c116)
 
@@ -583,7 +600,7 @@ Haría dos distribuciones con diez huecos. En una queda un hueco refrigerado y e
 
 Añadiría el número de huecos refrigerados y repetiría la prueba, manteniendo iguales dimensiones y demás restricciones. A lo mejor para esta decisión me puedo ahorrar pedir el plano completo.
 
-[E1654](https://jubap.eu/1654-2/) · [E1731](https://dakleyer.github.io/perspective-beyond/sources/reframing-value-creation-e1731/) · [GH018](https://dakleyer.github.io/perspective-beyond/sources/objective-conditioned-agentic-gradient-law-gh018/) · [GH025](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/00_CANONICAL_REQUIREMENTS_CHALLENGES_SUFFICIENCY_HYPOTHESES_KPIS.md) · [GH049](https://dakleyer.github.io/perspective-beyond/sources/00k-a23-canonical-requirement-conformance-sufficiency-for-p1p6-v0-1-gh049/) · [GH053](https://dakleyer.github.io/perspective-beyond/sources/uc-ea-02-architecture-validation-profile-bounded-determination-under-incomplet-gh053/) · [GH058](https://dakleyer.github.io/perspective-beyond/sources/acc-cierre-local-de-preguntas-a-partir-de-indeterminacion-abierta-metacognicio-gh058/) · [GH069](https://dakleyer.github.io/perspective-beyond/sources/acc-a-b-c-d-intrinseco-al-modelo-social-composicion-recursiva-coste-de-compren-gh069/) · [L005](https://dakleyer.github.io/perspective-beyond/sources/dos-maneras-de-cruzar-un-mundo-arquitecturas-que-empobrecen-vs-arquitecturas-q-l005/) · [N1803](https://dakleyer.github.io/perspective-beyond/sources/xseil-vrp-n1803/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [T1427](https://dakleyer.github.io/perspective-beyond/sources/the-minimal-information-a-transformation-needs-t1427/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [T1573](https://dakleyer.github.io/perspective-beyond/sources/tegrity-ai-t1573/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [E1729](https://jubap.eu/hr-processess-rationalization/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [T1415](https://dakleyer.github.io/perspective-beyond/sources/when-asking-the-question-changes-the-answer-t1415/) · [N1296](https://dakleyer.github.io/perspective-beyond/sources/distributed-tiger-teams-vs-freelancer-swarms-n1296/) · [GH005](https://dakleyer.github.io/perspective-beyond/sources/metasyntactic-architecture-for-open-ecosystems-gh005/) · [GH006](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-mathematical-utility-of-metasyntactic-operations-gh006/) · [GH008](https://dakleyer.github.io/perspective-beyond/sources/open-world-agent-encounters-a-uniform-decision-frontier-gh008/) · [E1538](https://dakleyer.github.io/perspective-beyond/sources/southeast-asia-shadow-it-and-lakehouse-model-rationalization-e1538/) · [T1522](https://dakleyer.github.io/perspective-beyond/sources/about-cats-boxes-and-enterprise-management-decisions-t1522/) · [GH059](https://dakleyer.github.io/perspective-beyond/sources/codigo-de-calificacion-exacta-gh059/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [M4](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#4-summaries-exact-sufficiency-and-informative-incompleteness) · [UC21](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-7853406158)
+[E1654](https://jubap.eu/1654-2/) · [E1731](https://dakleyer.github.io/perspective-beyond/sources/reframing-value-creation-e1731/) · [GH018](https://dakleyer.github.io/perspective-beyond/sources/objective-conditioned-agentic-gradient-law-gh018/) · [GH025](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/00_CANONICAL_REQUIREMENTS_CHALLENGES_SUFFICIENCY_HYPOTHESES_KPIS.md) · [GH049](https://dakleyer.github.io/perspective-beyond/sources/00k-a23-canonical-requirement-conformance-sufficiency-for-p1p6-v0-1-gh049/) · [GH053](https://dakleyer.github.io/perspective-beyond/sources/uc-ea-02-architecture-validation-profile-bounded-determination-under-incomplet-gh053/) · [GH058](https://dakleyer.github.io/perspective-beyond/sources/acc-cierre-local-de-preguntas-a-partir-de-indeterminacion-abierta-metacognicio-gh058/) · [GH069](https://dakleyer.github.io/perspective-beyond/sources/acc-a-b-c-d-intrinseco-al-modelo-social-composicion-recursiva-coste-de-compren-gh069/) · [L005](https://dakleyer.github.io/perspective-beyond/sources/dos-maneras-de-cruzar-un-mundo-arquitecturas-que-empobrecen-vs-arquitecturas-q-l005/) · [N1803](https://jubap.net/xseil-vrp/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [T1427](https://dakleyer.github.io/perspective-beyond/sources/the-minimal-information-a-transformation-needs-t1427/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [T1573](https://dakleyer.github.io/perspective-beyond/sources/tegrity-ai-t1573/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [E1729](https://jubap.eu/hr-processess-rationalization/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [T1415](https://dakleyer.github.io/perspective-beyond/sources/when-asking-the-question-changes-the-answer-t1415/) · [N1296](https://dakleyer.github.io/perspective-beyond/sources/distributed-tiger-teams-vs-freelancer-swarms-n1296/) · [GH005](https://dakleyer.github.io/perspective-beyond/sources/metasyntactic-architecture-for-open-ecosystems-gh005/) · [GH006](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-mathematical-utility-of-metasyntactic-operations-gh006/) · [GH008](https://dakleyer.github.io/perspective-beyond/sources/open-world-agent-encounters-a-uniform-decision-frontier-gh008/) · [E1538](https://dakleyer.github.io/perspective-beyond/sources/southeast-asia-shadow-it-and-lakehouse-model-rationalization-e1538/) · [T1522](https://dakleyer.github.io/perspective-beyond/sources/about-cats-boxes-and-enterprise-management-decisions-t1522/) · [GH059](https://dakleyer.github.io/perspective-beyond/sources/codigo-de-calificacion-exacta-gh059/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [M4](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#4-summaries-exact-sufficiency-and-informative-incompleteness) · [UC21](https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-7853406158)
 
 [C24](#c24) · [C14](#c14) · [C32](#c32) · [C23](#c23) · [C29](#c29) · [C31](#c31) · [C86](#c86) · [C80](#c80) · [C27](#c27) · [C120](#c120) · [C111](#c111) · [C54](#c54) · [C53](#c53) · [C07](#c07) · [C46](#c46) · [C44](#c44) · [G05](#g05) · [G09](#g09) · [G48](#g48) · [EA-DET](#ea-det)
 
@@ -695,7 +712,7 @@ Me interesa saber quién escribió la fecha, si la recibió del transportista o 
 
 Para contrastar la entrega buscaría el registro de recepción de la planta. Y comprobaría que el sistema de la planta no rellenó automáticamente ese campo con la misma fecha prevista.
 
-[E1554](https://dakleyer.github.io/perspective-beyond/sources/japan-enterprise-architecture-function-e1554/) · [E1560](https://dakleyer.github.io/perspective-beyond/sources/supply-chain-rationalization-process-mining-e1560/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [GH001](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-programme-gh001/) · [GH007](https://dakleyer.github.io/perspective-beyond/sources/source-provenance-and-mathematical-priority-structural-awareness-utility-gh007/) · [GH029](https://dakleyer.github.io/perspective-beyond/sources/ecosystem-awareness-two-foundational-origins-and-their-architectural-integrati-gh029/) · [GH046](https://dakleyer.github.io/perspective-beyond/sources/reference-failure-scenario-and-quality-gate-plan-rights-provenance-inversion-t-gh046/) · [GH056](https://dakleyer.github.io/perspective-beyond/sources/linaje-conceptual-gh056/) · [GH075](https://dakleyer.github.io/perspective-beyond/sources/g-06-trazabilidad-de-las-fuentes-de-conscientia-acc-gh075/) · [L002](https://dakleyer.github.io/perspective-beyond/sources/narrativa-centro-y-frontera-por-que-los-modelos-simples-fallan-cuando-llega-la-l002/) · [L008](https://dakleyer.github.io/perspective-beyond/sources/geplan-inteligencia-logistica-para-entornos-criticos-de-pemex-2006-l008/) · [L011](https://dakleyer.github.io/perspective-beyond/sources/petroleo-no-convencional-afectacion-al-paisaje-y-ecosistema-superficial-en-el--l011/) · [N1289](https://dakleyer.github.io/perspective-beyond/sources/information-management-as-operational-tracking-n1289/) · [N1328](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-an-ai-development-center-built-through-operational-waves-n1328/) · [N1876](https://dakleyer.github.io/perspective-beyond/sources/xseil-2016-to-2018-provenance-delivery-and-code-evidence-n1876/) · [T1423](https://dakleyer.github.io/perspective-beyond/sources/is-clarity-getting-more-expensive-t1423/) · [T1472](https://tegrity.ai/the-attribution-gap-and-capability-loss/) · [T2694](https://dakleyer.github.io/perspective-beyond/sources/research-and-publication-policy-t2694/) · [T2788](https://dakleyer.github.io/perspective-beyond/sources/annex-2-plausibility-and-technological-comparison-t2788/) · [U1322](https://dakleyer.github.io/perspective-beyond/sources/case-study-weatherford-multi-level-information-management-for-oilfield-supplie-u1322/) · [N1835](https://jubap.net/phylons-relabeling-cascades/) · [N864](https://dakleyer.github.io/perspective-beyond/sources/geplan-mission-critical-logistics-intelligence-for-pemex-2006-n864/) · [T2807](https://dakleyer.github.io/perspective-beyond/sources/annex-7-reference-architecture-and-implementation-t2807/) · [E1958](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-01-02-e1958/) · [T2814](https://dakleyer.github.io/perspective-beyond/sources/annex-9-claims-and-evidence-appendix-t2814/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [T1400](https://tegrity.ai/meassuring-human-intelligence-debt/) · [L005](https://dakleyer.github.io/perspective-beyond/sources/dos-maneras-de-cruzar-un-mundo-arquitecturas-que-empobrecen-vs-arquitecturas-q-l005/) · [GH003](https://dakleyer.github.io/perspective-beyond/sources/claim-and-attribution-boundaries-gh003/) · [N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/) · [N2086](https://dakleyer.github.io/perspective-beyond/sources/from-frontier-engineering-to-ecosystem-awareness-twenty-years-of-architectural-n2086/) · [GH043](https://dakleyer.github.io/perspective-beyond/sources/00g-canonical-reference-failure-scenario-and-integrated-quality-implementation-gh043/) · [GH052](https://dakleyer.github.io/perspective-beyond/sources/uc-ea-01-architecture-validation-profile-action-time-operating-frame-requalifi-gh052/) · [CU](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/campaigns-in-development/china-unicom-privilege-lifecycle-ea/NON_FUNGIBLE_UNCERTAINTY_COMPOSITION_AND_SYMMETRIC_REVIEW_v0.1.md) · [F2](https://github.com/dakleyer/structural-awareness-contributions/blob/d02b9cf838d40190268a3d11a75762f74a52207a/research/structural-awareness/atlas-phase-2/PROCEDIMIENTO_LENGUAJE_Y_RECORRIDOS_v0.2.md)
+[E1554](https://dakleyer.github.io/perspective-beyond/sources/japan-enterprise-architecture-function-e1554/) · [E1560](https://dakleyer.github.io/perspective-beyond/sources/supply-chain-rationalization-process-mining-e1560/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [GH001](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-programme-gh001/) · [GH007](https://dakleyer.github.io/perspective-beyond/sources/source-provenance-and-mathematical-priority-structural-awareness-utility-gh007/) · [GH029](https://dakleyer.github.io/perspective-beyond/sources/ecosystem-awareness-two-foundational-origins-and-their-architectural-integrati-gh029/) · [GH046](https://dakleyer.github.io/perspective-beyond/sources/reference-failure-scenario-and-quality-gate-plan-rights-provenance-inversion-t-gh046/) · [GH056](https://dakleyer.github.io/perspective-beyond/sources/linaje-conceptual-gh056/) · [GH075](https://dakleyer.github.io/perspective-beyond/sources/g-06-trazabilidad-de-las-fuentes-de-conscientia-acc-gh075/) · [L002](https://dakleyer.github.io/perspective-beyond/sources/narrativa-centro-y-frontera-por-que-los-modelos-simples-fallan-cuando-llega-la-l002/) · [L008](https://dakleyer.github.io/perspective-beyond/sources/geplan-inteligencia-logistica-para-entornos-criticos-de-pemex-2006-l008/) · [L011](https://dakleyer.github.io/perspective-beyond/sources/petroleo-no-convencional-afectacion-al-paisaje-y-ecosistema-superficial-en-el--l011/) · [N1289](https://dakleyer.github.io/perspective-beyond/sources/information-management-as-operational-tracking-n1289/) · [N1328](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-an-ai-development-center-built-through-operational-waves-n1328/) · [N1876](https://dakleyer.github.io/perspective-beyond/sources/xseil-2016-to-2018-provenance-delivery-and-code-evidence-n1876/) · [T1423](https://dakleyer.github.io/perspective-beyond/sources/is-clarity-getting-more-expensive-t1423/) · [T1472](https://tegrity.ai/the-attribution-gap-and-capability-loss/) · [T2694](https://dakleyer.github.io/perspective-beyond/sources/research-and-publication-policy-t2694/) · [T2788](https://dakleyer.github.io/perspective-beyond/sources/annex-2-plausibility-and-technological-comparison-t2788/) · [U1322](https://dakleyer.github.io/perspective-beyond/sources/case-study-weatherford-multi-level-information-management-for-oilfield-supplie-u1322/) · [N1835](https://jubap.net/phylons-relabeling-cascades/) · [N864](https://dakleyer.github.io/perspective-beyond/sources/geplan-mission-critical-logistics-intelligence-for-pemex-2006-n864/) · [T2807](https://dakleyer.github.io/perspective-beyond/sources/annex-7-reference-architecture-and-implementation-t2807/) · [E1958](https://jubap.eu/mobility/evidence/case-01-02-valencia/) · [T2814](https://dakleyer.github.io/perspective-beyond/sources/annex-9-claims-and-evidence-appendix-t2814/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [T1400](https://tegrity.ai/meassuring-human-intelligence-debt/) · [L005](https://dakleyer.github.io/perspective-beyond/sources/dos-maneras-de-cruzar-un-mundo-arquitecturas-que-empobrecen-vs-arquitecturas-q-l005/) · [GH003](https://dakleyer.github.io/perspective-beyond/sources/claim-and-attribution-boundaries-gh003/) · [N1831](https://jubap.net/phylons-predictive-factors-cascade/) · [N2086](https://dakleyer.github.io/perspective-beyond/sources/from-frontier-engineering-to-ecosystem-awareness-twenty-years-of-architectural-n2086/) · [GH043](https://dakleyer.github.io/perspective-beyond/sources/00g-canonical-reference-failure-scenario-and-integrated-quality-implementation-gh043/) · [GH052](https://dakleyer.github.io/perspective-beyond/sources/uc-ea-01-architecture-validation-profile-action-time-operating-frame-requalifi-gh052/) · [CU](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/campaigns-in-development/china-unicom-privilege-lifecycle-ea/NON_FUNGIBLE_UNCERTAINTY_COMPOSITION_AND_SYMMETRIC_REVIEW_v0.1.md) · [F2](https://github.com/dakleyer/structural-awareness-contributions/blob/d02b9cf838d40190268a3d11a75762f74a52207a/research/structural-awareness/atlas-phase-2/PROCEDIMIENTO_LENGUAJE_Y_RECORRIDOS_v0.2.md)
 
 [C11](#c11) · [C13](#c13) · [C19](#c19) · [C27](#c27) · [C50](#c50) · [C32](#c32) · [C69](#c69) · [C96](#c96) · [C75](#c75) · [C103](#c103) · [C49](#c49) · [C82](#c82) · [C107](#c107) · [C33](#c33) · [C59](#c59) · [C42](#c42) · [G05](#g05) · [G09](#g09) · [G28](#g28) · [G38](#g38) · [G42](#g42) · [G52](#g52) · [EA-NFC](#ea-nfc)
 
@@ -743,7 +760,7 @@ Conservaría el alcance escrito en el certificado. Luego identificaría el lote 
 
 Probaría el control con dos números de serie consecutivos a ambos lados del cambio. La cercanía de los números me ayuda a encontrarlos. La validez del ensayo la tengo que justificar por otro camino.
 
-[N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/) · [T1513](https://dakleyer.github.io/perspective-beyond/sources/regime-aware-semantic-windows-proposal-for-mathematical-assessment-and-empiric-t1513/) · [T2729](https://dakleyer.github.io/perspective-beyond/sources/minimum-sufficient-control-architecture-for-ai-enabled-urban-systems-t2729/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T387](https://dakleyer.github.io/perspective-beyond/sources/structural-limits-of-current-ai-integrity-under-regime-change-t387/) · [U1322](https://dakleyer.github.io/perspective-beyond/sources/case-study-weatherford-multi-level-information-management-for-oilfield-supplie-u1322/) · [U1492](https://jubap.us/distributed-operational-intelligence-across-the-americas/) · [E1570](https://dakleyer.github.io/perspective-beyond/sources/luxury-recommendation-e1570/) · [N1817](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-n1817/) · [T1387](https://tegrity.ai/minimalistic-regime-aware-early-warning-systems/) · [N1272](https://dakleyer.github.io/perspective-beyond/sources/the-anthropology-of-tiger-team-activation-n1272/) · [N1283](https://dakleyer.github.io/perspective-beyond/sources/tiger-teams-model-and-ai-integrity-management-systems-n1283/) · [GH031](https://dakleyer.github.io/perspective-beyond/sources/annex-01b-ecosystem-awareness-minimum-sufficient-control-architecture-interfac-gh031/) · [GH034](https://dakleyer.github.io/perspective-beyond/sources/annex-01h-participant-local-ecosystem-positioning-and-decision-scoped-epistemi-gh034/) · [GH036](https://dakleyer.github.io/perspective-beyond/sources/annex-01j-ecosystem-signalling-selective-disclosure-distributed-opportunity-an-gh036/) · [M4](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#4-summaries-exact-sufficiency-and-informative-incompleteness) · [UC](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/UC-EA-04_v0.5_MAINTENANCE_FREEZE.md)
+[N1831](https://jubap.net/phylons-predictive-factors-cascade/) · [T1513](https://tegrity.ai/regime-aware-semantic-windows-mathematical-validation/) · [T2729](https://dakleyer.github.io/perspective-beyond/sources/minimum-sufficient-control-architecture-for-ai-enabled-urban-systems-t2729/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T387](https://dakleyer.github.io/perspective-beyond/sources/structural-limits-of-current-ai-integrity-under-regime-change-t387/) · [U1322](https://dakleyer.github.io/perspective-beyond/sources/case-study-weatherford-multi-level-information-management-for-oilfield-supplie-u1322/) · [U1492](https://jubap.us/distributed-operational-intelligence-across-the-americas/) · [E1570](https://dakleyer.github.io/perspective-beyond/sources/luxury-recommendation-e1570/) · [N1817](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-n1817/) · [T1387](https://tegrity.ai/minimalistic-regime-aware-early-warning-systems/) · [N1272](https://dakleyer.github.io/perspective-beyond/sources/the-anthropology-of-tiger-team-activation-n1272/) · [N1283](https://dakleyer.github.io/perspective-beyond/sources/tiger-teams-model-and-ai-integrity-management-systems-n1283/) · [GH031](https://dakleyer.github.io/perspective-beyond/sources/annex-01b-ecosystem-awareness-minimum-sufficient-control-architecture-interfac-gh031/) · [GH034](https://dakleyer.github.io/perspective-beyond/sources/annex-01h-participant-local-ecosystem-positioning-and-decision-scoped-epistemi-gh034/) · [GH036](https://dakleyer.github.io/perspective-beyond/sources/annex-01j-ecosystem-signalling-selective-disclosure-distributed-opportunity-an-gh036/) · [M4](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#4-summaries-exact-sufficiency-and-informative-incompleteness) · [UC](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/UC-EA-04_v0.5_MAINTENANCE_FREEZE.md)
 
 [C16](#c16) · [C42](#c42) · [C48](#c48) · [C40](#c40) · [C85](#c85) · [C81](#c81) · [C53](#c53) · [C41](#c41) · [C57](#c57) · [C27](#c27) · [G05](#g05) · [G09](#g09) · [G28](#g28) · [G50](#g50)
 
@@ -791,7 +808,7 @@ Para la guardia, localizar a la persona era el resultado de su trabajo. Para mí
 
 Transmitiría el turno, la función y el instante al que corresponde la consulta. Si me mandan una referencia al informe, probaría a abrirla desde el puesto de quien tiene que decidir, con sus permisos y antes de que venza el plazo.
 
-[E1526](https://dakleyer.github.io/perspective-beyond/sources/greater-china-robotics-e1526/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH005](https://dakleyer.github.io/perspective-beyond/sources/metasyntactic-architecture-for-open-ecosystems-gh005/) · [GH036](https://dakleyer.github.io/perspective-beyond/sources/annex-01j-ecosystem-signalling-selective-disclosure-distributed-opportunity-an-gh036/) · [N1261](https://jubap.net/before-digital-nomads-there-were-distributed-tiger-teams/) · [N1296](https://dakleyer.github.io/perspective-beyond/sources/distributed-tiger-teams-vs-freelancer-swarms-n1296/) · [T2807](https://dakleyer.github.io/perspective-beyond/sources/annex-7-reference-architecture-and-implementation-t2807/) · [T3083](https://dakleyer.github.io/perspective-beyond/sources/from-endured-dependence-to-chosen-solidarity-t3083/) · [U1317](https://jubap.us/case-study-texas-to-mexico-oilfield-services-transformation-knowledge-transfer-industrialization-and-compliance/) · [E1554](https://dakleyer.github.io/perspective-beyond/sources/japan-enterprise-architecture-function-e1554/) · [U1322](https://dakleyer.github.io/perspective-beyond/sources/case-study-weatherford-multi-level-information-management-for-oilfield-supplie-u1322/) · [N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/) · [U1492](https://jubap.us/distributed-operational-intelligence-across-the-americas/) · [U1681](https://dakleyer.github.io/perspective-beyond/sources/case-study-chicontepec-megaproject-u1681/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [L005](https://dakleyer.github.io/perspective-beyond/sources/dos-maneras-de-cruzar-un-mundo-arquitecturas-que-empobrecen-vs-arquitecturas-q-l005/) · [L006](https://dakleyer.github.io/perspective-beyond/sources/instituciones-de-frontera-cuando-emprender-es-construir-un-puente-entre-mundos-l006/) · [EHD](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md) · [HC](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/baseline/01K_A01_HUMAN_CAPACITY_HID_COMPONENT_SPEC_v0.1.md) · [M1](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#abcd-canonical)
+[E1526](https://dakleyer.github.io/perspective-beyond/sources/greater-china-robotics-e1526/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH005](https://dakleyer.github.io/perspective-beyond/sources/metasyntactic-architecture-for-open-ecosystems-gh005/) · [GH036](https://dakleyer.github.io/perspective-beyond/sources/annex-01j-ecosystem-signalling-selective-disclosure-distributed-opportunity-an-gh036/) · [N1261](https://jubap.net/before-digital-nomads-there-were-distributed-tiger-teams/) · [N1296](https://dakleyer.github.io/perspective-beyond/sources/distributed-tiger-teams-vs-freelancer-swarms-n1296/) · [T2807](https://dakleyer.github.io/perspective-beyond/sources/annex-7-reference-architecture-and-implementation-t2807/) · [T3083](https://dakleyer.github.io/perspective-beyond/sources/from-endured-dependence-to-chosen-solidarity-t3083/) · [U1317](https://jubap.us/case-study-texas-to-mexico-oilfield-services-transformation-knowledge-transfer-industrialization-and-compliance/) · [E1554](https://dakleyer.github.io/perspective-beyond/sources/japan-enterprise-architecture-function-e1554/) · [U1322](https://dakleyer.github.io/perspective-beyond/sources/case-study-weatherford-multi-level-information-management-for-oilfield-supplie-u1322/) · [N1831](https://jubap.net/phylons-predictive-factors-cascade/) · [U1492](https://jubap.us/distributed-operational-intelligence-across-the-americas/) · [U1681](https://dakleyer.github.io/perspective-beyond/sources/case-study-chicontepec-megaproject-u1681/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [L005](https://dakleyer.github.io/perspective-beyond/sources/dos-maneras-de-cruzar-un-mundo-arquitecturas-que-empobrecen-vs-arquitecturas-q-l005/) · [L006](https://dakleyer.github.io/perspective-beyond/sources/instituciones-de-frontera-cuando-emprender-es-construir-un-puente-entre-mundos-l006/) · [EHD](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md) · [HC](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/baseline/01K_A01_HUMAN_CAPACITY_HID_COMPONENT_SPEC_v0.1.md) · [M1](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/00M_ABCD_AND_MATHEMATICAL_PLAUSIBILITY_v0.8_RESEARCH_NOTE.md#abcd-canonical)
 
 [C26](#c26) · [C12](#c12) · [C42](#c42) · [C57](#c57) · [C44](#c44) · [C103](#c103) · [C105](#c105) · [C25](#c25) · [C15](#c15) · [G10](#g10) · [G51](#g51) · [C86](#c86) · [EA-REQ](#ea-req)
 
@@ -839,7 +856,7 @@ Haría dos comparaciones. Una con el mismo acceso para los dos, que me ayuda a e
 
 Me interesa saber si cambia el ganador. Si la diferencia la explica el acceso al almacén, quizá lo primero que deba negociar sea esa interfaz.
 
-[E1956](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-competition-e1956/) · [GH060](https://dakleyer.github.io/perspective-beyond/sources/regresiones-numericas-gh060/) · [N1265](https://dakleyer.github.io/perspective-beyond/sources/jubap-nets-geplan-case-before-saas-and-iot-revolutions-n1265/) · [T1421](https://dakleyer.github.io/perspective-beyond/sources/how-to-measure-the-cost-of-not-knowing-t1421/) · [T2799](https://dakleyer.github.io/perspective-beyond/sources/annex-5-six-positive-paths-and-quality-plans-t2799/) · [T2803](https://dakleyer.github.io/perspective-beyond/sources/annex-6-ablation-sufficiency-and-extensibility-t2803/) · [U1498](https://jubap.us/entropy-capability-activation-and-sociotechnical-engineering/) · [N2082](https://dakleyer.github.io/perspective-beyond/sources/xseil-scenario-based-planning-and-human-governed-computation-n2082/) · [T2788](https://dakleyer.github.io/perspective-beyond/sources/annex-2-plausibility-and-technological-comparison-t2788/) · [N1815](https://dakleyer.github.io/perspective-beyond/sources/xseil-potential-quantum-formulation-n1815/) · [N1835](https://jubap.net/phylons-relabeling-cascades/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/) · [GH070](https://dakleyer.github.io/perspective-beyond/sources/economic-envelope-k-01-reusable-comparative-execution-across-acc-social-and-ag-gh070/) · [DDS](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_CANONICAL_METHOD_INDEX_v0.1.md) · [DTA](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1.md) · [GH076](https://github.com/dakleyer/structural-awareness-contributions/blob/0d2d77d73a0f42d643ba96fd5294eda0d1a0cff1/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/studies/conscientia-campaign-v0.1/L08_METHOD_AND_RESULTS.md)
+[E1956](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-competition-e1956/) · [GH060](https://dakleyer.github.io/perspective-beyond/sources/regresiones-numericas-gh060/) · [N1265](https://dakleyer.github.io/perspective-beyond/sources/jubap-nets-geplan-case-before-saas-and-iot-revolutions-n1265/) · [T1421](https://dakleyer.github.io/perspective-beyond/sources/how-to-measure-the-cost-of-not-knowing-t1421/) · [T2799](https://dakleyer.github.io/perspective-beyond/sources/annex-5-six-positive-paths-and-quality-plans-t2799/) · [T2803](https://dakleyer.github.io/perspective-beyond/sources/annex-6-ablation-sufficiency-and-extensibility-t2803/) · [U1498](https://jubap.us/entropy-capability-activation-and-sociotechnical-engineering/) · [N2082](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/) · [T2788](https://dakleyer.github.io/perspective-beyond/sources/annex-2-plausibility-and-technological-comparison-t2788/) · [N1815](https://dakleyer.github.io/perspective-beyond/sources/xseil-potential-quantum-formulation-n1815/) · [N1835](https://jubap.net/phylons-relabeling-cascades/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/) · [GH070](https://dakleyer.github.io/perspective-beyond/sources/economic-envelope-k-01-reusable-comparative-execution-across-acc-social-and-ag-gh070/) · [DDS](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_CANONICAL_METHOD_INDEX_v0.1.md) · [DTA](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1.md) · [GH076](https://github.com/dakleyer/structural-awareness-contributions/blob/0d2d77d73a0f42d643ba96fd5294eda0d1a0cff1/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/studies/conscientia-campaign-v0.1/L08_METHOD_AND_RESULTS.md)
 
 [C22](#c22) · [C50](#c50) · [C48](#c48) · [C11](#c11) · [C46](#c46) · [C102](#c102) · [C32](#c32) · [G16](#g16) · [G17](#g17) · [C124](#c124)
 
@@ -855,7 +872,7 @@ Para sostener la segunda pediría la versión desplegada, el identificador de la
 
 Si lo único que tenemos es el resultado del simulador, lo conservaría con el caso y las condiciones para repetirlo. Es una respuesta útil y me dice exactamente qué comprobar después.
 
-[E1777](https://dakleyer.github.io/perspective-beyond/sources/research-portfolio-e1777/) · [E1958](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-01-02-e1958/) · [E1959](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-03-07-e1959/) · [GH001](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-programme-gh001/) · [GH003](https://dakleyer.github.io/perspective-beyond/sources/claim-and-attribution-boundaries-gh003/) · [GH004](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-mathematical-research-reading-route-gh004/) · [GH020](https://dakleyer.github.io/perspective-beyond/sources/regime-change-detection-preliminary-quantitative-review-line-with-qava-univers-gh020/) · [GH027](https://dakleyer.github.io/perspective-beyond/sources/can-ecosystem-awareness-work-gh027/) · [GH039](https://dakleyer.github.io/perspective-beyond/sources/01k-a01-human-capacity-hid-component-verification-record-v0-1-gh039/) · [GH063](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-arquitectura-agentica-acc-a-b-c-d-aprendizaje-de-ida-y-vu-gh063/) · [N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/) · [N1843](https://dakleyer.github.io/perspective-beyond/sources/tuxpan-urban-service-case-study-n1843/) · [N1876](https://dakleyer.github.io/perspective-beyond/sources/xseil-2016-to-2018-provenance-delivery-and-code-evidence-n1876/) · [N2086](https://dakleyer.github.io/perspective-beyond/sources/from-frontier-engineering-to-ecosystem-awareness-twenty-years-of-architectural-n2086/) · [T1399](https://dakleyer.github.io/perspective-beyond/sources/evidence-notes-for-the-proposed-human-intelligence-debt-study-t1399/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [T1494](https://dakleyer.github.io/perspective-beyond/sources/the-outlook-t1494/) · [T2694](https://dakleyer.github.io/perspective-beyond/sources/research-and-publication-policy-t2694/) · [T2744](https://dakleyer.github.io/perspective-beyond/sources/from-field-practice-to-pre-standardization-an-extensible-case-study-framework-t2744/) · [T2788](https://dakleyer.github.io/perspective-beyond/sources/annex-2-plausibility-and-technological-comparison-t2788/) · [T2799](https://dakleyer.github.io/perspective-beyond/sources/annex-5-six-positive-paths-and-quality-plans-t2799/) · [T2803](https://dakleyer.github.io/perspective-beyond/sources/annex-6-ablation-sufficiency-and-extensibility-t2803/) · [T2811](https://dakleyer.github.io/perspective-beyond/sources/annex-8-meaning-contribution-and-limits-t2811/) · [T2814](https://dakleyer.github.io/perspective-beyond/sources/annex-9-claims-and-evidence-appendix-t2814/) · [T2818](https://dakleyer.github.io/perspective-beyond/sources/annex-10-collaboration-guide-t2818/) · [N2082](https://dakleyer.github.io/perspective-beyond/sources/xseil-scenario-based-planning-and-human-governed-computation-n2082/) · [N1265](https://dakleyer.github.io/perspective-beyond/sources/jubap-nets-geplan-case-before-saas-and-iot-revolutions-n1265/) · [N1276](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-maturity-model-n1276/) · [N1328](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-an-ai-development-center-built-through-operational-waves-n1328/) · [N1817](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-n1817/) · [T1400](https://tegrity.ai/meassuring-human-intelligence-debt/) · [T1499](https://tegrity.ai/structural-awareness-program/) · [E1956](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-competition-e1956/) · [N1261](https://jubap.net/before-digital-nomads-there-were-distributed-tiger-teams/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [L001](https://dakleyer.github.io/perspective-beyond/sources/the-integral-management-society-institucion-de-frontera-desde-1898-l001/) · [GH002](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-programme-gh002/) · [T1518](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-foundation-validation-t1518/) · [GH007](https://dakleyer.github.io/perspective-beyond/sources/source-provenance-and-mathematical-priority-structural-awareness-utility-gh007/) · [GH016](https://dakleyer.github.io/perspective-beyond/sources/programme-bridge-note-map-flow-epistemic-distance-and-the-lineage-to-ecosystem-gh016/) · [T1513](https://dakleyer.github.io/perspective-beyond/sources/regime-aware-semantic-windows-proposal-for-mathematical-assessment-and-empiric-t1513/) · [N1819](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-2-n1819/) · [GH029](https://dakleyer.github.io/perspective-beyond/sources/ecosystem-awareness-two-foundational-origins-and-their-architectural-integrati-gh029/) · [GH048](https://dakleyer.github.io/perspective-beyond/sources/00k-a16-formal-relative-independence-proof-of-p1p6-v0-1-gh048/) · [GH060](https://dakleyer.github.io/perspective-beyond/sources/regresiones-numericas-gh060/) · [N1283](https://dakleyer.github.io/perspective-beyond/sources/tiger-teams-model-and-ai-integrity-management-systems-n1283/) · [GH067](https://dakleyer.github.io/perspective-beyond/sources/auditoria-cientifica-incremental-acc-conscientia-y-reduccion-agentica-gh067/) · [DDS](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_CANONICAL_METHOD_INDEX_v0.1.md) · [DTB](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_GATE_B_ARCHITECTURE_VERIFICATION_v0.1.md) · [DTC](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_GATE_C_IMPLEMENTATION_PROBLEM_VALIDATION_v0.1.md)
+[E1777](https://dakleyer.github.io/perspective-beyond/sources/research-portfolio-e1777/) · [E1958](https://jubap.eu/mobility/evidence/case-01-02-valencia/) · [E1959](https://jubap.eu/mobility/evidence/case-03-07/) · [GH001](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-programme-gh001/) · [GH003](https://dakleyer.github.io/perspective-beyond/sources/claim-and-attribution-boundaries-gh003/) · [GH004](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-mathematical-research-reading-route-gh004/) · [GH020](https://dakleyer.github.io/perspective-beyond/sources/regime-change-detection-preliminary-quantitative-review-line-with-qava-univers-gh020/) · [GH027](https://dakleyer.github.io/perspective-beyond/sources/can-ecosystem-awareness-work-gh027/) · [GH039](https://dakleyer.github.io/perspective-beyond/sources/01k-a01-human-capacity-hid-component-verification-record-v0-1-gh039/) · [GH063](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-arquitectura-agentica-acc-a-b-c-d-aprendizaje-de-ida-y-vu-gh063/) · [N1831](https://jubap.net/phylons-predictive-factors-cascade/) · [N1843](https://jubap.net/1843-2/) · [N1876](https://dakleyer.github.io/perspective-beyond/sources/xseil-2016-to-2018-provenance-delivery-and-code-evidence-n1876/) · [N2086](https://dakleyer.github.io/perspective-beyond/sources/from-frontier-engineering-to-ecosystem-awareness-twenty-years-of-architectural-n2086/) · [T1399](https://dakleyer.github.io/perspective-beyond/sources/evidence-notes-for-the-proposed-human-intelligence-debt-study-t1399/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [T1494](https://dakleyer.github.io/perspective-beyond/sources/the-outlook-t1494/) · [T2694](https://dakleyer.github.io/perspective-beyond/sources/research-and-publication-policy-t2694/) · [T2744](https://dakleyer.github.io/perspective-beyond/sources/from-field-practice-to-pre-standardization-an-extensible-case-study-framework-t2744/) · [T2788](https://dakleyer.github.io/perspective-beyond/sources/annex-2-plausibility-and-technological-comparison-t2788/) · [T2799](https://dakleyer.github.io/perspective-beyond/sources/annex-5-six-positive-paths-and-quality-plans-t2799/) · [T2803](https://dakleyer.github.io/perspective-beyond/sources/annex-6-ablation-sufficiency-and-extensibility-t2803/) · [T2811](https://dakleyer.github.io/perspective-beyond/sources/annex-8-meaning-contribution-and-limits-t2811/) · [T2814](https://dakleyer.github.io/perspective-beyond/sources/annex-9-claims-and-evidence-appendix-t2814/) · [T2818](https://dakleyer.github.io/perspective-beyond/sources/annex-10-collaboration-guide-t2818/) · [N2082](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/) · [N1265](https://dakleyer.github.io/perspective-beyond/sources/jubap-nets-geplan-case-before-saas-and-iot-revolutions-n1265/) · [N1276](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-maturity-model-n1276/) · [N1328](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-an-ai-development-center-built-through-operational-waves-n1328/) · [N1817](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-n1817/) · [T1400](https://tegrity.ai/meassuring-human-intelligence-debt/) · [T1499](https://tegrity.ai/structural-awareness-program/) · [E1956](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-competition-e1956/) · [N1261](https://jubap.net/before-digital-nomads-there-were-distributed-tiger-teams/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [L001](https://dakleyer.github.io/perspective-beyond/sources/the-integral-management-society-institucion-de-frontera-desde-1898-l001/) · [GH002](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-programme-gh002/) · [T1518](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-foundation-validation-t1518/) · [GH007](https://dakleyer.github.io/perspective-beyond/sources/source-provenance-and-mathematical-priority-structural-awareness-utility-gh007/) · [GH016](https://dakleyer.github.io/perspective-beyond/sources/programme-bridge-note-map-flow-epistemic-distance-and-the-lineage-to-ecosystem-gh016/) · [T1513](https://tegrity.ai/regime-aware-semantic-windows-mathematical-validation/) · [N1819](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-2-n1819/) · [GH029](https://dakleyer.github.io/perspective-beyond/sources/ecosystem-awareness-two-foundational-origins-and-their-architectural-integrati-gh029/) · [GH048](https://dakleyer.github.io/perspective-beyond/sources/00k-a16-formal-relative-independence-proof-of-p1p6-v0-1-gh048/) · [GH060](https://dakleyer.github.io/perspective-beyond/sources/regresiones-numericas-gh060/) · [N1283](https://dakleyer.github.io/perspective-beyond/sources/tiger-teams-model-and-ai-integrity-management-systems-n1283/) · [GH067](https://dakleyer.github.io/perspective-beyond/sources/auditoria-cientifica-incremental-acc-conscientia-y-reduccion-agentica-gh067/) · [DDS](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_CANONICAL_METHOD_INDEX_v0.1.md) · [DTB](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_GATE_B_ARCHITECTURE_VERIFICATION_v0.1.md) · [DTC](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_GATE_C_IMPLEMENTATION_PROBLEM_VALIDATION_v0.1.md)
 
 [C22](#c22) · [C12](#c12) · [C47](#c47) · [C68](#c68) · [C48](#c48) · [C34](#c34) · [C23](#c23) · [C20](#c20) · [C57](#c57) · [C99](#c99) · [C102](#c102) · [C56](#c56) · [C79](#c79) · [C69](#c69) · [C46](#c46) · [C88](#c88) · [G09](#g09) · [G18](#g18) · [G20](#g20) · [G38](#g38) · [G42](#g42) · [G44](#g44) · [G46](#g46)
 
@@ -1095,7 +1112,7 @@ Si vuelvo a recibir dos respuestas positivas, ya tengo una pregunta para la inte
 
 Conservaría una operación correcta y otra con la cuenta intercambiada. Después miraría a quién se abonó el dinero. Si el sistema paraliza ambas, todavía tengo pendiente demostrar que sabe pagar bien.
 
-[GH023](https://dakleyer.github.io/perspective-beyond/sources/msca-ecosystem-composition-control-ecosystem-cartography-of-objective-bound-ar-gh023/) · [GH042](https://dakleyer.github.io/perspective-beyond/sources/smart-city-mobility-chaos-gh042/) · [GH055](https://dakleyer.github.io/perspective-beyond/sources/uc-ea-04-architecture-validation-profile-scope-indexed-composition-of-locally--gh055/) · [L009](https://dakleyer.github.io/perspective-beyond/sources/quien-controla-a-quien-cuando-los-agentes-de-inteligencia-artificial-comenzaro-l009/) · [T2784](https://dakleyer.github.io/perspective-beyond/sources/annex-1-six-failure-scenarios-t2784/) · [T389](https://dakleyer.github.io/perspective-beyond/sources/from-complicated-to-complex-the-ai-safety-paradox-t389/) · [T878](https://tegrity.ai/the-case-for-ai-integrity-management-as-a-formal-enterprise-function/) · [U1325](https://dakleyer.github.io/perspective-beyond/sources/case-study-dmg-mori-multilevel-post-merger-integration-international-supply-ch-u1325/) · [E1959](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-03-07-e1959/) · [T2776](https://dakleyer.github.io/perspective-beyond/sources/when-the-controls-work-but-the-system-fails-t2776/) · [T2818](https://dakleyer.github.io/perspective-beyond/sources/annex-10-collaboration-guide-t2818/) · [N1843](https://dakleyer.github.io/perspective-beyond/sources/tuxpan-urban-service-case-study-n1843/) · [E1541](https://dakleyer.github.io/perspective-beyond/sources/luxury-operations-integration-in-an-overcompliance-environment-middle-east-cas-e1541/) · [GH057](https://dakleyer.github.io/perspective-beyond/sources/comment-on-nist-ai-200-2-initial-public-draft-gh057/) · [N1805](https://dakleyer.github.io/perspective-beyond/sources/xseil-orchestration-n1805/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [UC](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/UC-EA-04_v0.5_MAINTENANCE_FREEZE.md) · [DTC](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_GATE_C_IMPLEMENTATION_PROBLEM_VALIDATION_v0.1.md)
+[GH023](https://dakleyer.github.io/perspective-beyond/sources/msca-ecosystem-composition-control-ecosystem-cartography-of-objective-bound-ar-gh023/) · [GH042](https://dakleyer.github.io/perspective-beyond/sources/smart-city-mobility-chaos-gh042/) · [GH055](https://dakleyer.github.io/perspective-beyond/sources/uc-ea-04-architecture-validation-profile-scope-indexed-composition-of-locally--gh055/) · [L009](https://dakleyer.github.io/perspective-beyond/sources/quien-controla-a-quien-cuando-los-agentes-de-inteligencia-artificial-comenzaro-l009/) · [T2784](https://dakleyer.github.io/perspective-beyond/sources/annex-1-six-failure-scenarios-t2784/) · [T389](https://dakleyer.github.io/perspective-beyond/sources/from-complicated-to-complex-the-ai-safety-paradox-t389/) · [T878](https://tegrity.ai/the-case-for-ai-integrity-management-as-a-formal-enterprise-function/) · [U1325](https://dakleyer.github.io/perspective-beyond/sources/case-study-dmg-mori-multilevel-post-merger-integration-international-supply-ch-u1325/) · [E1959](https://jubap.eu/mobility/evidence/case-03-07/) · [T2776](https://dakleyer.github.io/perspective-beyond/sources/when-the-controls-work-but-the-system-fails-t2776/) · [T2818](https://dakleyer.github.io/perspective-beyond/sources/annex-10-collaboration-guide-t2818/) · [N1843](https://jubap.net/1843-2/) · [E1541](https://dakleyer.github.io/perspective-beyond/sources/luxury-operations-integration-in-an-overcompliance-environment-middle-east-cas-e1541/) · [GH057](https://dakleyer.github.io/perspective-beyond/sources/comment-on-nist-ai-200-2-initial-public-draft-gh057/) · [N1805](https://dakleyer.github.io/perspective-beyond/sources/xseil-orchestration-n1805/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [UC](https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/ecosystem-awareness/baseline/UC-EA-04_v0.5_MAINTENANCE_FREEZE.md) · [DTC](https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_GATE_C_IMPLEMENTATION_PROBLEM_VALIDATION_v0.1.md)
 
 [C22](#c22) · [C81](#c81) · [C80](#c80) · [C69](#c69) · [C44](#c44) · [C51](#c51) · [C88](#c88) · [G36](#g36) · [G40](#g40) · [G45](#g45) · [EA-NFC](#ea-nfc)
 
@@ -1351,7 +1368,7 @@ Separaría la constancia de descarga de la aceptación técnica. Las dos conserv
 
 Para probar el cambio enviaría una caja con una discrepancia conocida. Quiero que el receptor pueda decir cuándo llegó, quién la tiene y por qué sigue fuera de producción. En cada planta la respuesta puede recorrer un camino distinto.
 
-[U1492](https://jubap.us/distributed-operational-intelligence-across-the-americas/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [U1792](https://dakleyer.github.io/perspective-beyond/sources/surviving-capability-why-the-field-celebrates-what-the-theory-condemns-u1792/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [N1843](https://dakleyer.github.io/perspective-beyond/sources/tuxpan-urban-service-case-study-n1843/) · [N1803](https://dakleyer.github.io/perspective-beyond/sources/xseil-vrp-n1803/) · [N1258](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-geplan-and-the-hidden-logistics-lab-behind-pemex-operations-n1258/) · [L004](https://dakleyer.github.io/perspective-beyond/sources/cuando-las-fronteras-se-hablan-y-activan-entre-si-l004/) · [U1317](https://jubap.us/case-study-texas-to-mexico-oilfield-services-transformation-knowledge-transfer-industrialization-and-compliance/)
+[U1492](https://jubap.us/distributed-operational-intelligence-across-the-americas/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [U1792](https://dakleyer.github.io/perspective-beyond/sources/surviving-capability-why-the-field-celebrates-what-the-theory-condemns-u1792/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [N1843](https://jubap.net/1843-2/) · [N1803](https://jubap.net/xseil-vrp/) · [N1258](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-geplan-and-the-hidden-logistics-lab-behind-pemex-operations-n1258/) · [L004](https://dakleyer.github.io/perspective-beyond/sources/cuando-las-fronteras-se-hablan-y-activan-entre-si-l004/) · [U1317](https://jubap.us/case-study-texas-to-mexico-oilfield-services-transformation-knowledge-transfer-industrialization-and-compliance/)
 
 [C67](#c67) · [C50](#c50) · [C06](#c06) · [C58](#c58) · [C96](#c96) · [C29](#c29) · [C108](#c108) · [G25](#g25) · [C105](#c105)
 
@@ -1437,65 +1454,82 @@ Ahora llega un pedido urgente a mitad de una serie larga. El ensayo siguiente co
 
 ## dg-field_origin
 
-### Esto nació en la sierra del Totonacapan
+### «Esto nació en la sierra del Totonacapan»
 
-El trabajo de campo que dio origen a Nueva Perspectiva empezó en la sierra del Totonacapan, en los grupos de cuarto y quinto paso. La aplicación a la empresa vino después.
+Nueva Perspectiva surgió de una experiencia de trabajo en grupo en la sierra del Totonacapan, en México. Su aplicación a la gestión del cambio en empresas vino después.
 
-Cuando me explican Nueva Perspectiva como una metodología de gestión del cambio, pienso que, si empezamos por ahí, nos hemos saltado la parte más importante. ¿Qué pintábamos nosotros en la sierra, en un lugar que nos prestaban para los talleres, sin luz, sin agua y donde normalmente guardaban animales?
+«Esto nació en la sierra del Totonacapan», recuerda Iván Abril Palma en el testimonio recogido en el diálogo 205 de Nueva Perspectiva. Al hablar de los grupos de cuarto y quinto paso, describe las noches de convivencia en un espacio prestado, sin luz ni agua, que normalmente servía para guardar animales.
 
-Allí había que convivir. Yo podía tener muy claro lo que le convenía hacer a otra persona. A lo mejor llevaba dos horas de conocerla. Ella llevaba toda la vida tratando de salir de aquello. ¿De dónde sacaba yo que el que tenía que cambiar de perspectiva era precisamente ella?
+En ese relato importa quién está en condiciones de decirle a otro cómo salir de una situación difícil. Quien llega a ayudar lleva unas horas conociendo a la persona. Quien tiene delante puede llevar toda una vida tratando de resolver el problema.
 
-Después, trabajando con operadores, con pequeños empresarios y con empresas bastante grandes, volví a encontrarme con esa dificultad. Uno llega con el encargo de cambiar una organización. ¿En qué momento se somete a examen la manera de ver las cosas del que recibió el encargo?
+La pregunta vuelve a aparecer en la empresa. Si a un consultor le encargan cambiar una organización, ¿en qué momento se somete a examen la manera de ver las cosas del propio consultor?
 
-[D-205](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-205.html) · [D-254](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-254.html) · [D-276](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-276.html)
+**Fuentes de esta ficha**
+
+- [D-205 · Nueva Perspectiva no nació en una sala de juntas](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-205.html)
+- [D-254 · El método nace de una paradoja: la perspectiva que decide también tiene puntos ciegos](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-254.html)
+- [D-276 · Entender una nueva perspectiva también puede exigir transformarse](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-276.html)
 
 [dg-perspective](#dg-perspective) · [dg-community](#dg-community) · [dg-transform](#dg-transform) · [dg-transformation_speech](#dg-transformation_speech)
 
 ## dg-perspective
 
-### Date una vuelta por tu empresa antes de entrar
+### Una vuelta por la empresa antes de entrar
 
-Nueva Perspectiva consiste en volver a mirar una situación desde la posición de quienes intervienen en ella, incluida la de quien decidió cuál era el problema.
+Nueva Perspectiva propone examinar una situación desde el lugar de quienes intervienen en ella, incluido quien decidió cuál era el problema.
 
-Mañana, cuando llegues a tu empresa, quédate un momento en la calle. Supón que es la primera vez que pasas por ahí. ¿A qué se dedican éstos? ¿Por dónde se entra? ¿A qué huele? A lo mejor llevas veinte años entrando por el estacionamiento y hace mucho que no ves tu empresa.
+En el ejercicio que recoge el diálogo 256, Iván Abril Palma propone detenerse en la calle antes de entrar en la propia empresa. ¿A qué se dedican éstos? ¿Por dónde se entra? ¿A qué huele? A lo mejor el dueño lleva veinte años entrando por el estacionamiento.
 
-Ahora imagínate que eres el proveedor. Has entregado lo que te pidieron y vienes a cobrar. Haz el recorrido. Me interesa saber en qué momento has tenido que dejar de ser proveedor y volver a ser el dueño para que alguien te abra una puerta.
+Una variante del ejercicio consiste en acompañar a un proveedor que viene a cobrar. Ha entregado lo que le pidieron y necesita que alguien reconozca la entrega. El dueño puede observar el recorrido hasta que le entren ganas de intervenir.
 
-Ahí tienes una ventaja y un problema. Como dueño puedes abrir la puerta. Y como puedes abrirla, es muy posible que jamás te enteres de que está cerrada. Vete con el proveedor la próxima vez y deja que haga él las gestiones.
+Ese instante es revelador. ¿En qué momento tuvo que dejar de ser proveedor y volver a ser el dueño para que alguien le abriera una puerta? Su facilidad para abrirla explica por qué pudo pasar años sin saber que estaba cerrada.
 
-[D-006](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-006.html) · [D-009](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-009.html) · [D-015](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-015.html) · [D-062](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-062.html) · [D-067](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-067.html) · [D-073](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-073.html) · [D-081](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-081.html) · [D-083](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-083.html) · [D-101](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-101.html) · [D-104](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-104.html) · [D-122](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-122.html) · [D-123](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-123.html) · [D-124](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-124.html) · [D-126](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-126.html) · [D-130](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-130.html) · [D-147](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-147.html) · [D-149](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-149.html) · [D-157](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-157.html) · [D-184](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-184.html) · [D-205](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-205.html) · [D-223](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-223.html) · [D-240](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-240.html) · [D-254](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-254.html) · [D-255](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-255.html) · [D-256](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-256.html) · [D-267](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-267.html) · [D-269](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-269.html) · [D-272](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-272.html) · [D-274](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-274.html) · [D-276](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-276.html)
+**Fuentes de esta ficha**
+
+- [D-256 · Diez minutos mirando desde el lugar de otro pueden descubrir lo que la dirección no ve](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-256.html)
+- [D-255 · Ser dueño del negocio no te hace dueño de la idea que otros tienen de él](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-255.html)
+- [D-254 · El método nace de una paradoja: la perspectiva que decide también tiene puntos ciegos](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-254.html)
+- [D-276 · Entender una nueva perspectiva también puede exigir transformarse](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-276.html)
 
 [dg-observe](#dg-observe) · [dg-boundaries](#dg-boundaries) · [dg-structure](#dg-structure) · [dg-continuity](#dg-continuity) · [dg-identity](#dg-identity) · [dg-dialogue_logic](#dg-dialogue_logic) · [dg-field_origin](#dg-field_origin) · [dg-frame_change](#dg-frame_change) · [dg-semantic_graph](#dg-semantic_graph) · [dg-unfalsified_frame](#dg-unfalsified_frame) · [dg-distributed_meaning](#dg-distributed_meaning) · [dg-constellation_protocol](#dg-constellation_protocol) · [dg-inspiration_discipline](#dg-inspiration_discipline) · [dg-transformation_speech](#dg-transformation_speech) · [G41](#g41) · [dg-concept_translation](#dg-concept_translation) · [dg-media_reality](#dg-media_reality)
 
 ## dg-learning
 
-### Me saltaba clases para ir a estudiar
+### Saltarse clases para ir a estudiar
 
-En el aprendizaje autodirigido uno empieza por una pregunta propia y se procura los libros, las personas y las experiencias que le permiten avanzar.
+En el aprendizaje autodirigido, una pregunta propia lleva a buscar los libros, las personas y las experiencias que permiten avanzar.
 
-Mis padres decían que iba al instituto a leer y a jugar al ajedrez. Tenían bastante razón. Lo curioso es que a veces me saltaba las clases para irme a estudiar a la biblioteca. A los catorce años compraba por mi cuenta libros universitarios de economía.
+En el diálogo autobiográfico sobre su infancia en Sants, Barcelona, Iván Abril Palma recuerda que sus padres decían que iba al instituto a «leer y jugar al ajedrez». A los catorce años compraba libros universitarios de economía y a veces se saltaba las clases para ir a estudiar a la biblioteca.
 
-Si alguien hubiera querido resolver mi problema de asistencia, probablemente habría conseguido que pasara más horas en clase. Yo habría querido que me preguntara qué demonios hacía un chico de Sants metido en aquellos libros de economía. De ahí se podía haber sacado un programa de estudios bastante interesante.
+Un registro de asistencia habría identificado las horas que faltaba. Para saber qué estaba aprendiendo habría hecho falta acompañarlo a la biblioteca y preguntarle qué buscaba en aquellos libros.
 
-Años después, en la Universidad de Las Tunas, trabajé cuatro meses en cuestiones de movilidad, agricultura y gestión comunitaria. Allí la pregunta por la escasez, que tanto me interesaba de la economía, tenía una forma muy concreta. Con lo que tenemos aquí, ¿qué somos capaces de hacer?
+Años después, Abril colaboró cuatro meses con la Universidad de Las Tunas, en Cuba, en proyectos de movilidad, agricultura y gestión comunitaria. Las dos experiencias permiten leer una vieja pregunta de la economía desde el terreno. Con lo que tenemos aquí, ¿qué somos capaces de hacer?
 
-[D-002](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-002.html) · [D-004](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-004.html) · [D-008](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-008.html) · [D-021](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-021.html) · [D-039](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-039.html) · [D-055](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-055.html) · [D-068](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-068.html) · [D-079](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-079.html) · [D-082](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-082.html) · [D-083](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-083.html) · [D-098](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-098.html) · [D-112](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-112.html) · [D-113](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-113.html) · [D-121](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-121.html) · [D-128](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-128.html) · [D-130](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-130.html) · [D-146](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-146.html) · [D-167](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-167.html) · [D-208](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-208.html) · [D-220](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-220.html) · [D-230](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-230.html) · [D-231](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-231.html) · [D-238](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-238.html) · [D-249](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-249.html) · [D-287](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-287.html)
+**Fuentes de esta ficha**
+
+- [D-002 · Sants: aprender antes de tener un método](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-002.html)
+- [D-068 · Las Tunas: la innovación con medios escasos](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-068.html)
+- [D-083 · Habitar, explorar y preguntar por el marco](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-083.html)
 
 [dg-observe](#dg-observe) · [dg-boundaries](#dg-boundaries) · [dg-modes](#dg-modes) · [dg-creative_mode](#dg-creative_mode) · [dg-internalized_control](#dg-internalized_control) · [dg-evidence_recognition](#dg-evidence_recognition) · [dg-attention_ecology](#dg-attention_ecology) · [dg-memory_topology](#dg-memory_topology)
 
 ## dg-boundaries
 
-### La frontera atrae a la frontera
+### «La frontera atrae a la frontera»
 
-Una frontera aparece allí donde las prácticas que traemos dejan de resolver el problema. Una dificultad del territorio puede empujar la ingeniería y ésta, a su vez, abrir una pregunta científica.
+Una dificultad del territorio puede empujar la ingeniería hasta plantear una pregunta que todavía requiere investigación.
 
-Cuando digo que la frontera atrae a la frontera, pienso, por ejemplo, en lo que hacemos al llevar tecnología de punta a un lugar en el que faltan varias de las cosas que el fabricante daba por sentadas. Enseguida hablamos de lo atrasado que está el lugar. Muy bien. ¿Y a la tecnología qué calificación le damos?
+«La frontera atrae a la frontera» es la expresión que Iván Abril Palma emplea en el diálogo 104. Cuando una tecnología llega a un lugar donde faltan varias de las condiciones que el fabricante daba por sentadas, resulta fácil calificar al lugar de atrasado. ¿Qué calificación merece la tecnología?
 
-Pensemos en la movilidad. Si para coordinar a dos personas que están a cien metros necesito que las dos puedan comunicarse con un servidor a miles de kilómetros, tengo un problema de cobertura. También tengo una decisión de arquitectura que vale la pena discutir.
+Un ejemplo de movilidad permite explorar la pregunta. Dos personas están a cien metros. Para coordinarse, ambas necesitan comunicarse con un servidor a miles de kilómetros. Además del problema de cobertura, hay una decisión de arquitectura que vale la pena discutir.
 
-Quizá pueda resolver una parte entre los dos dispositivos. Ahora quiero saber qué compromisos locales puedo aceptar y qué ocurrirá cuando vuelva la comunicación y descubra lo que hicieron los demás. El territorio acaba de devolverle al laboratorio una pregunta bastante buena.
+Si los dispositivos pueden acordar el viaje entre ellos, surge otra cuestión. Al volver la conexión, ¿qué ocurre si alguien más comprometió el mismo vehículo? La dificultad local ha devuelto al laboratorio un problema de coordinación.
 
-[D-001](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-001.html) · [D-003](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-003.html) · [D-006](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-006.html) · [D-012](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-012.html) · [D-032](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-032.html) · [D-033](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-033.html) · [D-051](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-051.html) · [D-065](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-065.html) · [D-075](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-075.html) · [D-103](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-103.html) · [D-104](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-104.html) · [D-109](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-109.html) · [D-120](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-120.html) · [D-136](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-136.html) · [D-251](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-251.html) · [D-284](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-284.html) · [D-290](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-290.html) · [D-298](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-298.html) · [D-068](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-068.html)
+**Fuentes de esta ficha**
+
+- [D-104 · La frontera atrae a la frontera](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-104.html)
+- [D-068 · Las Tunas: la innovación con medios escasos](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-068.html)
+- [D-284 · El agente triple: mediar sin perder la propia palabra](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-284.html)
 
 [dg-learning](#dg-learning) · [dg-perspective](#dg-perspective) · [dg-geopolitics](#dg-geopolitics) · [dg-encounters](#dg-encounters) · [dg-language](#dg-language) · [dg-federated_custody](#dg-federated_custody) · [dg-concept_translation](#dg-concept_translation) · [dg-innovation_memory](#dg-innovation_memory)
 
@@ -1505,13 +1539,17 @@ Quizá pueda resolver una parte entre los dos dispositivos. Ahora quiero saber q
 
 El territorio de una comunidad se reconoce en los intercambios, los oficios y las decisiones que sus integrantes siguen tomando juntos.
 
-Puedo hacer una historia del Totonacapan con fechas, mapas y escrituras. Puedo ponerle al lado una vaina de vainilla, un poco de cacao, café, pimienta. Ya tengo una exposición muy bonita. Ahora, ¿dónde está la gente que sabía qué hacer con todo aquello?
+En los diálogos de Nueva Perspectiva dedicados al Totonacapan, Iván Abril Palma propone leer la historia a través de la vainilla, el cacao, el café y la pimienta. ¿Qué añade una vaina de vainilla a una exposición de fechas, mapas y escrituras?
 
-Sigamos una vaina. Alguien decidió cuándo cortarla. Otra persona supo beneficiarla. ¿Cómo aprendió a reconocer que ya estaba en su punto? ¿Quién se la compraba, qué le exigía y qué pasó cuando cambiaron las condiciones de compra? En cuanto intento contestar, el mapa se me llena de relaciones.
+Seguir una sola vaina obliga a averiguar quién decidió cuándo cortarla y quién supo curarla para desarrollar su aroma. ¿Cómo aprendió a reconocer que ya estaba en su punto? ¿Quién se la compraba y qué pasó cuando cambiaron las condiciones de compra?
 
-Por eso, cuando hablamos de una alianza de comunidades, yo empezaría por averiguar qué quiere hacer cada una con las demás. Dos pueden trabajar juntas en la transmisión de un oficio y una tercera preferir ocuparse de su archivo. Para colaborar en lo primero hace falta el acuerdo de esas dos.
+Aparecen así relaciones que pueden orientar una alianza entre comunidades. Dos quizá quieran enseñar juntas una técnica y una tercera prefiera ocuparse de su archivo. En la propuesta de Abril, cada una decide con quién colabora y en qué.
 
-[D-014](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-014.html) · [D-022](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-022.html) · [D-030](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-030.html) · [D-045](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-045.html) · [D-046](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-046.html) · [D-057](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-057.html) · [D-058](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-058.html) · [D-061](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-061.html) · [D-066](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-066.html) · [D-068](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-068.html) · [D-084](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-084.html) · [D-085](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-085.html) · [D-106](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-106.html) · [D-108](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-108.html) · [D-113](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-113.html) · [D-198](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-198.html) · [D-205](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-205.html) · [D-227](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-227.html) · [D-241](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-241.html) · [D-251](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-251.html) · [D-252](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-252.html) · [D-259](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-259.html) · [D-260](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-260.html) · [D-263](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-263.html)
+**Fuentes de esta ficha**
+
+- [D-252 · La historia de un territorio también entra por el olfato y el oído](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-252.html)
+- [D-251 · Una red de territorios no es una oficina central que manda a todos](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-251.html)
+- [D-227 · La institución existe fuera de sus oficinas](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-227.html)
 
 [dg-tacit](#dg-tacit) · [dg-care](#dg-care) · [dg-infra](#dg-infra) · [dg-encounters](#dg-encounters) · [dg-language](#dg-language) · [dg-mission](#dg-mission) · [dg-scarcity_design](#dg-scarcity_design) · [dg-field_origin](#dg-field_origin) · [dg-institutional_custody](#dg-institutional_custody) · [dg-federated_custody](#dg-federated_custody) · [dg-distributed_meaning](#dg-distributed_meaning) · [dg-field_revisit](#dg-field_revisit)
 
@@ -1521,77 +1559,99 @@ Por eso, cuando hablamos de una alianza de comunidades, yo empezaría por averig
 
 En la historia de una familia se cruzan trayectorias distintas. Reconstruir el legado exige identificar qué recibió cada persona, de quién y qué hizo después con ello.
 
-Por mi lado puedo empezar en el Maestrazgo, seguir los desplazamientos de la familia y acabar en Sants. Por el de Carmen aparece su abuelo, Genaro Vargas Tapia, y La Bola de Oro, en Papantla. Si lo dibujo todo como un árbol, parece que una historia tenía que desembocar en la otra.
+Los diálogos familiares de Nueva Perspectiva siguen una rama de la familia de Iván Abril Palma desde el Maestrazgo hasta Barcelona. En Papantla, México, la historia de Genaro Vargas Tapia y La Bola de Oro reúne joyería, platería, relojería y óptica.
 
-El punto en el que las dos se encuentran lo conozco bastante bien. Es Carmen Vargas Carrera, mi mujer. Y si me limito a poner que es nieta de Genaro y esposa mía, he conseguido contar dos genealogías y dejarme fuera la biografía de Carmen.
+El vínculo es Carmen Vargas Carrera, nieta de Genaro y esposa de Iván. Limitar su lugar en el relato a esos dos parentescos permitiría completar el árbol genealógico dejando fuera la biografía de Carmen.
 
-Me interesa volver a los oficios, a los papeles que se guardaron y, sobre todo, a las decisiones de quienes los conservaron. ¿Quién se tomó el trabajo de averiguar qué era cada cosa cuando todavía quedaba alguien a quien preguntárselo?
+Para reconstruir una transmisión hay que volver a los oficios, a los papeles que se guardaron y a las decisiones de quienes los conservaron. ¿Quién se tomó el trabajo de averiguar qué era cada cosa cuando todavía quedaba alguien a quien preguntárselo?
 
-[D-001](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-001.html) · [D-027](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-027.html) · [D-042](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-042.html) · [D-074](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-074.html) · [D-075](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-075.html) · [D-076](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-076.html) · [D-077](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-077.html) · [D-111](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-111.html) · [D-119](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-119.html) · [D-268](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-268.html) · [D-273](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-273.html) · [D-283](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-283.html)
+**Fuentes de esta ficha**
+
+- [D-001 · Dos familias, varios oficios, una convergencia](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-001.html)
+- [D-074 · Genaro, Buil y la prudencia ante las fuentes](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-074.html)
+- [D-075 · Abril–Cortés: otra línea de oficios y fronteras](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-075.html)
 
 [dg-continuity](#dg-continuity) · [dg-culture](#dg-culture) · [dg-generational_interface](#dg-generational_interface) · [dg-constellation_protocol](#dg-constellation_protocol) · [dg-field_revisit](#dg-field_revisit)
 
 ## dg-field_revisit
 
-### A ver si es verdad lo que te acabo de contar
+### ¿Volvió el bosque a las mismas tierras?
 
-Un recuerdo de campo sirve para orientar una investigación. Cotejarlo exige buscar también los datos que obligarían a cambiar la historia.
+Un recuerdo de campo puede orientar una investigación y sugerir qué datos obligarían a cambiar la historia.
 
-Yo tenía en la cabeza una secuencia de lo que podía haber pasado con el bosque en el Totonacapan. Se desmonta, se cultiva, cambia la rentabilidad, se recupera parte del bosque y se vuelve a desmontar. Se la conté a un asistente y le pedí que averiguara si aquello era verdad.
+En una conversación recogida en los diálogos 259 y 260, Iván Abril Palma planteó una posible secuencia en el Totonacapan. Se desmontan tierras, se cultivan, cambia la rentabilidad, se recupera parte del bosque y se vuelve a desmontar. Pidió averiguar si esa secuencia se sostenía.
 
-Si me devuelve mi historia muy bien escrita, con el precio de la vainilla, la vainillina, los ejidos y dos siglos de historia de México perfectamente hilvanados, tengo un problema. Ahora me cuesta más trabajo distinguir lo que recordaba de lo que acabamos de inventar entre los dos.
+Un asistente puede enlazar los precios de la vainilla, la producción de vainillina y la historia de los ejidos en un relato muy convincente. Cuanto mejor encajan los episodios, más cuesta distinguir qué recordaba el testigo y qué añadió el redactor.
 
-Empezaría por localizar las tierras. ¿Estamos hablando del mismo terreno cada vez que decimos que el bosque volvió? Si la recuperación ocurrió en un sitio y la tala posterior en otro, tendré que cambiar el dibujo antes de empezar a explicar las causas.
+La primera comprobación sería localizar las parcelas en mapas de distintas fechas. Si la recuperación ocurrió en un sitio y la tala posterior en otro, habrá que cambiar el dibujo antes de explicar las causas.
 
-[D-259](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-259.html) · [D-260](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-260.html)
+**Fuentes de esta ficha**
+
+- [D-259 · La modernización de un territorio puede avanzar en olas que se deshacen](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-259.html)
+- [D-260 · No prolongues mi recuerdo: investiga si lo que digo pasó](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-260.html)
 
 [dg-doubt](#dg-doubt) · [dg-community](#dg-community) · [dg-geopolitics](#dg-geopolitics) · [dg-evidence_recognition](#dg-evidence_recognition) · [dg-legacy](#dg-legacy)
 
 ## dg-institutional_custody
 
-### ¿Qué recibe el Instituto cuando recibe una fotografía?
+### ¿Qué recibe un instituto cuando recibe una fotografía?
 
 La custodia institucional comprende el cuidado de las piezas y los documentos, la relación con quienes mantienen la práctica y los acuerdos sobre lo que se puede hacer con ella.
 
-Supongamos que una familia le entrega al Instituto la fotografía de una joya. ¿Qué nos ha entregado? De momento, una fotografía. Para saber quién hizo la pieza, quién puede reproducir la imagen o a quién invitar para explicar el trabajo habrá que hacer unas cuantas preguntas más.
+Al hablar del Instituto Internacional de Cultura del Totonacapan, Iván Abril Palma distingue la organización que guarda un archivo de las familias y los talleres que mantienen vivo el oficio. El diálogo 227 desarrolla esa diferencia.
 
-Y hay otra que me preocupa especialmente. Si dentro de diez años alguien quiere aprender a hacer esa joya, ¿a quién lo vamos a mandar? Podemos tener la ficha impecable, la fotografía en alta resolución y hasta la historia de la familia, y llegar diez años tarde a esa pregunta.
+Supongamos que una familia entrega al Instituto la fotografía de una joya. Para saber quién hizo la pieza, en qué condiciones puede difundirse la imagen o a quién invitar para explicar el trabajo habrá que hacer preguntas distintas.
 
-Yo pondría junto al registro de la pieza el nombre de quien todavía puede enseñar la operación, si quiere hacerlo, y el de quien está aprendiéndola. A partir de ahí el Instituto tiene un trabajo concreto. Conseguir que puedan volver a sentarse juntos en el taller.
+Queda una especialmente urgente. Si dentro de diez años alguien quiere aprender a hacer esa joya, ¿a quién podrá acudir? La ficha de la pieza puede quedar impecable y la invitación al maestro llegar diez años tarde.
 
-[D-227](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-227.html) · [D-228](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-228.html) · [D-253](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-253.html) · [D-297](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-297.html) · [D-263](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-263.html)
+**Fuentes de esta ficha**
+
+- [D-227 · La institución existe fuera de sus oficinas](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-227.html)
+- [D-228 · La autenticidad no solo se preserva: se construye](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-228.html)
+- [D-253 · Custodiar un saber no es encerrarlo: hay que poder volver a hacerlo](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-253.html)
+- [D-297 · La propiedad intelectual protege una etapa, no toda la vida de una capacidad](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-297.html)
+- [D-263 · La legitimidad cultural no entra en el inventario de activos que se venden](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-263.html)
 
 [dg-community](#dg-community) · [dg-continuity](#dg-continuity) · [dg-tacit](#dg-tacit) · [dg-culture](#dg-culture) · [dg-semantic_graph](#dg-semantic_graph) · [dg-capability_loss](#dg-capability_loss) · [dg-federated_custody](#dg-federated_custody) · [dg-capability_cycle](#dg-capability_cycle)
 
 ## dg-continuity
 
-### Si mañana cambiamos de herramienta
+### Si mañana cambia la herramienta
 
 Una capacidad tiene continuidad cuando otra persona puede ejercerla, reconocer un error y corregirlo aun cuando cambian los medios de trabajo.
 
-En La Bola de Oro se cruzaron la joyería, la platería, la relojería y la óptica. Cuando oigo que hay que conservar la autenticidad del oficio me pregunto en qué año nos convendría detener el reloj. ¿Antes o después de incorporar cada una de esas técnicas?
+En el diálogo 228, Iván Abril Palma examina la incorporación de técnicas de distintos orígenes en La Bola de Oro, en Papantla. La historia de la joyería, la relojería y la óptica plantea una pregunta incómoda. Para conservar la autenticidad del oficio, ¿en qué año habría que detener el reloj?
 
-Haría un ejercicio muy sencillo. Le daría a quien está aprendiendo una herramienta distinta de la que usó el maestro. Que haga otra pieza. Me interesa mucho el momento en que se detiene, la mira y decide que por ahí va mal.
+Un ejercicio de taller permite explorarla. Quien está aprendiendo recibe una herramienta distinta de la que usó el maestro y el encargo de hacer otra pieza. El momento decisivo llega cuando se detiene, mira el trabajo y reconoce que algo va mal.
 
-Si sabe qué ha cambiado, corrige el trabajo y puede enseñarle al siguiente por qué lo corrigió, hemos conservado algo que la herramienta anterior por sí sola nunca nos iba a transmitir. Y a lo mejor el maestro también aprende una manera nueva de hacerlo.
+Si identifica qué ha cambiado, corrige el trabajo y puede enseñarle al siguiente por qué lo corrigió, ha conservado algo que la herramienta anterior por sí sola nunca habría transmitido. Quizá el maestro aprenda también una manera nueva de hacerlo.
 
-[D-001](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-001.html) · [D-069](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-069.html) · [D-070](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-070.html) · [D-071](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-071.html) · [D-072](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-072.html) · [D-074](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-074.html) · [D-079](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-079.html) · [D-081](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-081.html) · [D-114](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-114.html) · [D-115](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-115.html) · [D-138](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-138.html) · [D-181](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-181.html) · [D-191](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-191.html) · [D-232](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-232.html) · [D-244](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-244.html) · [D-247](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-247.html) · [D-249](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-249.html) · [D-253](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-253.html) · [D-259](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-259.html) · [D-264](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-264.html) · [D-287](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-287.html) · [D-288](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-288.html) · [D-297](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-297.html) · [D-228](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-228.html) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/)
+**Fuentes de esta ficha**
+
+- [D-253 · Custodiar un saber no es encerrarlo: hay que poder volver a hacerlo](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-253.html)
+- [D-228 · La autenticidad no solo se preserva: se construye](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-228.html)
+- [D-297 · La propiedad intelectual protege una etapa, no toda la vida de una capacidad](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-297.html)
+- [N1287 · Tacit Knowledge Management in Distributed Tiger Teams](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/)
 
 [dg-tacit](#dg-tacit) · [dg-legacy](#dg-legacy) · [dg-transform](#dg-transform) · [dg-perspective](#dg-perspective) · [dg-governance](#dg-governance) · [dg-commitment](#dg-commitment) · [dg-production](#dg-production) · [dg-capture](#dg-capture) · [dg-institutional_custody](#dg-institutional_custody) · [dg-capability_loss](#dg-capability_loss) · [dg-memory_topology](#dg-memory_topology) · [dg-exit_architecture](#dg-exit_architecture) · [dg-building_capacity](#dg-building_capacity) · [dg-capability_cycle](#dg-capability_cycle) · [dg-craft_excellence](#dg-craft_excellence)
 
 ## dg-craft_excellence
 
-### ¿Y por qué no vamos a hacer lujo en México?
+### ¿Y por qué no producir lujo en México?
 
 El arte del detalle se reconoce en la capacidad de sostener una exigencia de calidad desde el diseño de una pieza hasta la manera de entregarla y repararla.
 
-Después de trabajar en la industria mexicana y más tarde en Richemont, a mí me cuesta mucho trabajo entender que podamos ser tan buenos consumidores de lujo y nos cueste tanto imaginarnos como productores. ¿Qué parte, exactamente, suponemos que no sabemos hacer?
+A partir de su experiencia industrial en México y de su trabajo posterior en Richemont, Iván Abril Palma plantea en el diálogo 241 una pregunta sobre la industria mexicana. Si el país cuenta con oficio, creatividad e ingeniería, ¿qué le falta para producir a escala bienes de lujo propios?
 
-Tomemos el cierre de una gargantilla. En la fotografía de frente ni se ve. Quien se la pone tiene que encontrarlo a tientas, distinguir cómo abre y poder cerrarlo sin que se le enganche el pelo. Y todo eso lo tendrá que seguir haciendo después de unos cuantos años de uso.
+Basta examinar el cierre de una gargantilla. En la fotografía de frente apenas se ve. Quien se la pone tiene que encontrarlo a tientas, distinguir cómo abre y poder cerrarlo sin que se le enganche el pelo. Y todo eso después de años de uso.
 
-Si en un taller mexicano alguien ha resuelto extraordinariamente bien ese detalle, quiero saber cómo lo prueba, quién le fabrica el componente y quién lo va a reparar. Cuando consigo que el siguiente lote salga igual de bien, empiezo a tener una respuesta industrial a la pregunta que hice al principio.
+Cuando un taller resuelve bien ese detalle, interesa saber cómo lo prueba, quién le fabrica el componente y quién lo va a reparar. La respuesta industrial empieza a tomar forma cuando el siguiente lote sale igual de bien.
 
-[D-241](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-241.html) · [D-265](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-265.html) · [D-228](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-228.html)
+**Fuentes de esta ficha**
+
+- [D-241 · El lujo empieza donde el detalle deja de ser adorno](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-241.html)
+- [D-265 · El diamante tecnológico puede estar funcionando dentro de la empresa y seguir invisible](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-265.html)
+- [D-228 · La autenticidad no solo se preserva: se construye](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-228.html)
 
 [dg-tacit](#dg-tacit) · [dg-production](#dg-production) · [dg-evidence_recognition](#dg-evidence_recognition) · [dg-innovation_memory](#dg-innovation_memory) · [dg-federated_custody](#dg-federated_custody) · [dg-continuity](#dg-continuity) · [G41](#g41)
 
@@ -1601,29 +1661,37 @@ Si en un taller mexicano alguien ha resuelto extraordinariamente bien ese detall
 
 La memoria de innovación permite recuperar cómo se resolvió un problema, en qué condiciones funcionó la solución y a quién acudir para llevarla más lejos.
 
-En México me ha llamado siempre la atención la cantidad de ingenio que aparece cuando hay que apagar un incendio. Ponemos a trabajar a gente de sistemas, de mantenimiento, de operación, y en muy poco tiempo somos capaces de hacer cosas que en el programa de innovación de la empresa difícilmente habrían conseguido presupuesto.
+En el diálogo 242, Iván Abril Palma contrasta el ingenio que ha visto desplegarse en México ante una emergencia con la continuidad que aprecia en determinadas prácticas de trabajo suizas. La pregunta es cómo combinar ambas cualidades.
 
-Ahora bien, si seis meses después hay que volver a localizar a los mismos tres ingenieros para que resuelvan lo mismo en otra planta, ¿cuántas innovaciones llevamos? A efectos de la factura, dos. A efectos del conocimiento que ha acumulado la empresa, habría que verlo.
+Supongamos que sistemas, mantenimiento y operación resuelven una avería difícil. Seis meses después hay que localizar a los mismos tres ingenieros para resolverla en otra planta. ¿Cuántas innovaciones llevamos? A efectos de la factura, dos. A efectos del conocimiento acumulado, habría que verlo.
 
-De Suiza me interesa mucho la continuidad que se le puede dar al trabajo de otro. Juntaría las dos cosas. Al segundo equipo le daría la solución anterior, los intentos que fallaron y acceso a quienes la hicieron. Y le preguntaría en qué pudo avanzar precisamente porque ya no tuvo que empezar de cero.
+Una prueba sería entregar al segundo equipo la solución anterior, los intentos fallidos y el contacto de quienes la hicieron. ¿En qué pudo avanzar precisamente porque ya no tuvo que empezar de cero?
 
-[D-242](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-242.html) · [D-294](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-294.html) · [N1267](https://jubap.net/jubap-net-distributed-tiger-team-model-origins/)
+**Fuentes de esta ficha**
+
+- [D-242 · México innova apagando incendios; el problema es que el aprendizaje no siempre queda](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-242.html)
+- [D-294 · La tecnología posible no es la tecnología que el mercado termina adoptando](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-294.html)
+- [N1267 · JubAp.Net Distributed Tiger Team Model – origins –](https://jubap.net/jubap-net-distributed-tiger-team-model-origins/)
 
 [dg-transform](#dg-transform) · [dg-capability_loss](#dg-capability_loss) · [dg-craft_excellence](#dg-craft_excellence) · [dg-boundaries](#dg-boundaries) · [dg-building_capacity](#dg-building_capacity)
 
 ## G41
 
-### ¿Cuándo te diste cuenta de que el programa estaba bien y el pedido estaba mal?
+### El pedido estaba bien. ¿Y la puerta del cliente?
 
 Se aprende a juzgar una situación trabajando junto a alguien que distingue lo que importa y teniendo ocasión de poner a prueba el propio criterio.
 
-En los equipos de GEPLAN pasábamos tiempo en los talleres, en los almacenes, en los centros de despacho. A un ingeniero que está aprendiendo a desarrollar sistemas le puede parecer una manera bastante cara de averiguar qué campos lleva una pantalla.
+La nota de campo de JubAp.NET sobre los equipos de GEPLAN describe cómo los ingenieros trabajaban en talleres, almacenes y centros de despacho antes de traducir la operación a un sistema informático.
 
-Supongamos que en el almacén le dicen que el pedido está mal. Lo revisa. La referencia existe, la cantidad es correcta y hay existencias. El encargado, en cambio, ya ha visto que por la puerta de aquel cliente no entra el camión que acabamos de asignarle. ¿En qué momento se le ocurrió mirar la puerta?
+Imaginemos a un ingeniero que recibe un pedido marcado como incorrecto. La referencia existe, la cantidad es correcta y hay existencias. El encargado ya ha visto que por la puerta de aquel cliente no entra el camión asignado. ¿En qué momento se le ocurrió mirar la puerta?
 
-Yo volvería con el ingeniero al día siguiente. Esta vez que sea él quien acompañe el pedido hasta la entrega y me diga qué le preguntaría al siguiente cliente. Ahí empieza a formarse alguien a quien le puedes encargar el diseño del sistema.
+Al día siguiente el ingeniero puede acompañar el pedido hasta la entrega. La prueba de lo aprendido llega con el siguiente cliente. ¿Qué le preguntará antes de asignarle un vehículo?
 
-[N1246](https://dakleyer.github.io/perspective-beyond/sources/the-formacion-integral-jubap-net-jubap-net-school-of-invisible-talent-n1246/) · [N1267](https://jubap.net/jubap-net-distributed-tiger-team-model-origins/) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/) · [D-256](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-256.html)
+**Fuentes de esta ficha**
+
+- [N1267 · JubAp.Net Distributed Tiger Team Model – origins –](https://jubap.net/jubap-net-distributed-tiger-team-model-origins/)
+- [N1287 · Tacit Knowledge Management in Distributed Tiger Teams](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/)
+- [D-256 · Diez minutos mirando desde el lugar de otro pueden descubrir lo que la dirección no ve](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-256.html)
 
 [G26](#g26) · [G38](#g38) · [C36](#c36) · [C38](#c38) · [C65](#c65) · [G20](#g20) · [G42](#g42) · [dg-perspective](#dg-perspective) · [dg-craft_excellence](#dg-craft_excellence)
 
@@ -1633,93 +1701,117 @@ Yo volvería con el ingeniero al día siguiente. Esta vez que sea él quien acom
 
 Una comunidad de práctica está formada por quienes, al hacer un trabajo juntos, aprenden a reconocer problemas, discutir soluciones y corregirse unos a otros.
 
-En un análisis de costes el café aparece con bastante precisión. El aviso que un mecánico le dio a otro mientras se lo tomaban difícilmente aparece en la misma hoja. De ahí a calcular la rentabilidad de la cafetera hay un trecho.
+En su nota sobre conocimiento tácito, JubAp.NET describe la función de los espacios informales de coordinación. En un análisis de costes el café aparece con bastante precisión. El aviso que un mecánico le dio a otro mientras se lo tomaban difícilmente aparece en la misma hoja.
 
-Lo que me interesa averiguar es dónde se enteraba el del turno de la tarde de que la máquina volvía a hacer aquel ruido. A lo mejor se lo decía por la mañana el compañero que ya había desmontado tres veces esa máquina. Y podía enseñarle ahí mismo de qué ruido estaba hablando.
+Pensemos en el mecánico del turno de la tarde. ¿Dónde se enteraba de que la máquina volvía a hacer aquel ruido? Quizá se lo decía el compañero que ya había desmontado tres veces esa máquina y podía enseñarle ahí mismo de qué ruido estaba hablando.
 
-Si reorganizamos los turnos y dejan de coincidir, yo seguiría durante unos días esos avisos. ¿Por dónde pasan ahora? Si se pierden, podemos acabar pagando en averías lo que creíamos haber ahorrado en minutos de solapamiento.
+Si se reorganizan los turnos y dejan de coincidir, conviene seguir esos avisos durante unos días. ¿Por dónde pasan ahora? Si se pierden, el taller puede acabar pagando en averías lo que creía haber ahorrado en minutos de solapamiento.
 
-[E1535](https://dakleyer.github.io/perspective-beyond/sources/china-tech-visibility-rationalization-e1535/) · [L006](https://dakleyer.github.io/perspective-beyond/sources/instituciones-de-frontera-cuando-emprender-es-construir-un-puente-entre-mundos-l006/) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/) · [L010](https://dakleyer.github.io/perspective-beyond/sources/maestria-en-la-tecnica-talleristas-artesanos-mexicanos-en-espana-l010/) · [N1267](https://jubap.net/jubap-net-distributed-tiger-team-model-origins/) · [D-227](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-227.html)
+**Fuentes de esta ficha**
+
+- [N1287 · Tacit Knowledge Management in Distributed Tiger Teams](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/)
+- [N1267 · JubAp.Net Distributed Tiger Team Model – origins –](https://jubap.net/jubap-net-distributed-tiger-team-model-origins/)
+- [D-227 · La institución existe fuera de sus oficinas](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-227.html)
 
 [C36](#c36) · [G26](#g26) · [G41](#g41) · [dg-encounters](#dg-encounters)
 
 ## dg-culture
 
-### ¿Dónde pongo una idea que todavía no sé explicar?
+### ¿Dónde cabe una idea que todavía cuesta explicar?
 
-Llamo protocultura a ese momento en que empiezan a tomar forma ideas, prácticas y relaciones que todavía carecen de un nombre compartido o de una institución que las recoja.
+Iván Abril Palma llama protocultura al momento en que empiezan a tomar forma ideas, prácticas y relaciones que todavía carecen de un nombre compartido o de una institución que las recoja.
 
-Si para registrar lo que estoy pensando me pides el título, la disciplina, el mercado, el producto y un resumen de doscientas palabras, te voy a entregar lo que ya he conseguido ordenar. Precisamente lo que más me interesa discutir contigo se habrá quedado fuera del formulario.
+En los escritos recogidos en los diálogos 157 y 159, Abril se pregunta cómo reconocer una aportación antes de que su autor tenga prestigio o su idea encaje en una disciplina.
 
-Quisiera poder guardar la pregunta como salió, con su fecha, el ejemplo que me hizo plantearla y la objeción que me hizo cambiar de opinión. Si dos años después aquello adquiere una forma reconocible, podremos volver atrás y ver quién puso qué y cuándo.
+Un formulario pide título, disciplina, mercado, producto y resumen de doscientas palabras. Quien lo rellena entrega lo que ya ha conseguido ordenar. Precisamente lo que más le interesa discutir puede quedarse fuera.
 
-También quisiera recuperar las ideas rarísimas que al final resultaron ser una tontería. Me interesa saber por qué las dejamos. Si sólo conservo las que hoy me parecen buenas, acabaré escribiendo una historia en la que tuve razón desde el primer día.
+Otra manera de registrar el trabajo sería conservar la pregunta inicial, la fecha, el ejemplo que la provocó y la objeción que hizo cambiar de opinión a su autor. También las ideas que se descartaron. Si sólo sobreviven las que hoy parecen buenas, el archivo contará una historia en la que todo el mundo acertó desde el primer día.
 
-[D-157](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-157.html) · [D-158](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-158.html) · [D-159](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-159.html) · [D-165](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-165.html) · [D-179](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-179.html) · [D-186](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-186.html) · [D-199](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-199.html) · [D-209](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-209.html) · [D-226](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-226.html) · [D-228](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-228.html) · [D-240](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-240.html) · [D-248](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-248.html) · [D-252](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-252.html) · [D-291](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-291.html)
+**Fuentes de esta ficha**
+
+- [D-157 · La protocultura sucede antes de que una idea sea institución](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-157.html)
+- [D-159 · Originalidad no es sinónimo de verdad ni de madurez](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-159.html)
+- [D-158 · La inteligencia artificial como membrana entre personas](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-158.html)
+- [D-291 · La inteligencia artificial también puede ser una máquina de escribir](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-291.html)
 
 [dg-encounters](#dg-encounters) · [dg-legacy](#dg-legacy) · [dg-doubt](#dg-doubt) · [dg-production](#dg-production) · [dg-dialogue_logic](#dg-dialogue_logic) · [dg-generational_interface](#dg-generational_interface) · [dg-cultural_friction](#dg-cultural_friction) · [dg-imperial_contradiction](#dg-imperial_contradiction) · [dg-institutional_custody](#dg-institutional_custody)
 
 ## dg-encounters
 
-### A lo mejor la mejor respuesta es presentarme a alguien
+### A lo mejor la mejor respuesta es presentar a dos personas
 
 Un encuentro tiene valor cuando dos personas descubren que pueden trabajar sobre una pregunta común y conservan la libertad de decidir cuánto quieren compartir.
 
-Le estoy contando a una inteligencia artificial una cosa en la que llevo meses trabajando. Al otro lado del mundo habrá alguien haciendo lo mismo, posiblemente en otro idioma y desde una disciplina cuyo nombre a mí jamás se me hubiera ocurrido buscar.
+En el escrito recogido en el diálogo 158, Iván Abril Palma propone una función para la inteligencia artificial. Ayudar a encontrarse a personas que trabajan en una misma pregunta, quizá en idiomas distintos y desde disciplinas que ninguna de las dos habría pensado consultar.
 
-Me gustaría que la máquina pudiera decirnos a los dos qué pregunta parece que compartimos. Con lo que cada uno haya autorizado a mostrar, que me explique por qué valdría la pena hablar con esa persona. Y que le pregunte a ella si le interesa hablar conmigo.
+Con la información que cada una autorice a mostrar, el sistema explicaría por qué podría interesarles conversar. Las dos decidirían si quieren establecer contacto y qué parte del trabajo desean compartir.
 
-Si acepta, déjanos conversar. Es muy posible que en diez minutos descubramos que estábamos hablando de cosas distintas. También puede ocurrir que esa persona lleve veinte años trabajando justo en la parte que a mí me falta. Imagínate la cantidad de informes que me acabas de ahorrar.
+En diez minutos podrían descubrir que hablaban de cosas distintas. También podría ocurrir que una de ellas llevara veinte años trabajando justo en la parte que a la otra le falta.
 
-[D-089](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-089.html) · [D-090](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-090.html) · [D-106](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-106.html) · [D-108](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-108.html) · [D-120](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-120.html) · [D-127](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-127.html) · [D-157](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-157.html) · [D-158](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-158.html) · [D-160](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-160.html)
+**Fuentes de esta ficha**
+
+- [D-158 · La inteligencia artificial como membrana entre personas](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-158.html)
+- [D-120 · Facilitar encuentros sin arrogarse la representación](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-120.html)
+- [D-157 · La protocultura sucede antes de que una idea sea institución](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-157.html)
 
 [dg-trust](#dg-trust) · [dg-community](#dg-community) · [dg-infra](#dg-infra) · [dg-boundaries](#dg-boundaries) · [dg-culture](#dg-culture) · [C65](#c65) · [dg-language](#dg-language)
 
 ## dg-language
 
-### ¿Y para qué estudias esperanto?
+### ¿Y para qué estudiar esperanto?
 
 Aprender una lengua cambia las conversaciones en las que podemos participar y la relación que establecemos con quienes la hablan.
 
-Si me preguntas cuántos contratos pienso cerrar en esperanto, me lo has puesto bastante difícil. Habría que preguntarme también cuántas de las cosas importantes de mi vida las he hecho para cerrar un contrato.
+En la conversación sobre el esperanto recogida en el diálogo 108, Iván Abril Palma examina una motivación que resulta difícil medir por el número de contratos que alguien cerrará en ese idioma.
 
-Me interesa la situación que se produce cuando dos personas de países distintos se han tomado la molestia de aprender una tercera lengua para poder hablar entre ellas. Antes de empezar a conversar ya tienen algo en común. Las dos han decidido hacer ese esfuerzo.
+Dos personas de países distintos se han tomado la molestia de aprender una tercera lengua para poder hablar entre ellas. Antes de empezar a conversar ya tienen algo en común. Las dos han decidido hacer ese esfuerzo.
 
-Luego, si vamos a firmar un acuerdo entre instituciones, quiero saber en qué lengua se discutió, en cuál quedó escrito y a qué versión volvemos si entendimos cosas diferentes. Puedo sentirme en casa en varias lenguas y necesitar mucha precisión para saber a qué me comprometí en una sola frase.
+El diálogo 109 lleva la cuestión al terreno institucional. Al firmar un acuerdo importa saber en qué lengua se discutió, en cuál quedó escrito y a qué versión habrá que volver si las partes entendieron cosas diferentes.
 
-[D-108](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-108.html) · [D-109](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-109.html) · [D-215](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-215.html) · [D-290](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-290.html) · [D-298](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-298.html)
+**Fuentes de esta ficha**
+
+- [D-108 · Esperanto y las comunidades que se eligen](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-108.html)
+- [D-109 · Una institución que traduce sin perder su voz](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-109.html)
+- [D-290 · Tener un DNI no agota lo que significa ser de un país](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-290.html)
 
 [dg-community](#dg-community) · [dg-boundaries](#dg-boundaries) · [dg-governance](#dg-governance) · [dg-invisible_autonomy](#dg-invisible_autonomy) · [dg-concept_translation](#dg-concept_translation) · [dg-encounters](#dg-encounters)
 
 ## dg-concept_translation
 
-### Cuando pregunté si en todas las lenguas había fuego
+### ¿Hay una palabra para el fuego en todas las lenguas?
 
 Traducir un concepto exige distinguir el fenómeno que observamos, las diferencias que reconocemos en él y las palabras que usamos para expresarlas.
 
-Pregunté si en todas las lenguas existía la palabra fuego. Formulada así, la pregunta tenía su gracia. Evidentemente, yo no esperaba que todo el mundo dijera «fuego» en castellano. Quería averiguar qué reconocía y cómo lo nombraba cada comunidad.
+En una conversación recogida en el diálogo 298, Iván Abril Palma reformuló su pregunta sobre el fuego. Le interesaba averiguar cómo reconoce y nombra cada comunidad aquello que en castellano llamamos fuego.
 
-Pongo sobre la mesa una vela encendida, unas brasas y la fotografía de un incendio. Si pregunto cómo se llama cada cosa, puedo obtener tres respuestas distintas. Todavía me falta preguntar qué tienen en común para la persona que me las acaba de dar.
+Pongamos sobre la mesa una vela encendida, unas brasas y la fotografía de un incendio. Al preguntar cómo se llama cada cosa podemos obtener tres respuestas distintas. Todavía falta preguntar qué tienen en común para la persona que acaba de nombrarlas.
 
-Ahora imagínate que estamos integrando dos sistemas y que en los dos he encontrado un campo que se llama cliente. Antes de dar por terminada la traducción, enséñame a quien encarga el trabajo, a quien lo recibe y a quien lo paga. A ver a cuál de los tres metiste en el campo.
+En la integración de dos sistemas ocurre algo parecido. Ambos tienen un campo llamado «cliente». Antes de dar por terminada la traducción, conviene identificar a quien encarga el trabajo, a quien lo recibe y a quien lo paga. ¿A cuál de los tres registró cada sistema?
 
-[D-298](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-298.html) · [D-109](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-109.html)
+**Fuentes de esta ficha**
+
+- [D-298 · El fuego puede ser compartido como concepto sin tener una palabra común](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-298.html)
+- [D-109 · Una institución que traduce sin perder su voz](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-109.html)
 
 [dg-language](#dg-language) · [dg-distributed_meaning](#dg-distributed_meaning) · [dg-boundaries](#dg-boundaries) · [dg-perspective](#dg-perspective)
 
 ## dg-building_capacity
 
-### Muy bien, ya repartimos la manzana. ¿Y la siguiente?
+### Ya repartimos la manzana. ¿Y la siguiente?
 
 Construir capacidad para la siguiente generación implica dejarle medios y oportunidades para producir, aprender y decidir por su cuenta.
 
-Si hay una manzana y uno se la queda siempre, a mí me importa muchísimo cómo la vamos a repartir. Ahora bien, podemos pasarnos toda la vida discutiendo a quién le toca y dejar sin resolver quién sabe plantar un manzano.
+En los diálogos 287 y 288, Iván Abril Palma utiliza la imagen de una manzana para separar dos preguntas. ¿A quién le toca la que tenemos? ¿Quién sabe plantar un manzano?
 
-En una empresa familiar se entiende enseguida. Podemos resolver con toda precisión qué porcentaje del taller recibe cada hijo. ¿Quién de ellos sabe presupuestar una pieza difícil? ¿A quién le enseñaron a comprar el material? ¿Quién tuvo ocasión de equivocarse cuando todavía había alguien que podía ayudarle a corregir el error?
+Pensemos en una empresa familiar. Es posible resolver con toda precisión qué porcentaje del taller recibe cada hijo. ¿Quién sabe presupuestar una pieza difícil? ¿A quién le enseñaron a comprar el material? ¿Quién pudo equivocarse cuando todavía había alguien que podía ayudarle a corregir el error?
 
-A eso me refiero cuando digo que todos podemos ser constructores de competencias. A veces la decisión más importante que toma el dueño del taller es a quién le encarga hoy un trabajo que él haría mucho más rápido.
+A veces la decisión más importante que toma el dueño del taller es a quién le encarga hoy un trabajo que él haría mucho más rápido.
 
-[D-287](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-287.html) · [D-288](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-288.html) · [D-253](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-253.html)
+**Fuentes de esta ficha**
+
+- [D-287 · El no-podismo también es una decisión de no construir](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-287.html)
+- [D-288 · Cambiar quién posee la manzana no alimenta al siguiente árbol](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-288.html)
+- [D-253 · Custodiar un saber no es encerrarlo: hay que poder volver a hacerlo](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-253.html)
 
 [dg-continuity](#dg-continuity) · [dg-production](#dg-production) · [dg-creative_mode](#dg-creative_mode) · [dg-innovation_memory](#dg-innovation_memory)
 
@@ -1727,137 +1819,343 @@ A eso me refiero cuando digo que todos podemos ser constructores de competencias
 
 ### ¿Quién compra el final feliz?
 
-En mi lectura de la película La dictadura perfecta, la versión de la realidad que llega al público se fabrica atendiendo a varios clientes a la vez.
+La película La dictadura perfecta permite examinar cómo se construye una versión de los hechos capaz de satisfacer a varios públicos a la vez.
 
-A mí hay algo que me llama la atención en la historia de las gemelas secuestradas. Para hacer coincidir las cámaras, la angustia de la familia, la aparición de los culpables y la llegada de los héroes hay que saber hacer muy bien el trabajo. Es tremenda la cantidad de trabajo que lleva fabricar esa tranquilidad.
+En su lectura de la película, recogida en el diálogo 246, Iván Abril Palma se detiene en el secuestro de las gemelas. Hacer coincidir las cámaras, la angustia de la familia, la aparición de los culpables y la llegada de los héroes exige una coordinación formidable.
 
-El político necesita salir bien parado. La televisora necesita que sigamos mirando. Y yo, que llevo un buen rato esperando que aparezcan las niñas, quiero que aquello se resuelva de una vez. Resulta que también yo estoy pidiendo un final.
+El político necesita salir bien parado. La televisora necesita que el público siga mirando. Y el espectador, que lleva un buen rato esperando que aparezcan las niñas, quiere que aquello se resuelva de una vez. También él está pidiendo un final.
 
-Me interesa trasladar esa incomodidad a una reunión de dirección. Cuando pido que me resuman en una lámina quién tuvo la culpa y si el problema ya quedó resuelto, ¿qué clase de historia estoy encargando? ¿Qué haría con alguien que viniera a decirme que todavía no lo sabe?
+La pregunta se puede trasladar a una reunión de dirección. Cuando alguien pide que le resuman en una lámina quién tuvo la culpa y si el problema ya quedó resuelto, ¿qué clase de historia está encargando? ¿Qué haría con alguien que viniera a decirle que todavía no lo sabe?
 
-[D-246](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-246.html)
+**Fuentes de esta ficha**
+
+- [D-246 · La dictadura perfecta: profesionales que venden una realidad ya montada](https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-246.html)
 
 [dg-behavior_protocol](#dg-behavior_protocol) · [dg-frame_change](#dg-frame_change) · [dg-civilization_interface](#dg-civilization_interface) · [dg-babel_trust](#dg-babel_trust) · [dg-perspective](#dg-perspective)
 
+## G27
+
+### El viaje se vendió antes de saber qué autobús iba a hacerlo
+
+xSeil fue un sistema de planificación de transporte de pasajeros utilizado en el Caribe mexicano en 2016 y 2017. Su punto de partida era una promesa que la empresa ya había hecho al vender una excursión.
+
+En su reconstrucción técnica de xSeil, Iván Abril Palma explica una dificultad que el pasajero apenas ve. Cuando compra el viaje, ya puede saber a qué hora van a recogerlo. La empresa todavía desconoce cuántas personas más viajarán ese día y qué vehículos tendrá disponibles.
+
+Una ruta corta puede dejar aislado al último grupo que falta por recoger. Reservar un autobús grande para ese grupo puede obligar a alquilar otro vehículo más tarde. Cada asignación altera las opciones que quedan para los demás.
+
+El equipo de operación podía comparar escenarios dando distinto peso a los trasbordos, la ocupación o el uso de vehículos adicionales. La pregunta que merece abrir la comparación es muy sencilla. ¿Qué promesa al pasajero se mantiene en todos los escenarios?
+
+**Fuentes de esta ficha**
+
+- [N1803 · xSeil VRP](https://jubap.net/xseil-vrp/)
+- [N2082 · xSeil: Scenario-Based Planning and Human-Governed Computation](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/)
+- [N1247 · JubAp.Net © xSeil Whitepaper](https://jubap.net/jubap-net-xseil-whitepaper/)
+
+[G19](#g19) · [C01](#c01) · [C02](#c02) · [C03](#c03) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [G49](#g49) · [G30](#g30)
+
 ## C01
 
-### Feasibility precomputation
+### Lo que se puede calcular antes de vender la última plaza
 
-Prepare admissible combinations before evaluating the live state.
+El cálculo anticipado prepara combinaciones que respetan las reglas conocidas y deja para el momento de la decisión las comprobaciones que dependen de la operación real.
 
-Recheck candidates against current demand and hard constraints.
+En la reconstrucción de xSeil, Iván Abril Palma describe cómo se preparaban secuencias de paradas antes del cierre de la planificación. Para añadir una parada había que conocer el tiempo de enlace, considerar el embarque y respetar los horarios y la duración máxima del trayecto.
 
-[N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [U1312](https://jubap.us/luxury-group-hr-information-system-rationalization-smart-scheduling-capabilities-deployment/)
+Supongamos que dos hoteles están a veinte minutos y que el horario deja diez para pasar del primero al segundo. Si se mantienen esas condiciones, recibir la lista definitiva de pasajeros no va a acercar los hoteles. Esa comprobación se puede adelantar.
 
-[C02](#c02) · [G27](#g27) · [G38](#g38)
+En cambio, para elegir entre dos recorridos posibles hace falta saber qué autobuses quedan libres. La biblioteca de recorridos ahorra tiempo precisamente cuando menos queda para cerrar el plan.
 
-## C02
+**Fuentes de esta ficha**
 
-### Shift constraints
+- [N1803 · xSeil VRP](https://jubap.net/xseil-vrp/)
+- [N2082 · xSeil: Scenario-Based Planning and Human-Governed Computation](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/)
 
-A staffing assignment must respect availability, rest, coverage and work rules.
-
-Distinguish legal or contractual limits from preferences.
-
-[U1312](https://jubap.us/luxury-group-hr-information-system-rationalization-smart-scheduling-capabilities-deployment/) · [N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [T1415](https://dakleyer.github.io/perspective-beyond/sources/when-asking-the-question-changes-the-answer-t1415/) · [E1563](https://dakleyer.github.io/perspective-beyond/sources/event-intelligence-e1563/) · [GH038](https://dakleyer.github.io/perspective-beyond/sources/01k-a01-human-capacity-human-intelligence-debt-reusable-component-specificatio-gh038/)
-
-[C01](#c01) · [C31](#c31) · [C18](#c18) · [C119](#c119) · [G27](#g27) · [G49](#g49)
-
-## C03
-
-### Bounded repair
-
-Revise the commitments affected by a disruption while preserving those still valid.
-
-Expand the repair boundary if dependencies propagate the impact.
-
-[N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [N2082](https://dakleyer.github.io/perspective-beyond/sources/xseil-scenario-based-planning-and-human-governed-computation-n2082/) · [T1427](https://dakleyer.github.io/perspective-beyond/sources/the-minimal-information-a-transformation-needs-t1427/) · [U1325](https://dakleyer.github.io/perspective-beyond/sources/case-study-dmg-mori-multilevel-post-merger-integration-international-supply-ch-u1325/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [N1292](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-compression-model-n1292/)
-
-[C04](#c04) · [C07](#c07) · [C83](#c83) · [G27](#g27) · [G45](#g45)
-
-## C04
-
-### Collateral change
-
-A repair can disturb commitments outside the initiating problem.
-
-Count changes against the original commitments and dependency boundary.
-
-[U1325](https://dakleyer.github.io/perspective-beyond/sources/case-study-dmg-mori-multilevel-post-merger-integration-international-supply-ch-u1325/) · [N2082](https://dakleyer.github.io/perspective-beyond/sources/xseil-scenario-based-planning-and-human-governed-computation-n2082/)
-
-[C03](#c03)
-
-## C05
-
-### Indivisible commitment
-
-A group or obligation may have to be assigned as a unit.
-
-Splitting it requires a legitimate change to the obligation.
-
-[N1803](https://dakleyer.github.io/perspective-beyond/sources/xseil-vrp-n1803/) · [E1563](https://dakleyer.github.io/perspective-beyond/sources/event-intelligence-e1563/)
-
-[C06](#c06) · [G27](#g27)
-
-## C06
-
-### Group feasibility
-
-An assignment must satisfy the constraints of the whole group.
-
-Pairwise compatibility may leave joint capacity or timing constraints unresolved.
-
-[E1563](https://dakleyer.github.io/perspective-beyond/sources/event-intelligence-e1563/) · [GH023](https://dakleyer.github.io/perspective-beyond/sources/msca-ecosystem-composition-control-ecosystem-cartography-of-objective-bound-ar-gh023/) · [N1803](https://dakleyer.github.io/perspective-beyond/sources/xseil-vrp-n1803/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [T1491](https://dakleyer.github.io/perspective-beyond/sources/why-selection-cannot-see-it-t1491/) · [E1538](https://dakleyer.github.io/perspective-beyond/sources/southeast-asia-shadow-it-and-lakehouse-model-rationalization-e1538/) · [N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [N1805](https://dakleyer.github.io/perspective-beyond/sources/xseil-orchestration-n1805/)
-
-[C05](#c05) · [C08](#c08) · [C72](#c72) · [C99](#c99) · [C44](#c44) · [G27](#g27)
+[C02](#c02) · [G27](#g27) · [G38](#g38) · [C07](#c07)
 
 ## C07
 
-### Safe search pruning
+### ¿Cuándo se puede dejar de buscar por un camino?
 
-A demonstrated feasibility property can rule out candidates before evaluation.
+Para descartar de una vez toda una familia de recorridos hace falta demostrar que ninguna ampliación permitida de ese recorrido puede corregir el incumplimiento.
 
-A preference heuristic provides a different kind of assurance.
+El estudio técnico de xSeil describe una construcción por etapas. Se parte de recorridos cortos y se añade una parada cada vez. La decisión de dejar de ampliar uno de ellos merece tanto cuidado como la de seleccionarlo.
 
-[E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH059](https://dakleyer.github.io/perspective-beyond/sources/codigo-de-calificacion-exacta-gh059/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [E1654](https://jubap.eu/1654-2/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/)
+Si el recorrido ya supera la duración máxima y sólo se permite añadir tramos al final sin acortar los anteriores, ninguna ampliación lo arreglará. Se puede cerrar esa rama de la búsqueda.
 
-[C08](#c08) · [C03](#c03) · [C69](#c69) · [C25](#c25) · [G27](#g27)
+Con la ocupación ocurre otra cosa. Un autobús medio vacío al salir del primer hotel puede llenarse en el segundo. Descartarlo por su ocupación inicial podría eliminar el viaje que más convenía. La diferencia está en lo que todavía puede cambiar.
 
-## C10
+**Fuentes de esta ficha**
 
-### Process observability
+- [N1803 · xSeil VRP](https://jubap.net/xseil-vrp/)
+- [N2082 · xSeil: Scenario-Based Planning and Human-Governed Computation](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/)
 
-Reconstruct work, events and dependencies from observable evidence.
+[C08](#c08) · [C03](#c03) · [C69](#c69) · [C25](#c25) · [G27](#g27) · [C01](#c01) · [C05](#c05)
 
-Declare which steps, exceptions and informal work the record covers.
+## C05
 
-[E1560](https://dakleyer.github.io/perspective-beyond/sources/supply-chain-rationalization-process-mining-e1560/) · [N1258](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-geplan-and-the-hidden-logistics-lab-behind-pemex-operations-n1258/) · [N1267](https://jubap.net/jubap-net-distributed-tiger-team-model-origins/) · [N1289](https://dakleyer.github.io/perspective-beyond/sources/information-management-as-operational-tracking-n1289/) · [N1843](https://dakleyer.github.io/perspective-beyond/sources/tuxpan-urban-service-case-study-n1843/) · [T1400](https://tegrity.ai/meassuring-human-intelligence-debt/) · [T1415](https://dakleyer.github.io/perspective-beyond/sources/when-asking-the-question-changes-the-answer-t1415/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [T2729](https://dakleyer.github.io/perspective-beyond/sources/minimum-sufficient-control-architecture-for-ai-enabled-urban-systems-t2729/) · [E1654](https://jubap.eu/1654-2/) · [E1731](https://dakleyer.github.io/perspective-beyond/sources/reframing-value-creation-e1731/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T1427](https://dakleyer.github.io/perspective-beyond/sources/the-minimal-information-a-transformation-needs-t1427/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/)
+### Quedan seis plazas para un grupo de seis. ¿En cuántos autobuses?
 
-[C09](#c09) · [C41](#c41) · [C34](#c34) · [C67](#c67) · [C23](#c23) · [C26](#c26) · [C31](#c31) · [C79](#c79) · [C32](#c32) · [C69](#c69) · [G28](#g28)
+Un compromiso indivisible obliga a asignar al grupo completo a una misma unidad en el tramo acordado.
 
-## C13
+El estudio de Iván Abril Palma sobre xSeil corrige un detalle de las primeras descripciones del sistema. Al ajustar la ocupación, el programa retiraba grupos completos de una propuesta. La unidad que cambiaba de vehículo era el grupo.
 
-### Dependency-aware reconstruction
+Un ejemplo muestra por qué importa la precisión. Quedan cuatro plazas en un autobús y dos en otro. Para seis viajeros con reservas independientes puede haber solución. Para una familia de seis que contrató viajar junta, sigue faltando un vehículo.
 
-Recompute descendants affected by a correction and retain independent results.
+El recuento de plazas es idéntico. Para decidir qué se puede ofrecer hace falta conservar también la condición bajo la que se vendieron esas plazas.
 
-Keep the earlier state and the grounds for the revision.
+**Fuentes de esta ficha**
 
-[N1835](https://jubap.net/phylons-relabeling-cascades/) · [E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/)
+- [N1803 · xSeil VRP](https://jubap.net/xseil-vrp/)
 
-[C12](#c12) · [G28](#g28) · [G45](#g45)
+[C06](#c06) · [G27](#g27) · [C07](#c07)
+
+## C06
+
+### Hay sitio para todos. Falta saber si todos pueden viajar
+
+Un grupo puede utilizar un servicio cuando la combinación elegida cumple a la vez las condiciones de todos sus integrantes y de cada tramo del viaje.
+
+En los casos simulados de Car Evolution en València, una reserva requiere plataforma para silla de ruedas. En la franja considerada ningún vehículo disponible para esa reserva dispone de ella. El plan deja visible la solicitud pendiente.
+
+Imaginemos ahora que el grupo tiene que cambiar de autobús. El primero dispone de plataforma y llega a tiempo. El segundo también tiene plataforma, pero sale cinco minutos antes de que llegue el primero. Las dos fichas de vehículo son correctas y el viaje sigue sin poder hacerse.
+
+La comprobación útil recorre el trayecto con el pasajero, desde la primera recogida hasta la llegada. Sólo entonces puede confirmarse qué servicio está disponible para el grupo.
+
+**Fuentes de esta ficha**
+
+- [N1803 · xSeil VRP](https://jubap.net/xseil-vrp/)
+- [E1958 · Car Evolution Mobility OS – Evidence Cases 01-02](https://jubap.eu/mobility/evidence/case-01-02-valencia/)
+
+[C05](#c05) · [C08](#c08) · [C72](#c72) · [C99](#c99) · [C44](#c44) · [G27](#g27) · [C02](#c02)
+
+## C02
+
+### El autobús queda libre a las seis. ¿Y el conductor?
+
+Una salida necesita un vehículo disponible y una persona que pueda conducirlo durante el servicio completo, con los relevos y descansos que correspondan.
+
+El libro blanco de xSeil distingue las asignaciones de vehículos, conductores y guías. El caso 05 de Car Evolution ilustra un problema de integración. El sistema del operador permite consultar los vehículos y las reservas, pero su interfaz no entrega los datos de conductores.
+
+Pensemos en una salida a las seis. El vehículo está de vuelta a las cinco y media. El turno del conductor termina a las seis y cuarto y el trayecto dura una hora. En la pantalla de flota todo está en verde.
+
+Para confirmar la salida, el responsable necesita consultar el turno y obtener el relevo o asignar otro conductor. Si el operador conserva esa información, la coordinación debe incluir su respuesta antes de ofrecer el viaje.
+
+**Fuentes de esta ficha**
+
+- [N1247 · JubAp.Net © xSeil Whitepaper](https://jubap.net/jubap-net-xseil-whitepaper/)
+- [E1959 · Car Evolution Mobility OS – Evidence Cases 03-07](https://jubap.eu/mobility/evidence/case-03-07/)
+
+[C01](#c01) · [C31](#c31) · [C18](#c18) · [C119](#c119) · [G27](#g27) · [G49](#g49) · [C06](#c06) · [C03](#c03)
+
+## C03
+
+### Nueve pasajeros y cuatro alternativas en Tarongers
+
+Una reparación acotada busca resolver la incidencia dentro de la parte afectada del plan y conserva los compromisos que siguen siendo válidos.
+
+Los casos 01 y 02 de Car Evolution forman una demostración con datos simulados en València. El primero parte de 340 compromisos y organiza 47 viajes. En el segundo, un bloqueo en Tarongers deja a nueve pasajeros sin su trayecto previsto.
+
+Se examinan cuatro alternativas. Dos tienen sólo seis y tres plazas libres. Una tercera ofrece trece, pero sale a las 08:31 y la recogida estaba prevista a las 08:22. La cuarta sale a las 08:16 con 27 pasajeros previstos y 38 plazas.
+
+Al incorporar al grupo, esa cuarta salida lleva 36 personas. El ejemplo permite reconstruir la decisión completa, incluidos los motivos por los que se descartó el vehículo que tenía más sitio.
+
+**Fuentes de esta ficha**
+
+- [E1958 · Car Evolution Mobility OS – Evidence Cases 01-02](https://jubap.eu/mobility/evidence/case-01-02-valencia/)
+- [N2082 · xSeil: Scenario-Based Planning and Human-Governed Computation](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/)
+
+[C04](#c04) · [C07](#c07) · [C83](#c83) · [G27](#g27) · [G45](#g45) · [C02](#c02)
+
+## C04
+
+### ¿A quién más le cambiaron el viaje?
+
+El cambio colateral es la alteración que una solución introduce en compromisos ajenos a la incidencia inicial.
+
+La demostración de Car Evolution en València conserva dos vistas. Primero se ven los 47 viajes del plan de partida. Después de la incidencia que afecta a nueve pasajeros, la segunda vista señala 44 hojas de ruta que permanecen intactas.
+
+Para interpretar esa cifra conviene cambiar de asiento. ¿Qué ocurrió con las 27 personas que ya iban a viajar en el vehículo que recibió al grupo? Que sigan en el mismo autobús no aclara si ahora llegan más tarde o pierden un enlace.
+
+Una evaluación puede comparar la hora prometida y la nueva hora de llegada de cada reserva. El número de hojas intactas sirve para localizar dónde mirar. El efecto sobre las personas exige esa segunda comparación.
+
+**Fuentes de esta ficha**
+
+- [E1958 · Car Evolution Mobility OS – Evidence Cases 01-02](https://jubap.eu/mobility/evidence/case-01-02-valencia/)
+- [N1803 · xSeil VRP](https://jubap.net/xseil-vrp/)
+
+[C03](#c03) · [G30](#g30)
+
+## G30
+
+### ¿Quién responde del viaje cuando participan varios operadores?
+
+Car Evolution propone una capa de coordinación entre los sistemas de transporte que reciben reservas, ofrecen vehículos y ejecutan los viajes.
+
+JubAp.EU presenta el modelo a partir de la experiencia de planificación de xSeil. En las demostraciones europeas emplea mapas reales y datos de operación generados para examinar decisiones concretas, como reunir viajeros o responder al cierre de un corredor.
+
+El caso 05 muestra el alcance de una integración. La capa de coordinación consulta vehículos, zonas geográficas, reservas y pasajeros transportados. En sentido inverso devuelve un dato a la reserva del operador, la unidad asignada.
+
+Si el pasajero llama para cambiar su reserva, importa saber dónde se conserva el registro y qué asignación sigue en vigor. Una prueba útil consiste en hacer ese cambio mientras otro operador está proponiendo un vehículo y seguir la reserva hasta el embarque.
+
+**Fuentes de esta ficha**
+
+- [E1953 · Car Evolution Mobility OS](https://jubap.eu/mobility/)
+- [E1958 · Car Evolution Mobility OS – Evidence Cases 01-02](https://jubap.eu/mobility/evidence/case-01-02-valencia/)
+- [E1959 · Car Evolution Mobility OS – Evidence Cases 03-07](https://jubap.eu/mobility/evidence/case-03-07/)
+
+[C57](#c57) · [C40](#c40) · [G10](#g10) · [G06](#g06) · [G07](#g07) · [G27](#g27) · [C04](#c04) · [C18](#c18)
+
+## C18
+
+### Los pasajeros que el autobús nunca llegó a contar
+
+Una señal de demanda recoge una parte de lo que necesitan los viajeros. Su significado depende de cuándo se observa y de las alternativas disponibles.
+
+La nota de campo de JubAp.NET sobre Tuxpan, Veracruz, describe la relación entre autobuses urbanos y taxis colectivos. Cuando se retrasaba un autobús, se acumulaban pasajeros en la parada. Los taxis recogían a parte de quienes tenían más prisa.
+
+Al llegar finalmente el autobús, el conductor encontraba menos personas de las que habían esperado el servicio. Una decisión de frecuencia basada sólo en los billetes vendidos podía interpretar aquella salida como una hora de poca demanda.
+
+Para distinguir entre una parada vacía y una parada que ya atendió otro medio de transporte habría que observar el intervalo entre autobuses. ¿Cuántas personas llegaron, cuánto esperaron y cómo se fueron?
+
+**Fuentes de esta ficha**
+
+- [N1843 · Tuxpan Urban Service Case Study](https://jubap.net/1843-2/)
+- [E1959 · Car Evolution Mobility OS – Evidence Cases 03-07](https://jubap.eu/mobility/evidence/case-03-07/)
+
+[C17](#c17) · [C14](#c14) · [C02](#c02) · [C66](#c66) · [G29](#g29) · [G30](#g30)
 
 ## C14
 
-### Stable identity
+### La reserva sigue siendo la misma aunque cambie el vehículo
 
-Refer to the same operational object across movements, systems and views.
+Una identidad estable permite seguir el mismo compromiso a través de cambios de vehículo, de horario y de sistema.
 
-Identity resolution needs an accountable rule when sources disagree.
+En el caso 05 de Car Evolution, la integración actualiza la unidad asignada en la reserva que conserva el operador. La distinción entre la reserva y el vehículo resulta decisiva cuando alguien cambia de autobús.
 
-[E1567](https://dakleyer.github.io/perspective-beyond/sources/piece-identity-inventory-orchestration-e1567/) · [GH022](https://dakleyer.github.io/perspective-beyond/sources/acc-lineage-identity-authority-binding-profile-gh022/) · [N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [E1563](https://dakleyer.github.io/perspective-beyond/sources/event-intelligence-e1563/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH013](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-collective-residual-intersections-and-recognizable-opport-gh013/) · [E1541](https://dakleyer.github.io/perspective-beyond/sources/luxury-operations-integration-in-an-overcompliance-environment-middle-east-cas-e1541/)
+Supongamos que un vehículo se avería y su sustituto ya aparece en la aplicación del guía. El conductor del primero recupera la conexión y envía la lista que tenía guardada. Si cada lista se interpreta como una venta, el mismo pasajero aparecerá dos veces.
 
-[C26](#c26) · [C25](#c25) · [C18](#c18) · [C29](#c29) · [C117](#c117) · [G29](#g29)
+Para reconstruir el viaje conviene conservar la referencia del operador y la reserva, junto con las sucesivas asignaciones y su vigencia. Así se puede investigar qué lista vio cada conductor sin crear un segundo viaje para el pasajero.
+
+**Fuentes de esta ficha**
+
+- [N1247 · JubAp.Net © xSeil Whitepaper](https://jubap.net/jubap-net-xseil-whitepaper/)
+- [E1959 · Car Evolution Mobility OS – Evidence Cases 03-07](https://jubap.eu/mobility/evidence/case-03-07/)
+
+[C26](#c26) · [C25](#c25) · [C18](#c18) · [C29](#c29) · [C117](#c117) · [G29](#g29) · [C44](#c44)
+
+## C44
+
+### Dos salidas cuentan con el mismo autobús
+
+Cuando dos planes necesitan el mismo recurso al mismo tiempo, alguien debe resolver la incompatibilidad antes de confirmar ambos servicios.
+
+En el análisis de escenarios de xSeil publicado por JubAp.NET, cada asignación obliga a reconsiderar las posibilidades restantes. Un vehículo tiene un valor distinto cuando quedan varios equivalentes y cuando es el único que puede realizar un servicio.
+
+Pensemos en dos salidas simultáneas. Una admite cualquier autobús de cuarenta plazas. La otra necesita además una plataforma. Quedan dos autobuses, pero sólo uno lleva plataforma. Si el primer servicio elige ese vehículo por proximidad, el segundo se queda sin alternativa.
+
+La coordinación puede reservar el vehículo equipado para la segunda salida y comprobar si el otro llega a tiempo a la primera. Si tampoco llega, la incompatibilidad debe resolverse antes de enviar las dos confirmaciones.
+
+**Fuentes de esta ficha**
+
+- [N2082 · xSeil: Scenario-Based Planning and Human-Governed Computation](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/)
+- [N1803 · xSeil VRP](https://jubap.net/xseil-vrp/)
+
+[C29](#c29) · [C27](#c27) · [C101](#c101) · [C06](#c06) · [C45](#c45) · [C113](#c113) · [C25](#c25) · [G49](#g49) · [C14](#c14) · [C10](#c10)
+
+## C10
+
+### El autobús pasó por el hotel. ¿Subió el pasajero?
+
+La observabilidad de un proceso depende de qué hechos dejan rastro y de qué pregunta se intenta contestar con esos registros.
+
+El libro blanco de xSeil describe dos fuentes de información. El seguimiento del vehículo registraba su posición y el paso por zonas delimitadas. En la aplicación móvil, el personal de campo podía registrar a los pasajeros que habían subido.
+
+Si una familia reclama que el autobús pasó de largo, el registro de posición puede situarlo junto al hotel. Para saber quién subió conviene consultar la lista de embarque. Y si falta una anotación, habrá que averiguar si el dispositivo transmitió todos los registros.
+
+Cada dato responde a una parte de la reclamación. Separar el paso del vehículo, la recogida y la recepción del mensaje permite formular una pregunta concreta al equipo de campo.
+
+**Fuentes de esta ficha**
+
+- [N1247 · JubAp.Net © xSeil Whitepaper](https://jubap.net/jubap-net-xseil-whitepaper/)
+- [E1959 · Car Evolution Mobility OS – Evidence Cases 03-07](https://jubap.eu/mobility/evidence/case-03-07/)
+
+[C09](#c09) · [C41](#c41) · [C34](#c34) · [C67](#c67) · [C23](#c23) · [C26](#c26) · [C31](#c31) · [C79](#c79) · [C32](#c32) · [C69](#c69) · [G28](#g28) · [C44](#c44)
+
+## G28
+
+### El máximo de las diez se conoció más tarde
+
+Phylons es una línea de trabajo de JubAp sobre la interpretación de series temporales. Una distinción central separa el momento en que ocurre un hecho del momento en que ya se puede reconocer.
+
+En su reconstrucción de dos versiones del software, Iván Abril Palma describe dos maneras de localizar extremos en una serie. Una examina los valores anteriores y posteriores a cada punto. La otra mantiene un candidato provisional y espera nuevas observaciones antes de confirmarlo.
+
+Un ejemplo sencillo basta para ver la diferencia. A las 10:00 la lectura alcanza 12. A las 10:01 baja a 11 y a las 10:02 baja a 10. Si la regla exige dos descensos consecutivos, el máximo se sitúa a las 10:00 y queda confirmado a las 10:02.
+
+En la gráfica final la marca aparece a las diez. Para evaluar una decisión tomada a las 10:01 hay que reconstruir la pantalla que podía ver entonces quien decidió. Todavía faltaba un dato.
+
+**Fuentes de esta ficha**
+
+- [N1835 · Phylons relabeling cascades](https://jubap.net/phylons-relabeling-cascades/)
+- [N1831 · Phylons predictive factors cascade](https://jubap.net/phylons-predictive-factors-cascade/)
+
+[G19](#g19) · [C10](#c10) · [C11](#c11) · [C12](#c12) · [C13](#c13) · [C15](#c15) · [C17](#c17) · [G10](#g10) · [G52](#g52)
+
+## C17
+
+### ¿Cuánto pasado hace falta para entender el presente?
+
+El horizonte de memoria es el tramo de historia que se conserva para interpretar una observación o tomar una decisión.
+
+El estudio de Phylons sobre factores predictivos reconstruye cómo se combinaban datos de precio, volumen, movimientos anteriores y calendario. En una nota posterior de Tegrity.AI aparece una pregunta de investigación. ¿Qué parte del pasado sigue siendo comparable con el presente?
+
+En transporte, por ejemplo, diez minutos de espera pueden indicar una incidencia puntual. Varias semanas permiten reconocer la salida habitual de un colegio. Pero si el colegio se traslada, añadir más meses de la antigua parada puede empeorar la previsión.
+
+La comparación útil consiste en repetir la estimación con distintas fechas de inicio y comprobarla con observaciones posteriores. Interesa especialmente el periodo en que cambió la actividad que generaba los viajes.
+
+**Fuentes de esta ficha**
+
+- [N1831 · Phylons predictive factors cascade](https://jubap.net/phylons-predictive-factors-cascade/)
+- [T1513 · Regime-Aware Semantic Windows: Proposal for Mathematical Assessment and Empirical Validation](https://tegrity.ai/regime-aware-semantic-windows-mathematical-validation/)
+
+[C18](#c18) · [C72](#c72) · [G28](#g28) · [C42](#c42)
+
+## C42
+
+### La misma gráfica, vista dos minutos antes
+
+Una versión de contexto identifica qué datos, reglas y correcciones estaban disponibles al interpretar un hecho.
+
+La reconstrucción técnica de Phylons distingue los extremos provisionales de los confirmados. Un ejemplo permite ver por qué hace falta conservar ambos estados incluso cuando ya se conoce el desenlace.
+
+A las 10:00 una lectura llega a 12 y a las 10:01 baja a 11. Con una regla que exige dos descensos seguidos, a las 10:01 todavía hay dos historias posibles. Si la siguiente lectura es 10, se confirma el máximo anterior. Si es 13, aparece un candidato nuevo.
+
+El informe final sólo mostrará una de esas continuaciones. Para revisar la decisión de las 10:01 hay que recuperar los dos valores disponibles y la regla que estaba vigente. Así se evita atribuir al operador un conocimiento que sólo llegó después.
+
+**Fuentes de esta ficha**
+
+- [N1835 · Phylons relabeling cascades](https://jubap.net/phylons-relabeling-cascades/)
+- [N1831 · Phylons predictive factors cascade](https://jubap.net/phylons-predictive-factors-cascade/)
+
+[C15](#c15) · [C27](#c27) · [C23](#c23) · [C29](#c29) · [C43](#c43) · [C12](#c12) · [G06](#g06) · [G10](#g10) · [C17](#c17) · [C13](#c13)
+
+## C13
+
+### Al corregir una lectura, ¿qué más hay que corregir?
+
+Una reconstrucción por dependencias identifica qué resultados utilizaron el dato corregido y revisa cómo cambia cada uno de ellos.
+
+El trabajo de Iván Abril Palma sobre Phylons describe cómo una nueva observación puede cambiar la interpretación de un punto anterior y, a partir de ahí, modificar resultados derivados. El alcance depende de qué cálculos utilizaron ese punto.
+
+Supongamos que las lecturas de tres minutos fueron 12, 11 y 10. Más tarde se corrige la tercera a 13. La etiqueta de máximo que exigía dos descensos deja de sostenerse. También hay que revisar el resumen que contaba esos máximos. La hora en que llegó el primer mensaje sigue siendo la misma.
+
+Una revisión completa conserva la serie anterior y la corrección. De ese modo se puede responder tanto a qué muestra hoy la serie como a por qué se emitió ayer un aviso distinto.
+
+**Fuentes de esta ficha**
+
+- [N1835 · Phylons relabeling cascades](https://jubap.net/phylons-relabeling-cascades/)
+- [N1831 · Phylons predictive factors cascade](https://jubap.net/phylons-predictive-factors-cascade/)
+
+[C12](#c12) · [G28](#g28) · [G45](#g45) · [C42](#c42)
 
 ## C16
 
@@ -1867,33 +2165,9 @@ Retrieve material close to a query in content or representation.
 
 Verify its relevance, currency and authority for the particular use.
 
-[E1570](https://dakleyer.github.io/perspective-beyond/sources/luxury-recommendation-e1570/) · [N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/)
+[E1570](https://dakleyer.github.io/perspective-beyond/sources/luxury-recommendation-e1570/) · [N1831](https://jubap.net/phylons-predictive-factors-cascade/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/)
 
 [C15](#c15) · [C26](#c26) · [G50](#g50)
-
-## C17
-
-### Memory horizons
-
-Use different time windows for local episodes, persistent patterns and regime shifts.
-
-Carry forward the scope and expiry of each memory.
-
-[GH051](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/ARTICLE_03_SEMANTIC_WINDOW_AND_GOOD_ENOUGH_EARLY_WARNING.md) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [E1563](https://dakleyer.github.io/perspective-beyond/sources/event-intelligence-e1563/) · [N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/)
-
-[C18](#c18) · [C72](#c72) · [G28](#g28)
-
-## C18
-
-### Demand signals
-
-Observations can inform what users or operations need.
-
-Consider context and alternative explanations before committing resources.
-
-[E1563](https://dakleyer.github.io/perspective-beyond/sources/event-intelligence-e1563/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [U1312](https://jubap.us/luxury-group-hr-information-system-rationalization-smart-scheduling-capabilities-deployment/) · [E1524](https://dakleyer.github.io/perspective-beyond/sources/montblanc-lightweight-product-intelligence-for-luxury-in-store-conversion-e1524/)
-
-[C17](#c17) · [C14](#c14) · [C02](#c02) · [C66](#c66) · [G29](#g29)
 
 ## C21
 
@@ -1915,7 +2189,7 @@ People set policies and choose trade-offs before computation and operational com
 
 Trace which decisions the computation can prepare and who accepts them.
 
-[E1959](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-03-07-e1959/) · [N2082](https://dakleyer.github.io/perspective-beyond/sources/xseil-scenario-based-planning-and-human-governed-computation-n2082/) · [T1487](https://dakleyer.github.io/perspective-beyond/sources/optimization-coherence-and-the-frame-t1487/) · [E1731](https://dakleyer.github.io/perspective-beyond/sources/reframing-value-creation-e1731/) · [N1803](https://dakleyer.github.io/perspective-beyond/sources/xseil-vrp-n1803/) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/) · [T2784](https://dakleyer.github.io/perspective-beyond/sources/annex-1-six-failure-scenarios-t2784/) · [T2799](https://dakleyer.github.io/perspective-beyond/sources/annex-5-six-positive-paths-and-quality-plans-t2799/)
+[E1959](https://jubap.eu/mobility/evidence/case-03-07/) · [N2082](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/) · [T1487](https://dakleyer.github.io/perspective-beyond/sources/optimization-coherence-and-the-frame-t1487/) · [E1731](https://dakleyer.github.io/perspective-beyond/sources/reframing-value-creation-e1731/) · [N1803](https://jubap.net/xseil-vrp/) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/) · [T2784](https://dakleyer.github.io/perspective-beyond/sources/annex-1-six-failure-scenarios-t2784/) · [T2799](https://dakleyer.github.io/perspective-beyond/sources/annex-5-six-positive-paths-and-quality-plans-t2799/)
 
 [C23](#c23) · [C29](#c29) · [C36](#c36) · [C50](#c50) · [C45](#c45) · [C47](#c47) · [G08](#g08) · [G49](#g49)
 
@@ -1927,7 +2201,7 @@ Reconsider objectives, categories and assumptions that define the option space.
 
 Record when the intervention changes the problem being optimised.
 
-[E1731](https://dakleyer.github.io/perspective-beyond/sources/reframing-value-creation-e1731/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [N2082](https://dakleyer.github.io/perspective-beyond/sources/xseil-scenario-based-planning-and-human-governed-computation-n2082/) · [T1499](https://tegrity.ai/structural-awareness-program/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T1421](https://dakleyer.github.io/perspective-beyond/sources/how-to-measure-the-cost-of-not-knowing-t1421/) · [T1487](https://dakleyer.github.io/perspective-beyond/sources/optimization-coherence-and-the-frame-t1487/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [T2811](https://dakleyer.github.io/perspective-beyond/sources/annex-8-meaning-contribution-and-limits-t2811/) · [E1628](https://dakleyer.github.io/perspective-beyond/sources/jubap-org-e1628/) · [GH019](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/regime-awareness/README.md) · [GH028](https://dakleyer.github.io/perspective-beyond/sources/ecosystem-awareness-integrated-foundational-theory-of-bounded-uncertainty-and--gh028/) · [GH064](https://dakleyer.github.io/perspective-beyond/sources/02-formal-core-dynamic-sufficiency-bounded-distinctions-and-explicit-proof-obl-gh064/)
+[E1731](https://dakleyer.github.io/perspective-beyond/sources/reframing-value-creation-e1731/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [N2082](https://jubap.net/xseil-scenario-based-planning-human-governed-computation/) · [T1499](https://tegrity.ai/structural-awareness-program/) · [T2795](https://dakleyer.github.io/perspective-beyond/sources/annex-4-canonical-requirements-and-test-contract-t2795/) · [T1421](https://dakleyer.github.io/perspective-beyond/sources/how-to-measure-the-cost-of-not-knowing-t1421/) · [T1487](https://dakleyer.github.io/perspective-beyond/sources/optimization-coherence-and-the-frame-t1487/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [T2811](https://dakleyer.github.io/perspective-beyond/sources/annex-8-meaning-contribution-and-limits-t2811/) · [E1628](https://dakleyer.github.io/perspective-beyond/sources/jubap-org-e1628/) · [GH019](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/regime-awareness/README.md) · [GH028](https://dakleyer.github.io/perspective-beyond/sources/ecosystem-awareness-integrated-foundational-theory-of-bounded-uncertainty-and--gh028/) · [GH064](https://dakleyer.github.io/perspective-beyond/sources/02-formal-core-dynamic-sufficiency-bounded-distinctions-and-explicit-proof-obl-gh064/)
 
 [C22](#c22) · [C32](#c32) · [C25](#c25) · [C10](#c10) · [C50](#c50) · [C61](#c61) · [C42](#c42) · [C24](#c24) · [C120](#c120)
 
@@ -1991,30 +2265,6 @@ Look for repeat performance beyond the originating individual.
 
 [C68](#c68) · [C53](#c53) · [C34](#c34) · [C70](#c70) · [C62](#c62) · [G26](#g26) · [G41](#g41) · [G47](#g47)
 
-## C42
-
-### Context version
-
-Identify which contextual state informed a representation, rule or decision.
-
-Record how a later state changes the decision's validity.
-
-[E1570](https://dakleyer.github.io/perspective-beyond/sources/luxury-recommendation-e1570/) · [GH019](https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/regime-awareness/README.md) · [GH033](https://dakleyer.github.io/perspective-beyond/sources/annex-01d-ea-msca-regime-awareness-operation-composition-profile-gh033/) · [GH045](https://dakleyer.github.io/perspective-beyond/sources/00i-freeze-edition-gh045/) · [N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/) · [T1513](https://dakleyer.github.io/perspective-beyond/sources/regime-aware-semantic-windows-proposal-for-mathematical-assessment-and-empiric-t1513/) · [T2807](https://dakleyer.github.io/perspective-beyond/sources/annex-7-reference-architecture-and-implementation-t2807/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [N1835](https://jubap.net/phylons-relabeling-cascades/) · [GH007](https://dakleyer.github.io/perspective-beyond/sources/source-provenance-and-mathematical-priority-structural-awareness-utility-gh007/)
-
-[C15](#c15) · [C27](#c27) · [C23](#c23) · [C29](#c29) · [C43](#c43) · [C12](#c12) · [G06](#g06) · [G10](#g10)
-
-## C44
-
-### Resource arbitration
-
-Resolve competing proposals before committing shared capacity.
-
-Account for prior reservations, decision rights and coupled obligations.
-
-[E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [GH062](https://dakleyer.github.io/perspective-beyond/sources/pr57-research-extension-shared-cartography-candidate-arrival-and-online-meta-l-gh062/) · [N1801](https://dakleyer.github.io/perspective-beyond/sources/xseil-functionality-analisis-n1801/) · [N1805](https://dakleyer.github.io/perspective-beyond/sources/xseil-orchestration-n1805/) · [N1826](https://jubap.net/phylons-liquidity-orquestration/) · [N1843](https://dakleyer.github.io/perspective-beyond/sources/tuxpan-urban-service-case-study-n1843/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [T2807](https://dakleyer.github.io/perspective-beyond/sources/annex-7-reference-architecture-and-implementation-t2807/) · [U1325](https://dakleyer.github.io/perspective-beyond/sources/case-study-dmg-mori-multilevel-post-merger-integration-international-supply-ch-u1325/) · [U1498](https://jubap.us/entropy-capability-activation-and-sociotechnical-engineering/) · [GH023](https://dakleyer.github.io/perspective-beyond/sources/msca-ecosystem-composition-control-ecosystem-cartography-of-objective-bound-ar-gh023/) · [GH042](https://dakleyer.github.io/perspective-beyond/sources/smart-city-mobility-chaos-gh042/) · [GH061](https://dakleyer.github.io/perspective-beyond/sources/reduccion-acc-ecosistemas-agenticos-frustracion-de-mision-y-metaproceso-parcia-gh061/) · [GH069](https://dakleyer.github.io/perspective-beyond/sources/acc-a-b-c-d-intrinseco-al-modelo-social-composicion-recursiva-coste-de-compren-gh069/)
-
-[C29](#c29) · [C27](#c27) · [C101](#c101) · [C06](#c06) · [C45](#c45) · [C113](#c113) · [C25](#c25) · [G49](#g49)
-
 ## C48
 
 ### Quantum resource accounting
@@ -2023,7 +2273,7 @@ Include state preparation, oracle work, measurements and classical processing.
 
 An advantage claim needs an end-to-end comparison against credible baselines.
 
-[N1815](https://dakleyer.github.io/perspective-beyond/sources/xseil-potential-quantum-formulation-n1815/) · [N1817](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-n1817/) · [N1819](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-2-n1819/) · [T2744](https://dakleyer.github.io/perspective-beyond/sources/from-field-practice-to-pre-standardization-an-extensible-case-study-framework-t2744/) · [T1513](https://dakleyer.github.io/perspective-beyond/sources/regime-aware-semantic-windows-proposal-for-mathematical-assessment-and-empiric-t1513/) · [T2799](https://dakleyer.github.io/perspective-beyond/sources/annex-5-six-positive-paths-and-quality-plans-t2799/) · [T2814](https://dakleyer.github.io/perspective-beyond/sources/annex-9-claims-and-evidence-appendix-t2814/) · [GH027](https://dakleyer.github.io/perspective-beyond/sources/can-ecosystem-awareness-work-gh027/)
+[N1815](https://dakleyer.github.io/perspective-beyond/sources/xseil-potential-quantum-formulation-n1815/) · [N1817](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-n1817/) · [N1819](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-2-n1819/) · [T2744](https://dakleyer.github.io/perspective-beyond/sources/from-field-practice-to-pre-standardization-an-extensible-case-study-framework-t2744/) · [T1513](https://tegrity.ai/regime-aware-semantic-windows-mathematical-validation/) · [T2799](https://dakleyer.github.io/perspective-beyond/sources/annex-5-six-positive-paths-and-quality-plans-t2799/) · [T2814](https://dakleyer.github.io/perspective-beyond/sources/annex-9-claims-and-evidence-appendix-t2814/) · [GH027](https://dakleyer.github.io/perspective-beyond/sources/can-ecosystem-awareness-work-gh027/)
 
 [C15](#c15) · [C47](#c47) · [C50](#c50) · [C49](#c49)
 
@@ -2215,7 +2465,7 @@ Identify the technical or operational contribution of a capability.
 
 Use a measure independent of the attention it receives.
 
-[GH067](https://dakleyer.github.io/perspective-beyond/sources/auditoria-cientifica-incremental-acc-conscientia-y-reduccion-agentica-gh067/) · [N1246](https://dakleyer.github.io/perspective-beyond/sources/the-formacion-integral-jubap-net-jubap-net-school-of-invisible-talent-n1246/) · [N1876](https://dakleyer.github.io/perspective-beyond/sources/xseil-2016-to-2018-provenance-delivery-and-code-evidence-n1876/) · [N2086](https://dakleyer.github.io/perspective-beyond/sources/from-frontier-engineering-to-ecosystem-awareness-twenty-years-of-architectural-n2086/) · [T1472](https://tegrity.ai/the-attribution-gap-and-capability-loss/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/) · [T1513](https://dakleyer.github.io/perspective-beyond/sources/regime-aware-semantic-windows-proposal-for-mathematical-assessment-and-empiric-t1513/) · [T1518](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-foundation-validation-t1518/) · [T2814](https://dakleyer.github.io/perspective-beyond/sources/annex-9-claims-and-evidence-appendix-t2814/) · [T2818](https://dakleyer.github.io/perspective-beyond/sources/annex-10-collaboration-guide-t2818/) · [U1792](https://dakleyer.github.io/perspective-beyond/sources/surviving-capability-why-the-field-celebrates-what-the-theory-condemns-u1792/) · [E1654](https://jubap.eu/1654-2/) · [E1662](https://jubap.eu/the-diamond-inside-framework/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [T902](https://dakleyer.github.io/perspective-beyond/sources/the-human-intelligence-debt-dilemma-a-game-theoretic-account-of-why-rational-a-t902/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [T1421](https://dakleyer.github.io/perspective-beyond/sources/how-to-measure-the-cost-of-not-knowing-t1421/) · [N1289](https://dakleyer.github.io/perspective-beyond/sources/information-management-as-operational-tracking-n1289/) · [N1295](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-tiger-team-model-n1295/) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/) · [N1276](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-maturity-model-n1276/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [L004](https://dakleyer.github.io/perspective-beyond/sources/cuando-las-fronteras-se-hablan-y-activan-entre-si-l004/) · [L009](https://dakleyer.github.io/perspective-beyond/sources/quien-controla-a-quien-cuando-los-agentes-de-inteligencia-artificial-comenzaro-l009/) · [GH004](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-mathematical-research-reading-route-gh004/) · [GH020](https://dakleyer.github.io/perspective-beyond/sources/regime-change-detection-preliminary-quantitative-review-line-with-qava-univers-gh020/) · [GH039](https://dakleyer.github.io/perspective-beyond/sources/01k-a01-human-capacity-hid-component-verification-record-v0-1-gh039/) · [GH075](https://dakleyer.github.io/perspective-beyond/sources/g-06-trazabilidad-de-las-fuentes-de-conscientia-acc-gh075/) · [GH077](https://github.com/dakleyer/structural-awareness-contributions/blob/d37545493c1ddc2e90e555a10e58dcbab9e23f7b/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/studies/conscientia-campaign-v0.1/G02_AUDIT_OBSERVATION_PROTOCOL.md)
+[GH067](https://dakleyer.github.io/perspective-beyond/sources/auditoria-cientifica-incremental-acc-conscientia-y-reduccion-agentica-gh067/) · [N1246](https://dakleyer.github.io/perspective-beyond/sources/the-formacion-integral-jubap-net-jubap-net-school-of-invisible-talent-n1246/) · [N1876](https://dakleyer.github.io/perspective-beyond/sources/xseil-2016-to-2018-provenance-delivery-and-code-evidence-n1876/) · [N2086](https://dakleyer.github.io/perspective-beyond/sources/from-frontier-engineering-to-ecosystem-awareness-twenty-years-of-architectural-n2086/) · [T1472](https://tegrity.ai/the-attribution-gap-and-capability-loss/) · [T1475](https://tegrity.ai/attribution-gap-meassurement-protocol/) · [T1513](https://tegrity.ai/regime-aware-semantic-windows-mathematical-validation/) · [T1518](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-foundation-validation-t1518/) · [T2814](https://dakleyer.github.io/perspective-beyond/sources/annex-9-claims-and-evidence-appendix-t2814/) · [T2818](https://dakleyer.github.io/perspective-beyond/sources/annex-10-collaboration-guide-t2818/) · [U1792](https://dakleyer.github.io/perspective-beyond/sources/surviving-capability-why-the-field-celebrates-what-the-theory-condemns-u1792/) · [E1654](https://jubap.eu/1654-2/) · [E1662](https://jubap.eu/the-diamond-inside-framework/) · [N1833](https://dakleyer.github.io/perspective-beyond/sources/phylons-dynamic-combinations-n1833/) · [T902](https://dakleyer.github.io/perspective-beyond/sources/the-human-intelligence-debt-dilemma-a-game-theoretic-account-of-why-rational-a-t902/) · [T1484](https://tegrity.ai/the-map-and-the-flow/) · [T1421](https://dakleyer.github.io/perspective-beyond/sources/how-to-measure-the-cost-of-not-knowing-t1421/) · [N1289](https://dakleyer.github.io/perspective-beyond/sources/information-management-as-operational-tracking-n1289/) · [N1295](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-tiger-team-model-n1295/) · [N1287](https://jubap.net/tacit-knowledge-management-in-distributed-tiger-teams/) · [N1276](https://dakleyer.github.io/perspective-beyond/sources/tiger-team-maturity-model-n1276/) · [U1494](https://dakleyer.github.io/perspective-beyond/sources/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-const-u1494/) · [U1496](https://jubap.us/field-intelligence-in-chicontepec-and-the-texas-merida-corridor/) · [L004](https://dakleyer.github.io/perspective-beyond/sources/cuando-las-fronteras-se-hablan-y-activan-entre-si-l004/) · [L009](https://dakleyer.github.io/perspective-beyond/sources/quien-controla-a-quien-cuando-los-agentes-de-inteligencia-artificial-comenzaro-l009/) · [GH004](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-mathematical-research-reading-route-gh004/) · [GH020](https://dakleyer.github.io/perspective-beyond/sources/regime-change-detection-preliminary-quantitative-review-line-with-qava-univers-gh020/) · [GH039](https://dakleyer.github.io/perspective-beyond/sources/01k-a01-human-capacity-hid-component-verification-record-v0-1-gh039/) · [GH075](https://dakleyer.github.io/perspective-beyond/sources/g-06-trazabilidad-de-las-fuentes-de-conscientia-acc-gh075/) · [GH077](https://github.com/dakleyer/structural-awareness-contributions/blob/d37545493c1ddc2e90e555a10e58dcbab9e23f7b/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/studies/conscientia-campaign-v0.1/G02_AUDIT_OBSERVATION_PROTOCOL.md)
 
 [C70](#c70) · [C54](#c54) · [C07](#c07) · [C35](#c35) · [C12](#c12) · [C32](#c32) · [C82](#c82) · [C26](#c26) · [C36](#c36) · [C87](#c87) · [C10](#c10) · [C100](#c100) · [C108](#c108) · [C45](#c45) · [C50](#c50) · [C124](#c124) · [G23](#g23) · [G46](#g46)
 
@@ -2491,7 +2741,7 @@ A finite run can close its record while the semantic question remains open.
 
 A formal non-closure claim depends on a declared expressive family and assumptions.
 
-[GH008](https://dakleyer.github.io/perspective-beyond/sources/open-world-agent-encounters-a-uniform-decision-frontier-gh008/) · [N1803](https://dakleyer.github.io/perspective-beyond/sources/xseil-vrp-n1803/)
+[GH008](https://dakleyer.github.io/perspective-beyond/sources/open-world-agent-encounters-a-uniform-decision-frontier-gh008/) · [N1803](https://jubap.net/xseil-vrp/)
 
 [C25](#c25)
 
@@ -2698,42 +2948,6 @@ Read the assumptions, proofs and version for each paper.
 [GH004](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-mathematical-research-reading-route-gh004/) · [GH006](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-mathematical-utility-of-metasyntactic-operations-gh006/) · [GH010](https://dakleyer.github.io/perspective-beyond/sources/structural-awareness-meta-existence-evaluability-and-context-restriction-calcu-gh010/) · [S09](https://dakleyer.github.io/perspective-beyond/sources/repositorio-principal-y-contribuciones-matematicas-s09/) · [GH028](https://dakleyer.github.io/perspective-beyond/sources/ecosystem-awareness-integrated-foundational-theory-of-bounded-uncertainty-and--gh028/)
 
 [G01](#g01) · [G18](#g18) · [G02](#g02) · [G27](#g27) · [G28](#g28) · [C49](#c49) · [G20](#g20)
-
-## G27
-
-### xSeil and assignment problems
-
-xSeil provides a field lineage for constrained assignment and planning under commitments.
-
-Separate the reported deployment from later formal and quantum explorations.
-
-[N1247](https://dakleyer.github.io/perspective-beyond/sources/jubap-net-xseil-whitepaper-n1247/) · [N2082](https://dakleyer.github.io/perspective-beyond/sources/xseil-scenario-based-planning-and-human-governed-computation-n2082/) · [N1819](https://dakleyer.github.io/perspective-beyond/sources/xseil-quantum-formulation-companion-paper-2-n1819/)
-
-[G19](#g19) · [C01](#c01) · [C02](#c02) · [C03](#c03) · [C05](#c05) · [C06](#c06) · [C07](#c07) · [C08](#c08) · [G49](#g49) · [G30](#g30)
-
-## G28
-
-### Phylons and temporal reconstruction
-
-Phylons explores state reconstruction and decision support when evidence and commitments evolve.
-
-Keep scenario, event time, knowledge time and research status visible.
-
-[N1835](https://jubap.net/phylons-relabeling-cascades/) · [N1831](https://dakleyer.github.io/perspective-beyond/sources/phylons-predictive-factors-cascade-n1831/) · [T1513](https://dakleyer.github.io/perspective-beyond/sources/regime-aware-semantic-windows-proposal-for-mathematical-assessment-and-empiric-t1513/)
-
-[G19](#g19) · [C10](#c10) · [C11](#c11) · [C12](#c12) · [C13](#c13) · [C15](#c15) · [C17](#c17) · [G10](#g10) · [G52](#g52)
-
-## G30
-
-### Mobility OS and distributed coordination
-
-Mobility OS connects demand, capacity, choices, commitments and execution across actors.
-
-Compare scenario evidence with the actual deployment context.
-
-[E1953](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-e1953/) · [E1954](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-product-annex-e1954/) · [E1958](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-01-02-e1958/) · [E1959](https://dakleyer.github.io/perspective-beyond/sources/car-evolution-mobility-os-evidence-cases-03-07-e1959/) · [N1843](https://dakleyer.github.io/perspective-beyond/sources/tuxpan-urban-service-case-study-n1843/)
-
-[C57](#c57) · [C40](#c40) · [G10](#g10) · [G06](#g06) · [G07](#g07) · [G27](#g27)
 
 ## G31
 

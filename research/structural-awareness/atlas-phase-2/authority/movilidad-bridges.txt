@@ -1,0 +1,17 @@
+G27 C01 anticipa El horario de recogida obliga a adelantar las comprobaciones que pueden resolverse antes de conocer la demanda final.
+C01 C07 delimita Una biblioteca de rutas sólo puede omitir recorridos por razones que sigan siendo válidas cuando crezca el recorrido.
+C07 C05 contrasta Descartar una ampliación imposible y retirar un grupo completo para buscarle otro vehículo son decisiones distintas.
+C05 C06 orienta Mantener unido al grupo es una de las condiciones que debe cumplir el viaje completo.
+C06 C02 incluye La compatibilidad del itinerario exige disponer de personal durante todo el servicio.
+C02 C03 condiciona Para reasignar una salida hay que comprobar también quién puede conducir el vehículo sustituto.
+C03 C04 exige Una reasignación se evalúa siguiendo también a quienes ya ocupaban el vehículo.
+C04 G30 amplía Cuando intervienen varios operadores, el efecto de un cambio puede aparecer fuera del sistema que lo inició.
+G30 C18 considera Para decidir la oferta hay que incluir la demanda que otro operador pudo haber atendido.
+C18 C14 distingue Un viajero que cambia de unidad puede figurar en dos listas sin representar dos reservas.
+C14 C44 distingue Una reserva identificable todavía puede competir con otra por el mismo vehículo.
+C44 C10 requiere El registro de la asignación y el del embarque permiten comparar lo que se decidió con lo que ocurrió.
+C10 G28 conecta El tiempo en que ocurrió un hecho y el tiempo en que se supo de él también se distinguen en la reconstrucción de series.
+G28 C17 ilustra La lectura de un evento depende del tramo de historia disponible para interpretarlo.
+C17 C42 precisa La fecha de corte y las reglas vigentes permiten repetir una lectura con la información de aquel momento.
+C42 C13 permite Las versiones conservadas permiten distinguir qué resultados deben cambiar y cuáles siguen siendo válidos.
+C13 G28 aplica Las series de Phylons permiten estudiar cómo cambia una interpretación anterior sin borrar su historia.
