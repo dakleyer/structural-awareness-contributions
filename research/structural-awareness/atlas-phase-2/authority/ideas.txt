@@ -1,0 +1,100 @@
+EA-ABCD|A/B/C/D · posición funcional|El dato que cambia de oficio|M1 F2
+A es lo que la función entrega. B expresa lo que puede evaluar con fundamento. En C hay una vía concreta de exploración todavía sin caracterizar. En D queda una influencia material fuera del alcance efectivo de esa función.
+Pregunto al laboratorio qué probabilidad hay de que falle la pieza. Me entrega un 2 %. Para el laboratorio, que tenía el encargo de estimar esa probabilidad, ése es su resultado A. ¿En qué condiciones lo calculó? Si me explica qué ensayó, con qué método y dentro de qué margen, ya puedo examinar su B.
+Ahora encargo a mantenimiento decidir si instala la pieza. Puede usar la estimación para fundamentar su decisión si se corresponden la pieza, la carga y las condiciones. La decisión que entrega mantenimiento es otra. ¿En qué columna pongo el 2 %? Primero dígame de cuál de los dos trabajos estamos hablando.
+Si sospecho que la vibración tiene algo que ver y tengo dónde empezar a estudiarla, tengo C. Si la única inspección pertinente exige abrir un componente al que no puedo acceder en el tiempo disponible, ese efecto queda en D para esta decisión. Si desconozco si existe acceso, dejo la pregunta abierta.
+EA-DET|Determinación acotada|Tenemos una respuesta. ¿A qué pregunta?|M4 UC
+Una determinación acotada fija qué proposición puede resolverse con las distinciones disponibles, para qué sujeto, en qué momento y dentro de qué alcance.
+Me dicen que el camión puede salir. Les pido el papel y resulta que acredita el peso. Pues ya he ganado algo. Sé que no necesito volver a pesar el camión.
+Ahora pongo a su lado otro del mismo peso. Uno lleva el lote autorizado y el otro el de mañana. El documento que me resolvió la primera pregunta da exactamente la misma respuesta para los dos.
+Conservaría el pesaje y pediría la lectura del lote. Para saber si he cerrado la segunda pregunta volvería a ensayar los dos camiones. Si todavía los confundo, tengo localizado el límite de lo que acabo de determinar.
+EA-RI|Indeterminación residual|¿Qué queda por saber después de decidir?|M1 M4 CU
+La indeterminación residual reúne lo que sigue sin quedar determinado para una pregunta y una posición concretas. Pueden coexistir una reserva evaluable, vías de exploración y efectos fuera de alcance.
+He revisado veinte pedidos y en cinco falta un dato. ¿Me quedan cinco problemas? De los veinte pedidos que he visto, sí puedo señalar cinco expedientes incompletos. ¿Cuántos pedidos se perdieron antes de entrar al sistema?
+Si hay un segundo registro de expedición, puedo contrastarlos. Si conozco sus reglas de numeración y cobertura, quizá pueda acotar cuántos faltan. Si sólo tengo una pista sobre dónde se registraban, tengo trabajo de exploración.
+Al cerrar el informe conservaría la frase «de los veinte que entraron». Me costó cuatro palabras distinguir la población que conté de la que creía estar contando.
+EA-NFC|Composición no fungible de la indeterminación|Tres respuestas correctas y un camión parado|CU UC M4
+Componer indeterminaciones no fungibles consiste en relacionar lo que cada fuente determina y lo que deja abierto para una misma decisión, conservando el alcance, la procedencia y los límites de cada aportación.
+Almacén confirma la pieza. Calidad confirma el ensayo. Compras confirma el pedido. Les pregunto si podemos enviarla al segundo destino y los tres me vuelven a mandar sus documentos. Están bien los tres. ¿Cuál de ellos autoriza el cambio de destino?
+Me interesa muchísimo juntarlos. Si el ensayo identifica el mismo lote que almacén y el pedido identifica ese lote y al destinatario, ya puedo descartar varias equivocaciones. Pero diez ensayos adicionales no me van a dar el permiso que me falta.
+Cambiaría sólo el destino y repetiría la consulta. Si la respuesta sigue siendo afirmativa, pediría que me enseñaran dónde se examinó el permiso. Y si las tres pantallas leen la misma tabla, quiero ver también la tabla.
+EA-REQ|Recalificación situada|La misma pieza mañana|M6 M1 F2
+Recalificar consiste en volver a establecer qué papel puede desempeñar un aspecto concreto al cambiar la capacidad, el plazo, el método o el alcance del proceso.
+Hoy no puedo abrir la caja sin romper el precinto. Mañana viene la persona autorizada para abrirla. ¿Ya sé qué hay dentro? Mañana podré mirar. De momento tengo una cita.
+Si al abrirla aparece una referencia que nadie reconoce, ya tengo por dónde empezar a investigar. Si el fabricante facilita una tabla válida de equivalencias, puedo comprobar una hipótesis concreta. Y puedo descubrir que la pieza no sirve.
+Dejaría las dos fechas y lo que permitió pasar de una situación a la otra. Si mañana descubro que la caja estaba vacía, me interesará mucho saber quién dio por disponible la pieza ayer y con qué información.
+EA-DIST|Distancia epistemológica situada|Dos personas a un clic del mismo documento|F2 J7
+La distancia epistemológica se describe por las operaciones, los límites y las posibilidades de evaluación que aparecen al recorrer relaciones desde una posición declarada.
+El especialista y yo estamos a un clic del mismo informe. Él tiene las curvas originales y yo tengo la portada. El mapa dice que estamos igual de lejos.
+Para revisar el resultado me interesa saber qué puede contrastar cada uno, cuánto tarda y qué tiene derecho a consultar. Para saber cómo se llama el informe quizá nos baste a los dos la portada.
+Haría el recorrido dos veces sobre los mismos enlaces, una para cada pregunta. Si la ruta que conserva el título me sirve también para dar por revisado el ensayo, el mapa está contando clics donde yo necesitaba distinguir capacidades.
+C123|Orden parcial de dimensiones no fungibles|¿Cuántos minutos vale un permiso?|CU M4
+Un orden parcial permite comparar alternativas cuando las dimensiones pertinentes lo permiten y mantenerlas incomparables cuando faltan criterios legítimos de intercambio.
+La primera ruta tarda cuarenta minutos y cuesta cincuenta euros. La segunda tarda treinta y cuesta sesenta. Con el precio de esos diez minutos puedo discutir cuál conviene. Ahora resulta que en la segunda no tengo permiso de paso.
+¿A cuánto tengo que valorar el permiso para que la ruta vuelva a ser viable? Puedo ponerle precio a tramitarlo. Eso no me dice si lo tengo ni si llegará hoy.
+Compararía tiempo y coste entre las rutas admisibles. Si una gana en tiempo y la otra en coste, conservaría las dos hasta saber qué decisión estamos intentando tomar.
+C112|Propiedades del residual|Lo que sí puedo afirmar de los expedientes que faltan|M4 M6
+Puede establecerse una propiedad del conjunto pendiente sin identificar ni resolver todos sus elementos.
+Sé que ayer se emitieron cien números consecutivos, sin anulaciones ni duplicados. Encuentro noventa y ocho números distintos de esa serie en mi copia. Me faltan dos. ¿Cuánto dinero representan?
+Si cada operación tenía un tope verificado de quinientos euros, ya tengo una cota de mil euros. Seguiría sin saber si son dos operaciones de un euro o dos de quinientos.
+Basta que exista una vía excepcional sin tope para que tenga que revisar la cota. Conservaría por separado la prueba del recuento y la del límite. Puedo perder la segunda y seguir sabiendo que faltan dos.
+C24|Incertidumbre decisiva|La única casilla que me cambia la respuesta|M4 UC
+Una distinción pendiente es decisiva si dentro del alcance considerado puede cambiar la respuesta que corresponde dar.
+Me mandan doscientas columnas de un proveedor. Necesito saber si la cuenta a la que voy a pagar corresponde al beneficiario autorizado. Puedo prescindir de casi todas las columnas.
+Dejaría los datos como están y cambiaría solamente el beneficiario autorizado. Si el sistema vuelve a ordenar el pago, averiguaría con qué campo hizo la comparación.
+Si la consulta era cuántas facturas recibí el lunes, posiblemente esa misma incertidumbre no me estorbe en absoluto. La prioridad de completar el dato depende de la decisión pendiente.
+C25|Suficiencia para una decisión|Una comprobación que puedo dejar de hacer|M4 UC21
+La información es suficiente para una pregunta cuando mantiene las distinciones que separan respuestas diferentes dentro del alcance declarado.
+Para decidir si caben diez cajas en el almacén, quizá me baste saber cuántas posiciones quedan libres. Si una de las cajas necesita frío, me interesa saber dónde están esas posiciones.
+Haría dos distribuciones con diez huecos. En una queda un hueco refrigerado y en la otra ninguno. Si mi resumen es idéntico, ya encontré una pregunta que con ese resumen no puedo contestar.
+Añadiría el número de huecos refrigerados y repetiría la prueba, manteniendo iguales dimensiones y demás restricciones. A lo mejor para esta decisión me puedo ahorrar pedir el plano completo.
+C114|Diagnóstico y reconstrucción|Sé dónde está el error. ¿Puedo corregirlo?|M4 M6
+Diagnosticar que una representación es insuficiente y construir otra que resuelva la pregunta son dos operaciones con requisitos distintos.
+Me llegan dos turnos asignados a la misma persona a la misma hora. Para encontrar el conflicto me bastó cruzar dos listas.
+Para corregirlo necesito saber quién más está disponible, quién puede ocupar el puesto, cuánto ha descansado y qué otro turno dejo descubierto si lo muevo. Puedo encontrar el error en segundos y tardar horas en preparar una alternativa.
+Le pediría al sistema dos resultados separados. El par de asignaciones que demuestra el conflicto y el cuadrante corregido con las condiciones que cumple. Dejaría abierto el segundo si todavía me falta información.
+G05|Ecosystem Awareness|Lo que me falta está en otra empresa|CU T2776 UC
+Ecosystem Awareness examina qué aportaciones y dependencias de distintos participantes pueden cualificar una decisión y qué límites conserva esa evaluación conjunta.
+El proveedor dice que entregó a tiempo y mi planta dice que paró por falta de material. Antes de decidir quién se equivocó, les pediría que me enseñaran dónde terminó para cada uno la entrega.
+Para uno terminó en la entrada del recinto. Para otro, cuando control de calidad liberó el lote. Entre esos dos momentos caben un viernes por la tarde y un fin de semana entero.
+Relacionaría ambos eventos por lote, lugar y hora. Y volvería a preguntar quién tenía que avisar de que el material seguía retenido. Si nadie registró la liberación, también mi mapa tiene un hueco.
+G09|Cualificación para una decisión concreta|La distancia entre informar y resolver|M4 UC20
+Cualificar una evidencia exige comprobar qué permite sostener ante una pregunta, un responsable y unas condiciones de uso concretas.
+El especialista confirma que el ensayo se hizo correctamente. Le pregunto si puedo usar la pieza en una máquina que trabaja al doble de carga. Me devuelve el informe. La carga ensayada está perfectamente documentada.
+Primero conservaría lo que ya resolvió. Después buscaría la correspondencia entre ambas condiciones de trabajo y quién puede justificarla.
+Si esa correspondencia falta, puedo admitir el informe como antecedente y mantener abierta la decisión de montaje. El especialista hizo su trabajo. La pregunta nueva se la hice yo.
+G36|Fallo de composición de controles locales|Las dos últimas habitaciones|UC T2776 UC21
+Dos controles pueden aceptar correctamente sus operaciones locales y producir juntos un resultado incompatible con una restricción compartida.
+Le queda una habitación al hotel. Dos canales de venta consultan la disponibilidad antes de que ninguno registre su reserva. Cada uno vende una.
+Les pediría la secuencia completa. Pueden enseñarme dos consultas correctas y dos confirmaciones dentro del plazo. Para localizar el fallo necesito saber cuándo dejó de estar disponible la habitación para el otro canal.
+Repetiría las dos ventas a la vez. Aceptar una y ofrecer alternativa a la otra resolvería este caso. Rechazar las dos evita la sobreventa, pero me deja la habitación vacía.
+G26|Arquitectura de implantación transferible|¿Podrían montarlo sin nosotros?|GH050 GH021
+Una arquitectura es transferible en la medida en que otro equipo puede reconstruir las funciones, interfaces, decisiones y condiciones necesarias en su propio entorno.
+Le doy a otro equipo el dibujo y le pido que me diga dónde se detiene una operación cuando vence el permiso. Me señala un recuadro. Le pregunto qué mensaje recibe y qué ocurre si lo recibe dos veces.
+Ahí empieza la transferencia. Le hacen falta el contrato de la interfaz, el responsable de detener la operación y una forma de averiguar qué quedó comprometido antes de que llegara el aviso.
+Les dejaría un caso normal y otro con un mensaje duplicado. Después les pediría que inventaran un tercero. Si pueden explicar qué comportamiento esperan y por qué, ya podemos discutir qué parte de la arquitectura han adquirido.
+G29|Inteligencia de eventos y cadena de suministro|Quinientas personas interesadas y ninguna orden de compra|E1563 E1560
+La inteligencia de eventos relaciona señales de demanda y dependencias operativas para decidir qué preparar, cuándo y con qué compromiso.
+En una feria quinientas personas se acercan a una demostración. Cincuenta piden precio. Cinco preguntan si podemos entregar en marzo. ¿Para cuántas preparo material?
+Le preguntaría al proveedor qué puede reservarme, hasta cuándo y en qué momento empieza a cobrar. A las cinco personas les preguntaría por cantidades y destino. Son conversaciones distintas y las necesito a tiempo para poder juntarlas.
+Seguiría cada solicitud hasta el pedido, la cancelación o el vencimiento. Si dos personas preguntaron por la misma compra, quiero descubrirlo antes de reservar capacidad dos veces.
+C12|Procedencia verificable|Tres pantallas, una sola fuente|CU F2
+La procedencia conserva quién produjo una afirmación, qué versión se utilizó y qué transformaciones sufrió hasta llegar a la decisión.
+En la reunión tres responsables me confirman la fecha de entrega. Aparentemente, tengo tres comprobaciones. Al pedirles que abran sus pantallas, los tres terminan en la misma hoja de cálculo.
+Me interesa saber quién escribió la fecha, si la recibió del transportista o la calculó y en qué momento pasó de estimada a confirmada. Conservaría las tres pantallas si sirven a tres operaciones distintas.
+Para contrastar la entrega buscaría el registro de recepción de la planta. Y comprobaría que el sistema de la planta no rellenó automáticamente ese campo con la misma fecha prevista.
+C11|Tiempo del hecho y tiempo del conocimiento|La entrega del viernes que conocimos el lunes|M6 Q62 N1835
+La hora del hecho y la hora en que su evidencia llegó al responsable permiten reconstruir preguntas diferentes.
+Se recibe el material el viernes a las seis. El vigilante lo apunta en papel. El lunes a las ocho se captura la entrada con fecha del viernes. Pregunto el lunes si el material estaba allí el sábado. Sí.
+Pregunto ahora si el planificador tenía ese dato cuando canceló el turno. Si sólo guardé la fecha de entrada, acabo de fabricar una explicación muy convincente de lo mal que planificó.
+Pondría junto al asiento la hora de captura, la de recepción del aviso y los canales a los que tenía acceso. Quizá el vigilante le llamó. Quiero poder comprobarlo antes de juzgar la decisión.
+C09|Ampliación de la observación|El sensor que habría cambiado la decisión|M4 M6
+Ampliar la observación añade una distinción que antes no podía hacerse, con un coste, un alcance y un tiempo de llegada.
+El tablero ya me dice que el material está en la planta. Puedo pedirle que actualice la ubicación cada minuto, pero el turno sigue esperando saber si calidad lo ha liberado.
+Antes de comprar otro lector pediría registrar un solo hecho, la liberación del lote. Prepararía dos casos con idéntica ubicación y distinta liberación y miraría si el planificador los distingue.
+Si el aviso llega después de asignar el turno, habré mejorado el informe de ayer. Para mejorar el turno de mañana necesito revisar también cuándo se emite el aviso.
+C15|Admisibilidad contextual|El certificado de la pieza vecina|M4 UC
+Una observación es admisible para un uso cuando existe una correspondencia justificada entre lo observado y las condiciones de la decisión.
+La pieza que tengo delante sale de la misma línea que la ensayada. ¿Puedo emplear su certificado? Depende de si el ensayo cubría la unidad, una muestra del lote o toda una familia bajo condiciones especificadas.
+Conservaría el alcance escrito en el certificado. Luego identificaría el lote de la pieza y las condiciones de operación que le voy a exigir. Si hubo un cambio de material entre turnos, necesito saber qué hizo ese cambio a la equivalencia.
+Probaría el control con dos números de serie consecutivos a ambos lados del cambio. La cercanía de los números me ayuda a encontrarlos. La validez del ensayo la tengo que justificar por otro camino.

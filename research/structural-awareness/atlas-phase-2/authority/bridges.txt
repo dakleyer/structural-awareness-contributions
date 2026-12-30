@@ -1,0 +1,26 @@
+G05 EA-NFC integra Cada participante aporta distinciones y límites propios.
+EA-NFC EA-DET delimita Una correspondencia válida permite resolver una proposición concreta.
+EA-DET EA-RI conserva Lo que queda sin determinar sigue acompañando al resultado.
+EA-RI EA-REQ revisa Cambiar la capacidad de inspección puede modificar el alcance del residual.
+EA-REQ EA-ABCD documenta Se conserva qué pudo producir o evaluar cada función antes y después.
+EA-ABCD EA-DIST sitúa La función fija el sentido de cada paso del recorrido.
+EA-DIST G09 enfoca La misma ruta puede bastar para una pregunta y quedar corta para otra.
+EA-ABCD EA-NFC distingue El papel de una aportación para su productor se conserva al componerla.
+EA-NFC C123 diferencia Comparar dimensiones no basta para justificar qué fuentes pueden combinarse.
+EA-NFC G36 contrasta Dos decisiones locales pueden consumir el mismo recurso.
+EA-NFC C12 verifica Las copias de un registro comparten procedencia.
+EA-RI C112 acota Una cota defendible conserva la pregunta a la que responde.
+EA-DET C25 comprueba Buscar dos estados con el mismo resumen y respuestas distintas pone a prueba la suficiencia.
+EA-REQ C114 distingue Tener una vía de exploración es distinto de disponer ya de la respuesta.
+EA-REQ C72 condiciona Una posibilidad de revisión tardía sirve a otra decisión.
+EA-REQ G06 responde Cambiar las condiciones de operación exige revisar los supuestos.
+EA-DIST dg-semantic_graph recorre El lector debe poder volver a la fuente de cada paso.
+C24 EA-RI distingue Sólo una parte del residual puede cambiar esta decisión.
+C123 C26 respeta Las dimensiones económicas no suplen una facultad ausente.
+G29 C32 contrasta Preparar capacidad ante una señal tiene coste.
+G26 C90 comprueba La transferencia se prueba cuando el receptor actúa solo.
+G36 C41 exige La restricción compartida se verifica antes de comprometer recursos.
+G09 C122 revalida La evidencia debe seguir siendo aplicable al ejecutar.
+G05 G10 transmite Entregar la conclusión exige conservar los límites de cada aportación.
+C36 EA-ABCD aplica El resultado del aprendiz y la evaluación del maestro cumplen funciones diferentes.
+G23 EA-NFC distingue La atribución exige distinguir aportaciones interdependientes de copias.

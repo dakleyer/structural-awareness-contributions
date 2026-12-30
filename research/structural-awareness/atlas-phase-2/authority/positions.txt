@@ -1,0 +1,34 @@
+tegrity.ai|G05|Revisión de una acción de IA|¿Puede extenderse una aprobación a un segundo destino?|Un envío, un lote y una orden|Consulta del pedido, del ensayo y del almacén. Sin acceso al registro de permisos de destino.
+EA-NFC A Se ha compuesto la lista de tres declaraciones con sus emisores y su alcance para este envío.
+EA-DET B El número de lote y la referencia de pedido permiten cotejar la identidad sin repetir el ensayo.
+EA-RI D La autorización del segundo destino cambia la decisión y sólo consta en un registro inaccesible antes de la salida.
+integralmanagement.ch|dg-semantic_graph|Traspaso de conocimiento|¿Qué aceptó exactamente el interlocutor de UC72?|Mensaje y depósito de diciembre de 2026|Lectura directa de los dos documentos públicos y del intercambio. Sin expediente interno del grupo.
+G10 A El resumen entregado conserva el ofrecimiento de coordinación y la respuesta a ese ofrecimiento.
+dg-ai_writing_boundary B Puede cotejarse cada atribución del resumen con la frase y el autor en el intercambio público.
+totonacapan.com|dg-tacit|Aprendizaje de un oficio|¿Puede el aprendiz reconocer una variación del material?|Dos piezas de práctica y una herramienta distinta|Acceso al taller y al maestro. No hay serie comparable sobre el aprendizaje posterior.
+C36 C Cambiar la herramienta permite empezar a examinar qué reconoce el aprendiz. Falta caracterizar la prueba.
+EA-ABCD C Se puede contrastar el momento en que se detienen maestro y aprendiz y explorar a qué diferencia atendió cada uno.
+EA-DIST B Se conocen las herramientas, la visibilidad de las piezas y el tiempo del ejercicio. Es posible cotejar esas condiciones de observación.
+latinoempresa.com|G29|Seguimiento de una feria|¿Cuántas consultas distintas justifican preparar capacidad?|Feria, cinco consultas y un proveedor|Acceso al registro de consultas y a la tarifa de reserva, sin decisión de compra del cliente.
+C32 B La tarifa y la fecha de cancelación permiten calcular el coste de reservar mientras se aclaran las consultas.
+C41 C Comparar pedidos posteriores y referencias repetidas abre una vía para ensayar qué confirmación conviene exigir.
+C29 D El compromiso del cliente depende de una orden que sólo puede consultar el comprador después de vencer la reserva.
+talentforeurope.com|G09|Adaptación de una solución|¿Sirve el ensayo de origen para una carga distinta en destino?|Máquina y lote identificados, nueva carga de trabajo|Informe de origen y contacto con el fabricante. No hay curva de equivalencia validada.
+C122 A Se ha separado el resultado histórico del ensayo de la pregunta de explotación actual.
+C43 B El lote, la fecha y el intervalo de carga declarados permiten comprobar el alcance original.
+C116 C Se puede ensayar con ingeniería una regla de equivalencia. Falta conocer si conserva el comportamiento en la nueva carga.
+jubap.org|G26|Transferencia al equipo receptor|¿Qué conserva el cliente cuando concluye el proyecto?|Una interfaz y un mensaje duplicado|Repetición local del incidente y observación del equipo receptor durante la prueba.
+C90 A El ejercicio ha dejado un registro de qué excepciones resolvió el equipo por sí mismo.
+C36 B El registro permite comparar qué hizo cada operador al recibir el duplicado y qué ayuda solicitó.
+EA-ABCD C Repetir el ejercicio con un mensaje tardío permite explorar si el criterio aprendido se transfiere a una variación.
+jubap.eu|G01|Racionalización de aplicaciones|¿Qué función perdería la planta al retirar una aplicación?|Cierre semanal e inventario|Inventario de aplicaciones, incidencias y acceso a los responsables de cierre.
+G23 C Contrastar el presupuesto y las correcciones manuales permite investigar una contribución que el inventario no separa.
+G21 C Reproducir la importación sin la corrección abre la investigación sobre el retrabajo evitable.
+C32 B Las horas de corrección ya registradas y la tarifa permiten acotar el coste observado sin estimar todavía el ahorro.
+jubap.net|C29|Preparación de un pedido|¿Da tiempo a obtener la revisión previa antes de comprometer recursos?|Salida a las doce, corte a las 11.55|Registro de permisos, reloj de expedición y duración de ensayo de treinta minutos más cinco de revisión.
+C26 A Se ha identificado al responsable que puede comprometer la reserva hasta las 11.55.
+C72 B Restar treinta y cinco minutos al corte fija las 11.20 como último inicio admisible.
+C122 D A las 11.30, sin ensayo iniciado ni vía alternativa, el resultado necesario ya no puede conocerse antes del corte.
+jubap.us|G05|Coordinación entre plantas|¿Cuándo recibió realmente la planta el material?|Un lote, una entrada de recinto y una liberación de calidad|Registros de dos organizaciones, identificador de lote y relojes contrastados.
+EA-NFC B Ambas declaraciones identifican el lote, los hitos y los relojes. Es posible comprobar la correspondencia.
+C12 A Se ha reconstruido la secuencia de entrada y liberación con sus dos registros originales.

@@ -1,0 +1,768 @@
+{
+ "status": "G0 · propuesta editorial · 2026-12-30",
+ "base": "3d22597fbb293070aabc9f61115c1645682b82d8",
+ "cards": {
+  "dg-ai_writing_boundary": {
+   "title": "¿Quién puso la idea?",
+   "body": [
+    "Si le doy a la máquina diez conversaciones mías y me las devuelve bien escritas, me ha ahorrado un trabajo enorme. Ahora, supongamos que en la conversación once le digo que estaba equivocado. ¿Qué va a escribir en mi nombre?",
+    "A mí me interesa mucho esa undécima conversación. Ahí puede estar lo que me costó meses entender. Las diez anteriores explican perfectamente cómo llegué hasta allí y, si las cuento por mayoría, me dejan exactamente donde estaba antes.",
+    "Por eso, cuando la máquina relaciona dos ideas mías, le pido que me lleve al lugar donde hice esa relación. Si la acaba de hacer ella, estupendo. Ya tengo otra idea que examinar. Hasta que la examine, que se pueda distinguir de la que yo defendí."
+   ],
+   "sources": [
+    "D-291",
+    "D-268"
+   ],
+   "canonical": "Máquina de escribir, pensamiento y autoría",
+   "url": "https://dakleyer.github.io/perspective-beyond/atlas/lectura/conceptos/dg-ai_writing_boundary/",
+   "definition": "La autoría conceptual se rastrea en las ideas, las relaciones y las correcciones que una persona sostiene."
+  },
+  "dg-semantic_graph": {
+   "title": "La vuelta al archivo",
+   "body": [
+    "Puedo tener quince mil nodos y seguir sin saber por qué cambié de opinión. Me basta, en cambio, con encontrar dos textos, el hecho que me obligó a revisar el primero y la decisión que tomé a partir del segundo.",
+    "Hay una prueba que me gusta hacer con un cambio de perspectiva. Vuelvo a poner sobre la mesa todos los elementos que tenía antes. Si para que cuadre la nueva explicación tengo que esconder uno, quiero saber cuál es y por qué lo quité.",
+    "En este Atlas, por ejemplo, puedo pasar de una pregunta mía a la respuesta de otra persona y de allí al documento que esa persona modificó. Si el recorrido termina en otra página mía que repite la pregunta, sigo teniendo una sola fuente."
+   ],
+   "sources": [
+    "D-268",
+    "D-291"
+   ],
+   "canonical": "Conocimiento como red de relaciones y procedencia",
+   "url": "https://dakleyer.github.io/perspective-beyond/atlas/lectura/conceptos/dg-semantic_graph/",
+   "definition": "La procedencia de una idea incluye el recorrido que permite volver a sus fuentes y reconstruir sus cambios."
+  },
+  "G01": {
+   "title": "Lo que desaparece al dibujar la empresa",
+   "body": [
+    "En el inventario tengo dos aplicaciones que hacen lo mismo. Quito una. ¿Qué he quitado? De momento, una línea del inventario.",
+    "Imaginemos que en una de las plantas se utiliza la segunda para cuadrar las diferencias de inventario antes de cerrar. La aplicación figura en mi mapa. El uso que hace de ella la planta, la persona que sabe cuándo desconfiar del dato y la decisión que depende de esa corrección pueden haber quedado fuera.",
+    "Ahí empieza para mí Structural Awareness. ¿Qué parte de la operación puedo conocer con la representación que he construido? Antes de recomendar la retirada, le pediría al equipo que me enseñara el último descuadre y que hiciera el cierre con lo que propongo dejarle."
+   ],
+   "sources": [
+    "T1499",
+    "T1472"
+   ],
+   "canonical": "Structural Awareness",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/structural-awareness/",
+   "definition": "La conciencia estructural examina qué podemos conocer, decidir y controlar con una representación parcial de la realidad."
+  },
+  "G23": {
+   "title": "¿A quién le apunto el resultado?",
+   "body": [
+    "Le enseño a dirección una pantalla en la que, por fin, cuadran las existencias de todas las plantas. Me preguntan cuánto nos costó hacerla. Yo preguntaría también cuánto nos cuesta que sea verdad lo que pone en la pantalla.",
+    "Si todos los viernes alguien corrige las equivalencias de producto y el lunes presentamos el consolidado, es muy fácil atribuirle el resultado al consolidado. Y en la siguiente racionalización prescindir precisamente de quien lo hacía posible.",
+    "Para medir esa distancia miraría por separado dos cosas. En los cierres reconstruiría qué diferencias se resolvieron y quién intervino. En los presupuestos y las decisiones de continuidad miraría a quién se reconoció esa función. Si saco las dos respuestas de la misma entrevista, puedo acabar midiendo dos veces la opinión del entrevistado."
+   ],
+   "sources": [
+    "T1472",
+    "T1475",
+    "D-187"
+   ],
+   "canonical": "Attribution Gap",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/attribution-gap/",
+   "definition": "La brecha de atribución es la distancia entre lo que sostiene un resultado y aquello a lo que se le reconoce el mérito."
+  },
+  "G21": {
+   "title": "Lo que volvemos a pagar el viernes",
+   "body": [
+    "De esas dos horas del viernes, ¿cuántas quiero recuperar? Depende. A lo mejor una persona se da cuenta de que dos piezas que llevan el mismo código ya no son intercambiables. A esa persona quiero tenerla cerca.",
+    "Ahora bien, si lleva seis meses introduciendo la misma equivalencia porque al importar la tabla la perdemos cada jueves, ahí tengo una deuda. La empresa ya sabe hacer la corrección. También ha encontrado la manera de tener que volver a pagarla todas las semanas.",
+    "Separaría los casos repetidos de las excepciones nuevas. Corregiría la importación y observaría varios cierres. Si las horas desaparecen en la planta pero reaparecen en el proveedor, lo que he conseguido es cambiar de factura."
+   ],
+   "sources": [
+    "T874",
+    "T1472"
+   ],
+   "canonical": "Human Intelligence Debt",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/human-intelligence-debt/",
+   "definition": "La deuda de inteligencia humana es el trabajo humano recurrente que compensa una carencia corregible del sistema."
+  },
+  "dg-capability_loss": {
+   "title": "La aplicación que nadie iba a echar de menos",
+   "body": [
+    "Pregunto quién utiliza la aplicación. Me dicen que casi nadie. Pregunto cuándo fue la última vez que faltó una pieza que ya no se fabrica. Ah, para eso sí que la utilizamos.",
+    "Una operación puede pasar años sin necesitar una solución que le costó años construir. También puede guardar durante veinte años una aplicación que ya nadie sabe hacer funcionar. El contador de accesos me sirve bastante poco para distinguir las dos cosas.",
+    "Tomaría la última incidencia seria y pediría al equipo actual que encontrara una salida con los medios que conservará después de la retirada. Si consigue otra igual de buena y en plazo, retiro la aplicación. Lo que me importaba conservar era la posibilidad de resolver el problema."
+   ],
+   "sources": [
+    "T1472",
+    "U1312"
+   ],
+   "canonical": "Poda, memoria y capacidades zombis",
+   "url": "https://dakleyer.github.io/perspective-beyond/atlas/lectura/conceptos/dg-capability_loss/",
+   "definition": "Una capacidad se pierde cuando deja de ser posible resolver el problema en las condiciones en que hace falta."
+  },
+  "C36": {
+   "title": "El día que cambia la herramienta",
+   "body": [
+    "Tengo la pieza que hizo el maestro, el vídeo de cómo la hizo y una segunda pieza magnífica que acaba de entregar el aprendiz con ayuda. ¿Qué sé del aprendiz? Bastante menos de lo que parece.",
+    "Le cambiaría la herramienta. Me sentaría a su lado para ver en qué momento se para, qué mira, qué decide corregir y por qué. A lo mejor me pide que llame al maestro. Si ha visto a tiempo algo que se le iba a estropear, ya ha aprendido una parte importante del oficio.",
+    "Luego invertiría la pregunta. ¿Cuánto material puede echar a perder mientras aprende? Si pagamos solamente las piezas que salen bien, ¿quién está pagando las que hacen falta para que dentro de diez años haya otro maestro?"
+   ],
+   "sources": [
+    "T1475",
+    "E1557",
+    "UC20"
+   ],
+   "canonical": "Transmission of tacit judgment",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/transmission-of-tacit-judgment/",
+   "definition": "El criterio se transmite cuando quien aprende puede reconocer y tratar una variación que nadie le había resuelto."
+  },
+  "C90": {
+   "title": "Cuando nos hemos ido",
+   "body": [
+    "Hay una fecha que me interesa para evaluar una transformación. El primer problema serio que tiene el cliente después de que nos hayamos ido.",
+    "Durante el proyecto podemos estar haciendo juntos algo que el equipo local hacía antes por su cuenta. Al salir nosotros, ¿puede modificarlo, resolver una excepción y enseñárselo a la siguiente persona? Si para cada cambio tiene que volver a contratarnos, me gustaría que ese coste figurara en el cálculo del proyecto.",
+    "Dejar un servicio especializado fuera puede ser una excelente decisión. En ese caso comprobaría otra capacidad. Que el cliente sepa detectar cuándo falla el servicio, discutir el diagnóstico y cambiar de proveedor sin tener que reconstruir su propia historia."
+   ],
+   "sources": [
+    "U1312",
+    "T1472"
+   ],
+   "canonical": "Internal capability after exit",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/internal-capability-after-exit/",
+   "definition": "La capacidad que queda después de una intervención se aprecia en lo que el equipo puede seguir operando, corrigiendo y enseñando por su cuenta."
+  },
+  "C29": {
+   "title": "¿En qué momento compré la pieza?",
+   "body": [
+    "El sistema me dice que falta una pieza. Localiza otra, compara plazos y prepara un pedido. Hasta aquí, ¿cuánto dinero le debo al proveedor?",
+    "Depende de lo que hayamos acordado con él. Puede que la reserva sea gratuita. Puede que al reservar haya puesto a trabajar una máquina para mí y ya tenga que pagarle aunque mañana cancele el pedido.",
+    "Para diseñar la integración empezaría por preguntarle al proveedor qué mensaje nuestro le autoriza a empezar y qué nos va a cobrar si rectificamos. Con esa respuesta delante volvería a mirar dónde hemos colocado el botón de aprobar."
+   ],
+   "sources": [
+    "N1826",
+    "GH025"
+   ],
+   "canonical": "Proposal and commitment",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/proposal-and-commitment/",
+   "definition": "El compromiso empieza en el acto que crea una obligación según el acuerdo aplicable."
+  },
+  "C26": {
+   "title": "El que puede preguntar y el que puede decidir",
+   "body": [
+    "Me piden una segunda opinión. Perfecto. ¿Quién escoge al especialista? ¿Quién le abre el expediente? ¿Quién decide después si se admite el caso?",
+    "En una reunión puedo resolverlo girándome y preguntándole a la persona que tengo al lado. Al convertir la reunión en un flujo de trabajo, puedo enviarle al especialista una solicitud impecable y dejarle tres días esperando permiso para ver la única página que necesita.",
+    "Probaría el circuito con un expediente que requiera acceso restringido. Seguiría la solicitud hasta que alguien pueda actuar sobre la respuesta. Ahí veré cuál de todas esas facultades delegué de verdad y cuál di por supuesta."
+   ],
+   "sources": [
+    "UC20",
+    "UC21"
+   ],
+   "canonical": "Decision authority",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/decision-authority/",
+   "definition": "La autoridad de decisión determina quién puede comprometer recursos, delegar, intervenir o detener una acción y dentro de qué límites."
+  },
+  "C72": {
+   "title": "Todavía puedo firmar. ¿Todavía puedo saberlo?",
+   "body": [
+    "El camión sale a las doce. Hasta las doce menos cinco puedo autorizar la carga. El laboratorio tarda media hora en contestar y necesito cinco minutos en total para revisar el resultado y avisar al muelle. Son las once y media. ¿Llego?",
+    "Me quedan veinticinco minutos de autoridad y hace diez que perdí la oportunidad de empezar esa comprobación. Es muy fácil que en mi pantalla el expediente siga en verde.",
+    "Ahora supongamos que el resultado llega a las doce y dos. Me interesa muchísimo conservarlo. Para reconstruir la decisión de las once y cincuenta y cinco quiero ver qué sabíamos entonces. Para el siguiente envío tendré que preguntar, entre otras cosas, si estamos hablando del mismo lote."
+   ],
+   "sources": [
+    "GH051",
+    "Q62",
+    "R62",
+    "A62"
+   ],
+   "canonical": "Response window",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/response-window/",
+   "definition": "La ventana de respuesta es el tiempo útil para averiguar lo necesario, decidir y hacer efectiva la decisión."
+  },
+  "C122": {
+   "title": "Lo que sabíamos cuando salió el camión",
+   "body": [
+    "Abro hoy el expediente del envío de ayer y encuentro un certificado perfectamente válido. ¿Estaba disponible cuando salió el camión? Para contestar tengo que poder abrir el expediente tal como estaba ayer a esa hora.",
+    "Todavía hay otra pregunta. Entre el momento en que comprobé el certificado y el momento en que cargaron el camión, alguien sustituyó el lote. El certificado sigue siendo estupendo. Para el lote que se quedó en el almacén.",
+    "Por eso guardaría la comprobación ligada al lote y a la acción concreta. Y en el muelle comprobaría que sigue siendo ése el que va a salir. Conservar la historia y poder frenar la carga son dos capacidades distintas."
+   ],
+   "sources": [
+    "N1835",
+    "Q26",
+    "MAT",
+    "Q62"
+   ],
+   "canonical": "Historical and at-use validity",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/historical-and-at-use-validity/",
+   "definition": "La validez histórica permite reconstruir una decisión pasada. La validez en el uso se comprueba para la acción que se va a ejecutar."
+  },
+  "G06": {
+   "title": "La pieza lleva el mismo número",
+   "body": [
+    "Si en lugar de comprar una pieza nueva recupero la que tenía, de entrada me he ahorrado una compra. ¿Puedo seguir calculando la siguiente avería como la calculaba antes?",
+    "En el almacén quizá tenga sentido conservar el código de la pieza. En mantenimiento quiero saber qué parte se recuperó, qué se sustituyó y a partir de cuándo estoy contando las horas. El dato que a uno le basta puede llevar al otro a tomar una mala decisión.",
+    "Eso es lo que buscaría al revisar un cambio de régimen. Qué supuesto utilizaba para decidir, qué ha cambiado y a quién le tengo que devolver la evaluación. Si el tratamiento anterior sigue dando el mismo margen de servicio, también quiero saberlo antes de cambiarlo."
+   ],
+   "sources": [
+    "T250",
+    "GH019",
+    "Q13",
+    "R13"
+   ],
+   "canonical": "Regime Awareness",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/regime-awareness/",
+   "definition": "La conciencia de régimen permite reconocer cuándo un cambio pone en cuestión los supuestos con los que estábamos operando."
+  },
+  "C116": {
+   "title": "Cambiar la regla con el sistema en marcha",
+   "body": [
+    "Ayer el sistema apartó una pieza recuperada porque sólo sabía interpretar certificados de pieza nueva. Hoy ingeniería aprueba un procedimiento para una familia concreta de piezas recuperadas. ¿Tengo que volver a construir el sistema? Depende de lo que dejé previsto ayer.",
+    "Si conservé el expediente, puedo volver a pasarlo por la nueva regla. Antes necesito que el sistema sepa quién puede cambiarla, para qué familia vale y a partir de cuándo. Si ayer tiré los expedientes que no entendía, hoy tengo una regla magnífica y nada que volver a examinar.",
+    "Haría pasar tres piezas. Una de la familia admitida, otra casi idéntica que queda fuera y una tercera sin documentación suficiente. Después pediría reproducir el resultado de ayer. Ahí se ve si cambié la regla, si amplié el permiso de más o si sobrescribí la historia."
+   ],
+   "sources": [
+    "OP"
+   ],
+   "canonical": "Runtime rule plasticity",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/runtime-rule-plasticity/",
+   "definition": "La plasticidad de reglas en ejecución permite a un sistema preparado revisar cómo interpreta un caso bajo condiciones autorizadas y verificables."
+  },
+  "C32": {
+   "title": "¿Cuánto nos cuesta ponernos de acuerdo?",
+   "body": [
+    "¿Cuántos clientes tenemos? En una integración me pueden contestar tres cifras distintas y estar los tres en lo cierto. Uno factura a la matriz, otro entrega en quince plantas y el tercero atiende a cuatrocientas personas.",
+    "Averiguar qué contó cada uno lleva tiempo. Elegir a quién vamos a conceder el crédito es una decisión distinta. Y conseguir que mañana los pedidos de las quince plantas consuman el límite acordado tiene todavía otro coste.",
+    "Si apunto únicamente las horas de la reunión, la claridad me sale baratísima. Añadiría cuánto tardamos en cambiar los sistemas, cuántos pedidos quedaron esperando y cuánto trabajo manual siguió haciendo falta en los cierres. Para organizar el reparto probablemente conservaría las quince direcciones."
+   ],
+   "sources": [
+    "E1729",
+    "T1475"
+   ],
+   "canonical": "Cost of Clarity",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/cost-of-clarity/",
+   "definition": "El coste de la claridad incluye lo que cuesta averiguar, acordar y llevar a la práctica las distinciones necesarias para decidir."
+  },
+  "C41": {
+   "title": "La comprobación que sí dejaría",
+   "body": [
+    "Me traen veinte devoluciones, cada una aprobada por la persona adecuada y dentro de su límite. Antes de pagarlas quiero saber si las veinte juntas caben en la autorización de la campaña.",
+    "Dejaría las veinte aprobaciones exactamente como están y cambiaría una sola cosa, el importe autorizado para la campaña. Si el sistema me contesta lo mismo a ambos lados del límite, ya sé qué control me falta. Después enviaría dos devoluciones a la vez, cada una por el saldo que queda.",
+    "Para llamar suficiente a la solución quiero verla detener el exceso a tiempo y dejar pasar la devolución correcta. Para llamarla mínima probaría a quitar una comprobación y repetir el ejercicio. Y anotaría cuánto cuesta mantenerla y a quién hacemos esperar."
+   ],
+   "sources": [
+    "GH021",
+    "UC21",
+    "MAT"
+   ],
+   "canonical": "Minimum sufficient control",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/minimum-sufficient-control/",
+   "definition": "Un control mínimo suficiente mantiene el objetivo dentro de las condiciones declaradas y pierde esa suficiencia si se retira una parte necesaria."
+  },
+  "dg-tacit": {
+   "title": "El momento de parar",
+   "body": [
+    "Le pregunto al maestro cuánto tiempo deja trabajar el material. Me dice que depende. Insisto. Al final me da una cifra, la pongo en el procedimiento y ya tengo el dato que me faltaba. ¿Qué perdí al conseguirlo?",
+    "Probablemente la parte más interesante de la conversación. De qué dependía. Le pediría que me enseñara dos piezas a las que dedicó tiempos distintos y me señalara en cuál se dio cuenta antes de que tenía que parar.",
+    "A lo mejor consigo medir la diferencia y mejorar el procedimiento. A lo mejor necesito pasar varias tardes con él para empezar a verla. Lo primero que quiero conservar es la ocasión de comparar esas dos piezas mientras todavía hay alguien que me pueda corregir."
+   ],
+   "sources": [
+    "D-253",
+    "D-241"
+   ],
+   "canonical": "Conocimiento tácito",
+   "url": "https://dakleyer.github.io/perspective-beyond/atlas/lectura/conceptos/dg-tacit/",
+   "definition": "El conocimiento tácito se manifiesta en distinciones que una persona sabe hacer aunque todavía le cueste explicarlas."
+  },
+  "C19": {
+   "title": "¿Quién cambió el significado de disponible?",
+   "body": [
+    "Compras me dice que la pieza está disponible. Mantenimiento me dice que todavía hay que probarla. Los dos están mirando el mismo registro.",
+    "Quiero ver la regla que convirtió el alta de almacén en una autorización para montar la pieza. Puede estar en una tabla, en la consulta de una interfaz o en un acuerdo de hace diez años que nadie recuerda haber tomado. Si modifico la tabla y la interfaz sigue traduciendo disponible por apta para montaje, he cambiado muy poco.",
+    "Conservaría un pedido anterior y otro posterior al cambio. Para cada uno pediría la versión que se aplicó, quién podía modificarla y a qué instalaciones llegó. Ahí suele aparecer la segunda copia de la regla."
+   ],
+   "sources": [
+    "OP",
+    "N1826"
+   ],
+   "canonical": "Versioned rules with owners",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/versioned-rules-with-owners/",
+   "definition": "Versionar una regla permite identificar quién la gobierna, dónde se aplica y qué decisiones se tomaron con cada versión."
+  },
+  "C43": {
+   "title": "Las ocho horas que quedaban",
+   "body": [
+    "Me quedan ocho horas de vigencia en el permiso. Para una operación que dura veinte minutos parece más que suficiente. Ahora cambio el destino. ¿Cuántas horas me quedan para ese otro destino?",
+    "Quizá ninguna. Si el permiso cubría un trayecto concreto, el reloj puede seguir descontando horas de una autorización que jamás tuve para el segundo.",
+    "En el expediente dejaría juntos el plazo, el trayecto y la condición que obliga a volver a consultar. Probaría el control con un permiso caducado para el trayecto correcto y con otro vigente para el equivocado. Si sólo detecta el primero, ya sé qué está midiendo."
+   ],
+   "sources": [
+    "N1835",
+    "Q26",
+    "MAT"
+   ],
+   "canonical": "Validity and expiry",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/validity-and-expiry/",
+   "definition": "La vigencia de una evidencia o autorización depende del periodo y de las condiciones del uso previsto."
+  },
+  "G10": {
+   "title": "Lo que se pierde al pasar el expediente",
+   "body": [
+    "Me pasan una nota que dice que se ha aceptado la contribución. Abro el mensaje y leo que se acepta encantado el ofrecimiento de coordinar los siguientes pasos. Son unas pocas palabras de diferencia. Cambian por completo lo que puedo decir al día siguiente.",
+    "En el caso de Five Voices, Two Names puedo abrir el documento de Carmen Vargas Carrera, ver la versión presentada y leer por separado la conversación de UC72. Al resumirlo quiero conservar quién presentó el documento, quién respondió y qué aceptó exactamente. Y, en la propia entrevista de Papantla, si un nombre se verificó o si simplemente pasó de una versión a la siguiente.",
+    "Haría una prueba muy sencilla con el siguiente lector. Le entrego mi resumen y le pregunto a qué se comprometió cada uno. Si para averiguarlo me tiene que llamar, algo se quedó de mi lado."
+   ],
+   "sources": [
+    "DT159",
+    "U72",
+    "R72",
+    "Q13",
+    "R13"
+   ],
+   "canonical": "Epistemic handoff",
+   "url": "https://dakleyer.github.io/perspective-beyond/concepts/epistemic-handoff/",
+   "definition": "Una transferencia de conocimiento conserva lo necesario para que el siguiente interlocutor pueda distinguir lo comprobado, lo interpretado y lo pendiente."
+  }
+ },
+ "edges": [
+  {
+   "from": "dg-ai_writing_boundary",
+   "to": "dg-semantic_graph",
+   "verb": "fundamenta",
+   "why": "Una relación nueva exige localizar quién la formuló.",
+   "baseIds": [
+    "R-302"
+   ],
+   "mode": "annotate"
+  },
+  {
+   "from": "dg-semantic_graph",
+   "to": "G10",
+   "verb": "transmite",
+   "why": "El recorrido conserva el alcance de la respuesta al resumirla.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "G10",
+   "to": "dg-ai_writing_boundary",
+   "verb": "delimita",
+   "why": "La redacción puede atribuir a alguien una afirmación que nunca hizo.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "dg-semantic_graph",
+   "to": "G01",
+   "verb": "contrasta",
+   "why": "Volver al caso permite detectar lo que el mapa omitió.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "G01",
+   "to": "G23",
+   "verb": "revela",
+   "why": "Una función ausente del mapa puede quedar fuera del reconocimiento.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "G23",
+   "to": "G21",
+   "verb": "distingue",
+   "why": "Reconocer la corrección permite separar criterio y retrabajo.",
+   "baseIds": [
+    "P13"
+   ],
+   "mode": "annotate"
+  },
+  {
+   "from": "G21",
+   "to": "C32",
+   "verb": "cuantifica",
+   "why": "El retrabajo que persiste después del acuerdo sigue costando.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "G23",
+   "to": "dg-capability_loss",
+   "verb": "anticipa",
+   "why": "La atribución influye en la decisión de retirar recursos.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "dg-capability_loss",
+   "to": "C90",
+   "verb": "comprueba",
+   "why": "Repetir la excepción tras la salida revela lo que se conservó.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C90",
+   "to": "C36",
+   "verb": "requiere",
+   "why": "El relevo duradero exige poder enseñar la excepción.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "dg-tacit",
+   "to": "C36",
+   "verb": "transmite",
+   "why": "Cambiar la herramienta permite observar el criterio adquirido.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "dg-tacit",
+   "to": "dg-capability_loss",
+   "verb": "explica",
+   "why": "Retirar la práctica puede impedir reconocer cuándo parar.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C36",
+   "to": "G21",
+   "verb": "distingue",
+   "why": "Una intervención experta necesaria merece conservarse.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C36",
+   "to": "G23",
+   "verb": "identifica",
+   "why": "El resultado asistido puede ocultar quién reconoció el defecto.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C90",
+   "to": "G01",
+   "verb": "revisa",
+   "why": "La primera excepción independiente comprueba el mapa de capacidades.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C29",
+   "to": "C26",
+   "verb": "requiere",
+   "why": "La obligación nace donde alguien puede comprometer recursos.",
+   "baseIds": [
+    "D022",
+    "G025"
+   ],
+   "mode": "annotate"
+  },
+  {
+   "from": "C26",
+   "to": "C72",
+   "verb": "condiciona",
+   "why": "El permiso de acceso consume parte de la ventana.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C72",
+   "to": "C122",
+   "verb": "delimita",
+   "why": "El corte separa conocimiento disponible y evidencia posterior.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C122",
+   "to": "C43",
+   "verb": "verifica",
+   "why": "La decisión exige vigencia para el uso concreto.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C43",
+   "to": "C29",
+   "verb": "condiciona",
+   "why": "Una reserva puede vencer antes de que llegue la orden.",
+   "baseIds": [
+    "D051",
+    "M047"
+   ],
+   "mode": "annotate"
+  },
+  {
+   "from": "C122",
+   "to": "G10",
+   "verb": "documenta",
+   "why": "El receptor necesita saber qué constaba al decidir.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "G06",
+   "to": "G10",
+   "verb": "devuelve",
+   "why": "El cambio material debe llegar a quien revisa el supuesto.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "G06",
+   "to": "C116",
+   "verb": "motiva",
+   "why": "Un supuesto invalidado puede exigir revisar la regla.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C116",
+   "to": "C19",
+   "verb": "requiere",
+   "why": "Para repetir el pasado hay que conservar la versión anterior.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C116",
+   "to": "C43",
+   "verb": "acota",
+   "why": "La revisión autorizada sólo rige en su ámbito y plazo.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C19",
+   "to": "C26",
+   "verb": "asigna",
+   "why": "Cambiar la regla y ejecutar el pedido requieren facultades distintas.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C19",
+   "to": "G01",
+   "verb": "localiza",
+   "why": "Una interfaz puede contener la regla ausente del procedimiento.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C32",
+   "to": "C41",
+   "verb": "compara",
+   "why": "Cada comprobación añade tiempo y carga que hay que justificar.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C41",
+   "to": "C29",
+   "verb": "protege",
+   "why": "El límite debe aplicarse antes de comprometer el pago.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C41",
+   "to": "C72",
+   "verb": "exige",
+   "why": "Una comprobación tardía deja pasar el exceso.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "C41",
+   "to": "G06",
+   "verb": "revisa",
+   "why": "Un cambio de mandato obliga a volver a evaluar el control.",
+   "baseIds": [],
+   "mode": "propose"
+  },
+  {
+   "from": "dg-capability_loss",
+   "to": "G06",
+   "verb": "contrasta",
+   "why": "Recuperar una pieza puede cambiar el modelo de mantenimiento.",
+   "baseIds": [],
+   "mode": "propose"
+  }
+ ],
+ "refs": {
+  "OP": [
+   "SA-MATH-OP-01 · §6, SA-O5 · v0.1 · 27 oct 2026",
+   "https://github.com/dakleyer/structural-awareness-contributions/blob/de795cadb3e876e5189956c3fc87bee747e1f5d9/research/structural-awareness/SA_OPERATIONAL_RESIDUAL_AND_ONLINE_CONTEXT_PLASTICITY_v0.1.md",
+   "Investigación propia · revisión condicionada de reglas en ejecución"
+  ],
+  "MAT": [
+   "Cognitive Decision Architecture · README · 9beefa5",
+   "https://github.com/matiascloudarch/cognitive-decision-architecture/blob/9beefa5eefb908920f7446f33eed139e07c1db83/README.md",
+   "Atribución externa · Atomic Check-to-Act a Iván Abril Palma"
+  ],
+  "DT159": [
+   "Five Voices, Two Names · WG0-087 · v0.2",
+   "https://tida-datatracker.org/doc/fg-tida-contribution-159/",
+   "Carmen Vargas Carrera · presentada el 15 dic 2026 · Submitted"
+  ],
+  "Q13": [
+   "FG-TIDA · Theme 13 · 2026-09-29",
+   "https://github.com/FG-TIDA/themes/issues/13#issuecomment-5894571921",
+   "Iván · propuestas sobre cambios y retorno"
+  ],
+  "R13": [
+   "FG-TIDA · Theme 13 · 2026-09-29",
+   "https://github.com/FG-TIDA/themes/issues/13#issuecomment-5900334398",
+   "Nelson · incorporación al mapeo UC6 con aportaciones de Oleksii"
+  ],
+  "Q26": [
+   "FG-TIDA · Theme 26 · 2026-10-14",
+   "https://github.com/FG-TIDA/themes/issues/26#issuecomment-6179845664",
+   "Intervención técnica · comprobación antes de actuar"
+  ],
+  "Q62": [
+   "FG-TIDA · Theme 62 · 2026-12-15",
+   "https://github.com/FG-TIDA/themes/issues/62#issuecomment-7748419706",
+   "Iván · pregunta sobre la respuesta tardía"
+  ],
+  "R62": [
+   "FG-TIDA · Theme 62 · 2026-12-16",
+   "https://github.com/FG-TIDA/themes/issues/62#issuecomment-7773370423",
+   "Nelson · desarrollo del ejemplo"
+  ],
+  "A62": [
+   "FG-TIDA · Theme 62 · 2026-12-18",
+   "https://github.com/FG-TIDA/themes/issues/62#issuecomment-7825392177",
+   "Crédito en propuesta de anexo D2"
+  ],
+  "UC20": [
+   "FG-TIDA · UC20 · 2026-12-18",
+   "https://github.com/fg-tida-wg0/use-cases/issues/20#issuecomment-7855685310",
+   "Iván · facultades de revisión y acceso, a partir de Islam y Carmen"
+  ],
+  "UC21": [
+   "FG-TIDA · UC21 · 2026-12-18",
+   "https://github.com/fg-tida-wg0/use-cases/issues/21#issuecomment-7853406158",
+   "Iván · prueba R01 propuesta, mandato de campaña"
+  ],
+  "U72": [
+   "FG-TIDA · UC72 · 2026-12-15",
+   "https://github.com/fg-tida-wg0/use-cases/issues/72#issuecomment-7751194210",
+   "Carmen · propuesta de coordinación"
+  ],
+  "R72": [
+   "FG-TIDA · UC72 · 2026-12-30",
+   "https://github.com/fg-tida-wg0/use-cases/issues/72#issuecomment-8222131258",
+   "Alexandre Leforestier · acepta coordinar próximos pasos"
+  ],
+  "D-291": [
+   "La inteligencia artificial también puede ser una máquina de escribir",
+   "https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-291.html",
+   "Diálogo editado · interpretación"
+  ],
+  "D-268": [
+   "Un bot que interpreta mi pensamiento debe saber regresar al archivo original",
+   "https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-268.html",
+   "Diálogo editado · interpretación"
+  ],
+  "T1499": [
+   "Structural Awareness",
+   "https://tegrity.ai/structural-awareness-program/",
+   "tegrity.ai · 2026-06-24"
+  ],
+  "T1472": [
+   "The Attribution Gap and Capability Loss",
+   "https://tegrity.ai/the-attribution-gap-and-capability-loss/",
+   "tegrity.ai · 2026-06-23"
+  ],
+  "T1475": [
+   "Attribution Gap Measurement Protocol",
+   "https://tegrity.ai/attribution-gap-meassurement-protocol/",
+   "tegrity.ai · 2026-06-23"
+  ],
+  "T874": [
+   "Human Intelligence Debt",
+   "https://tegrity.ai/human-intelligence-debt/",
+   "tegrity.ai · 2026-05-07"
+  ],
+  "U1312": [
+   "Case Study: Luxury Group HR Information System Rationalization & Smart Scheduling capabilities deployment",
+   "https://jubap.us/luxury-group-hr-information-system-rationalization-smart-scheduling-capabilities-deployment/",
+   "jubap.us · 2026-05-21"
+  ],
+  "E1557": [
+   "Watchmaking Manufacturing Rationalization",
+   "https://jubap.eu/1557-2/",
+   "jubap.eu · 2026-05-27"
+  ],
+  "N1826": [
+   "Phylons Liquidity Orquestration",
+   "https://jubap.net/phylons-liquidity-orquestration/",
+   "jubap.net · 2026-07-03"
+  ],
+  "GH025": [
+   "Canonical Requirements: S1–S14, Sufficiency Conditions, Hypotheses and KPIs",
+   "https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/00_CANONICAL_REQUIREMENTS_CHALLENGES_SUFFICIENCY_HYPOTHESES_KPIS.md",
+   "github.com · fuente propia"
+  ],
+  "GH051": [
+   "Ventana semántica",
+   "https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/ARTICLE_03_SEMANTIC_WINDOW_AND_GOOD_ENOUGH_EARLY_WARNING.md",
+   "github.com · fuente propia"
+  ],
+  "N1835": [
+   "Phylons relabeling cascades",
+   "https://jubap.net/phylons-relabeling-cascades/",
+   "jubap.net · 2026-07-03"
+  ],
+  "T250": [
+   "Regime Awareness Technology Component Roadmap",
+   "https://tegrity.ai/regime-awareness-roadmap/",
+   "tegrity.ai · 2026-04-11"
+  ],
+  "GH019": [
+   "Regime Awareness — corpus index",
+   "https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/regime-awareness/README.md",
+   "github.com · fuente propia"
+  ],
+  "E1729": [
+   "HR & Processess Rationalization",
+   "https://jubap.eu/hr-processess-rationalization/",
+   "jubap.eu · 2026-06-24"
+  ],
+  "GH021": [
+   "Minimum Sufficient Control Architecture (MSCA) — Canonical Architecture",
+   "https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/standards/minimum-sufficient-control/00_CANONICAL_MSCA_ARCHITECTURE.md",
+   "github.com · fuente propia"
+  ],
+  "D-253": [
+   "Custodiar un saber no es encerrarlo: hay que poder volver a hacerlo",
+   "https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-253.html",
+   "Diálogo editado · interpretación"
+  ],
+  "D-241": [
+   "El lujo empieza donde el detalle deja de ser adorno",
+   "https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-241.html",
+   "Diálogo editado · interpretación"
+  ],
+  "D-187": [
+   "Una generación construyó la infraestructura; otra recibió la interfaz",
+   "https://dakleyer.github.io/perspective-beyond/atlas/dialogos/textos/d-187.html",
+   "Diálogo editado · interpretación"
+  ]
+ },
+ "chains": [
+  [
+   "Q13",
+   "R13"
+  ],
+  [
+   "Q26",
+   "MAT"
+  ],
+  [
+   "Q62",
+   "R62",
+   "A62"
+  ],
+  [
+   "DT159",
+   "U72",
+   "R72"
+  ]
+ ]
+}
