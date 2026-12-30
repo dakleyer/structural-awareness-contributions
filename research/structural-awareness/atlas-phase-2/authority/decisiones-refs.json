@@ -1,0 +1,87 @@
+{
+  "ATLAS-GUIA": [
+    "Guía visual de Ecosystem Awareness",
+    "https://github.com/dakleyer/structural-awareness-contributions/blob/6739fa2fcd39d70f350d0617d8b5ce9632b828e3/research/ecosystem-awareness/VISUAL_GUIDE.md",
+    "Guía de lectura"
+  ],
+  "ATLAS-Q1": [
+    "RS-00E-Q1a · Diseño, ejecución y resultados de la prueba",
+    "https://github.com/dakleyer/structural-awareness-contributions/blob/6739fa2fcd39d70f350d0617d8b5ce9632b828e3/research/ecosystem-awareness/baseline/fixtures/RS-00E-Q1a/README.md",
+    "Ejecución descriptiva v0.5"
+  ],
+  "TEGRITY-RC": [
+    "Research Contributions",
+    "https://tegrity.ai/research-contributions/",
+    "Registro del autor"
+  ],
+  "S22": [
+    "FG-AI4SSC input I-097 — Minimum Sufficient Control",
+    "https://github.com/dakleyer/structural-awareness-contributions/blob/6739fa2fcd39d70f350d0617d8b5ce9632b828e3/submissions/itu-fg-ai4ssc/FGAI4SSC-I-097/README.md",
+    "Registro de presentación"
+  ],
+  "E1633": [
+    "Case Study: AICM",
+    "https://jubap.eu/aicm-mexico-city-airport-transformation/",
+    "Texto de referencia"
+  ],
+  "E1636": [
+    "Nestlé North America — Where JUBAP Was Named",
+    "https://jubap.eu/nestle-case-study-where-jubap-was-first-named/",
+    "Texto de referencia"
+  ],
+  "GH047": [
+    "Annex 00D-A01 — Reference-Scenario Test Artifacts and Bounded Reference-Oracle Construction & Test Design — Ecosystem Awareness",
+    "https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/00D_A01_REFERENCE_SCENARIO_TEST_ARTIFACTS_AND_BOUNDED_ORACLE_CONSTRUCTION_AND_TEST_DESIGN_v0.1.md",
+    "Anexo 00D-A01 v0.1, apartado 6.1"
+  ],
+  "L004": [
+    "Cuando las fronteras se hablan y activan entre sí.",
+    "https://www.latinoempresa.com/articulos/cuando-las-fronteras-se-hablan",
+    "Texto de referencia"
+  ],
+  "N1258": [
+    "JubAp.Net GEPLAN and the Hidden Logistics Lab Behind PEMEX Operations",
+    "https://jubap.net/before-digital-transformation-had-a-name-jubap-net-geplan-and-the-hidden-logistics-lab-behind-pemex-operations/",
+    "Texto de referencia"
+  ],
+  "N1276": [
+    "Tiger Team Maturity Model",
+    "https://jubap.net/tiger-team-maturity-model/",
+    "Texto de referencia"
+  ],
+  "N1876": [
+    "xSeil 2016 to 2018 Provenance Delivery and Code Evidence",
+    "https://jubap.net/xseil-2016-to-2018-provenance-delivery-and-code-evidence/",
+    "Registro técnico histórico"
+  ],
+  "T1419": [
+    "When Cleaning Up Means Betting Blind",
+    "https://tegrity.ai/when-cleaning-up-means-betting-blind/",
+    "Texto de referencia"
+  ],
+  "T1726": [
+    "Industry Reference Group",
+    "https://tegrity.ai/industry-reference-group/",
+    "Descripción del grupo"
+  ],
+  "T2729": [
+    "Minimum Sufficient Control Architecture for AI Enabled Urban Systems",
+    "https://tegrity.ai/minimum-sufficient-control-architecture-for-ai-enabled-urban-systems/",
+    "Texto de referencia"
+  ],
+  "T2744": [
+    "From Field Practice to Pre-Standardization: An Extensible Case-Study Framework",
+    "https://tegrity.ai/from-field-practice-to-pre-standardization-an-extensible-case-study-framework/",
+    "Texto de referencia"
+  ],
+  "U1494": [
+    "Barcelona, Cuba, California, Veracruz: Urban Mobility, Swarm Intelligence and Constraint-Driven Architecture",
+    "https://jubap.us/barcelona-cuba-california-veracruz-urban-mobility-swarm-intelligence-and-constraint-driven-architecture/",
+    "Texto de referencia"
+  ],
+  "EUIPO-DV": [
+    "EUIPO · Búsqueda de diseños y acceso a DesignView",
+    "https://www.euipo.europa.eu/es/help-centre/design/faq-search-availability",
+    "Fuente institucional"
+  ]
+}

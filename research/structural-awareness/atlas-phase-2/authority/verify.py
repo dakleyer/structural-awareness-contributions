@@ -7,7 +7,13 @@ import jsonschema,sys
 out=root/'site'
 atlas=load('site/atlas.json')
 schema=jsonschema.Draft202012Validator(load('../node_card_v0.2.schema.json'))
-assert len(atlas['nodes'])==278 and len(atlas['edges'])==1086
+assert len(atlas['nodes'])==278 and len(atlas['edges'])==1098
+assert len(t)==129 and len({k for _,k,_ in t})==82
+for label,k,domain in t:
+    assert 'editorial' in atlas['nodes'][k]
+    for f in ['index',domain]:
+        from html import escape
+        assert 'href="'+k+'.html">'+escape(label)+'</a>' in read('site/'+f+'.html'), (f,label,k)
 assert len(paths)==len(sites)==9
 for x in atlas['nodes'].values():
     schema.validate(x)
@@ -73,6 +79,13 @@ if '--browser' in sys.argv:
                 page.goto((out/(key+'.html')).as_uri())
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(w,key)
                 if key in sites or key=='index':assert page.locator('.pb-net svg').count()==1
+            page.goto((out/'index.html').as_uri())
+            assert page.locator('#temas details').count()==9
+            page.eval_on_selector_all('#temas details','els=>els.forEach(el=>el.open=true)')
+            assert page.locator('#temas a:visible').count()==129
+            assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),w
+            page.locator('#temas a[href="G42.html"]').first.click()
+            assert 'DesignView' in page.locator('.essay').inner_text()
             page.goto((out/'index.html').as_uri())
             assert page.evaluate("""() => Object.keys(PB_RECORDS[0]).every(id=>{
               history.replaceState(null,'','#node='+id); dispatchEvent(new HashChangeEvent('hashchange'));

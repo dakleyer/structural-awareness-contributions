@@ -1,8 +1,8 @@
 # Perspective Beyond · Atlas de pensamiento
 
-[Del billete vendido al viaje realizado · 17 fichas](movilidad.md) · [Nueva Perspectiva, oficio y memoria · 19 fichas](voces.md) · [Cartera, integración y transferencia](portfolio.md)
+[Cómo se comprueba una decisión · 13 fichas](decisiones.md) · [Del billete vendido al viaje realizado · 17 fichas](movilidad.md) · [Nueva Perspectiva, oficio y memoria · 19 fichas](voces.md) · [Cartera, integración y transferencia](portfolio.md)
 
-G0.5 · 119 fichas desarrolladas de 278 · 1.086 relaciones
+G0.6 · 132 fichas desarrolladas de 278 · 1.098 relaciones. En [Buscar por tema](site/index.html#temas), las 129 entradas de nueve sitios remiten a 82 fichas desarrolladas.
 
 [Leer las fichas y abrir fuentes](cards.md) · [Ejemplo de composición](cards.md#ea-nfc) · [Nueve recorridos](positions.txt) · [Procedencia de las contribuciones](site/evidence.json) · [Índice técnico](site/atlas.json)
 

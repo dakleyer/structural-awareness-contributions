@@ -1,0 +1,13 @@
+C108 C67 plantea El viaje de una práctica entre territorios obliga a revisar las decisiones técnicas que la hacían viable.
+C67 G07 delimita Para elegir cómo contar pasajeros hay que saber qué intervención depende de la cuenta.
+G07 C118 requiere Una afirmación sobre la suficiencia de un control necesita una prueba con condiciones de evaluación precisas.
+C118 G42 orienta La regla del ensayo indica qué buscar en el registro de ejecución.
+C58 C35 reduce Hacer visible lo que comprueba el despachador permite evitar consultas repetidas.
+C35 C61 localiza Las esperas en una entrega permiten identificar dónde intervenir.
+C61 C62 investiga Una acción que sigue pendiente puede revelar una dificultad distinta en cada turno.
+C62 C68 contrasta La capacidad de corregir un bloqueo se aprecia al observar qué hace el turno siguiente.
+C68 C69 precisa Para valorar una intervención hay que comprobar qué puede repetir el equipo que continúa.
+C69 G34 aporta Los registros de uso permiten plantear requisitos que otras empresas puedan contrastar.
+G34 G38 documenta El recorrido de una propuesta se puede reconstruir siguiendo las versiones y las respuestas recibidas.
+G38 C108 contextualiza La fuente de una propuesta ayuda a identificar qué condiciones habrá que revisar al llevarla a otro territorio.
+G42 G38 usa La navegación permite distinguir la explicación de una idea del registro institucional de su recorrido.
