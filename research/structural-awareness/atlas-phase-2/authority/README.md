@@ -1,5 +1,7 @@
 # Perspective Beyond · Atlas de pensamiento
 
+[18 fichas de cartera, integración y transferencia](portfolio.md) · G0.3 · 83 desarrolladas de 278 · 1.061 relaciones
+
 [Leer las fichas y abrir fuentes](cards.md) · [Ejemplo de composición](cards.md#ea-nfc) · [Nueve recorridos](positions.txt) · [Procedencia de las contribuciones](site/evidence.json) · [Índice técnico](site/atlas.json)
 
 Experimento G0 del 30 de diciembre de 2026. Para navegar en local, abrir **site/index.html** desde una copia completa de esta carpeta. GitHub muestra el código fuente del HTML. Se puede leer **cards.md** directamente en GitHub. El texto editorial en primera persona está en revisión. Las escenas construidas sirven para contrastar las definiciones. Las citas de terceros se comprueban en el documento o comentario enlazado.

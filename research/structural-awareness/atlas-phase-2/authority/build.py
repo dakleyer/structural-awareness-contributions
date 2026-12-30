@@ -117,7 +117,7 @@ for k,(label,desc,limit,url,ids) in n.items():
     page(k+'.html',title(k),article,metadata={'@context':'https://schema.org','@type':'DefinedTerm','name':label,'termCode':k,'description':description(k),'url':canonical})
 put('atlas.json',js(dict(source_revision=rev,nodes=records,edges=edges,annotations=why,paths=paths,topics=t,sources=s,example=example)))
 sitemap('sitemap.xml',[k+'.html' for k in n]+['index.html','routes.html','az.html']+[d+x+'.html' for d in sites for x in ('','-map','-concepts')])
-md=['# Perspective Beyond · Fichas y fuentes','[Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
+md=['# Perspective Beyond · Fichas y fuentes','[Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
 for k in list(cards)+[i for i in n if i not in cards]:
     md+=['## '+k,'### '+title(k),description(k)]
     if k in cards:md+=cards[k]['body']
@@ -133,3 +133,11 @@ put('a22-results.json',read('a22-results.json'))
 put('recepcion.json',js(dict(policies=list(policies.values()),composition=example)))
 
 (root/'dds.md').write_text('# Atlas · 25 fichas sobre DDS, transferencia y capacidad humana\n\nEjemplos editoriales G0. [Resultados A22](a22-results.json) · [Recalificación de expedición](site/recepcion.json) · [Atlas](cards.md)\n\n'+'\n\n'.join('## '+i+' · '+v['title']+'\n\n'+v['definition']+'\n\n'+'\n\n'.join(v['body'])+'\n\n'+' · '.join('['+z+']('+refs[z][1]+')' for z in v['sources']) for i,v in list(cards.items())[40:65]))
+
+new=list(cards)[65:83]
+assert len(new)==len(set(new))==18
+doc=['# Qué se conserva al cambiar de sistema, de equipo o de territorio','Perspective Beyond · G0.3 · 30 de diciembre de 2026 · [Atlas completo](cards.md)','Los ejemplos son situaciones construidas. Las notas de campo y el artículo de investigación que orientan cada lectura figuran al pie de la ficha.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in new)]
+for k in new:
+    v=cards[k]
+    doc.extend(['## '+k,'### '+v['title'],v['definition'],*v['body'],' · '.join(href(refs[z][1],refs[z][0]) for z in v['sources']),'\n'.join('- ['+b+'](#'+b.lower()+') · '+w for a,b,_,w in (l.split(' ',3) for l in read('bridges.txt').splitlines()[-16:]) if a==k) or '[Relaciones en el Atlas](cards.md#'+k.lower()+')'])
+(root/'portfolio.md').write_text('\n\n'.join(doc))

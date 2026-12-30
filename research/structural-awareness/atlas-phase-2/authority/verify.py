@@ -7,7 +7,7 @@ import jsonschema,sys
 out=root/'site'
 atlas=load('site/atlas.json')
 schema=jsonschema.Draft202012Validator(load('../node_card_v0.2.schema.json'))
-assert len(atlas['nodes'])==278 and len(atlas['edges'])==1050
+assert len(atlas['nodes'])==278 and len(atlas['edges'])==1061
 assert len(paths)==len(sites)==9
 for x in atlas['nodes'].values():
     schema.validate(x)
@@ -69,7 +69,7 @@ if '--browser' in sys.argv:
         for w in [390,1440]:
             page=browser.new_page(viewport={'width':w,'height':920})
             errs=[];page.on('pageerror',lambda error:errs.append(str(error)))
-            for key in ['index',*sites,'routes','az','EA-NFC','C72','C123']:
+            for key in ['index',*sites,'routes','az','EA-NFC','C72','C123',*list(cards)[65:]]:
                 page.goto((out/(key+'.html')).as_uri())
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(w,key)
                 if key in sites or key=='index':assert page.locator('.pb-net svg').count()==1

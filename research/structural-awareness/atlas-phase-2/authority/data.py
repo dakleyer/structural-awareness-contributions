@@ -10,10 +10,10 @@ dictionary=dict(id='perspective-beyond-atlas-tags',version='0.2.0',blob_sha='4da
 n,e,s,t=json.loads(read('input/records.js').split('=',1)[1].strip()[:-1])
 sites=load('input/navigation.json')['sites']
 ed=load('editorial.json')
-refs=ed['refs']|load('references.json')|load('dds-refs.json')
+refs=ed['refs']|load('references.json')|load('dds-refs.json')|load('portfolio-refs.json')
 cards=ed['cards']
 for k in ['E1563','E1560','GH050','T2776']:refs[k]=s[k]+['Ficha de fuente · antecedente temático']
-lines=read('ideas.txt').splitlines()
+lines=read('ideas.txt').splitlines()+read('portfolio.txt').splitlines()
 for j in range(0,len(lines),5):
     k,label,title,ids=lines[j].split('|')
     body=lines[j+2:j+5]

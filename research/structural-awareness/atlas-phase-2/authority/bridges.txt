@@ -40,3 +40,19 @@ C47 C124 exige La comparación tiene que conservar oportunidades equivalentes pa
 C125 G17 amenaza Una señal ajena al mecanismo puede revelar la respuesta reservada del ensayo.
 C45 EA-NFC ejemplifica Dos comprobaciones locales pueden dejar sin examinar la correspondencia entre beneficiario y cuenta.
 C81 G11 delimita Una incidencia puede obligar a suspender una operación delegada mientras otras siguen siendo válidas.
+G48 C08 precisa El caso de las casas de lujo sitúa la retirada dentro de una decisión sobre el servicio que cada casa presta.
+C08 C20 examina Antes de apagar la herramienta se prueba la función en el entorno que la conservará.
+C20 C91 requiere La regla reutilizada puede depender de una condición que en origen siempre se cumplía.
+C54 C33 pregunta Reconocer una utilidad permite investigar quién la descubrió y quién la mantiene.
+C33 C08 informa Antes de retirar conviene identificar el trabajo que el inventario atribuye íntegramente a la aplicación.
+C104 C103 contrasta Comparar las decisiones perdidas con los servicios nuevos permite juzgar una integración.
+C51 C103 posibilita Dos compromisos locales coordinados pueden sostener una cita conjunta.
+C107 C33 oculta Una descripción abreviada puede borrar del informe a quien verificó una condición decisiva.
+G24 G25 moviliza Una intervención acotada puede requerir perfiles que actúen juntos hasta el relevo.
+G25 C91 comprueba El relevo revela qué permisos o apoyos siguen en manos del equipo visitante.
+C99 C105 requiere Al cambiar de territorio hay que averiguar quién acepta la equivalencia propuesta.
+C105 C109 distingue Participar en dos entornos permite interpretar sus prácticas, pero cada parte decide qué autoridad reconoce.
+C109 C57 favorece Participar en ambos cierres puede ayudar a detectar una orden perdida durante el relevo.
+C57 C100 revela Los relevos permiten rastrear dónde se sigue prestando el soporte después de la transferencia.
+C100 C33 rastrea Contabilizar las consultas que vuelven al origen hace visible quién sostiene la mejora.
+C106 C54 investiga Repetir un hallazgo bajo condiciones comparables ayuda a establecer cuándo aporta valor.
