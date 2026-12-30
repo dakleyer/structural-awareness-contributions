@@ -69,6 +69,8 @@ while cursor not in sequence:
     cursor=cycle[cursor]
 assert cursor=='G18' and len(sequence)==16 and set(sequence)==set(continuity_ids)
 feature='<section id="continuidad"><h2>Quién sostiene el servicio</h2><p>Dieciséis preguntas sobre el trabajo que permite mantener una operación en marcha. Empieza por el recorrido completo o entra por uno de sus casos.</p>'+tiles(['G18','G47','G52','G40'])+'</section>'
+limits_ids=[l.split('|')[0] for l in read('limites.txt').splitlines()[::5]]
+feature='<section id="limites"><h2>Lo que el expediente deja fuera</h2><p>¿Quién decidió comprar la nube? ¿Por qué sigue pendiente una reparación que ya se hizo? Sigue las dieciocho fichas desde la primera pregunta o entra por uno de estos casos.</p>'+tiles(['dg-frame_change','G46','G45','G39'])+'</section>'+feature
 page('index.html','¿Qué podemos decidir con lo que sabemos?',plot('EA-NFC')+'<p>'+index+'</p><h2>Nueve puntos de entrada</h2>'+domains(sites)+feature+topics+'<h2>De la pregunta al criterio</h2>'+tiles(['EA-ABCD','EA-DET','EA-RI','EA-NFC','EA-REQ','EA-DIST'])+'<h2>Fichas desarrolladas</h2>'+tiles([k for k in cards if not k.startswith('EA-')])+bot(None),graph=True)
 page('az.html','Conceptos A–Z','<p>Un ID por concepto. Las distintas entradas temáticas llevan a la misma ficha.</p><ol>'+''.join('<li>'+node(k)+' · '+k+(' · Desarrollo editorial' if k in cards else '')+'</li>' for k in sorted(n,key=lambda k:n[k][0].casefold()))+'</ol>')
 page('routes.html','Una relación, distintas lecturas','<blockquote>'+roles+'</blockquote><p>La ficha conserva la idea. El recorrido añade quién pregunta, qué puede comprobar y cuándo. B y C permiten continuar. D cierra esa rama. Una parada por presupuesto se registra por separado.</p>'+''.join('<h2>'+domlink(d)+'</h2>'+route(d) for d in sites))
@@ -95,11 +97,13 @@ def diagram(k,near):
         return f'<a href="{i}.html"><rect x="22" y="{y}" width="326" height="42" rx="7" fill="{("#f4cd91" if active else "#e2efea")}"/><text x="34" y="{y+14}" fill="#42585c" font-size="9">{i}</text><text x="34" y="{y+31}" font-size="{min(13,485/len(label))}" fill="#103138">{label}</text></a>'
     return f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 {H}" width="720" height="{2*H}" style="width:100%;height:auto;max-width:480px" font-family="Arial,sans-serif" aria-label="Entorno de {k}"><rect width="360" height="{H}" rx="9" fill="#122f37"/>'+''.join(f'<path d="M22 30H11V{85+j*52}H22" fill="none" stroke="#90cbbb"/>'+row(i,64+j*52) for j,i in enumerate(order))+row(k,10,True)+'</svg>'
 records={}
-series_ids={line.split('|')[0] for book in ['voces','movilidad','decisiones','continuidad'] for line in read(book+'.txt').splitlines()[::5]}
-further={a:(b,w) for a,b,_,w in (l.split(' ',3) for l in read('decisiones-bridges.txt').splitlines()+read('continuidad-bridges.txt').splitlines())}
+series_ids={line.split('|')[0] for book in ['voces','movilidad','decisiones','continuidad','limites'] for line in read(book+'.txt').splitlines()[::5]}
+further={a:(b,w) for a,b,_,w in (l.split(' ',3) for l in read('decisiones-bridges.txt').splitlines()+read('continuidad-bridges.txt').splitlines()+read('limites-bridges.txt').splitlines())}
 for k,(label,desc,limit,url,ids) in n.items():
     c=cards.get(k)
     article='<p class="pb-q">'+h(label)+' · '+k+'</p><blockquote>'+h(description(k))+'</blockquote>'
+    if k in limits_ids:
+        article+='<p>'+href('index.html#limites','Lo que el expediente deja fuera')+' · '+str(limits_ids.index(k)+1)+' de 18</p>'
     if k in sequence:
         article+='<p>'+href('index.html#continuidad','Quién sostiene el servicio')+' · '+str(sequence.index(k)+1)+' de 16</p>'
     if c:article+='<div class="essay">'+''.join('<p>'+h(p)+'</p>' for p in c['body'])+'</div>'
@@ -141,7 +145,7 @@ for k,(label,desc,limit,url,ids) in n.items():
     page(k+'.html',title(k),article,metadata={'@context':'https://schema.org','@type':'DefinedTerm','name':label,'termCode':k,'description':description(k),'url':canonical})
 put('atlas.json',js(dict(source_revision=rev,nodes=records,edges=edges,annotations=why,paths=paths,topics=t,sources=s,example=example)))
 sitemap('sitemap.xml',[k+'.html' for k in n]+['index.html','routes.html','az.html']+[d+x+'.html' for d in sites for x in ('','-map','-concepts')])
-md=['# Perspective Beyond · Fichas y fuentes','[Quién sostiene el servicio · 16 fichas](continuidad.md) · [Decisiones en la práctica · 13 fichas](decisiones.md) · [Movilidad y tiempo · 17 fichas](movilidad.md) · [Nueva Perspectiva y oficio · 19 fichas](voces.md) · [Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
+md=['# Perspective Beyond · Fichas y fuentes','[Lo que el expediente deja fuera · 18 fichas](limites.md) · [Quién sostiene el servicio · 16 fichas](continuidad.md) · [Decisiones en la práctica · 13 fichas](decisiones.md) · [Movilidad y tiempo · 17 fichas](movilidad.md) · [Nueva Perspectiva y oficio · 19 fichas](voces.md) · [Cartera y transferencia · 18 fichas](portfolio.md) · [Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
 for k in list(cards)+[i for i in n if i not in cards]:
     md+=['## '+k,'### '+title(k),description(k)]
     if k in cards:md+=cards[k]['body']
@@ -169,6 +173,7 @@ for k in new:
 (root/'portfolio.md').write_text('\n\n'.join(doc))
 
 for book,heading,intro,count in [
+    ('limites','Lo que el expediente deja fuera','Una compra que se da por decidida, un autor que pierde el acceso a su obra y una orden que puede deshacer una reparación. ¿En qué momento se perdió la información que habría cambiado la decisión?',18),
     ('continuidad','Quién sostiene el servicio','Una encajonadora se atasca, un equipo de intervención se retira y dos servicios necesitan el mismo puente. ¿Qué trabajo queda fuera de las cifras y quién está en condiciones de hacerlo?',16),
     ('decisiones','Cómo se comprueba una decisión','Una cámara en un autobús, una entrega pendiente y dos avisos que parecen independientes. Trece preguntas para seguir el camino desde la experiencia de campo hasta una decisión que otros puedan comprobar.',13),
     ('voces','Nueva Perspectiva, oficio y memoria','¿Qué aprende un ingeniero en un almacén? ¿Cómo se conserva un oficio cuando cambia la herramienta? Los diálogos de Nueva Perspectiva reúnen recuerdos, conversaciones y escritos de Iván Abril Palma sobre el aprendizaje y el trabajo en común.',19),
@@ -181,6 +186,6 @@ for book,heading,intro,count in [
     for k in group:
         v=cards[k]; b,w=links[k]
         assert b in group and any(x==k and y==b for x,y,*_ in e)
-        headings=['<a id="'+k.lower()+'"></a>\n\n## '+v['title']] if book=='continuidad' else ['## '+k,'### '+v['title']]
+        headings=['<a id="'+k.lower()+'"></a>\n\n## '+v['title']] if book in ('continuidad','limites') else ['## '+k,'### '+v['title']]
         doc.extend([*headings,v['definition'],*v['body'],'**Fuentes**\n\n'+'\n'.join('- ['+('Nueva Perspectiva · '+z+' · ' if z.startswith('D-') else refs[z][1].split('/')[2]+' · ')+refs[z][0]+']('+refs[z][1]+')' for z in v['sources']),w+' ['+title(b)+'](#'+b.lower()+')'])
     (root/(book+'.md')).write_text('\n\n'.join(doc))

@@ -1,8 +1,8 @@
 # Perspective Beyond · Atlas de pensamiento
 
-[Quién sostiene el servicio · 16 fichas](continuidad.md) · [Cómo se comprueba una decisión · 13 fichas](decisiones.md) · [Del billete vendido al viaje realizado · 17 fichas](movilidad.md) · [Nueva Perspectiva, oficio y memoria · 19 fichas](voces.md) · [Cartera, integración y transferencia](portfolio.md)
+[Lo que el expediente deja fuera · 18 fichas](limites.md) · [Quién sostiene el servicio · 16 fichas](continuidad.md) · [Cómo se comprueba una decisión · 13 fichas](decisiones.md) · [Del billete vendido al viaje realizado · 17 fichas](movilidad.md) · [Nueva Perspectiva, oficio y memoria · 19 fichas](voces.md) · [Cartera, integración y transferencia](portfolio.md)
 
-G0.7 · 148 fichas desarrolladas de 278 · 1.112 relaciones. En [Buscar por tema](site/index.html#temas), las 129 entradas de nueve sitios remiten a 82 fichas desarrolladas.
+G0.8 · 166 fichas desarrolladas de 278 · 1.128 relaciones. En [Buscar por tema](site/index.html#temas), las 129 entradas de nueve sitios remiten a 82 fichas desarrolladas.
 
 [Leer las fichas y abrir fuentes](cards.md) · [Ejemplo de composición](cards.md#ea-nfc) · [Nueve recorridos](positions.txt) · [Procedencia de las contribuciones](site/evidence.json) · [Índice técnico](site/atlas.json)
 

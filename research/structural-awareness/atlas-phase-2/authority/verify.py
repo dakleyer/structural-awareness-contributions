@@ -7,7 +7,7 @@ import jsonschema,sys
 out=root/'site'
 atlas=load('site/atlas.json')
 schema=jsonschema.Draft202012Validator(load('../node_card_v0.2.schema.json'))
-assert len(atlas['nodes'])==278 and len(atlas['edges'])==1112
+assert len(atlas['nodes'])==278 and len(atlas['edges'])==1128
 assert len(t)==129 and len({k for _,k,_ in t})==82
 for label,k,domain in t:
     assert 'editorial' in atlas['nodes'][k]
@@ -91,6 +91,18 @@ if '--browser' in sys.argv:
                 assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(current,w)
                 page.locator('p:has(b:text-is("Para seguir leyendo")) + p a').click()
             assert page.url.endswith('/G18.html') and len(visited)==16
+            print('Reading cycle',w,len(visited))
+            page.goto((out/'index.html').as_uri())
+            page.locator('#limites a[href="dg-frame_change.html"]').click()
+            visited=set()
+            for step in range(18):
+                current=page.url.split('/')[-1][:-5]
+                assert current not in visited
+                visited.add(current)
+                assert page.locator('.essay p').count()==3
+                assert page.evaluate('document.documentElement.scrollWidth<=innerWidth'),(current,w)
+                page.locator('p:has(b:text-is("Para seguir leyendo")) + p a').click()
+            assert page.url.endswith('/dg-frame_change.html') and len(visited)==18
             print('Reading cycle',w,len(visited))
             page.goto((out/'index.html').as_uri())
             page.eval_on_selector_all('#temas details','els=>els.forEach(el=>el.open=true)')

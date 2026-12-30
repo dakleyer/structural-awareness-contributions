@@ -1,0 +1,18 @@
+dg-frame_change dg-distributed_meaning ilustra El nombre del proyecto orienta la compra. La promesa de servicio orienta lo que espera recibir el cliente.
+dg-distributed_meaning dg-evidence_recognition contextualiza Para averiguar qué sabe hacer el proveedor, el cliente puede pedirle que explique una decisión tomada en el taller.
+dg-evidence_recognition dg-governance distingue Saber resolver el problema y poder comprometer a los demás son dos capacidades distintas.
+dg-governance C56 ilustra La entrega de una grabación obliga a precisar a quién se encomendó su cuidado.
+C56 G46 contrasta Al pasar la obra del archivo a una plataforma, ¿qué quedó registrado sobre su autor?
+G46 G03 ilustra El expediente de la plataforma permite preguntar qué dato sobre la obra nunca se pidió.
+G03 G02 contextualiza Dos situaciones distintas pueden producir exactamente la misma ficha.
+G02 G19 sostiene El ejemplo de los pedidos permite delimitar lo que se ha demostrado.
+G19 C49 contextualiza Para repetir la prueba hay que decidir qué parte de la operación conservar.
+C49 G45 ilustra El aviso que llega antes del viaje tiene un paralelo en una orden pendiente de ejecución.
+G45 G15 ilustra Los cuarenta minutos de espera permiten recorrer los seis principios con un solo caso.
+G15 G13 contextualiza Al reservar un viaje, las preguntas sobre el permiso se reparten entre varias organizaciones.
+G13 G37 ilustra El quinto requisito cobra importancia cuando deja de llegar el estado de una zona.
+G37 C71 contextualiza Si la restricción obliga a revisar cada viaje, ¿quién alcanza a hacerlo?
+C71 C34 contrasta Para aliviar la cola se propone agrupar los viajes. Hay que contar también el trabajo de preparar la lista.
+C34 C83 ilustra Corregir una dirección puede exigir una decisión que nunca se había tomado.
+C83 G39 contrasta En la recogida faltaba una regla. En Meridian la pista existía y se perdió al resumir.
+G39 dg-frame_change contextualiza Una opción puede quedar fuera al resumir los informes o mucho antes, al formular el encargo.
