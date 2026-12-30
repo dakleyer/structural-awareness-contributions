@@ -10,7 +10,7 @@ dictionary=dict(id='perspective-beyond-atlas-tags',version='0.2.0',blob_sha='4da
 n,e,s,t=json.loads(read('input/records.js').split('=',1)[1].strip()[:-1])
 sites=load('input/navigation.json')['sites']
 ed=load('editorial.json')
-refs=ed['refs']|load('references.json')
+refs=ed['refs']|load('references.json')|load('dds-refs.json')
 cards=ed['cards']
 for k in ['E1563','E1560','GH050','T2776']:refs[k]=s[k]+['Ficha de fuente · antecedente temático']
 lines=read('ideas.txt').splitlines()
@@ -50,7 +50,7 @@ for block in read('positions.txt').splitlines():
     if '|' in block:
         domain,origin,activity,question,scope,capability=block.split('|')
         position=dict(origin=origin,activity=activity,question=question,scope=scope,capability=capability,
-          as_of='2026-12-30',dictionary_version=dictionary['version'],graph_revision=rev+'+G0.1',scenario='constructed_illustration')
+          as_of='2026-12-30',dictionary_version=dictionary['version'],graph_revision=rev+'+G0.2',scenario='constructed_illustration')
         prefix=[origin];steps=[]
     else:
         dest,role,reason=block.split(' ',2)
@@ -68,6 +68,18 @@ def compose_example():
     offers=[]
     for owner,key,fact in [('Almacén','lote','Existe el lote L7'),('Calidad','ensayo','El ensayo cubre L7'),('Compras','pedido','El pedido se refiere a L7')]:
         offers.append(dict(producer=owner,function=key,authority='Atestiguar sólo '+key,scope='L7',predicate=key,proposition=fact,
-            effective=8,received=9,expires=12,role='A',lineage=owner+'/L7',basis='Registro local del ejemplo',value=True))
-    return compose('¿Constan todas las condiciones para el segundo destino?','L7',10,['lote','ensayo','pedido','permiso de destino'],offers,{(x['producer'],x['predicate']) for x in offers})
-example=compose_example()
+            effective=8,received=9,expires=12,role='A',profile_version='logistica/1',determination='established',unknown_qualifiers=[],lineage=owner+'/L7',basis='Registro local del ejemplo',value=True))
+    return offers
+offers=compose_example()
+question='¿Constan todas las condiciones para el segundo destino?'
+# Source contracts are specified by the receiver independently of incoming values.
+contracts={('Almacén','lote'):('Existe el lote L7','Almacén/L7'),
+           ('Calidad','ensayo'):('El ensayo cubre L7','Calidad/L7'),
+           ('Compras','pedido'):('El pedido se refiere a L7','Compras/L7')}
+policies={(owner,key):dict(receiver='Expedición',question=question,scope='L7',
+    capability='Cotejar identificadores de lote en tres registros',role='B',
+    basis='La declaración acota '+key+' para el lote de la expedición',
+    profile_version='logistica/1',function=key,authority='Atestiguar sólo '+key,
+    proposition=fact,lineage=origin,valid_until=12)
+    for (owner,key),(fact,origin) in contracts.items()}
+example=compose(question,'L7',10,['lote','ensayo','pedido','permiso de destino'],offers,policies)

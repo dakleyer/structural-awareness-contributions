@@ -7,7 +7,7 @@ import jsonschema,sys
 out=root/'site'
 atlas=load('site/atlas.json')
 schema=jsonschema.Draft202012Validator(load('../node_card_v0.2.schema.json'))
-assert len(atlas['nodes'])==278 and len(atlas['edges'])==1034
+assert len(atlas['nodes'])==278 and len(atlas['edges'])==1050
 assert len(paths)==len(sites)==9
 for x in atlas['nodes'].values():
     schema.validate(x)
@@ -55,7 +55,7 @@ assert [x['abcd'] for x in paths['totonacapan.com']['steps']]==['C','C','B']
 assert all(x['eligible_jf']==JF.get(x['abcd'],[]) for v in paths.values() for x in v['steps'])
 x=example['source_positions'][0]
 def probe(offers):
-    return compose('stock','L7',10,['lote'],offers,{('Almacén','lote')})
+    return compose(question,'L7',10,['lote'],offers,policies)
 assert example['status']=='INSUFFICIENT' and not example['grants_authority']
 assert probe([x]*3)['roots']==[x['lineage']]
 for offers,status in [([x],'COVERED'),([x,x|dict(value=False)],'INCOMPATIBLE'),([x|dict(scope='L8')],'NOT_COMPOSABLE'),([{}],'UNKNOWN'),([x|dict(received=11)],'INSUFFICIENT'),([x|dict(expires=10)],'INSUFFICIENT'),([x|dict(role='D')],'INSUFFICIENT')]:
@@ -90,3 +90,13 @@ evidence=load('site/evidence.json')
 assert all(link['source'] in evidence['items'] and link['target'] in evidence['items'] for link in evidence['links'])
 assert not evidence['institutional_adoption_inferred']
 assert all(i['mentions'] for i in evidence['items'].values())
+assert all(y['sender_role']=='A' and y['receiver_role']=='B' and y['unreported']==['B','C','D'] for y in example['receiver_reviews'])
+assert probe([x|dict(value=False)])['negative']==['lote']
+for patch in [dict(profile_version='old'),dict(authority='different'),dict(proposition='other lot'),
+              dict(lineage='copy'),dict(unknown_qualifiers=['vigencia']),dict(value=0),dict(role='C'),dict(role='D')]:
+    assert probe([x|patch])['coverage']==[]
+assert compose('another question','L7',10,['lote'],[x],policies)['coverage']==[]
+assert compose(question,'L7',10,['lote'],[x],{('Almacén','lote')})['coverage']==[]
+assert probe([{k:v for k,v in x.items() if k!='unknown_qualifiers'}])['status']=='UNKNOWN'
+assert probe([x|dict(received=0,effective=0)])['status']=='COVERED'
+print('EHD projection and receiver-side qualification OK')

@@ -1,0 +1,140 @@
+{
+  "scope": "finite model support; A22 64-state class and four material-change cases",
+  "source": "baseline/fixtures/00K-FORMAL/full-cube/full_cube_model.py",
+  "review": "same-author model checks; no independent ICR acceptance",
+  "checks": {
+    "conjunction_from_one_bit": {
+      "cases": 64,
+      "payloads": 2,
+      "sufficient": true,
+      "collision": null
+    },
+    "diagnosis_from_one_bit": {
+      "cases": 64,
+      "payloads": 2,
+      "sufficient": false,
+      "collision": {
+        "left": "P000000",
+        "right": "P000001",
+        "payload": false,
+        "left_answer": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "right_answer": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ]
+      }
+    },
+    "diagnosis_from_six_bits": {
+      "cases": 64,
+      "payloads": 64,
+      "sufficient": true,
+      "collision": null
+    },
+    "conjunction_from_five_bits": {
+      "cases": 64,
+      "payloads": 32,
+      "sufficient": false,
+      "collision": {
+        "left": "P111110",
+        "right": "P111111",
+        "payload": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "left_answer": false,
+        "right_answer": true
+      }
+    },
+    "basis_from_local_results": {
+      "cases": 4,
+      "payloads": 1,
+      "sufficient": false,
+      "collision": {
+        "left": "stable",
+        "right": "changed-condition",
+        "payload": [
+          true,
+          true,
+          true
+        ],
+        "left_answer": true,
+        "right_answer": false
+      }
+    },
+    "basis_from_qualified_projection": {
+      "cases": 4,
+      "payloads": 4,
+      "sufficient": true,
+      "collision": null
+    },
+    "reentry_from_basis_bit": {
+      "cases": 4,
+      "payloads": 2,
+      "sufficient": false,
+      "collision": {
+        "left": "changed-condition",
+        "right": "changed-policy",
+        "payload": false,
+        "left_answer": [
+          [
+            "condition",
+            "condition_service",
+            [
+              "v0",
+              "v1"
+            ]
+          ]
+        ],
+        "right_answer": [
+          [
+            "policy",
+            "policy_service",
+            [
+              "v0",
+              "v1"
+            ]
+          ]
+        ]
+      }
+    },
+    "reentry_from_qualified_projection": {
+      "cases": 4,
+      "payloads": 4,
+      "sufficient": true,
+      "collision": null
+    },
+    "basis_from_redacted_material": {
+      "cases": 4,
+      "payloads": 1,
+      "sufficient": false,
+      "collision": {
+        "left": "stable",
+        "right": "changed-condition",
+        "payload": [
+          [
+            true,
+            true,
+            true
+          ],
+          "UNKNOWN"
+        ],
+        "left_answer": true,
+        "right_answer": false
+      }
+    }
+  }
+}

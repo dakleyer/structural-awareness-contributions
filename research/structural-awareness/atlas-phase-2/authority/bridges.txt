@@ -24,3 +24,19 @@ G09 C122 revalida La evidencia debe seguir siendo aplicable al ejecutar.
 G05 G10 transmite Entregar la conclusión exige conservar los límites de cada aportación.
 C36 EA-ABCD aplica El resultado del aprendiz y la evaluación del maestro cumplen funciones diferentes.
 G23 EA-NFC distingue La atribución exige distinguir aportaciones interdependientes de copias.
+G17 C120 contrasta El ejercicio A22 fija la pregunta antes de reducir el intercambio.
+C120 C86 distingue Las seis comprobaciones diagnósticas de A22 y los seis elementos semánticos del intercambio resuelven preguntas distintas.
+C86 C27 documenta El receptor necesita interpretar el resultado y los calificadores sin resolver.
+C27 EA-REQ exige El receptor comprueba la aplicabilidad de lo recibido a su propia pregunta.
+EA-ABCD C28 sitúa La disponibilidad que entrega la guardia puede ser base de evaluación para quien decide.
+C119 C28 limita La misma guardia puede quedar comprometida en dos actuaciones simultáneas.
+C119 C39 condiciona El tiempo que ya se ha comprometido limita el uso efectivo del conocimiento.
+C28 G21 distingue Una respuesta a tiempo puede coexistir con una arquitectura que genera trabajo evitable.
+C73 C74 separa El tiempo de supervisión necesaria se cuenta una vez y se distingue de la compensación evitable.
+C73 C76 separa El tiempo de aportación de conocimiento forma otra categoría de la medición.
+C75 C77 contrasta Liberar horas de corrección deja abierta la pregunta de cuánto trabajo de conocimiento se recuperó.
+C77 C76 mide La recuperación requiere comprobar en qué se emplea la capacidad liberada.
+C47 C124 exige La comparación tiene que conservar oportunidades equivalentes para obtener evidencia.
+C125 G17 amenaza Una señal ajena al mecanismo puede revelar la respuesta reservada del ensayo.
+C45 EA-NFC ejemplifica Dos comprobaciones locales pueden dejar sin examinar la correspondencia entre beneficiario y cuenta.
+C81 G11 delimita Una incidencia puede obligar a suspender una operación delegada mientras otras siguen siendo válidas.

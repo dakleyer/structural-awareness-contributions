@@ -88,7 +88,10 @@ for k,(label,desc,limit,url,ids) in n.items():
     else:article+='<p>'+h(limit)+'</p>'
     if url:article+=href(url,'Abrir registro de origen')+' · '
     article+=href('index.html#node='+k,'Centrar en el grafo')+' · '+href(k+'.json','Ficha JSON')
+    if k in ('C120','G17','EA-DET','C86'):
+        article+='<p>'+href('a22-results.json','A22 · resultados reproducibles y contraejemplos')+'</p>'
     if k=='EA-NFC':
+        article+='<p>Las tres respuestas son A para quienes las producen. Expedición comprueba su procedencia y sus condiciones y las utiliza como B para esta pregunta. No ha recibido una decisión de expedición. '+href('recepcion.json','Ver el cotejo por fuente')+'</p>'
         article+='<section><h2>¿Qué cubren las tres respuestas?</h2>'+''.join('<p><b>'+x['producer']+'</b> · '+x['proposition']+'</p>' for x in example['source_positions'])+'<blockquote>'+example['status']+' · Falta '+', '.join(example['missing'])+'. '+example['self_limit']+'</blockquote></section>'
     near=[x for x in e if k in x[:2]]
     svg=diagram(k,near);put(k+'.svg',svg)
@@ -114,7 +117,7 @@ for k,(label,desc,limit,url,ids) in n.items():
     page(k+'.html',title(k),article,metadata={'@context':'https://schema.org','@type':'DefinedTerm','name':label,'termCode':k,'description':description(k),'url':canonical})
 put('atlas.json',js(dict(source_revision=rev,nodes=records,edges=edges,annotations=why,paths=paths,topics=t,sources=s,example=example)))
 sitemap('sitemap.xml',[k+'.html' for k in n]+['index.html','routes.html','az.html']+[d+x+'.html' for d in sites for x in ('','-map','-concepts')])
-md=['# Perspective Beyond · Fichas y fuentes','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
+md=['# Perspective Beyond · Fichas y fuentes','[Suplemento DDS · 25 desarrollos](dds.md) · [Ejemplo A22](a22-results.json)','Edición experimental 01 · 30 de diciembre de 2026. Ejemplos construidos para examinar las ideas. Las intervenciones documentadas conservan su autor y su alcance. Los textos editoriales en primera persona están en revisión.','\n'.join('- ['+title(k)+'](#'+k.lower()+')' for k in cards)]
 for k in list(cards)+[i for i in n if i not in cards]:
     md+=['## '+k,'### '+title(k),description(k)]
     if k in cards:md+=cards[k]['body']
@@ -125,3 +128,8 @@ for k in list(cards)+[i for i in n if i not in cards]:
 print(len(records),'nodes',len(e),'edges',len(t),'entries',len(cards),'essays')
 from lineage import history
 put('evidence.json',js(history(cards,refs)))
+
+put('a22-results.json',read('a22-results.json'))
+put('recepcion.json',js(dict(policies=list(policies.values()),composition=example)))
+
+(root/'dds.md').write_text('# Atlas · 25 fichas sobre DDS, transferencia y capacidad humana\n\nEjemplos editoriales G0. [Resultados A22](a22-results.json) · [Recalificación de expedición](site/recepcion.json) · [Atlas](cards.md)\n\n'+'\n\n'.join('## '+i+' · '+v['title']+'\n\n'+v['definition']+'\n\n'+'\n\n'.join(v['body'])+'\n\n'+' · '.join('['+z+']('+refs[z][1]+')' for z in v['sources']) for i,v in list(cards.items())[40:65]))

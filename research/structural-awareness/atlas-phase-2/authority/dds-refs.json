@@ -1,0 +1,87 @@
+{
+ "DDS": [
+  "DDS · índice canónico v0.1 §§1–8",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_CANONICAL_METHOD_INDEX_v0.1.md",
+  "Etapas, reglas de comparación y registro de estudios"
+ ],
+ "DTA": [
+  "DDS · Stage A v0.1",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_CHALLENGE_TRAJECTORY_PROFILE_v0.1.md",
+  "Trayectorias y condiciones de aceptación"
+ ],
+ "DTB": [
+  "DDS · Stage B v0.1",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_GATE_B_ARCHITECTURE_VERIFICATION_v0.1.md",
+  "Verificación de arquitectura"
+ ],
+ "DTC": [
+  "DDS · Stage C v0.1",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/DDS_GATE_C_IMPLEMENTATION_PROBLEM_VALIDATION_v0.1.md",
+  "Validación de implementación y efecto"
+ ],
+ "EHD": [
+  "04 v0.5 · §2 y apéndice A",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/baseline/04_GENERAL_FUNCTIONAL_INTERFACES_AGENTIC_SECURITY_v0.5_INTEGRATED.md",
+  "Contrato semántico de intercambio"
+ ],
+ "HC": [
+  "01K-A01 v0.1 · §§2A, 2C, 16",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/baseline/01K_A01_HUMAN_CAPACITY_HID_COMPONENT_SPEC_v0.1.md",
+  "Capacidad humana, deuda y recalificación"
+ ],
+ "HCtest": [
+  "01K-A01 · verificación v0.1",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/baseline/01K_A01_HUMAN_CAPACITY_HID_COMPONENT_VERIFICATION_v0.1.md",
+  "Alcance de las pruebas del componente"
+ ],
+ "A22": [
+  "00M §4.1.1 · A22",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/gate-diagnostic/interface_task_sufficiency.py",
+  "Ejemplo ejecutable · 64 estados y cuatro cambios de base"
+ ],
+ "A22T": [
+  "A22 · 18 controles de suficiencia",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/c9a3b1c6eefec4950a0020f4e2423ec08feca2c3/research/ecosystem-awareness/gate-diagnostic/test_interface_task_sufficiency.py",
+  "Pruebas del modelo finito"
+ ],
+ "T878": [
+  "The Case for AI Integrity Management",
+  "https://tegrity.ai/the-case-for-ai-integrity-management-as-a-formal-enterprise-function/",
+  "Antecedente y alcance del concepto"
+ ],
+ "T1387": [
+  "Minimalistic Regime-Aware Early Warning Systems",
+  "https://tegrity.ai/minimalistic-regime-aware-early-warning-systems/",
+  "Antecedente y alcance del concepto"
+ ],
+ "T1400": [
+  "Measuring Human Intelligence Debt",
+  "https://tegrity.ai/meassuring-human-intelligence-debt/",
+  "Antecedente y alcance del concepto"
+ ],
+ "T1484": [
+  "The Map and the Flow",
+  "https://tegrity.ai/the-map-and-the-flow/",
+  "Antecedente y alcance del concepto"
+ ],
+ "GH035": [
+  "Annex 01I — Agentic Citizenship Contract: Human-Governed Participation and Constraint Profile",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/51fc686f45b6ef10c53b69f4c26d0e381b007ff8/research/ecosystem-awareness/baseline/01I_AGENTIC_CITIZENSHIP_CONTRACT_HUMAN_GOVERNED_PARTICIPATION_PROFILE_v0.1.md",
+  "Antecedente y alcance del concepto"
+ ],
+ "GH076": [
+  "L-08 — Laboratorio de precisión, procedencia y costes para FH-C",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/0d2d77d73a0f42d643ba96fd5294eda0d1a0cff1/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/studies/conscientia-campaign-v0.1/L08_METHOD_AND_RESULTS.md",
+  "Antecedente y alcance del concepto"
+ ],
+ "GH077": [
+  "G-02 — Independent Q-audit evidence, not a Boolean declaration",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/d37545493c1ddc2e90e555a10e58dcbab9e23f7b/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/studies/conscientia-campaign-v0.1/G02_AUDIT_OBSERVATION_PROTOCOL.md",
+  "Antecedente y alcance del concepto"
+ ],
+ "GH078": [
+  "L-09 — Remove accidental public-label leakage without rewriting source examples",
+  "https://github.com/dakleyer/structural-awareness-contributions/blob/d41e2d4064dcdff4b4a2e80eb45b61c63f53e4dd/research/ecosystem-awareness/baseline/01I-artifacts/acc-auxiliary-model-v0.1/studies/conscientia-campaign-v0.1/L09_MATCHED_PUBLIC_VIEW_PROTOCOL.md",
+  "Antecedente y alcance del concepto"
+ ]
+}
