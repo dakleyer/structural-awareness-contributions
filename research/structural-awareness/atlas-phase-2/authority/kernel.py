@@ -89,3 +89,24 @@ def compose(question,scope,cutoff,required,offers,mappings):
         status=state,missing=missing,limits=limits,conflicts=conflicts,roots=sorted(roots),
         receiver_reviews=reviews,coverage=sorted(matched),negative=sorted(k for k,v in matched.items() if any(x['value'] is False for x in v)),self_limit='Sólo las fuentes y correspondencias declaradas. Dependencias indirectas sin comprobar.',
         grants_authority=False)
+
+
+# Cartography extension: original walk/receive/compose remain unchanged.
+def cartographic_discover(position, edges, observations, items, seeds=(), **limits):
+    from cartography import discover
+    return discover(position, edges, observations, items, seeds, **limits)
+
+
+def cartographic_inspect(position, edge_id, direction, prefix, records, **context):
+    from cartography import inspect_occurrences
+    return inspect_occurrences(position, edge_id, direction, prefix, records, **context)
+
+
+def cartographic_contract():
+    from cartography import contract
+    return contract()
+
+
+def cartographic_review_affected(records, items):
+    from cartography import review_affected
+    return review_affected(records, items)
