@@ -62,3 +62,12 @@ La versión anterior de compose admitía un resultado del emisor a partir del pa
 Desde este directorio, con el árbol completo, ejecutar `python replay.py` para reproducir los 68 controles del modelo y los 18 de interfaz. Los nueve contrastes están dentro del ejemplo de interfaz. No se suman como nueve pruebas adicionales. En el modelo finito, el resultado conjunto cabe en un bit. El diagnóstico completo distingue las 64 combinaciones. Para elegir qué registro revisar se necesitan referencias de procedencia. No se ha ejecutado una campaña de validación en producción ni una evaluación independiente.
 
 Las referencias se encuentran en [dds-refs.json](dds-refs.json). Los 25 pasos de los nueve recorridos son ejemplos editoriales situados, independientes de las suites A22.
+
+
+## Seeded cartographic discovery · kernel extension
+
+The public kernel now exposes source-grounded cartographic discovery, exact-path occurrence inspection and source-change review. Existing `walk`, `receive`, `compose`, card bodies and graph records remain intact. See [the English authoring and kernel contract](CARTOGRAPHY.md), [the executable extension](cartography.py), [the tests](test_cartography.py), and [the measured verification](cartography-verification.json).
+
+Card authors keep developing the existing full concept pages. Add optional references to source-bound observations and seeds for specific relations/aspects; no global ABCD label or mandatory ABCD chapter is added to a card. A reader or extractor supplies exact-source typed observations; bounded traversal proposes situated qualifications and a source-reading queue. New proposals do not count as independent semantic adjudications. The seven-judge procedure remains the review path.
+
+D terminates its exact branch, direction, relation prefix and aspect. Missing evidence remains pending. MSCA, gradients and Objective Envelopes appear only as a future integration note. Run `python -B -m unittest -q test_cartography` and `python -B verify_cartography_integration.py` from this directory. The pinned real-graph exercise retains 278 concepts, 1,128 relations and all nine existing walks.
