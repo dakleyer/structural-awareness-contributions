@@ -171,7 +171,9 @@ def inspect_occurrences(position, edge_id, direction, prefix, records, aspect="d
     """Never aggregate a D from a different prefix/direction/revision/aspect."""
     key = occurrence_key(position, edge_id, direction, prefix, aspect, relation_prefix)
     matches = [r for r in records if r.get("occurrence_key") == key
-               and r.get("position") == position and r.get("edge_id") == edge_id
+               and isinstance(r.get("position"), dict)
+               and all(r["position"].get(k) == position[k] for k in POSITION_KEYS)
+               and r.get("edge_id") == edge_id
                and r.get("direction") == direction and r.get("prefix") == prefix
                and r.get("aspect", "default") == aspect
                and r.get("relation_prefix", []) == list(relation_prefix)]
@@ -181,6 +183,7 @@ def inspect_occurrences(position, edge_id, direction, prefix, records, aspect="d
     roles = sorted({r.get("abcd") for r in admitted if r.get("abcd") in ("A", "B", "C", "D")})
     state = "REVIEW_PENDING" if len(roles) > 1 else roles[0] if roles else "UNASSESSED"
     return {"occurrence_key": key, "record_refs": [r["id"] for r in matches],
+            "adjudicated_record_refs": [r["id"] for r in admitted],
             "state": state, "blocked_by_d": state == "D"}
 
 
@@ -264,7 +267,7 @@ def discover(position, edges, observations, items, seeds=(), *, max_depth=3,
                 if check["state"] == "D":
                     terminals.append(dict(base, aspect=aspect, kind="D", record_refs=check["record_refs"]))
                 else:
-                    continuations.extend((ref, aspect) for ref in check["record_refs"])
+                    continuations.extend((ref, aspect) for ref in check["adjudicated_record_refs"])
             for assessment in found:
                 aspect = assessment["aspect"]
                 if aspect in blocked_aspects or aspect in conflicted_aspects:
@@ -370,7 +373,8 @@ def plan_source_reads(discovery, nodes, limit=12):
             for ref in node.get("item_refs", []):
                 if not isinstance(ref, dict) or not ref.get("item_id"):
                     continue
-                key = (terminal["edge_id"], ref["item_id"])
+                key = (terminal["edge_id"], ref["item_id"], terminal["direction"],
+                       fingerprint(terminal["prefix"]), fingerprint(terminal.get("relation_prefix", [])))
                 if key in seen:
                     continue
                 seen.add(key)
