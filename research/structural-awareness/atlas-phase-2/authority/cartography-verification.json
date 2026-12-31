@@ -1,0 +1,130 @@
+{
+  "baseline": "9ab9f2cecec55d819864d1c366559f4c4afa588b",
+  "source_nodes": 278,
+  "source_relations": 1128,
+  "source_digest_before": "51583adfd18243d2b3c25354e6631fd20bd36eabc2e291682848611187e03704",
+  "source_digest_after": "51583adfd18243d2b3c25354e6631fd20bd36eabc2e291682848611187e03704",
+  "all_original_card_content_hooks_descriptions_and_relations_unchanged": true,
+  "original_kernel_operations_preserved_verbatim": true,
+  "legacy_walks": [
+    {
+      "domain": "tegrity.ai",
+      "steps": 3,
+      "unchanged": true
+    },
+    {
+      "domain": "integralmanagement.ch",
+      "steps": 2,
+      "unchanged": true
+    },
+    {
+      "domain": "totonacapan.com",
+      "steps": 3,
+      "unchanged": true
+    },
+    {
+      "domain": "latinoempresa.com",
+      "steps": 3,
+      "unchanged": true
+    },
+    {
+      "domain": "talentforeurope.com",
+      "steps": 3,
+      "unchanged": true
+    },
+    {
+      "domain": "jubap.org",
+      "steps": 3,
+      "unchanged": true
+    },
+    {
+      "domain": "jubap.eu",
+      "steps": 3,
+      "unchanged": true
+    },
+    {
+      "domain": "jubap.net",
+      "steps": 3,
+      "unchanged": true
+    },
+    {
+      "domain": "jubap.us",
+      "steps": 2,
+      "unchanged": true
+    }
+  ],
+  "new_editorial_example_proposals": 1,
+  "actual_source_passage_verified": true,
+  "source_read_queue": 12,
+  "bounded_case_metrics": {
+    "examined_occurrences": 15,
+    "expanded_paths": 2,
+    "proposals": 1,
+    "independent_judgments_run": 0,
+    "llm_calls": 0,
+    "network_reads": 0,
+    "elapsed_ms": 4.795
+  },
+  "nine_origin_checks": [
+    {
+      "domain": "tegrity.ai",
+      "examined": 12,
+      "invented_roles": 0,
+      "pending_frontiers": 12
+    },
+    {
+      "domain": "integralmanagement.ch",
+      "examined": 12,
+      "invented_roles": 0,
+      "pending_frontiers": 12
+    },
+    {
+      "domain": "totonacapan.com",
+      "examined": 10,
+      "invented_roles": 0,
+      "pending_frontiers": 10
+    },
+    {
+      "domain": "latinoempresa.com",
+      "examined": 6,
+      "invented_roles": 0,
+      "pending_frontiers": 6
+    },
+    {
+      "domain": "talentforeurope.com",
+      "examined": 12,
+      "invented_roles": 0,
+      "pending_frontiers": 12
+    },
+    {
+      "domain": "jubap.org",
+      "examined": 8,
+      "invented_roles": 0,
+      "pending_frontiers": 8
+    },
+    {
+      "domain": "jubap.eu",
+      "examined": 12,
+      "invented_roles": 0,
+      "pending_frontiers": 12
+    },
+    {
+      "domain": "jubap.net",
+      "examined": 12,
+      "invented_roles": 0,
+      "pending_frontiers": 12
+    },
+    {
+      "domain": "jubap.us",
+      "examined": 12,
+      "invented_roles": 0,
+      "pending_frontiers": 12
+    }
+  ],
+  "timing_25_runs_ms": {
+    "median": 3.375,
+    "max": 6.399
+  },
+  "independent_semantic_reviews_run": 0,
+  "scope": "Implementation verification and one source-bound editorial proposal, not full-corpus requalification"
+}
