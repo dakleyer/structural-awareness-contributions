@@ -271,6 +271,18 @@ class CartographyTests(unittest.TestCase):
         self.assertFalse(result["records"])
         self.assertTrue(any("SOURCE_POSTDATES_POSITION" in n.get("issues", []) for n in result["discovery_notes"]))
 
+    def test_seed_extra_documentary_metadata_does_not_change_position(self):
+        s = self.seed()
+        s["position"]["scenario"] = "constructed illustration"
+        self.assertTrue(inspect_occurrences(self.p, "e2", "forward", ["start", "method"], [s])["blocked_by_d"])
+
+    def test_pending_record_is_not_returned_as_adjudicated(self):
+        a = self.seed("A")
+        b = self.seed("D", status="proposal")
+        result = inspect_occurrences(self.p, "e2", "forward", ["start", "method"], [a, b])
+        self.assertEqual(result["state"], "A")
+        self.assertEqual(result["adjudicated_record_refs"], [a["id"]])
+
 
 if __name__ == "__main__":
     unittest.main()
