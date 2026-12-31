@@ -1,0 +1,77 @@
+{
+  "position": {
+    "origin": "G09",
+    "activity": "Evaluate a source report for a changed receiving load",
+    "question": "Can the source test report alone settle installation at a different load?",
+    "scope": "Constructed editorial machine-load example; not a reported industrial outcome",
+    "capability": "Read the report and compare its declared operating conditions; no validated load equivalence available",
+    "as_of": "2026-12-31",
+    "dictionary_version": "0.2.0",
+    "graph_revision": "9ab9f2cecec55d819864d1c366559f4c4afa588b"
+  },
+  "edges": {
+    "B417": [
+      "G09",
+      "C25",
+      "connects"
+    ],
+    "B418": [
+      "G09",
+      "C50",
+      "connects"
+    ]
+  },
+  "items": {
+    "G09": {
+      "revision": "9ab9f2cecec55d819864d1c366559f4c4afa588b",
+      "url": "https://github.com/dakleyer/structural-awareness-contributions/blob/9ab9f2cecec55d819864d1c366559f4c4afa588b/research/structural-awareness/atlas-phase-2/authority/site/G09.json",
+      "visibility": "public",
+      "text": "Si esa correspondencia falta, puedo admitir el informe como antecedente y mantener abierta la decisión de montaje. El especialista hizo su trabajo. La pregunta nueva se la hice yo.",
+      "text_kind": "editorial_reconstruction",
+      "selector_base": "editorial.body[2]"
+    }
+  },
+  "observations": [
+    {
+      "id": "editorial-G09-reserve-observation-1",
+      "kind": "characterized_reserve",
+      "edge_ids": [
+        "B417"
+      ],
+      "aspect": "reuse-as-antecedent",
+      "directions": [
+        "forward"
+      ],
+      "context": {
+        "activity": "Evaluate a source report for a changed receiving load",
+        "question": "Can the source test report alone settle installation at a different load?",
+        "scope": "Constructed editorial machine-load example; not a reported industrial outcome",
+        "capability": "Read the report and compare its declared operating conditions; no validated load equivalence available",
+        "as_of": "2026-12-31",
+        "dictionary_version": "0.2.0",
+        "graph_revision": "9ab9f2cecec55d819864d1c366559f4c4afa588b"
+      },
+      "reason": "The editorial example identifies the report as a usable antecedent while retaining the installation question; this proposes a characterized basis, not an actual industrial delivery.",
+      "relevance_reason": "The G09 to C25 relation connects source qualification to sufficiency for this changed receiving question.",
+      "criteria": {
+        "characterized": true,
+        "evaluable": true,
+        "reserve_or_basis": true
+      },
+      "source_bindings": [
+        {
+          "item_id": "G09",
+          "revision": "9ab9f2cecec55d819864d1c366559f4c4afa588b",
+          "start": 0,
+          "end": 180,
+          "quote": "Si esa correspondencia falta, puedo admitir el informe como antecedente y mantener abierta la decisión de montaje. El especialista hizo su trabajo. La pregunta nueva se la hice yo."
+        }
+      ]
+    }
+  ],
+  "max_depth": 3,
+  "max_occurrences": 128,
+  "directions": [
+    "forward"
+  ]
+}
