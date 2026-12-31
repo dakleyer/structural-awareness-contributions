@@ -63,7 +63,7 @@
     "independent_judgments_run": 0,
     "llm_calls": 0,
     "network_reads": 0,
-    "elapsed_ms": 4.795
+    "elapsed_ms": 3.074
   },
   "nine_origin_checks": [
     {
@@ -122,8 +122,8 @@
     }
   ],
   "timing_25_runs_ms": {
-    "median": 3.375,
-    "max": 6.399
+    "median": 3.158,
+    "max": 4.491
   },
   "independent_semantic_reviews_run": 0,
   "scope": "Implementation verification and one source-bound editorial proposal, not full-corpus requalification"
