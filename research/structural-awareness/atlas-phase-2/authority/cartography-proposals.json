@@ -1,0 +1,351 @@
+{
+  "records": [
+    {
+      "edge_id": "B417",
+      "direction": "forward",
+      "prefix": [
+        "G09"
+      ],
+      "relation_prefix": [],
+      "from": "G09",
+      "to": "C25",
+      "aspect": "reuse-as-antecedent",
+      "abcd": "B",
+      "reason": "The editorial example identifies the report as a usable antecedent while retaining the installation question; this proposes a characterized basis, not an actual industrial delivery.",
+      "relevance_reason": "The G09 to C25 relation connects source qualification to sufficiency for this changed receiving question.",
+      "observation_refs": [
+        "editorial-G09-reserve-observation-1"
+      ],
+      "source_bindings": [
+        {
+          "item_id": "G09",
+          "revision": "9ab9f2cecec55d819864d1c366559f4c4afa588b",
+          "start": 0,
+          "end": 180,
+          "quote": "Si esa correspondencia falta, puedo admitir el informe como antecedente y mantener abierta la decisión de montaje. El especialista hizo su trabajo. La pregunta nueva se la hice yo.",
+          "text_kind": "editorial_reconstruction"
+        }
+      ],
+      "criteria": {
+        "characterized": true,
+        "evaluable": true,
+        "reserve_or_basis": true
+      },
+      "position": {
+        "origin": "G09",
+        "activity": "Evaluate a source report for a changed receiving load",
+        "question": "Can the source test report alone settle installation at a different load?",
+        "scope": "Constructed editorial machine-load example; not a reported industrial outcome",
+        "capability": "Read the report and compare its declared operating conditions; no validated load equivalence available",
+        "as_of": "2026-12-31",
+        "dictionary_version": "0.2.0",
+        "graph_revision": "9ab9f2cecec55d819864d1c366559f4c4afa588b"
+      },
+      "occurrence_key": "0fd7e597bc849420583c4dc999f5a53c194e48f2db47ac2e8477819b1e6f3541",
+      "status": "proposal",
+      "review_refs": [],
+      "generator": "cartography/0.1",
+      "ancestry_refs": [],
+      "jf_eligible": [
+        "JF.F2",
+        "JF.F3",
+        "JF.F4"
+      ],
+      "jf_assignments": [],
+      "id": "cartography:b8591f5c9b5aa0e92108e427"
+    }
+  ],
+  "discovery_notes": [
+    {
+      "edge_id": "B417",
+      "direction": "forward",
+      "prefix": [
+        "G09"
+      ],
+      "relation_prefix": [],
+      "from": "G09",
+      "to": "C25",
+      "aspect": "reuse-as-antecedent",
+      "kind": "qualification_discovery",
+      "record_ref": "cartography:b8591f5c9b5aa0e92108e427",
+      "observation_refs": [
+        "editorial-G09-reserve-observation-1"
+      ],
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:8b914e63d1d5d34cf4aa008d"
+    },
+    {
+      "edge_id": "B418",
+      "direction": "forward",
+      "prefix": [
+        "G09"
+      ],
+      "relation_prefix": [],
+      "from": "G09",
+      "to": "C50",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:e6f6af941587c4441f5ab33b"
+    },
+    {
+      "edge_id": "B419",
+      "direction": "forward",
+      "prefix": [
+        "G09"
+      ],
+      "relation_prefix": [],
+      "from": "G09",
+      "to": "C12",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:4d10b4fe255a938cd06d2080"
+    },
+    {
+      "edge_id": "B420",
+      "direction": "forward",
+      "prefix": [
+        "G09"
+      ],
+      "relation_prefix": [],
+      "from": "G09",
+      "to": "C15",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:d6cf12b0684d28822eb9cff7"
+    },
+    {
+      "edge_id": "B421",
+      "direction": "forward",
+      "prefix": [
+        "G09"
+      ],
+      "relation_prefix": [],
+      "from": "G09",
+      "to": "G05",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:de08c65a4ccc561b3e35ddba"
+    },
+    {
+      "edge_id": "PBX-055",
+      "direction": "forward",
+      "prefix": [
+        "G09"
+      ],
+      "relation_prefix": [],
+      "from": "G09",
+      "to": "C122",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:e2cdffe610bba30700f5b3d8"
+    },
+    {
+      "edge_id": "A013",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C80",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:4f4ae52140b49dfb9a80f855"
+    },
+    {
+      "edge_id": "D018",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C14",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:7b4441136323aea171caf65e"
+    },
+    {
+      "edge_id": "D044",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C32",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:77b46d989722129da2cab23e"
+    },
+    {
+      "edge_id": "G018",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C54",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:a42ff92135fde8c69b8f54cf"
+    },
+    {
+      "edge_id": "G049",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C53",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:90113795920ec370d0fda7d4"
+    },
+    {
+      "edge_id": "G053",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C24",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:498f0d58f5fbca5225282451"
+    },
+    {
+      "edge_id": "G058",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C31",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:b57fb1118f29c3d8d83e4164"
+    },
+    {
+      "edge_id": "G084",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C46",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:c1aef343aadb345b4ff8f3a8"
+    },
+    {
+      "edge_id": "G085",
+      "direction": "forward",
+      "prefix": [
+        "G09",
+        "C25"
+      ],
+      "relation_prefix": [
+        {
+          "edge_id": "B417",
+          "direction": "forward",
+          "aspect": "reuse-as-antecedent"
+        }
+      ],
+      "from": "C25",
+      "to": "C44",
+      "kind": "unassessed_frontier",
+      "question": "Can the source test report alone settle installation at a different load?",
+      "action": "Read the linked source and submit a situated observation.",
+      "position_ref": "b8be8bf0d57f6df7f25df8ef0fc5dd2f052535efac1d533b3ebfa580a3f65828",
+      "id": "discovery:1ec7fe5ee78147fd702138e8"
+    }
+  ]
+}
